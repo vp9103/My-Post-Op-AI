@@ -1,11 +1,11 @@
 # Claim-by-claim table
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,187 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,190 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 11 |
+| probable event | 12 |
 | unexplained observation | 4 |
 | uncertain report | 14 |
 | contradicted | 2 |
@@ -73,11 +73,12 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 |---|---|---|---|---|
 | C36 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
 | C37 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
-| C38 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
+| C38 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
+| C39 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
 
 ## The central question
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C39 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
-| C40 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |
+| C40 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
+| C41 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |

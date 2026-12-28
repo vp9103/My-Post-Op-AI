@@ -44,6 +44,7 @@ R=[
 ('Sayings against',[
 ('Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders.',EF,'HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293','That the works say so is established; the words themselves rest on them.'),
 ('He turned down requests for a wonder, one of them from a British officer.',PE,'HCS 17.75; NG pp. 292-293; VC part 1 p. 165','Told by followers against the grain of their books.'),
+('He said that he had shown many wonders and had now given them up, because they left no lasting conviction.',PE,'HCS 6.68.22-33','Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be.'),
 ('On some occasions he did not know what was hidden or to come, and learned news by asking.',PE,'HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520','Told by followers.')]),
 ('The central question',[
 ('At least one act of his has been shown to conflict with a known physical or biological principle.','not demonstrated','All dossiers; 05_analysis/cumulative/filters.csv','No case passes all six gates.'),
@@ -54,7 +55,7 @@ for g,L in R:
     for c,s,e,w in L: n+=1; rows.append((f'C{n:02d}',g,c,s,e,w))
 w=csv.writer(open('06_paper/claim_table.csv','w',encoding='utf8',newline=''),lineterminator='\n'); w.writerow(['claim_no','group','claim','status','evidence','what_limits_it']); w.writerows(rows)
 import collections; c=collections.Counter(r[3] for r in rows)
-o=['# Claim-by-claim table','','Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,187 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.','','| Status | Claims |','|---|---|']+[f'| {k} | {c.get(k,0)} |' for k in(EF,PE,UO,UR,CO,DV,'not demonstrated')]+['']
+o=['# Claim-by-claim table','','Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The '+f"{sum(1 for _ in csv.reader(open('03_database/csv/events.csv',encoding='utf8')))-1:,}"+' catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.','','| Status | Claims |','|---|---|']+[f'| {k} | {c.get(k,0)} |' for k in(EF,PE,UO,UR,CO,DV,'not demonstrated')]+['']
 for g,_ in R:
     o+=[f'## {g}','','| No. | Claim | Status | Evidence | What limits it |','|---|---|---|---|---|']+[f'| {r[0]} | {r[2]} | **{r[3]}** | {r[4]} | {r[5]} |' for r in rows if r[1]==g]+['']
 open('06_paper/CLAIM_TABLE.md','w',encoding='utf8').write('\n'.join(o)); print(c,n)

@@ -45,5 +45,5 @@ paper: proximity rows add up to all episodes,ok,
 paper: no placeholder left,ok,
 "paper, claims and dossiers: every EXT number exists",ok,
 "paper, claims and dossiers: every D number exists",ok,
-no local path and no private e-mail address in text files,ok,325 files; two published temple addresses allowed
-files named in the documents exist,ok,117 mentions
+no local path and no private e-mail address in text files,ok,326 files; two published temple addresses allowed
+files named in the documents exist,ok,119 mentions

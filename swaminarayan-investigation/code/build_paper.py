@@ -16,6 +16,8 @@ for i in range(5): v[f'c_a{i}']=n(K[f'events by class in earliest work A{i}'])
 for i in range(1,6): v[f'b_p{i}']=n(K[f'events by best proximity P{i}'])
 v['b_p67']=n(int(K['events by best proximity P6'])+int(K['events by best proximity P7']))
 v['named_w']=n(K['events with at least one named person in a witness role'])
+_fp=R('05_analysis/cumulative/first_person_reports.csv')
+for c in('2','3'): v['fp_a'+c]=n(len({r['event_id'] for r in _fp if r['anomaly_class']=='A'+c}))
 v['f_a34'],v['f_p1'],v['f_a4'],v['f_early']=[n(F[i]['events left']) for i in range(1,5)]
 v['passages']=n(len(PS));v['zero']=n(sum(p['zero_findings']=='yes' for p in PS));v['quotes']=n(len(A)+len(N)+len(G))
 rd=[w for w in WC if any(p['work']==w for p in PS)];v['works_read']=str(len(rd));v['unread_n']=str(sum(not r['coverage_so_far'].startswith('READ in full') for r in UN))
