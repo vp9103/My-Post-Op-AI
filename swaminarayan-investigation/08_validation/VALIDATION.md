@@ -25,6 +25,8 @@ In a few blocks the number of coverage entries differs from the number of files,
 
 `image_checks.csv`. Passages on which a case depends were compared with page images of printed editions, among them Satsangijivan 2.9 and 2.44, Haridigvijay 27, the newspaper of 1822 and Premanand's lesson on pulse and breath. One check exposed an error in two dossiers (ERR26). Page images of these priority passages were **not** checked: Vachanamrut Gadhada I-25, Bhaktachintamani 133–155 and 160–161, Satsangijivan 5.68.
 
+**The Bhaktachintamani against a printing of 1924.** The whole web text (8,527 couplets) was compared by machine with an older printing in Devanagari type (`bc_1924_comparison.csv`, `code/compare_bc1924.py`). 8,413 couplets were found, in the same order; 23 of these stand on two pages that the scan has out of order. For the other 114 the machine reading failed, but the couplets on both sides follow in place. No couplet was found in the print that the web text lacks. The comparison uses consonants only, so a changed word could escape it. Both texts are printed ones: the comparison says nothing about manuscripts.
+
 ## 5. Coding
 
 - **Second reading of a random sample** (`second_coding_60.csv`, seed 18300601). Same kind of claim in 52 of 59 (kappa 0.84). Public or physical claim or not: 55 of 59 (0.86). How the author knew: 46 of 59 (0.42, fair to moderate). Author present or saw a trace: 59 of 59.

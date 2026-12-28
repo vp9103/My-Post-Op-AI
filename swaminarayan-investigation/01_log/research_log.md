@@ -21,3 +21,13 @@
 - 15:46–16:00 Muktanand's own books. His *Dharmakhyan* had been downloaded in part that morning and overlooked (ERR23, ERR24). Site map of vedic.study used to find the rest: 504 pages of his works, all fetched. *Dharmakhyan* read in full; *Satsang Shiromani*, *Vivek Chintamani* and *Panchratna* read in full by a smaller model; *Uddhavgita* and *Satigita* searched for the words listed below. The *Satsang Shiromani* (Samvat 1875) is now the oldest dated book in the corpus.
   - Search words (Gujarati): સમાધિ, નાડી, નાટક, પરચા, ઐશ્વર્ય, ચમત્કાર, સંશય, સંવત, સહજાનંદ, પાખંડ, શંકા, પ્રાણાયામ, પ્રાણવાયુ, અષ્ટાંગ, યોગકળા, દેહભાન, મૂર્છા, અક્ષરધામ, નજરે, રામાનંદ, સંતદાસ, લોજ, કાલવાણી, મેઘપુર, નીલકંઠ, વર્ણી, વૈદ. In the *Uddhavgita* and *Satigita* no hit concerns a trance, a test, a doubt of his own or a wonder of Swaminarayan.
   - The text layer of the archive.org volume of *Muktanand Kavya* is unusable; an earlier "searched" note was withdrawn (ERR25).
+
+### 16:01-16:15 UTC
+
+- Statements in the dossiers that a later version "adds" something were compared again with the Bhaktachintamani (D09, D10, D11, D13, D22). No new error.
+- `08_validation/VALIDATION.md` written. `code/validate.py`: 48 checks, 0 failed.
+- HCS 6.68.22-35 (he has "given up miracles"; live coals as the test of trance) added to the paper and the claims table after reading the passage in full.
+- All 60 reports whose author was present or saw a trace, classes A2-A4, listed in `05_analysis/cumulative/first_person_reports.csv` and read again.
+- Bhaktachintamani: printing of 1924 fetched from archive.org, read by machine (tesseract, Hindi model, 480 dpi) and compared with the web text. Same couplets, same order. The two sweet-water passages checked on the page images.
+- A private reading page was made from the paper and the database (`code/build_page.py`). It is not shared.
+- Haridigvijay: the scan has a Gujarati translation under the Sanskrit. New machine reading started, one pass for each script. The earlier entry "poor OCR" applied to the text layer of the archive, not to the scan.

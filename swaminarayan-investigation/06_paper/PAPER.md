@@ -105,6 +105,7 @@ Not read, or searched by keyword only: 23 bodies of material in `02_census/unrea
 - **Most of what was read comes through one publisher.** 2,122 of 3,036 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,526 of 2,190 episodes are known here only from these editions.
 - **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts.
 - **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
+- **The Bhaktachintamani is stable in print.** Its web text was compared with a printing of 1924. No couplet is missing or added on either side as far as the scan can be read; the machine read 8,413 of 8,527. No manuscript was compared, so changes before printing remain possible.
 - **Some statements thought to be early are not in the earliest text.** See section 4.3 on Akha and Piplana.
 
 ## 4. Results

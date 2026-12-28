@@ -10,7 +10,7 @@ places: every place_id present and used once,ok,340 rows
 external_records: every id present and used once,ok,72 rows
 repositories: every repo_id present and used once,ok,57 rows
 manuscripts: every ms_id present and used once,ok,90 rows
-editions: every edition_id present and used once,ok,48 rows
+editions: every edition_id present and used once,ok,49 rows
 notes: every note_id present and used once,ok,6104 rows
 generic_claims: every generic_id present and used once,ok,677 rows
 claims: every claim_id present and used once,ok,3035 rows
@@ -45,5 +45,5 @@ paper: proximity rows add up to all episodes,ok,
 paper: no placeholder left,ok,
 "paper, claims and dossiers: every EXT number exists",ok,
 "paper, claims and dossiers: every D number exists",ok,
-no local path and no private e-mail address in text files,ok,326 files; two published temple addresses allowed
-files named in the documents exist,ok,119 mentions
+no local path and no private e-mail address in text files,ok,331 files; two published temple addresses allowed
+files named in the documents exist,ok,120 mentions
