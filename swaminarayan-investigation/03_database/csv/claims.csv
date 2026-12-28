@@ -1,5 +1,335 @@
 claim_id,attestation_id,event_id,claim,anomaly_class,proximity
 CL.achintyanand.080,AT.achintyanand.080,EV.achintyanand.080,Rain ended drought at once,A3,P4
+CL.ak_a.017,AT.ak_a.017,EV.gp_a.155,A serpent god appeared at the meal and then vanished.,A4,P4
+CL.ak_a.018,AT.ak_a.018,EV.ak_a.018,Animal held motionless by his will.,A3,P4
+CL.ak_a.019,AT.ak_a.019,EV.ak_a.019,Skin disease cured through his food.,A3,P4
+CL.ak_a.020,AT.ak_a.020,EV.ak_a.020,"Many Shivas made visible, then absorbed into a monk.",A1,P4
+CL.ak_a.021,AT.ak_a.021,EV.ak_a.021,The dead guru appeared bodily and took food.,A4,P4
+CL.ak_a.027,AT.ak_a.027,EV.ak_a.027,Gopis appeared to a devotee.,A1,P4
+CL.ak_a.028,AT.ak_a.028,EV.ak_a.028,Gods took bird form to receive food.,A0,P4
+CL.ak_a.029,AT.ak_a.029,EV.ak_a.029,Swaminarayan was present at Mandavdhar in another man's body while the man was away.,A4,P4
+CL.ak_a.030,AT.ak_a.030,EV.gp_b.160,He knew of the collapse beforehand and saved forty men.,A2,P4
+CL.ak_a.031,AT.ak_a.031,EV.ak_a.031,A granted boon of sustenance held for three generations.,A3,P4
+CL.ak_a.032,AT.ak_a.032,EV.ak_a.032,Foreknew an opponent and the secret of his death.,A2,P4
+CL.ak_a.037,AT.ak_a.037,EV.bc_06.004,An attacking force routed by the Lord's presence.,A3,P4
+CL.ak_a.038,AT.ak_a.038,EV.gl.110,Knew a hidden snake; snake obeyed him; read a doubt.,A2,P4
+CL.ak_a.039,AT.ak_a.039,EV.gp_a.192,Severe deformity and muteness cured at once.,A4,P4
+CL.ak_a.040,AT.ak_a.040,EV.avk_b.149,Fever removed by a prescribed meditation.,A3,P4
+CL.ak_a.041,AT.ak_a.041,EV.ak_a.041,Knew Jiva's intent and the raja's change of mind.,A2,P4
+CL.ak_a.042,AT.ak_a.042,EV.ak_a.042,"A being appeared, gave money, disappeared.",A4,P4
+CL.ak_a.043,AT.ak_a.043,EV.ak_a.043,Plant souls spoke to the brothers.,A1,P4
+CL.ak_a.044,AT.ak_a.044,EV.gp_b.038,Disappeared into an image and reappeared before an assembly.,A4,P4
+CL.ak_a.045,AT.ak_a.045,EV.rj.144,Knew of a concealed theft.,A2,P4
+CL.ak_a.052,AT.ak_a.052,EV.bc_08.063,A metal image drank milk and threw a bowl.,A4,P4
+CL.ak_a.053,AT.ak_a.053,EV.ak_a.053,Visible divine eating of the offering.,A1,P5
+CL.ak_a.054,AT.ak_a.054,EV.ak_a.054,Read an unspoken wish.,A2,P4
+CL.ak_a.055,AT.ak_a.055,EV.gp_b.119,Foretold famine.,A2,P4
+CL.ak_a.056,AT.ak_a.056,EV.gp_a.055,Mare appears as a bird-god to him.,A1,P4
+CL.ak_a.057,AT.ak_a.057,EV.ak_a.057,Object perceived as another.,A1,P4
+CL.ak_a.058,AT.ak_a.058,EV.gl.132,Rain produced and its flood foreseen.,A3,P4
+CL.ak_a.059,AT.ak_a.059,EV.ak_a.059,One man multiplied a hundredfold in front of attackers.,A4,P4
+CL.ak_a.060,AT.ak_a.060,EV.ak_a.060,Knew or caused the drought contrary to the omen.,A2,P4
+CL.ak_a.068,AT.ak_a.068,EV.bh_b.001,A dying or dead woman revived by his call.,A3,P4
+CL.ak_a.069,AT.ak_a.069,EV.ak_a.069,She stayed until released by his word.,A3,P4
+CL.ak_a.070,AT.ak_a.070,EV.gl.067,"He was in two places, in divine form at the deathbed.",A4,P4
+CL.ak_a.071,AT.ak_a.071,EV.ak_a.071,Animals held in trance by a monk.,A4,P4
+CL.ak_a.072,AT.ak_a.072,EV.gp_a.175,Knew a previous birth; the girl left once the duty was done.,A2,P4
+CL.ak_a.073,AT.ak_a.073,EV.avk_b.144,Light emitted from his foot.,A4,P4
+CL.ak_a.074,AT.ak_a.074,EV.ak_a.074,A god visited.,A1,P4
+CL.ak_a.075,AT.ak_a.075,EV.ak_a.075,A vision given to a sceptic.,A1,P4
+CL.ak_a.086,AT.ak_a.086,EV.hcs_08a.050,Read Jiva's thought; roused a man near death.,A3,P4
+CL.ak_a.087,AT.ak_a.087,EV.gp_b.122,Lethal sorcery had no effect on a devotee.,A3,P4
+CL.ak_a.088,AT.ak_a.088,EV.ak_a.088,None: a sham seizure.,A0,P4
+CL.ak_a.089,AT.ak_a.089,EV.ak_a.089,Fever moved into an object that shook.,A4,P4
+CL.ak_a.090,AT.ak_a.090,EV.ak_a.090,"Cured by a simple remedy, permanently.",A3,P4
+CL.ak_a.091,AT.ak_a.091,EV.ak_a.091,Knew the sex of unborn children.,A2,P4
+CL.ak_a.092,AT.ak_a.092,EV.bc_08.066,A protective apparition.,A1,P4
+CL.ak_a.093,AT.ak_a.093,EV.ak_a.093,Death deferred at her request.,A1,P4
+CL.ak_a.094,AT.ak_a.094,EV.ak_a.094,Sign at the cremation spot.,A3,P4
+CL.ak_a.095,AT.ak_a.095,EV.hcs_03e.029,Saw him before he arrived in Kathiawad.,A2,P4
+CL.ak_a.096,AT.ak_a.096,EV.ak_a.096,Knew unspoken facts and their private test.,A2,P4
+CL.ak_a.097,AT.ak_a.097,EV.ak_a.097,Read a silent resolve.,A2,P4
+CL.ak_a.098,AT.ak_a.098,EV.ak_a.098,Read a silent demand.,A2,P4
+CL.ak_a.099,AT.ak_a.099,EV.ak_a.099,Read a silent resolve.,A2,P4
+CL.ak_a.100,AT.ak_a.100,EV.gl.136,Read three silent resolves; two garlands from a kerchief.,A2,P4
+CL.ak_a.101,AT.ak_a.101,EV.ak_a.101,Garlands appeared without contact.,A4,P4
+CL.ak_a.105,AT.ak_a.105,EV.ak_a.105,Knew an unspoken test condition.,A2,P4
+CL.ak_a.106,AT.ak_a.106,EV.ak_a.106,Knew an unspoken test condition.,A2,P4
+CL.ak_a.107,AT.ak_a.107,EV.ak_a.107,Knew an unspoken test condition.,A2,P4
+CL.ak_a.108,AT.ak_a.108,EV.ak_a.108,Met an unspoken test by directing reciters.,A2,P4
+CL.ak_a.109,AT.ak_a.109,EV.ak_a.109,Knew an unspoken test condition.,A2,P4
+CL.ak_a.110,AT.ak_a.110,EV.ak_a.110,Knew private conditions without invitation.,A2,P4
+CL.ak_a.111,AT.ak_a.111,EV.ak_a.111,Knew an unspoken test condition.,A2,P4
+CL.ak_a.112,AT.ak_a.112,EV.ak_a.112,Read a passing thought.,A2,P4
+CL.ak_a.113,AT.ak_a.113,EV.ak_a.113,Knew the sum vowed.,A2,P4
+CL.ak_a.119,AT.ak_a.119,EV.ak_a.119,Saviour comes to a dying animal and is questioned by a bystander.,A1,P4
+CL.ak_a.121,AT.ak_a.121,EV.ak_a.121,Date of death foretold.,A2,P4
+CL.ak_a.122,AT.ak_a.122,EV.ak_a.122,Objects induce and end mass trance.,A4,P4
+CL.ak_a.123,AT.ak_a.123,EV.ak_a.123,Named where stolen things lay.,A2,P4
+CL.ak_a.124,AT.ak_a.124,EV.gl.140,Returned from death.,A3,P4
+CL.ak_a.125,AT.ak_a.125,EV.hlk_03a.100,A mute and unlettered man speaks Vedas.,A4,P4
+CL.ak_a.126,AT.ak_a.126,EV.ak_a.126,Temporary knowledge of the Vedas.,A4,P4
+CL.ak_a.127,AT.ak_a.127,EV.bh_a.026,Untaught man recites Quran.,A4,P4
+CL.ak_a.128,AT.ak_a.128,EV.gp_b.087,Untaught monk recites Veda.,A4,P4
+CL.ak_a.129,AT.ak_a.129,EV.ak_a.129,Disease sent to keep his pledge.,A1,P4
+CL.ak_a.130,AT.ak_a.130,EV.ak_a.130,Sent back from death for an attachment.,A3,P4
+CL.ak_a.131,AT.ak_a.131,EV.ak_a.131,Trance with bodily acting-out.,A1,P4
+CL.ak_a.132,AT.ak_a.132,EV.ak_a.132,Moral tale of attachment.,A1,P4
+CL.ak_a.133,AT.ak_a.133,EV.ak_a.133,Voice of the dead.,A1,P4
+CL.ak_a.134,AT.ak_a.134,EV.ak_a.134,None: death at a shock.,A0,P4
+CL.ak_b.002,AT.ak_b.002,EV.ak_b.002,Swaminarayan comes to a dying man and takes him away,A1,P4
+CL.ak_b.003,AT.ak_b.003,EV.ak_b.003,Appearance to a man dying on a battlefield,A1,P4
+CL.ak_b.004,AT.ak_b.004,EV.vc1_a.076,Knows of and attends a distant death,A2,P4
+CL.ak_b.012,AT.ak_b.012,EV.ak_b.012,Unharmed by a snake's strikes,A3,P4
+CL.ak_b.013,AT.ak_b.013,EV.ak_b.013,Sees Swaminarayan at death,A1,P4
+CL.ak_b.014,AT.ak_b.014,EV.ak_b.014,Crosses flood and nothing gets wet,A4,P4
+CL.ak_b.015,AT.ak_b.015,EV.ak_b.015,Gate opens and shuts by itself,A4,P4
+CL.ak_b.016,AT.ak_b.016,EV.avk_b.106,Caught in mid-air; transported while asleep,A4,P4
+CL.ak_b.017,AT.ak_b.017,EV.ak_b.017,Knows a stranger's identity,A2,P4
+CL.ak_b.018,AT.ak_b.018,EV.ak_b.018,"Crosses flooded rivers dry, at once; knows her words",A4,P4
+CL.ak_b.019,AT.ak_b.019,EV.ak_b.019,Dead guru appears,A1,P4
+CL.ak_b.020,AT.ak_b.020,EV.ak_b.020,Foretells a second child's death to the day,A2,P4
+CL.ak_b.021,AT.ak_b.021,EV.avk_b.162,Knows of a distant death and the mare's return,A2,P4
+CL.ak_b.027,AT.ak_b.027,EV.ak_b.027,A dead son is shown,A1,P4
+CL.ak_b.028,AT.ak_b.028,EV.ak_b.028,A dead son is shown and speaks,A1,P4
+CL.ak_b.029,AT.ak_b.029,EV.ak_b.029,Appears to a ruler and conveys a private need,A2,P4
+CL.ak_b.030,AT.ak_b.030,EV.ak_b.030,Grain from nothing,A4,P4
+CL.ak_b.031,AT.ak_b.031,EV.ak_b.031,Snake venom leaves by chanting,A3,P4
+CL.ak_b.032,AT.ak_b.032,EV.rj.016,Joint reduced by a night visitant,A3,P4
+CL.ak_b.041,AT.ak_b.041,EV.lc_b.017,Knows a distant threat; crosses flood and great distance in a night,A4,P4
+CL.ak_b.042,AT.ak_b.042,EV.ak_b.042,Knows what happened elsewhere overnight,A2,P4
+CL.ak_b.043,AT.ak_b.043,EV.ak_b.043,Says illness will last until death,A2,P4
+CL.ak_b.044,AT.ak_b.044,EV.lc_b.114,Money from a vanishing stranger,A4,P4
+CL.ak_b.045,AT.ak_b.045,EV.lc_b.099,Celestial visitors appear and vanish,A4,P4
+CL.ak_b.046,AT.ak_b.046,EV.ak_b.046,Deathbed sight of Swaminarayan,A1,P4
+CL.ak_b.054,AT.ak_b.054,EV.ak_b.054,A cow comes at his wish,A3,P4
+CL.ak_b.055,AT.ak_b.055,EV.ng_a.011,Vision of spirits released,A1,P4
+CL.ak_b.056,AT.ak_b.056,EV.ak_b.056,Knows the moment of a death at a distance,A2,P4
+CL.ak_b.057,AT.ak_b.057,EV.ak_b.057,Trance induced by snapping fingers,A1,P4
+CL.ak_b.058,AT.ak_b.058,EV.ak_b.058,"Contents changed to sugar, inexhaustible, and back again",A4,P4
+CL.ak_b.059,AT.ak_b.059,EV.bc_04.056,One body in many places at once,A4,P4
+CL.ak_b.060,AT.ak_b.060,EV.ak_b.060,Knows a silent test and shows the sign,A2,P4
+CL.ak_b.067,AT.ak_b.067,EV.ak_b.067,Same person in two places for a month,A4,P4
+CL.ak_b.068,AT.ak_b.068,EV.bh_a.067,Present in a second form running supply,A4,P4
+CL.ak_b.069,AT.ak_b.069,EV.bc_10.093,Self-curse fulfilled; blindness,A3,P4
+CL.ak_b.070,AT.ak_b.070,EV.ak_b.070,Animal recognition; prediction of its death,A3,P4
+CL.ak_b.071,AT.ak_b.071,EV.ak_b.071,Body parts restored to a newborn,A4,P4
+CL.ak_b.072,AT.ak_b.072,EV.vc1_a.060,Genitals/limbs appear at a glance,A4,P4
+CL.ak_b.073,AT.ak_b.073,EV.ak_b.073,Birds entranced and released,A4,P4
+CL.ak_b.074,AT.ak_b.074,EV.ak_b.074,Lives thirteen years without food or water,A4,P4
+CL.ak_b.075,AT.ak_b.075,EV.ak_b.075,Knows others' silent plan,A2,P4
+CL.ak_b.076,AT.ak_b.076,EV.lc_b.008,Eats an impossible quantity,A4,P4
+CL.ak_b.077,AT.ak_b.077,EV.ak_b.077,Fulfils and knows a dead guru's sign,A2,P4
+CL.ak_b.078,AT.ak_b.078,EV.hcs_03c.029,Superhuman grip and divine form,A3,P4
+CL.ak_b.079,AT.ak_b.079,EV.ak_b.079,States private affairs of strangers,A2,P4
+CL.ak_b.087,AT.ak_b.087,EV.ak_b.087,Foreknew who would lose crop,A2,P4
+CL.ak_b.088,AT.ak_b.088,EV.ak_b.088,Acts in two forms at once and vanishes,A4,P4
+CL.ak_b.089,AT.ak_b.089,EV.ak_b.089,Appears guarding a field while devotee is at Vartal,A4,P4
+CL.ak_b.090,AT.ak_b.090,EV.ak_b.090,Stands guard in police form,A4,P4
+CL.ak_b.091,AT.ak_b.091,EV.ak_b.091,Sheltered by Swaminarayan in disguise; place vanishes,A4,P4
+CL.ak_b.092,AT.ak_b.092,EV.ak_b.092,Unaccountable guards identified as Swaminarayan,A4,P4
+CL.ak_b.093,AT.ak_b.093,EV.ak_b.093,Voice from a sack; appearance to a stranger,A4,P4
+CL.ak_b.094,AT.ak_b.094,EV.ng_a.134,Reads minds,A2,P4
+CL.ak_b.104,AT.ak_b.104,EV.ak_b.104,Knows a stranger's family and hidden money,A2,P4
+CL.ak_b.105,AT.ak_b.105,EV.ak_b.105,Appears to two men separately and they converge,A4,P4
+CL.ak_b.106,AT.ak_b.106,EV.ak_b.106,Fish entranced and released on demand,A4,P3
+CL.ak_b.107,AT.ak_b.107,EV.ng_a.059,Trance by a glance,A3,P4
+CL.ak_b.108,AT.ak_b.108,EV.ak_b.108,Was present in an unrecognised form,A2,P4
+CL.ak_b.109,AT.ak_b.109,EV.ak_b.109,Foresaw a child's later conduct,A2,P4
+CL.ak_b.118,AT.ak_b.118,EV.ak_b.118,Breath stopped under water; water then abundant,A3,P4
+CL.ak_b.119,AT.ak_b.119,EV.ak_b.119,Money not diminished,A4,P4
+CL.ak_b.120,AT.ak_b.120,EV.by_b.019,Strength,A3,P4
+CL.ak_b.121,AT.ak_b.121,EV.ak_b.121,Vision of divine form,A1,P4
+CL.ak_b.122,AT.ak_b.122,EV.hcs_10a.036,Stops a performer's puppets by looking,A4,P4
+CL.ak_b.123,AT.ak_b.123,EV.ak_b.123,Knows a stranger's doings,A2,P4
+CL.ak_b.124,AT.ak_b.124,EV.ak_b.124,Promises freedom from death's messengers,A1,P4
+CL.ak_b.134,AT.ak_b.134,EV.ng_a.196,"Dead man sits up, speaks, dies again",A4,P4
+CL.ak_b.135,AT.ak_b.135,EV.ng_a.117,Information from the dead confirmed by digging,A4,P4
+CL.ak_b.136,AT.ak_b.136,EV.ak_b.136,Iron to gold and back,A4,P4
+CL.ak_b.137,AT.ak_b.137,EV.ak_b.137,Small volley heard as thousands,A2,P4
+CL.ak_b.138,AT.ak_b.138,EV.ak_b.138,Visions of past epic figures,A1,P4
+CL.ak_b.139,AT.ak_b.139,EV.ak_b.139,Wooden figures stop in current; departed freed,A4,P4
+CL.ak_b.140,AT.ak_b.140,EV.ak_b.140,Money from a goddess who vanishes,A4,P4
+CL.ak_b.141,AT.ak_b.141,EV.sv_c.163,Effect on a stranger's mind at a distance,A2,P4
+CL.ak_b.142,AT.ak_b.142,EV.ak_b.142,Foretold famine,A2,P4
+CL.ak_b.143,AT.ak_b.143,EV.ak_b.143,Death messengers driven off,A3,P4
+CL.ak_b.144,AT.ak_b.144,EV.nk_c.064,Dead mare revived,A4,P3
+CL.ak_b.151,AT.ak_b.151,EV.ak_b.151,Food multiplied,A4,P4
+CL.ak_b.152,AT.ak_b.152,EV.ak_b.152,Food restored,A4,P4
+CL.ak_b.153,AT.ak_b.153,EV.ak_b.153,Mental offering becomes physical,A4,P4
+CL.ak_b.154,AT.ak_b.154,EV.bc_08.032,Vision of all incarnations,A1,P4
+CL.ak_b.155,AT.ak_b.155,EV.sk_a.031,Long fast without water,A3,P4
+CL.ak_b.156,AT.ak_b.156,EV.bc_10.090,Possession ended,A3,P4
+CL.ak_b.157,AT.ak_b.157,EV.nk_c.067,All hell emptied,A4,P4
+CL.ak_b.158,AT.ak_b.158,EV.ak_b.158,Instant bodily punishment,A4,P4
+CL.ak_b.165,AT.ak_b.165,EV.ak_b.165,Coercive vision converts,A1,P4
+CL.ak_b.166,AT.ak_b.166,EV.lc_b.024,Knew where treasure lay,A2,P4
+CL.ak_b.167,AT.ak_b.167,EV.ak_b.167,Speaking infants send pilgrims,A4,P4
+CL.ak_b.168,AT.ak_b.168,EV.hcs_12c.020,Death date foretold and kept,A4,P4
+CL.ak_b.169,AT.ak_b.169,EV.bc_10.053,Appears where needed; knows hidden ring,A4,P4
+CL.ak_b.170,AT.ak_b.170,EV.ak_b.170,Curse on a lineage,A4,P4
+CL.ak_b.171,AT.ak_b.171,EV.ak_b.171,Knew unannounced arrival,A2,P4
+CL.ak_b.180,AT.ak_b.180,EV.ng_a.053,Weather foretold/made,A4,P4
+CL.ak_b.181,AT.ak_b.181,EV.ak_b.181,"Rain on demand, fire quenched",A4,P4
+CL.ak_b.182,AT.ak_b.182,EV.ng_a.153,Foreknew arrivals and what they carried; visible footprints,A4,P4
+CL.ak_b.183,AT.ak_b.183,EV.ak_b.183,Foretold reinstatement,A2,P4
+CL.ak_b.184,AT.ak_b.184,EV.ak_b.184,Grant and forecast,A2,P4
+CL.ak_b.185,AT.ak_b.185,EV.ng_b.113,Weather controlled,A4,P4
+CL.ak_b.186,AT.ak_b.186,EV.ak_b.186,Animal obeys,A3,P4
+CL.ak_b.187,AT.ak_b.187,EV.ak_b.187,Visits by a dead man,A1,P4
+CL.ak_b.188,AT.ak_b.188,EV.ng_b.141,Rain starting and stopping with his words,A2,P4
+CL.ak_b.189,AT.ak_b.189,EV.ak_b.189,Rain stopped on command,A4,P4
+CL.ak_b.190,AT.ak_b.190,EV.ng_b.123,Rain sent in answer to a letter,A4,P4
+CL.ak_c.002,AT.ak_c.002,EV.ng_b.030,Divine-form appearance giving advance warning of a warrant,A4,P4
+CL.ak_c.003,AT.ak_c.003,EV.ak_c.003,Death brought about by the saint at the patient's demand,A3,P4
+CL.ak_c.005,AT.ak_c.005,EV.sk_a.016,Deathbed vision of Maharaj,A1,P4
+CL.ak_c.006,AT.ak_c.006,EV.ng_b.175,Mute child speaks at once,A3,P4
+CL.ak_c.007,AT.ak_c.007,EV.ng_b.167,Knowledge of a distant fire,A2,P4
+CL.ak_c.008,AT.ak_c.008,EV.ak_c.008,Rain does not touch him,A4,P4
+CL.ak_c.009,AT.ak_c.009,EV.moji.015,Foretold rain under cloudless sky,A2,P4
+CL.ak_c.010,AT.ak_c.010,EV.ng_a.171,Trance ended by a relayed command,A3,P4
+CL.ak_c.011,AT.ak_c.011,EV.moji.005,Contest with a spirit-served wonder-worker,A4,P4
+CL.ak_c.012,AT.ak_c.012,EV.ak_c.012,Fruit taste changed,A4,P4
+CL.ak_c.013,AT.ak_c.013,EV.bc_09.084,Cosmic light and sound; rain on prayer,A4,P5
+CL.ak_c.014,AT.ak_c.014,EV.ak_c.014,Instant cure of skin disease and addiction,A3,P4
+CL.ak_c.015,AT.ak_c.015,EV.bc_09.087,Food disappears without visible eater,A4,P4
+CL.ak_c.016,AT.ak_c.016,EV.ak_c.016,Trance in children from eating prasad,A3,P4
+CL.ak_c.018,AT.ak_c.018,EV.moji.007,Idol turns by itself; night beating by death messengers,A4,P4
+CL.ak_c.019,AT.ak_c.019,EV.moji.016,Information obtained from the dead,A2,P4
+CL.ak_c.021,AT.ak_c.021,EV.ak_c.021,Trance reports of another world,A1,P4
+CL.ak_c.022,AT.ak_c.022,EV.ak_c.022,Two people see death messengers,A1,P4
+CL.ak_c.023,AT.ak_c.023,EV.nk_c.070,Deathbed visions; dead child seen and heard,A1,P3
+CL.ak_c.024,AT.ak_c.024,EV.moji.026,Eclipse moved or prevented,A4,P4
+CL.ak_c.025,AT.ak_c.025,EV.ak_c.025,Image moves,A4,P4
+CL.ak_c.027,AT.ak_c.027,EV.moji.011,Foreknowledge of epidemic; its ending,A3,P4
+CL.ak_c.028,AT.ak_c.028,EV.bc_09.089,Rain by will,A3,P4
+CL.ak_c.029,AT.ak_c.029,EV.ak_c.029,Food supplied in answer to chanting,A3,P4
+CL.ak_c.030,AT.ak_c.030,EV.ak_c.030,Immediate cure of chronic insomnia,A3,P4
+CL.ak_c.031,AT.ak_c.031,EV.ak_c.031,River opens a path,A4,P5
+CL.ak_c.035,AT.ak_c.035,EV.ak_c.035,Inexhaustible flour,A4,P4
+CL.ak_c.036,AT.ak_c.036,EV.ak_c.036,Birth of two sons foretold,A3,P4
+CL.ak_c.037,AT.ak_c.037,EV.ak_c.037,Snake obeys; snakebitten boy brought back,A3,P4
+CL.ak_c.038,AT.ak_c.038,EV.ak_c.038,Kiln ignites unaided; rival's spell broken,A4,P4
+CL.ak_c.039,AT.ak_c.039,EV.ng_b.179,Food multiplied,A4,P4
+CL.ak_c.040,AT.ak_c.040,EV.ak_c.040,Curse dries an orchard,A3,P4
+CL.ak_c.041,AT.ak_c.041,EV.ak_c.041,Trance report of invisible gods,A1,P4
+CL.ak_c.043,AT.ak_c.043,EV.ak_c.043,Vision of heavenly bathers; Swami knows it,A1,P4
+CL.ak_c.044,AT.ak_c.044,EV.ak_c.044,Instant relief by a saint's word,A3,P4
+CL.ak_c.045,AT.ak_c.045,EV.ak_c.045,"Sons foretold, curse countered",A3,P4
+CL.ak_c.046,AT.ak_c.046,EV.ak_c.046,Knowledge of a private dream,A2,P4
+CL.ak_c.047,AT.ak_c.047,EV.ak_c.047,Deathbed appearance,A1,P4
+CL.ak_c.049,AT.ak_c.049,EV.ak_c.049,Past birth and death foretold,A3,P4
+CL.ak_c.050,AT.ak_c.050,EV.ak_c.050,Visible death messengers drag a man,A4,P5
+CL.ak_c.051,AT.ak_c.051,EV.ak_c.051,Death foretold,A3,P4
+CL.ak_c.052,AT.ak_c.052,EV.ak_c.052,Idol shakes and talks,A4,P4
+CL.ak_c.054,AT.ak_c.054,EV.ak_c.054,No pulse anywhere in a talking man,A3,P4
+CL.ak_c.055,AT.ak_c.055,EV.ak_c.055,No pulse in a warm talking man,A3,P4
+CL.ak_c.057,AT.ak_c.057,EV.ak_c.057,Knowledge of a deathbed vision elsewhere,A1,P4
+CL.ak_c.058,AT.ak_c.058,EV.ak_c.058,"Trance for days, ended only by Acharya's voice",A3,P4
+CL.ak_c.059,AT.ak_c.059,EV.ak_c.059,Vision deferring death,A1,P4
+CL.ak_c.060,AT.ak_c.060,EV.ak_c.060,Sudden learning by grace,A3,P4
+CL.ak_c.062,AT.ak_c.062,EV.ng_b.177,"Smoke from body, branch breaks, idol gives garland",A4,P4
+CL.ak_c.063,AT.ak_c.063,EV.ak_c.025,Image moves,A4,P4
+CL.ak_c.065,AT.ak_c.065,EV.ak_c.065,Time of death tied to a garland,A3,P4
+CL.ak_c.066,AT.ak_c.066,EV.ak_c.066,Rain on request,A3,P4
+CL.ak_c.067,AT.ak_c.067,EV.ak_c.067,Past birth known; death,A3,P4
+CL.ak_c.068,AT.ak_c.068,EV.ak_c.068,Rain obeys commands,A3,P4
+CL.ak_c.069,AT.ak_c.069,EV.ak_c.057,Knowledge of a death as it happens,A2,P4
+CL.ak_c.071,AT.ak_c.071,EV.moji.036,Illness inflicted and lifted,A3,P4
+CL.ak_c.072,AT.ak_c.072,EV.av_a.155,Snake appears as a test and vanishes,A3,P4
+CL.ak_c.073,AT.ak_c.073,EV.hcs_09b.082,Night vision with a next-day sign,A1,P4
+CL.ak_c.075,AT.ak_c.075,EV.ak_c.075,Present in two places,A4,P4
+CL.ak_c.077,AT.ak_c.077,EV.bc_08.055,Dead guru appears and confirms Maharaj is supreme,A1,P3
+CL.ak_c.079,AT.ak_c.079,EV.ak_c.079,Offence followed by violent death,A3,P4
+CL.ak_c.081,AT.ak_c.081,EV.gl.065,Death foretold,A3,P4
+CL.ak_c.083,AT.ak_c.083,EV.ak_c.083,Claims to act in a distant war,A2,P4
+CL.ak_c.089,AT.ak_c.089,EV.ak_c.089,Multiple presence seen by a thief,A4,P4
+CL.ak_c.090,AT.ak_c.090,EV.ng_a.188,Meeting and disappearance,A4,P4
+CL.ak_c.091,AT.ak_c.091,EV.ak_c.091,Hidden knowledge voiced by a child,A2,P4
+CL.ak_c.092,AT.ak_c.092,EV.ak_c.092,Field irrigated impossibly fast,A4,P4
+CL.ak_c.093,AT.ak_c.093,EV.ak_c.093,Omens coinciding with a distant death,A2,P4
+CL.ak_c.094,AT.ak_c.094,EV.ak_c.094,Idol moves after Swaminarayan's death,A4,P4
+CL.ak_c.096,AT.ak_c.096,EV.bh_a.120,"Lifespan transferred, recovery",A3,P4
+CL.ak_c.098,AT.ak_c.098,EV.ak_c.098,Coins reappear; distant appearance,A4,P4
+CL.ak_c.099,AT.ak_c.099,EV.ak_c.099,Enemy of the temple dies violently,A3,P4
+CL.ak_c.100,AT.ak_c.100,EV.ng_b.122,Rain by song,A3,P4
+CL.ak_c.101,AT.ak_c.101,EV.moji.047,Posthumous appearance giving information,A4,P4
+CL.ak_c.103,AT.ak_c.103,EV.ak_c.103,Deathbed darshan years later,A1,P4
+CL.ak_c.104,AT.ak_c.104,EV.ak_c.104,Deathbed escort,A1,P4
+CL.ak_c.106,AT.ak_c.106,EV.ng_a.012,River water stands still,A4,P4
+CL.ak_c.107,AT.ak_c.107,EV.ak_c.107,Four-armed form; robbers converted,A1,P4
+CL.ak_c.108,AT.ak_c.108,EV.ak_c.108,Trance on serving Maharaj,A1,P4
+CL.ak_c.109,AT.ak_c.109,EV.ak_c.109,Trance vision of past lives,A1,P4
+CL.ak_c.111,AT.ak_c.111,EV.moji.038,Death announced by message and follows,A3,P4
+CL.ak_c.112,AT.ak_c.112,EV.moji.039,Eclipse delayed; heavenly cars,A4,P4
+CL.ak_c.113,AT.ak_c.113,EV.ak_c.113,Lifelong cure,A3,P4
+CL.ak_c.114,AT.ak_c.114,EV.ak_c.114,Vision in worship,A1,P4
+CL.ak_c.116,AT.ak_c.116,EV.ak_c.116,Wealth foretold,A3,P4
+CL.ak_c.117,AT.ak_c.117,EV.ak_c.117,Overnight disappearance of a growth,A3,P4
+CL.ak_c.118,AT.ak_c.118,EV.ak_c.118,Spirits expelled,A3,P4
+CL.ak_c.119,AT.ak_c.119,EV.ak_c.119,Knowledge of a distant event,A2,P4
+CL.ak_c.120,AT.ak_c.120,EV.ak_c.120,Reading without learning,A4,P4
+CL.ak_c.122,AT.ak_c.122,EV.ak_c.122,Sons by blessing,A3,P4
+CL.ak_c.123,AT.ak_c.123,EV.ak_c.123,Sight restored,A3,P4
+CL.ak_c.124,AT.ak_c.124,EV.ak_c.124,Frightening vision tied to donation,A3,P4
+CL.ak_c.125,AT.ak_c.125,EV.ak_c.125,Death at a word,A3,P4
+CL.ak_c.126,AT.ak_c.126,EV.ak_c.126,Grain does not run out,A4,P4
+CL.ak_c.127,AT.ak_c.127,EV.ak_c.127,Spirit expelled,A3,P4
+CL.ak_c.128,AT.ak_c.128,EV.ak_c.128,Posthumous bodily appearance,A4,P4
+CL.ak_c.129,AT.ak_c.129,EV.ak_c.129,Death explained as release,A0,P4
+CL.ak_c.130,AT.ak_c.130,EV.ak_c.130,Water found at once where indicated,A3,P3
+CL.ak_c.131,AT.ak_c.131,EV.ak_c.131,Snakes gone after ritual,A3,P3
+CL.ak_c.132,AT.ak_c.132,EV.ak_c.132,Water by word,A3,P4
+CL.ak_c.133,AT.ak_c.133,EV.ak_c.133,Cure at a distance,A3,P4
+CL.ak_c.134,AT.ak_c.134,EV.ak_c.134,Death foretold to the day,A3,P4
+CL.ak_c.135,AT.ak_c.135,EV.ak_c.135,Wall falls at a word,A3,P4
+CL.ak_c.136,AT.ak_c.136,EV.ak_c.136,Ghost directed at enemies and dismissed,A3,P4
+CL.ak_c.137,AT.ak_c.137,EV.ak_c.137,Cure of hernia,A3,P4
+CL.ak_c.138,AT.ak_c.138,EV.ak_c.138,Weather tied to a building,A3,P4
+CL.ak_c.142,AT.ak_c.142,EV.ak_c.142,Timed verdict,A3,P4
+CL.ak_c.143,AT.ak_c.143,EV.ak_c.143,Rain stopped for a span,A3,P4
+CL.ak_c.144,AT.ak_c.144,EV.ak_c.144,Epidemic sick recover,A3,P4
+CL.ak_c.145,AT.ak_c.145,EV.ak_c.145,Rain by chanting,A3,P4
+CL.ak_c.147,AT.ak_c.147,EV.ak_c.147,Heavenly voice,A2,P4
+CL.ak_c.148,AT.ak_c.148,EV.ng_a.081,Trance with vision,A1,P4
+CL.ak_c.149,AT.ak_c.149,EV.ak_c.149,Constant vision after vigil,A1,P4
+CL.ak_c.150,AT.ak_c.150,EV.ak_c.150,Great yield foretold,A3,P4
+CL.ak_c.151,AT.ak_c.151,EV.ak_c.151,Blessing then loss,A0,P4
+CL.ak_c.152,AT.ak_c.152,EV.ak_c.152,Poverty after displeasure,A3,P4
+CL.ak_c.153,AT.ak_c.153,EV.ak_c.153,Fortune then ruin as warned,A3,P4
+CL.ak_c.154,AT.ak_c.154,EV.ak_c.154,Night visit known by another,A1,P4
+CL.ak_c.155,AT.ak_c.155,EV.ak_c.155,Death timing foretold,A3,P4
+CL.ak_c.156,AT.ak_c.156,EV.ak_c.156,Thread turns a sugar mill,A4,P4
+CL.ak_c.157,AT.ak_c.157,EV.ak_c.157,Snakes shelter the meditator,A3,P4
+CL.ak_c.158,AT.ak_c.158,EV.ak_c.158,Knows hidden thing,A2,P4
+CL.ak_c.159,AT.ak_c.159,EV.bc_09.018,"Fed at a distance, shown by vomit",A4,P4
+CL.ak_c.160,AT.ak_c.160,EV.ak_c.160,Bleeding in longing,A3,P4
+CL.ak_c.162,AT.ak_c.162,EV.gv.123,Voluntary death and return,A4,P4
+CL.ak_c.163,AT.ak_c.163,EV.gv.123,Death at stated interval,A3,P4
+CL.ak_c.164,AT.ak_c.164,EV.bc_09.019,Disease personified and expelled,A4,P4
+CL.ak_c.165,AT.ak_c.165,EV.bc_09.014,Taken for dead and roused,A4,P4
+CL.ak_c.166,AT.ak_c.166,EV.bc_09.018,Escape from a locked house,A4,P4
+CL.ak_c.167,AT.ak_c.167,EV.ak_c.167,Distant appearance confirmed afterwards,A4,P4
+CL.ak_c.168,AT.ak_c.168,EV.ak_c.168,Action at a distance,A4,P4
+CL.ak_c.169,AT.ak_c.169,EV.ak_c.169,Appearance far off with knowledge afterwards,A4,P3
+CL.ak_c.171,AT.ak_c.171,EV.ak_c.171,Sleeper transported,A4,P4
+CL.ak_c.172,AT.ak_c.172,EV.ak_c.172,Continuous vision after a glance,A1,P4
+CL.ak_c.174,AT.ak_c.174,EV.ak_c.172,Unwanted constant vision ends on command,A2,P4
+CL.ak_c.175,AT.ak_c.175,EV.ak_c.175,Son foretold to an enemy,A3,P4
+CL.ak_c.176,AT.ak_c.176,EV.ak_c.176,Memory blocked by resolve,A3,P4
+CL.ak_c.177,AT.ak_c.177,EV.bc_09.061,Heavenly voice before meeting,A2,P4
+CL.ak_c.178,AT.ak_c.178,EV.ak_c.178,Death from grief and fast,A0,P4
+CL.ak_c.179,AT.ak_c.179,EV.ak_c.179,Shared sensation,A2,P4
+CL.ak_c.183,AT.ak_c.183,EV.ak_c.183,Snake obeys; identified as Time,A3,P4
+CL.ak_c.184,AT.ak_c.184,EV.ak_c.184,"Illness, devotee's visit",A0,P4
+CL.ak_c.185,AT.ak_c.185,EV.ak_c.185,Hidden wish known; death follows,A2,P4
+CL.ak_c.187,AT.ak_c.187,EV.ak_c.187,Persistent solitary vision,A2,P4
+CL.ak_d.002,AT.ak_d.002,EV.ak_d.002,Seven deaths presented as result of offence against God,A3,P4
+CL.ak_d.003,AT.ak_d.003,EV.ak_d.003,Knew of son's death before being told,A2,P4
+CL.ak_d.004,AT.ak_d.004,EV.ak_d.004,"Announced death visit, then averted",A1,P4
+CL.ak_d.005,AT.ak_d.005,EV.ak_d.005,Death day foretold,A2,P4
+CL.ak_d.006,AT.ak_d.006,EV.ak_d.006,Death-messengers driven off,A1,P4
+CL.ak_d.025,AT.ak_d.025,EV.ak_d.025,"A biting dog never turns on the brahmacharis, as the author had predicted.",A3,P3
 CL.av_a.056,AT.av_a.056,EV.av_a.056,"The boy was in two places at once, three times.",A4,P4
 CL.av_a.057,AT.av_a.057,EV.av_a.057,Barbers saw a divine form where the brother saw a hurt child.,A1,P4
 CL.av_a.058,AT.av_a.058,EV.hlk_01b.003,Gods with up to sixty-four heads visibly visited a household.,A4,P4
@@ -9,7 +339,7 @@ CL.av_a.061,AT.av_a.061,EV.av_a.061,One boy shook many trees at the same moment.
 CL.av_a.062,AT.av_a.062,EV.sj_1.149,One boy appeared in nine lakh bodies.,A4,P5
 CL.av_a.063,AT.av_a.063,EV.av_a.063,Repeated underwater visions of a divine form.,A1,P4
 CL.av_a.064,AT.av_a.064,EV.av_a.064,Wild tiger stayed passive under handling.,A3,P4
-CL.av_a.065,AT.av_a.065,EV.sj_1.145,Spells failed and the sorcerer's own deities testified.,A1,P4
+CL.av_a.065,AT.av_a.065,EV.sj_1.144,Spells failed and the sorcerer's own deities testified.,A1,P4
 CL.av_a.066,AT.av_a.066,EV.av_a.066,"Visible god fought ghosts, delivered food and vanished.",A4,P4
 CL.av_a.069,AT.av_a.069,EV.av_a.069,A walker's feet did not touch the ground.,A4,P4
 CL.av_a.071,AT.av_a.071,EV.bh_a.019,Water of a deep well rose to the rim.,A4,P4
@@ -213,8 +543,8 @@ CL.bc_02.064,AT.bc_02.064,EV.sj_1.139,Man struck down by magic and thought dying
 CL.bc_02.065,AT.bc_02.065,EV.sj_1.140,Attacker felled by his own spell; rivals' remedies fail; mantra restores him.,A3,P4
 CL.bc_02.066,AT.bc_02.066,EV.dh.177,Skin turns black on receiving a gift and returns to fair at a whispered mantra.,A4,P4
 CL.bc_02.069,AT.bc_02.069,EV.sj_1.144,A living banyan withers instantly at a spell cast by an opponent.,A4,P4
-CL.bc_02.070,AT.bc_02.070,EV.sj_1.145,Lethal spirits refuse to touch Nilkanth and strike their sender; the prostrate man is raised.,A3,P4
-CL.bc_02.071,AT.bc_02.071,EV.sj_1.145,"A spirit sent to kill is held off, turned back by a glance and delivers Nilkanth's reprieve.",A1,P4
+CL.bc_02.070,AT.bc_02.070,EV.sj_1.144,Lethal spirits refuse to touch Nilkanth and strike their sender; the prostrate man is raised.,A3,P4
+CL.bc_02.071,AT.bc_02.071,EV.sj_1.144,"A spirit sent to kill is held off, turned back by a glance and delivers Nilkanth's reprieve.",A1,P4
 CL.bc_02.079,AT.bc_02.079,EV.dh.179,His hidden purpose makes thousands of evil armed men destroy each other.,A3,P5
 CL.bc_02.083,AT.bc_02.083,EV.sj_1.155,"Thousands stone a seated man all night; the pile exceeds his platform, yet nothing touches him.",A3,P5
 CL.bc_02.087,AT.bc_02.087,EV.dh.180,Large volumes of water poured over a small stone in an intact bowl disappear.,A4,P4
@@ -913,7 +1243,7 @@ CL.gv.048,AT.gv.048,EV.gv.048,In trance he became countless forms by the power o
 CL.gv.049,AT.gv.049,EV.gv.049,Santdas claims visits to every divine abode.,A1,P4
 CL.gv.050,AT.gv.050,EV.gv.050,Claimed clairvoyant sight of all worlds.,A1,P4
 CL.gv.055,AT.gv.055,EV.gv.048,In trance he took the forms of all freed souls.,A1,P4
-CL.gv.057,AT.gv.057,EV.gv.057,Inward journeys through cosmic regions done on command.,A1,P4
+CL.gv.057,AT.gv.057,EV.nk_c.067,Inward journeys through cosmic regions done on command.,A1,P4
 CL.gv.058,AT.gv.058,EV.gv.058,Saw ants' souls carried to heaven.,A1,P4
 CL.gv.059,AT.gv.059,EV.bc_08.055,The (dead) teacher Ramanand came and vouched for Sahajanand.,A1,P4
 CL.gv.063,AT.gv.063,EV.gv.063,Standing visions of avatars.,A1,P3
@@ -991,8 +1321,8 @@ CL.hcs_01c.059,AT.hcs_01c.059,EV.dh.177,Instant change of skin colour,A3,P4
 CL.hcs_01c.060,AT.hcs_01c.060,EV.hcs_01c.060,Visionary experience induced,A1,P4
 CL.hcs_01c.062,AT.hcs_01c.062,EV.hcs_01c.062,Gods in the sky seen by a crowd,A1,P4
 CL.hcs_01c.064,AT.hcs_01c.064,EV.sj_1.144,Tree withered instantly by spell,A3,P4
-CL.hcs_01c.065,AT.hcs_01c.065,EV.sj_1.145,Immunity to sorcery; attacker struck down,A3,P4
-CL.hcs_01c.067,AT.hcs_01c.067,EV.sj_1.145,Spirit attack repelled; rival converts,A4,P4
+CL.hcs_01c.065,AT.hcs_01c.065,EV.sj_1.144,Immunity to sorcery; attacker struck down,A3,P4
+CL.hcs_01c.067,AT.hcs_01c.067,EV.sj_1.144,Spirit attack repelled; rival converts,A4,P4
 CL.hcs_01c.070,AT.hcs_01c.070,EV.sj_1.149,Mountain embodied; multitude of siddhas vanishes,A4,P4
 CL.hcs_01c.073,AT.hcs_01c.073,EV.va_01.065,Living on air for months,A2,P4
 CL.hcs_01c.075,AT.hcs_01c.075,EV.hcs_01c.075,Induced vision of light,A1,P4
@@ -1039,7 +1369,7 @@ CL.hcs_01e.006,AT.hcs_01e.006,EV.hcs_01e.006,Thoughts of another person read out
 CL.hcs_01e.008,AT.hcs_01e.008,EV.hcs_01e.008,He knew of the greetings and gifts sent,A2,P4
 CL.hcs_01e.011,AT.hcs_01e.011,EV.hcs_01e.011,"Children without pulse or breath, held under water about 96 minutes, revived",A4,P4
 CL.hcs_01e.013,AT.hcs_01e.013,EV.hcs_01e.013,Trance content confirming who could recall them,A1,P4
-CL.hcs_01e.014,AT.hcs_01e.014,EV.sv_b.071,Deceased guru appears and speaks,A1,P4
+CL.hcs_01e.014,AT.hcs_01e.014,EV.bc_08.055,Deceased guru appears and speaks,A1,P4
 CL.hcs_01e.017,AT.hcs_01e.017,EV.hcs_01e.017,Mass breathless trance and light,A3,P4
 CL.hcs_01e.024,AT.hcs_01e.024,EV.hlk_03c.028,A mountain takes human form,A4,P4
 CL.hcs_01e.025,AT.hcs_01e.025,EV.hcs_01e.025,Visual fusion with a deity,A1,P4
@@ -1379,7 +1709,7 @@ CL.hcs_08d.042,AT.hcs_08d.042,EV.hcs_08d.042,Choosing to remain alive; foretelli
 CL.hcs_09a.035,AT.hcs_09a.035,EV.hcs_09a.035,Continuous inner vision since before birth; says everyone present sits in that light.,A1,P4
 CL.hcs_09a.051,AT.hcs_09a.051,EV.hcs_09a.051,Visible heavenly host and material showers from the sky.,A4,P4
 CL.hcs_09a.064,AT.hcs_09a.064,EV.va_03.082,Dream visit to the divine abode.,A1,P4
-CL.hcs_09b.022,AT.hcs_09b.022,EV.hcs_09b.022,Transfers the avatar's divine power into the image,A1,P4
+CL.hcs_09b.022,AT.hcs_09b.022,EV.sj_4a.047,Transfers the avatar's divine power into the image,A1,P4
 CL.hcs_09b.052,AT.hcs_09b.052,EV.hcs_09b.052,Deities visibly attend the consecration,A4,P5
 CL.hcs_09b.057,AT.hcs_09b.057,EV.hcs_09b.057,Stores not reduced despite feeding the city's brahmins,A4,P4
 CL.hcs_09b.066,AT.hcs_09b.066,EV.hcs_09b.066,Providential escape from a leopard,A3,P4
@@ -1462,8 +1792,8 @@ CL.hd_b.021,AT.hd_b.021,EV.sj_1.139,Instant recovery from motionless state by on
 CL.hd_b.022,AT.hd_b.022,EV.sj_1.140,Magic recoils; relieved by one call,A3,P7
 CL.hd_b.023,AT.hd_b.023,EV.dh.177,Skin changes colour and back within minutes,A4,P7
 CL.hd_b.025,AT.hd_b.025,EV.sj_1.144,A tree burned in an instant by a mantra (opponent's),A4,P7
-CL.hd_b.026,AT.hd_b.026,EV.sj_1.145,Magic fails on him and recoils; relief by a glance,A4,P7
-CL.hd_b.027,AT.hd_b.027,EV.sj_1.145,A summoned deity obeys Hari,A4,P7
+CL.hd_b.026,AT.hd_b.026,EV.sj_1.144,Magic fails on him and recoils; relief by a glance,A4,P7
+CL.hd_b.027,AT.hd_b.027,EV.sj_1.144,A summoned deity obeys Hari,A4,P7
 CL.hd_b.029,AT.hd_b.029,EV.hd_b.029,Collective vision,A1,P7
 CL.hd_b.030,AT.hd_b.030,EV.dh.179,Enemies self-destruct; credited to his presence,A3,P7
 CL.hd_b.032,AT.hd_b.032,EV.sj_1.155,Unhurt under a night of stoning,A3,P7
@@ -1515,7 +1845,7 @@ CL.hk_a.038,AT.hk_a.038,EV.sj_1.137,Endures long exposure unmoving,A3,P7
 CL.hk_a.039,AT.hk_a.039,EV.sj_1.139,Breathless man revived by a look,A4,P7
 CL.hk_a.040,AT.hk_a.040,EV.dh.177,"Skin turns black, then fair by a glance",A4,P7
 CL.hk_a.042,AT.hk_a.042,EV.sj_1.144,Sorcery withers a living tree,A4,P7
-CL.hk_a.043,AT.hk_a.043,EV.sj_1.145,Sorcery rebounds; dying man revived by glance,A4,P7
+CL.hk_a.043,AT.hk_a.043,EV.sj_1.144,Sorcery rebounds; dying man revived by glance,A4,P7
 CL.hk_a.045,AT.hk_a.045,EV.va_01.140,Enters idol; sees and eats through it,A1,P7
 CL.hk_a.046,AT.hk_a.046,EV.dh.179,His will causes a mass mutual slaughter,A3,P7
 CL.hk_b.003,AT.hk_b.003,EV.hk_b.003,None; violent killing of attackers presented as God destroying demons through a king,A0,P4
@@ -1591,9 +1921,9 @@ CL.hlk_01c.019,AT.hlk_01c.019,EV.sj_1.137,Unharmed endurance; storm calmed by wi
 CL.hlk_01c.020,AT.hlk_01c.020,EV.sj_1.139,Near-dead man revived by calling his name,A3,P4
 CL.hlk_01c.021,AT.hlk_01c.021,EV.sj_1.140,Spell rebounds; revival by glance and name,A3,P4
 CL.hlk_01c.022,AT.hlk_01c.022,EV.dh.177,Skin colour restored by his power,A4,P4
-CL.hlk_01c.024,AT.hlk_01c.024,EV.sj_1.145,Tree withers by mantra; spells powerless against him,A4,P4
-CL.hlk_01c.025,AT.hlk_01c.025,EV.sj_1.145,Near-death reversed by a glance,A3,P4
-CL.hlk_01c.027,AT.hlk_01c.027,EV.sj_1.145,Spirit repelled and commanded,A1,P4
+CL.hlk_01c.024,AT.hlk_01c.024,EV.sj_1.144,Tree withers by mantra; spells powerless against him,A4,P4
+CL.hlk_01c.025,AT.hlk_01c.025,EV.sj_1.144,Near-death reversed by a glance,A3,P4
+CL.hlk_01c.027,AT.hlk_01c.027,EV.sj_1.144,Spirit repelled and commanded,A1,P4
 CL.hlk_01c.028,AT.hlk_01c.028,EV.hlk_01c.028,Knowledge of hidden deeds,A2,P4
 CL.hlk_01c.029,AT.hlk_01c.029,EV.sj_1.149,Simultaneous multiplication of his body,A4,P4
 CL.hlk_01c.030,AT.hlk_01c.030,EV.hd_b.029,Cosmic light from his body,A4,P5
@@ -1627,7 +1957,7 @@ CL.hlk_02a.033,AT.hlk_02a.033,EV.hd_b.076,"Mass prolonged insensibility, up to f
 CL.hlk_02a.038,AT.hlk_02a.038,EV.bc_08.032,A silent wish answered by a vision of all avatars merging in him.,A1,P4
 CL.hlk_02a.040,AT.hlk_02a.040,EV.bc_08.035,Devotee in trance defeats Shiva.,A1,P4
 CL.hlk_02a.041,AT.hlk_02a.041,EV.gv.041,Wishes made in other deities' names fail; in Swaminarayan's name succeed.,A1,P4
-CL.hlk_02a.043,AT.hlk_02a.043,EV.sv_b.071,Dead guru appears and confirms Swaminarayan's supremacy; trance follows his glance.,A1,P4
+CL.hlk_02a.043,AT.hlk_02a.043,EV.bc_08.055,Dead guru appears and confirms Swaminarayan's supremacy; trance follows his glance.,A1,P4
 CL.hlk_02a.048,AT.hlk_02a.048,EV.hd_c.002,Swaminarayan and his whole retinue present in two villages simultaneously for ten days.,A4,P4
 CL.hlk_02a.056,AT.hlk_02a.056,EV.hlk_02a.056,Mass instant trance with visions of many heavens.,A1,P4
 CL.hlk_02a.057,AT.hlk_02a.057,EV.hlk_02a.057,"Trance destinations announced beforehand and messengers between trances, confirmed by the returned.",A2,P4
@@ -1649,7 +1979,7 @@ CL.hlk_02b.051,AT.hlk_02b.051,EV.hlk_02b.051,Arrival coinciding with his thought
 CL.hlk_02b.058,AT.hlk_02b.058,EV.hlk_02b.058,Monk crosses to a far land and vanishes,A4,P4
 CL.hlk_02b.059,AT.hlk_02b.059,EV.hlk_02b.059,Far-off appearance with foretelling to a foreign ruler,A4,P4
 CL.hlk_02b.061,AT.hlk_02b.061,EV.sj_2.133,Prediction of protector ruler,A2,P4
-CL.hlk_02c.002,AT.hlk_02c.002,EV.hlk_02c.002,Gods in the sky shower flowers; ruler submits as to God.,A1,P4
+CL.hlk_02c.002,AT.hlk_02c.002,EV.hd_c.033,Gods in the sky shower flowers; ruler submits as to God.,A1,P4
 CL.hlk_02c.003,AT.hlk_02c.003,EV.hlk_02c.003,Simultaneous different forms seen by different people.,A1,P5
 CL.hlk_02c.020,AT.hlk_02c.020,EV.hlk_02c.020,Group trance with vision of the form.,A1,P5
 CL.hlk_02c.028,AT.hlk_02c.028,EV.hlk_02c.028,Heavenly beings in the sky seen and heard by those in trance.,A1,P5
@@ -1812,7 +2142,7 @@ CL.hlk_04b.062,AT.hlk_04b.062,EV.hlk_04b.062,God on Garuda lifts a drowning man,
 CL.hlk_04b.063,AT.hlk_04b.063,EV.bc_09.018,Passes out of a locked room,A4,P4
 CL.hlk_04b.065,AT.hlk_04b.065,EV.hlk_04b.065,Boatman who is Hari appears and vanishes; Hari was at Gadhpur,A4,P4
 CL.hlk_04b.066,AT.hlk_04b.066,EV.hlk_04b.066,Sea water stands as a wall,A4,P4
-CL.hlk_04b.067,AT.hlk_04b.067,EV.hlk_04b.067,Disembodied voice gives information,A2,P4
+CL.hlk_04b.067,AT.hlk_04b.067,EV.bc_09.061,Disembodied voice gives information,A2,P4
 CL.hlk_04b.068,AT.hlk_04b.068,EV.hlk_04b.068,Knows unreported event and past life,A2,P4
 CL.hlk_04b.069,AT.hlk_04b.069,EV.hlk_04b.069,Death as being taken by Hari,A3,P4
 CL.hlk_04b.071,AT.hlk_04b.071,EV.bc_09.029,Survival and rescue at sea by a vanishing boat,A4,P4
@@ -1831,7 +2161,7 @@ CL.hlk_04b.085,AT.hlk_04b.085,EV.hlk_04b.085,Fire stops at an appearance,A4,P4
 CL.hlk_04b.086,AT.hlk_04b.086,EV.bc_09.038,Hot iron does not burn,A4,P4
 CL.hlk_04b.087,AT.hlk_04b.087,EV.bc_09.004,Appearances to two separate people,A4,P4
 CL.hlk_04b.088,AT.hlk_04b.088,EV.bc_09.004,"Death-agents seen and felt, ending on a vow",A1,P4
-CL.hlk_04b.089,AT.hlk_04b.089,EV.hlk_04b.089,Armed troop appears and vanishes,A4,P4
+CL.hlk_04b.089,AT.hlk_04b.089,EV.bc_10.053,Armed troop appears and vanishes,A4,P4
 CL.hlk_04b.090,AT.hlk_04b.090,EV.hlk_04b.090,Self-claim of presence while at Gadhpur,A2,P4
 CL.hlk_04b.091,AT.hlk_04b.091,EV.bc_10.018,"Fetters break, escape",A4,P4
 CL.hlk_04b.092,AT.hlk_04b.092,EV.bc_09.144,Public challenge met: chains open,A4,P4
@@ -1841,7 +2171,7 @@ CL.hlk_04b.096,AT.hlk_04b.096,EV.bc_10.086,Spirit leaves on sight,A3,P4
 CL.hlk_04b.097,AT.hlk_04b.097,EV.bc_10.090,Possession ends on approach,A3,P4
 CL.hlk_04b.098,AT.hlk_04b.098,EV.bc_09.070,Animal speaks through a child; child revives,A4,P4
 CL.hlk_04b.099,AT.hlk_04b.099,EV.hlk_04b.099,Aerial cars seen by villagers,A4,P5
-CL.hlk_04b.100,AT.hlk_04b.100,EV.hlk_04b.100,Public light and sound over a wide area,A4,P4
+CL.hlk_04b.100,AT.hlk_04b.100,EV.bc_09.084,Public light and sound over a wide area,A4,P4
 CL.hlk_04b.101,AT.hlk_04b.101,EV.bc_09.083,Private vision,A1,P4
 CL.hlk_04b.102,AT.hlk_04b.102,EV.bc_09.084,Rain after prayer,A3,P4
 CL.hlk_04b.103,AT.hlk_04b.103,EV.hlk_04b.103,Group trance induced by a teacher,A1,P4
@@ -1920,15 +2250,15 @@ CL.hlk_04c.087,AT.hlk_04c.087,EV.hlk_04c.087,Night turned to day; dead man fetch
 CL.hlk_04c.107,AT.hlk_04c.107,EV.hlk_04c.107,Sought vision matching the verbal description,A1,P4
 CL.kl_rest.018,AT.kl_rest.018,EV.hcs_01b.038,Child defeats strong adult,A4,P4
 CL.kl_rest.020,AT.kl_rest.020,EV.dh.177,Instant change of skin colour,A4,P4
-CL.kl_rest.021,AT.kl_rest.021,EV.sj_1.145,Immunity to a rival's sorcery,A3,P4
+CL.kl_rest.021,AT.kl_rest.021,EV.sj_1.144,Immunity to a rival's sorcery,A3,P4
 CL.kl_rest.022,AT.kl_rest.022,EV.dh.180,Stone absorbs water; gods bring food,A4,P4
 CL.kl_rest.025,AT.kl_rest.025,EV.kl_rest.025,Exorcism of ghosts,A3,P4
-CL.kl_rest.027,AT.kl_rest.027,EV.kl_rest.027,Death averted and lifespan extended,A3,P4
-CL.kl_rest.028,AT.kl_rest.028,EV.kl_rest.028,Vision,A1,P4
-CL.kl_rest.029,AT.kl_rest.029,EV.kl_rest.029,Mind reading and past-life knowledge,A2,P4
+CL.kl_rest.027,AT.kl_rest.027,EV.pl_a.055,Death averted and lifespan extended,A3,P4
+CL.kl_rest.028,AT.kl_rest.028,EV.pl_a.056,Vision,A1,P4
+CL.kl_rest.029,AT.kl_rest.029,EV.pl_a.071,Mind reading and past-life knowledge,A2,P4
 CL.kl_rest.030,AT.kl_rest.030,EV.nk_c.060,Man departs under water to Badrikashram and survives,A4,P4
 CL.kl_rest.032,AT.kl_rest.032,EV.bc_09.040,Presence in two places,A4,P4
-CL.kl_rest.034,AT.kl_rest.034,EV.kl_rest.034,Trance vision,A1,P4
+CL.kl_rest.034,AT.kl_rest.034,EV.pl_a.112,Trance vision,A1,P4
 CL.lc_a.037,AT.lc_a.037,EV.by_a.037,Swaminarayan knew of a hidden death trap.,A2,P4
 CL.lc_a.038,AT.lc_a.038,EV.by_a.037,The ground shook at a touch for more than an hour and a half.,A4,P4
 CL.lc_a.039,AT.lc_a.039,EV.lc_a.039,The change of government was foretold.,A2,P4
@@ -1963,7 +2293,7 @@ CL.lc_b.009,AT.lc_b.009,EV.lc_b.009,Knowledge beforehand of an armed attack,A2,P
 CL.lc_b.014,AT.lc_b.014,EV.lc_b.014,Power of trance transferred to an object and a disciple,A3,P4
 CL.lc_b.016,AT.lc_b.016,EV.lc_b.016,Passing a river in spate at night; light seen about him,A3,P4
 CL.lc_b.017,AT.lc_b.017,EV.lc_b.017,Knowing a distant threat and its deadline without a messenger,A2,P4
-CL.lc_b.018,AT.lc_b.018,EV.lc_b.018,Covering eight yojan on foot in about half a day in floods,A3,P4
+CL.lc_b.018,AT.lc_b.018,EV.lc_b.017,Covering eight yojan on foot in about half a day in floods,A3,P4
 CL.lc_b.019,AT.lc_b.019,EV.lc_b.019,Vision of hell on command to a scoffer,A1,P4
 CL.lc_b.021,AT.lc_b.021,EV.lc_b.021,An object hidden elsewhere appears before him; secret thought known,A4,P4
 CL.lc_b.024,AT.lc_b.024,EV.lc_b.024,Meeting karma in bodily form; foretelling buried money,A2,P3
@@ -2035,7 +2365,7 @@ CL.moji.047,AT.moji.047,EV.moji.047,Hidden stone revealed by an apparition,A2,P4
 CL.moji.050,AT.moji.050,EV.moji.050,Foreknown death; boon to Gopalanand,A2,P1
 CL.moji.052,AT.moji.052,EV.sk_a.051,Pulse withdrawn at will while speaking,A3,P4
 CL.moji.055,AT.moji.055,EV.sj_5b.110,Deathbed escort,A1,P4
-CL.moji.056,AT.moji.056,EV.sk_a.055,Self-inflicted death by inner yoga,A4,P4
+CL.moji.056,AT.moji.056,EV.gv.123,Self-inflicted death by inner yoga,A4,P4
 CL.moji.057,AT.moji.057,EV.gv.123,Knowledge of private night talk,A2,P4
 CL.moji.061,AT.moji.061,EV.moji.061,Inner perception,A1,P4
 CL.moji.068,AT.moji.068,EV.moji.068,Vision at a distance from a description,A1,P4
@@ -2221,7 +2551,7 @@ CL.ng_b.042,AT.ng_b.042,EV.bc_10.093,blindness following a taunt,A3,P4
 CL.ng_b.045,AT.ng_b.045,EV.ng_b.045,"bodily visit with chariot, seen by gate-keeper, leaving tracks",A4,P4
 CL.ng_b.046,AT.ng_b.046,EV.ng_b.046,lost object carried home by him in disguise,A4,P4
 CL.ng_b.047,AT.ng_b.047,EV.ng_b.047,weather follows his thought,A3,P4
-CL.ng_b.048,AT.ng_b.048,EV.ng_b.048,rain sent to wreck a rite,A3,P4
+CL.ng_b.048,AT.ng_b.048,EV.bc_09.089,rain sent to wreck a rite,A3,P4
 CL.ng_b.049,AT.ng_b.049,EV.ng_b.049,rain ends drought on his resolve,A3,P4
 CL.ng_b.050,AT.ng_b.050,EV.sv_c.162,ants become gods,A1,P4
 CL.ng_b.051,AT.ng_b.051,EV.ng_b.051,passing through closed doors,A4,P4
@@ -2278,10 +2608,10 @@ CL.ng_b.112,AT.ng_b.112,EV.lc_b.103,black magic fails and recoils,A3,P4
 CL.ng_b.113,AT.ng_b.113,EV.ng_b.113,wind stopped by a look,A3,P4
 CL.ng_b.114,AT.ng_b.114,EV.vc1_c.017,animal drawn by distant meditation,A3,P4
 CL.ng_b.115,AT.ng_b.115,EV.ng_b.115,man causes an earthquake,A4,P4
-CL.ng_b.118,AT.ng_b.118,EV.ng_b.118,fresh water found in salt water,A3,P4
+CL.ng_b.118,AT.ng_b.118,EV.bc_04.021,fresh water found in salt water,A3,P4
 CL.ng_b.119,AT.ng_b.119,EV.vc1_a.076,distant death known at once,A2,P4
 CL.ng_b.120,AT.ng_b.120,EV.ng_b.120,dead woman revives,A4,P4
-CL.ng_b.121,AT.ng_b.121,EV.hlk_04b.089,lost object recovered,A4,P4
+CL.ng_b.121,AT.ng_b.121,EV.bc_10.053,lost object recovered,A4,P4
 CL.ng_b.122,AT.ng_b.122,EV.ng_b.122,song brings rain,A3,P4
 CL.ng_b.123,AT.ng_b.123,EV.ng_b.123,rain on request by letter,A3,P4
 CL.ng_b.124,AT.ng_b.124,EV.bc_10.105,spirits' flight moves a door frame,A4,P4
@@ -2358,6 +2688,196 @@ CL.nk_c.073,AT.nk_c.073,EV.nk_c.073,"A bound man disappears from a locked, guard
 CL.nk_c.074,AT.nk_c.074,EV.nk_c.074,A confined man again leaves confinement with no barrier able to hold him.,A4,P4
 CL.nk_c.085,AT.nk_c.085,EV.dh.179,A deadly fight among evil men is said to have been caused by his will.,A3,P4
 CL.nk_c.104,AT.nk_c.104,EV.nk_c.104,He knew and voiced a wish that Punjaji had not told him.,A2,P4
+CL.pl_a.020,AT.pl_a.020,EV.dh.172,Infant repels spirits,A4,P4
+CL.pl_a.021,AT.pl_a.021,EV.dh.174,Killing by glance,A4,P4
+CL.pl_a.022,AT.pl_a.022,EV.pl_a.022,Child dislocates adult's shoulder,A3,P4
+CL.pl_a.023,AT.pl_a.023,EV.hcs_01b.038,Child beats adult champion,A3,P4
+CL.pl_a.024,AT.pl_a.024,EV.dh.177,Skin colour restored,A4,P4
+CL.pl_a.025,AT.pl_a.025,EV.sj_1.144,Immune to and defeats sorcery,A3,P4
+CL.pl_a.026,AT.pl_a.026,EV.dh.180,Stone absorbs water,A4,P4
+CL.pl_a.027,AT.pl_a.027,EV.dh.181,Gods bring food,A1,P4
+CL.pl_a.033,AT.pl_a.033,EV.pl_a.033,Trance at his will with visions,A1,P4
+CL.pl_a.034,AT.pl_a.034,EV.pl_a.034,Light from his body,A1,P4
+CL.pl_a.035,AT.pl_a.035,EV.pl_a.035,Knew thoughts,A2,P4
+CL.pl_a.036,AT.pl_a.036,EV.pl_a.036,Trance induced; vision of Akshardham,A1,P4
+CL.pl_a.037,AT.pl_a.037,EV.pl_a.037,Breath/pulse drawn up in whole audience,A3,P4
+CL.pl_a.038,AT.pl_a.038,EV.hcs_02d.057,Insensible to burning,A3,P4
+CL.pl_a.039,AT.pl_a.039,EV.pl_a.039,Body unaffected by full force,A3,P4
+CL.pl_a.040,AT.pl_a.040,EV.pl_a.040,Arm stretched to lift horse and rider,A4,P4
+CL.pl_a.041,AT.pl_a.041,EV.pl_a.041,Body radiant; seen on well-stand and treetop,A1,P4
+CL.pl_a.049,AT.pl_a.049,EV.pl_a.049,Foretold rain,A2,P4
+CL.pl_a.050,AT.pl_a.050,EV.pl_a.050,Knew their doubt; showed divine form,A1,P4
+CL.pl_a.051,AT.pl_a.051,EV.pl_a.051,Extraordinary appetite,A3,P4
+CL.pl_a.052,AT.pl_a.052,EV.pl_a.052,Knew a child was failing; revived by feeding,A3,P4
+CL.pl_a.053,AT.pl_a.053,EV.pl_a.053,Induced trance with breath drawn; visions,A1,P4
+CL.pl_a.054,AT.pl_a.054,EV.pl_a.054,Ate 25 people's food,A4,P4
+CL.pl_a.055,AT.pl_a.055,EV.pl_a.055,Extended lifespan; recovery,A3,P4
+CL.pl_a.056,AT.pl_a.056,EV.pl_a.056,Visions; transfer of a dead woman,A1,P4
+CL.pl_a.057,AT.pl_a.057,EV.pl_a.057,Nourishment from his toe,A4,P4
+CL.pl_a.058,AT.pl_a.058,EV.pl_a.058,Knew his dream and doubt,A2,P4
+CL.pl_a.059,AT.pl_a.059,EV.ng_b.008,Unlearned ability to read,A3,P4
+CL.pl_a.060,AT.pl_a.060,EV.vc1_a.085,Lock opened / guard absent,A3,P4
+CL.pl_a.061,AT.pl_a.061,EV.pl_a.061,Walked in the sea,A4,P4
+CL.pl_a.062,AT.pl_a.062,EV.ng_b.069,Persistent vision,A1,P4
+CL.pl_a.068,AT.pl_a.068,EV.ng_b.069,Persistent vision,A1,P4
+CL.pl_a.069,AT.pl_a.069,EV.pl_a.069,Seven ate food for eighty,A3,P4
+CL.pl_a.070,AT.pl_a.070,EV.pl_a.070,Prosperity by his command,A3,P4
+CL.pl_a.071,AT.pl_a.071,EV.pl_a.071,Given power to read minds and past lives,A2,P4
+CL.pl_a.072,AT.pl_a.072,EV.nk_c.060,Vanished from water to Badrikashram,A4,P4
+CL.pl_a.073,AT.pl_a.073,EV.ng_a.187,Foretold exact fine,A2,P4
+CL.pl_a.074,AT.pl_a.074,EV.pl_a.074,Long breath-holding,A3,P4
+CL.pl_a.075,AT.pl_a.075,EV.pl_a.075,Gods attend and worship,A1,P4
+CL.pl_a.076,AT.pl_a.076,EV.pl_a.076,Predicted childlessness,A2,P4
+CL.pl_a.077,AT.pl_a.077,EV.pl_a.077,Recognised as God,A1,P4
+CL.pl_a.084,AT.pl_a.084,EV.bc_09.040,Present at Bhuj and on the road as a guide,A4,P4
+CL.pl_a.085,AT.pl_a.085,EV.pl_a.085,Became immensely heavy,A3,P4
+CL.pl_a.086,AT.pl_a.086,EV.by_a.069,Answered intended question; saw souls,A2,P4
+CL.pl_a.097,AT.pl_a.097,EV.by_a.071,Learned distant arrival from bird,A2,P4
+CL.pl_a.098,AT.pl_a.098,EV.pl_a.098,Knew worry and moved minds,A2,P4
+CL.pl_a.099,AT.pl_a.099,EV.pl_a.099,Trance with breath drawn during work,A1,P4
+CL.pl_a.100,AT.pl_a.100,EV.pl_a.100,Trance from footfall sound,A1,P4
+CL.pl_a.101,AT.pl_a.101,EV.pl_a.101,Wonders matched to unspoken wishes,A2,P4
+CL.pl_a.102,AT.pl_a.102,EV.pl_a.102,One body in two places,A4,P4
+CL.pl_a.103,AT.pl_a.103,EV.pl_a.103,Idol absorbed; visions to crowd,A1,P4
+CL.pl_a.111,AT.pl_a.111,EV.pl_a.111,Overpowers champion wrestlers,A3,P4
+CL.pl_a.112,AT.pl_a.112,EV.pl_a.112,Trance and vision,A1,P4
+CL.pl_a.113,AT.pl_a.113,EV.pl_a.113,Vision of supremacy,A1,P4
+CL.pl_a.119,AT.pl_a.119,EV.pl_a.119,Answers attributed to indwelling,A1,P4
+CL.pl_a.120,AT.pl_a.120,EV.pl_a.119,Knew unspoken test amount,A2,P4
+CL.pl_a.121,AT.pl_a.121,EV.ng_a.203,Overrode a man's will,A2,P4
+CL.pl_a.122,AT.pl_a.122,EV.gl.100,Birds senseless then revived,A4,P4
+CL.pl_a.123,AT.pl_a.123,EV.gl.100,Flock falls and revives,A4,P4
+CL.pl_a.124,AT.pl_a.124,EV.pl_a.124,Collective deity vision,A1,P4
+CL.pl_a.125,AT.pl_a.125,EV.pl_a.125,Recognition by touch,A0,P4
+CL.pl_a.126,AT.pl_a.126,EV.pl_a.126,Departs undetected,A0,P4
+CL.pl_a.127,AT.pl_a.127,EV.pl_a.127,Unexpected strength,A3,P4
+CL.pl_a.128,AT.pl_a.128,EV.pl_a.128,Drank bowl of ghee leaving no trace,A4,P4
+CL.pl_a.129,AT.pl_a.129,EV.pl_a.129,Fakir's own wonder fails,A1,P4
+CL.pl_a.135,AT.pl_a.135,EV.pl_a.135,Mass sectarian visions,A1,P4
+CL.pl_a.136,AT.pl_a.136,EV.pl_a.136,Knew waiting wish,A1,P4
+CL.pl_a.137,AT.pl_a.137,EV.pl_a.137,Wild lion immobilised,A4,P4
+CL.pl_a.144,AT.pl_a.144,EV.pl_a.144,Recognised stranger from long ago,A0,P4
+CL.pl_a.145,AT.pl_a.145,EV.pl_a.145,Deaths told as escort,A1,P4
+CL.pl_a.146,AT.pl_a.146,EV.bc_04.021,Salt water turned sweet then salt,A4,P4
+CL.pl_a.147,AT.pl_a.147,EV.bc_04.024,Sight of a dead guru,A1,P4
+CL.pl_a.148,AT.pl_a.148,EV.pl_a.148,Trance at sight,A1,P4
+CL.pl_a.149,AT.pl_a.149,EV.pl_a.149,Voiced unspoken wish,A2,P4
+CL.pl_a.150,AT.pl_a.150,EV.pl_a.150,Divine visitor in disguise,A1,P4
+CL.pl_a.157,AT.pl_a.157,EV.pl_a.157,Long submersion and radiance,A4,P4
+CL.pl_a.158,AT.pl_a.158,EV.pl_a.158,Visible entry into idol,A1,P4
+CL.pl_a.159,AT.pl_a.159,EV.pl_a.159,Collective trance during music,A1,P4
+CL.pl_a.160,AT.pl_a.160,EV.pl_a.160,Divine hosts visit,A1,P4
+CL.pl_a.161,AT.pl_a.161,EV.pl_a.161,Liberated soul in disguise,A0,P4
+CL.pl_a.162,AT.pl_a.162,EV.by_a.061,Child in trance,A1,P4
+CL.pl_a.163,AT.pl_a.163,EV.pl_a.163,Foreknew arrival of monks,A1,P4
+CL.pl_b.003,AT.pl_b.003,EV.ng_a.122,Unconscious woman declared saved and recovered in three days under his own nursing.,A3,P4
+CL.pl_b.005,AT.pl_b.005,EV.by_a.050,Knew a stranger's disguise.,A2,P4
+CL.pl_b.006,AT.pl_b.006,EV.by_a.051,"Rain foretold as conditional on his leaving, and it came.",A3,P4
+CL.pl_b.007,AT.pl_b.007,EV.pl_b.007,A god visibly came and worshipped him.,A1,P4
+CL.pl_b.011,AT.pl_b.011,EV.by_a.056,Recognised a supernatural visitor in disguise.,A1,P4
+CL.pl_b.016,AT.pl_b.016,EV.by_a.042,A bird put into samadhi by a look.,A3,P4
+CL.pl_b.017,AT.pl_b.017,EV.hcs_03c.029,Body unaffected by six wrestlers' utmost pressure.,A3,P4
+CL.pl_b.018,AT.pl_b.018,EV.ng_a.079,"Saw through walls during meditation, with a detail to check.",A2,P4
+CL.pl_b.020,AT.pl_b.020,EV.pl_b.020,Fever tied to Maharaj's staying or leaving.,A3,P4
+CL.pl_b.022,AT.pl_b.022,EV.pl_b.022,Shared sight of luminous form.,A1,P4
+CL.pl_b.023,AT.pl_b.023,EV.pl_b.023,Gods and river-goddess appear and speak.,A1,P4
+CL.pl_b.024,AT.pl_b.024,EV.pl_b.024,A single dream common to all.,A1,P4
+CL.pl_b.025,AT.pl_b.025,EV.pl_b.025,God manifests and vanishes.,A1,P4
+CL.pl_b.041,AT.pl_b.041,EV.pl_b.041,"A man sat six months without food, water or notice, walled in by fodder, and was woken alive.",A4,P4
+CL.pl_b.044,AT.pl_b.044,EV.pl_b.044,"Same days, two places: a second form at Adhoi mirroring Dabhan.",A4,P4
+CL.pl_b.045,AT.pl_b.045,EV.lc_b.008,Ate about a maund of sweets and then dinner.,A3,P4
+CL.pl_b.047,AT.pl_b.047,EV.bh_a.078,Foretold water location.,A3,P4
+CL.pl_b.048,AT.pl_b.048,EV.pl_b.048,Visible lights in a tree seen by the whole assembly including outsiders.,A3,P5
+CL.pl_b.049,AT.pl_b.049,EV.pl_b.049,Knew an unspoken thought; induced trance with vision.,A2,P4
+CL.pl_b.050,AT.pl_b.050,EV.pl_b.050,Gods appear bodily and speak.,A1,P4
+CL.pl_b.052,AT.pl_b.052,EV.pl_b.052,Recovered from fever by eating a huge quantity of chillies and sour curd.,A3,P4
+CL.pl_b.060,AT.pl_b.060,EV.pl_b.060,Water rose unsupported from a well to his feet.,A4,P5
+CL.pl_b.067,AT.pl_b.067,EV.by_a.049,Attempted trance: pulse/nadi began to be drawn while looking at him; subject broke off.,A1,P4
+CL.pl_b.068,AT.pl_b.068,EV.bh_a.087,Knew of a silent test.,A2,P4
+CL.pl_b.070,AT.pl_b.070,EV.va_04.219,"Globe of light rose, divided, lit trees and vanished.",A4,P4
+CL.pl_b.072,AT.pl_b.072,EV.vc1_a.080,Foretold a military sack of a village.,A3,P4
+CL.pl_b.075,AT.pl_b.075,EV.pl_b.075,Saw his image everywhere for seven days.,A1,P4
+CL.pl_b.077,AT.pl_b.077,EV.pl_b.077,Predicted five sons.,A3,P4
+CL.pl_b.080,AT.pl_b.080,EV.pl_b.080,Devotees saw him within an image.,A1,P5
+CL.pl_b.084,AT.pl_b.084,EV.sj_2.068,"Death of an opponent, read as punishment for disobeying him.",A3,P4
+CL.pl_b.085,AT.pl_b.085,EV.bh_a.095,A man said to live in Badrikashram visits and goes back there.,A4,P4
+CL.pl_b.089,AT.pl_b.089,EV.bh_a.114,Sky vehicles and drums at a death.,A4,P4
+CL.pl_b.090,AT.pl_b.090,EV.bh_a.115,Came in sky vehicles to a deathbed and was seen by thousands.,A4,P5
+CL.pl_b.091,AT.pl_b.091,EV.bh_a.120,A dying man retained by his word.,A3,P4
+CL.pl_b.105,AT.pl_b.105,EV.vc2_a.051,A flame took an offering from a man's hand and withdrew.,A3,P4
+CL.pl_c.002,AT.pl_c.002,EV.pl_c.002,Sudden trance on merely looking at him,A3,P4
+CL.pl_c.003,AT.pl_c.003,EV.pl_c.003,Knew each sadhu's inner thoughts,A2,P4
+CL.pl_c.004,AT.pl_c.004,EV.avk_c.030,Knew unseen contents of her rooms,A2,P4
+CL.pl_c.005,AT.pl_c.005,EV.avk_c.030,Bodily enlargement seen by one woman,A1,P4
+CL.pl_c.009,AT.pl_c.009,EV.pl_c.009,Paintings seemed alive,A1,P4
+CL.pl_c.013,AT.pl_c.013,EV.pl_c.013,No wonder; official honour,A0,P4
+CL.pl_c.014,AT.pl_c.014,EV.sj_4a.047,Light from idols; mass trance,A4,P4
+CL.pl_c.015,AT.pl_c.015,EV.vc2_a.016,Arrest follows rebuke as if consequence,A3,P4
+CL.pl_c.043,AT.pl_c.043,EV.vc2_a.051,"Fire personified, claiming the coconut",A3,P4
+CL.pl_c.047,AT.pl_c.047,EV.vc2_c.067,Fire moved back while eyes shut,A3,P4
+CL.pl_c.048,AT.pl_c.048,EV.hd_c.033,No wonder; official honour,A0,P4
+CL.pl_c.051,AT.pl_c.051,EV.vc2_c.083,Two deaths at will on the same day,A3,P4
+CL.pl_c.052,AT.pl_c.052,EV.pl_c.052,In Bhuj while travelling with Sundarji in Kathiawar,A4,P4
+CL.pl_c.053,AT.pl_c.053,EV.ng_a.152,Deathbed escort,A1,P4
+CL.pl_c.054,AT.pl_c.054,EV.pl_c.054,Exact day of death known beforehand,A2,P4
+CL.pl_c.055,AT.pl_c.055,EV.pl_c.055,Trancer knew a secret act,A2,P4
+CL.pl_c.056,AT.pl_c.056,EV.sk_a.027,Light and trance,A1,P4
+CL.pl_c.057,AT.pl_c.057,EV.pl_c.057,Foretold outcome years ahead,A3,P4
+CL.pl_c.058,AT.pl_c.058,EV.pl_c.058,Journey faster than humanly possible,A4,P4
+CL.pl_c.059,AT.pl_c.059,EV.pl_c.059,Sight through eight quilts,A2,P4
+CL.pl_c.060,AT.pl_c.060,EV.pl_c.060,Instant travel; knew the unspoken test,A4,P4
+CL.pl_c.061,AT.pl_c.061,EV.pl_c.061,Intestines removed and washed; prediction,A4,P4
+CL.pl_c.062,AT.pl_c.062,EV.pl_c.062,Ghosts released,A1,P4
+CL.pl_c.063,AT.pl_c.063,EV.pl_c.063,Foretold that the owner would come,A3,P4
+CL.pl_c.064,AT.pl_c.064,EV.pl_c.064,Vision of hell,A1,P4
+CL.pl_c.066,AT.pl_c.066,EV.pl_c.066,Knew his resolve; marks on feet,A2,P4
+CL.pl_c.067,AT.pl_c.067,EV.pl_c.067,Deathbed escort,A1,P4
+CL.pl_c.068,AT.pl_c.068,EV.pl_c.068,Knew distant events,A2,P4
+CL.pl_c.069,AT.pl_c.069,EV.pl_c.069,Saw distant assembly; timed return,A2,P4
+CL.pl_c.070,AT.pl_c.070,EV.ng_b.086,Trance vision,A1,P4
+CL.pl_c.071,AT.pl_c.071,EV.bc_04.021,Salt water turned sweet,A3,P4
+CL.pl_c.072,AT.pl_c.072,EV.pl_c.072,Deathbed vision,A1,P4
+CL.pl_c.073,AT.pl_c.073,EV.bc_09.014,Revived at cremation,A3,P4
+CL.pl_c.074,AT.pl_c.074,EV.by_a.052,Trance ability removed at a distance,A3,P4
+CL.pl_c.075,AT.pl_c.075,EV.pl_b.060,Water rises and falls with his presence,A4,P4
+CL.pl_c.076,AT.pl_c.076,EV.pl_c.076,Armed apparition; later ruin,A1,P4
+CL.pl_c.077,AT.pl_c.077,EV.pl_c.077,Deathbed relief and escort,A1,P4
+CL.pl_c.078,AT.pl_c.078,EV.vc1_a.080,Foretold military raid,A2,P4
+CL.pl_c.079,AT.pl_c.079,EV.pl_c.079,Appeared far from where he was,A4,P4
+CL.pl_c.082,AT.pl_c.082,EV.ng_b.165,Sermon matched her secret intent,A2,P4
+CL.pl_c.083,AT.pl_c.083,EV.pl_c.083,Warned and revived,A3,P4
+CL.pl_c.084,AT.pl_c.084,EV.pl_c.084,Walked over sea; vanished,A4,P4
+CL.pl_c.085,AT.pl_c.085,EV.pl_c.085,Deathbed chariot,A1,P4
+CL.pl_c.086,AT.pl_c.086,EV.pl_c.086,Death on the named day,A3,P4
+CL.pl_c.087,AT.pl_c.087,EV.pl_c.087,Deathbed vision; medicine refused,A1,P4
+CL.pl_c.088,AT.pl_c.088,EV.pl_c.088,Wife died on predicted day,A3,P4
+CL.pl_c.089,AT.pl_c.089,EV.pl_c.089,31 days without water; sight regained,A4,P4
+CL.pl_c.090,AT.pl_c.090,EV.pl_c.090,News known at a distance,A2,P4
+CL.pl_c.091,AT.pl_c.091,EV.pl_c.091,Night command,A1,P4
+CL.pl_c.092,AT.pl_c.092,EV.pl_c.092,Deathbed vision of garland,A1,P4
+CL.pl_c.093,AT.pl_c.093,EV.pl_c.093,Dead man's voice elsewhere,A4,P4
+CL.pl_c.094,AT.pl_c.094,EV.pl_c.094,Outsider saw the escort,A4,P4
+CL.pl_c.097,AT.pl_c.097,EV.pl_c.097,Weight carried without oxen,A4,P4
+CL.pl_c.098,AT.pl_c.098,EV.pl_c.098,Dry river flowed,A3,P4
+CL.pl_c.099,AT.pl_c.099,EV.vc2_c.080,Object moved by itself,A4,P4
+CL.pl_c.100,AT.pl_c.100,EV.pl_c.100,Idol spoke,A1,P4
+CL.pl_c.101,AT.pl_c.101,EV.pl_c.101,Ghost school; death,A4,P7
+CL.pl_c.102,AT.pl_c.102,EV.pl_c.102,Visible ghost; stick suspended,A4,P4
+CL.pl_c.105,AT.pl_c.105,EV.pl_c.105,"Visible to opponents, then vanished",A4,P4
+CL.pl_c.106,AT.pl_c.106,EV.pl_c.106,Possession ended,A3,P4
+CL.pl_c.107,AT.pl_c.107,EV.pl_c.107,Curse fulfilled; foretold arrival,A4,P4
+CL.pl_c.108,AT.pl_c.108,EV.pl_c.108,Appeared and vanished,A4,P4
+CL.pl_c.109,AT.pl_c.109,EV.pl_c.109,Possession ended,A3,P4
+CL.pl_c.110,AT.pl_c.110,EV.pl_c.110,Apparition extinguished fire,A3,P4
+CL.pl_c.111,AT.pl_c.111,EV.pl_c.111,Tree uprooted by apparitions,A4,P4
+CL.pl_c.113,AT.pl_c.113,EV.pl_c.113,Vanishing escort,A4,P3
+CL.pl_c.114,AT.pl_c.114,EV.pl_c.114,Return after death with secret,A4,P4
+CL.pl_c.120,AT.pl_c.120,EV.sk_a.051,Pulse vanished at will while speaking,A4,P4
+CL.pl_c.122,AT.pl_c.122,EV.gv.123,Returns after self-destruction and death,A4,P4
+CL.pl_c.123,AT.pl_c.123,EV.gv.123,Token for authenticating message,A2,P4
+CL.pl_c.125,AT.pl_c.125,EV.bc_10.124,Omens of departure,A3,P4
+CL.pl_c.127,AT.pl_c.127,EV.sj_5b.110,Predicted Muktanand's death,A2,P4
+CL.pl_c.128,AT.pl_c.128,EV.sj_5b.110,Death at chosen time,A3,P4
 CL.pp_a.011,AT.pp_a.011,EV.sj_1.070,Celestial beings attend the birth in air-cars and rain flowers from the sky; ritual fires turn smokeless.,A4,P7
 CL.pp_a.015,AT.pp_a.015,EV.hd_b.019,The yogi leaves his body after the meeting and attains Akshardham.,A1,P4
 CL.pp_a.016,AT.pp_a.016,EV.pp_a.016,"Nine hundred thousand yogis live on one mountain, see him, and all attain Akshardham.",A1,P4
@@ -2372,7 +2892,7 @@ CL.rj.020,AT.rj.020,EV.ng_a.206,Underwater transport of about 20 miles and loss 
 CL.rj.021,AT.rj.021,EV.rj.021,A grown man thrown about fifty yards through water by one kick.,A4,P4
 CL.rj.023,AT.rj.023,EV.rj.023,An unspoken sign fixed beforehand by sceptics was fulfilled.,A2,P4
 CL.rj.025,AT.rj.025,EV.ng_a.020,"A phantom army was seen by about 200 attackers and one companion, and heard by the rest.",A4,P3
-CL.rj.027,AT.rj.027,EV.ng_b.118,Water at one spot changed from salt to sweet and back within minutes.,A4,P4
+CL.rj.027,AT.rj.027,EV.bc_04.021,Water at one spot changed from salt to sweet and back within minutes.,A4,P4
 CL.rj.028,AT.rj.028,EV.vc1_a.093,A lake-wide mat of weed vanished within about twelve minutes.,A4,P4
 CL.rj.029,AT.rj.029,EV.ng_b.115,An earthquake followed at once upon his gesture.,A3,P4
 CL.rj.030,AT.rj.030,EV.hcs_10a.036,Puppets that moved elsewhere would not move in his presence.,A3,P4
@@ -2402,7 +2922,7 @@ CL.rj.060,AT.rj.060,EV.hlk_02c.038,Strange cattle obeyed a stranger against thei
 CL.rj.061,AT.rj.061,EV.hcs_06a.014,One field flooded with dry ground all round and no rain in the village.,A4,P4
 CL.rj.062,AT.rj.062,EV.ng_a.204,Instant lifelong blindness on a word.,A3,P4
 CL.rj.064,AT.rj.064,EV.rj.064,A body without sexual organs.,A3,P4
-CL.rj.065,AT.rj.065,EV.hlk_04b.089,He appeared far away and carried an object back to Gadhada.,A4,P4
+CL.rj.065,AT.rj.065,EV.bc_10.053,He appeared far away and carried an object back to Gadhada.,A4,P4
 CL.rj.066,AT.rj.066,EV.bh_a.150,Food eaten far beyond ordinary capacity.,A3,P4
 CL.rj.067,AT.rj.067,EV.ng_a.011,Spirits seen and freed.,A1,P4
 CL.rj.068,AT.rj.068,EV.ng_a.196,A man laid on the pyre as dead sat up and spoke at a call.,A4,P4
@@ -2442,21 +2962,21 @@ CL.rj.106,AT.rj.106,EV.rj.106,Twenty kilos or so of sugar appeared from nowhere.
 CL.rj.107,AT.rj.107,EV.ng_b.157,An official's sudden arrest foretold in the same terms.,A2,P4
 CL.rj.108,AT.rj.108,EV.moji.007,An image turned by itself twice.,A4,P4
 CL.rj.110,AT.rj.110,EV.moji.047,An absent man showed the place of hidden stone.,A4,P4
-CL.rj.111,AT.rj.111,EV.rj.111,Guide with untraceable identity knew a lost well.,A2,P4
+CL.rj.111,AT.rj.111,EV.moji.047,Guide with untraceable identity knew a lost well.,A2,P4
 CL.rj.112,AT.rj.112,EV.moji.047,"An absent man talked, was overheard and left a mark.",A4,P4
 CL.rj.113,AT.rj.113,EV.ng_b.179,Food supply without end.,A4,P4
-CL.rj.114,AT.rj.114,EV.rj.114,A silent wish and exact quantity were known.,A2,P4
+CL.rj.114,AT.rj.114,EV.pl_a.119,A silent wish and exact quantity were known.,A2,P4
 CL.rj.115,AT.rj.115,EV.ng_a.188,Thief and hiding place known.,A2,P4
 CL.rj.116,AT.rj.116,EV.rj.116,Pests vanished after his bath water irrigated the field.,A3,P4
 CL.rj.117,AT.rj.117,EV.ng_b.142,An untaught low-caste boy recited the Vedas on command.,A3,P4
 CL.rj.119,AT.rj.119,EV.hlk_03a.100,An illiterate man chosen by the testers recited the Vedas.,A3,P4
 CL.rj.120,AT.rj.120,EV.bc_10.093,Self-set test met by sudden blindness.,A3,P4
-CL.rj.121,AT.rj.121,EV.rj.121,An arm lengthened to reach across water.,A4,P4
+CL.rj.121,AT.rj.121,EV.pl_a.040,An arm lengthened to reach across water.,A4,P4
 CL.rj.123,AT.rj.123,EV.rj.123,Unspoken thoughts known; two men continued one talk without contact.,A2,P4
 CL.rj.124,AT.rj.124,EV.rj.124,Deathbed vision contrary to those around her.,A1,P4
 CL.rj.125,AT.rj.125,EV.ng_b.143,A river in flood stood still at a shout.,A4,P3
 CL.rj.126,AT.rj.126,EV.rj.126,A vision settled a quarrel.,A1,P4
-CL.rj.127,AT.rj.127,EV.rj.127,A dry river flowed on demand.,A3,P4
+CL.rj.127,AT.rj.127,EV.pl_c.098,A dry river flowed on demand.,A3,P4
 CL.rj.128,AT.rj.128,EV.rj.128,Exact number of sons to a childless couple foretold.,A2,P4
 CL.rj.129,AT.rj.129,EV.ng_b.144,An epidemic at a coming fair foretold.,A2,P3
 CL.rj.130,AT.rj.130,EV.rj.130,Three specific events in order foretold about an enemy.,A2,P3
@@ -2507,7 +3027,7 @@ CL.rj.181,AT.rj.181,EV.gp_b.132,A sealed jar supplied a household for a famine y
 CL.rj.184,AT.rj.184,EV.rj.184,Possession ended after gaze-induced trance.,A3,P4
 CL.rj.185,AT.rj.185,EV.bc_10.084,A learned spirit spoke and left on command.,A3,P5
 CL.rj.187,AT.rj.187,EV.sv_c.162,Ants died and rose in sky-cars.,A1,P4
-CL.rj.188,AT.rj.188,EV.rj.188,One man ate forty people's food.,A4,P4
+CL.rj.188,AT.rj.188,EV.pl_a.054,One man ate forty people's food.,A4,P4
 CL.rj.191,AT.rj.191,EV.rj.191,A mare ignored her calling foal for her rider.,A3,P4
 CL.rj.194,AT.rj.194,EV.ng_a.072,Named and recognised a boy he had never met.,A2,P5
 CL.rj.197,AT.rj.197,EV.rj.197,Lasting British rule foretold.,A2,P3
@@ -2550,7 +3070,7 @@ CL.rj.256,AT.rj.256,EV.gp_a.080,Doubters see a goddess in bodily form in a well.
 CL.rj.258,AT.rj.258,EV.rj.258,A few men seen as an army by enemies.,A4,P4
 CL.rj.260,AT.rj.260,EV.hlk_02c.074,"Unbreakable grip in trance, released by a look.",A3,P4
 CL.rj.262,AT.rj.262,EV.rj.262,Death tied beforehand to a change of belief.,A2,P4
-CL.rj.263,AT.rj.263,EV.rj.263,Storm begins and ends with his presence aboard.,A3,P4
+CL.rj.263,AT.rj.263,EV.pl_c.052,Storm begins and ends with his presence aboard.,A3,P4
 CL.rj.264,AT.rj.264,EV.rj.264,Forced continuous vision of a man she shunned.,A1,P4
 CL.rj.266,AT.rj.266,EV.rj.266,Birth of a son promised to a childless woman.,A2,P4
 CL.rj.268,AT.rj.268,EV.nk_c.067,"Hell seen and emptied, in trance.",A1,P4
@@ -2603,8 +3123,8 @@ CL.sj_1.139,AT.sj_1.139,EV.sj_1.139,A man struck unconscious with foaming mouth 
 CL.sj_1.140,AT.sj_1.140,EV.sj_1.140,Spell rebounds on its caster; a glance restores the dying man at once.,A3,P4
 CL.sj_1.142,AT.sj_1.142,EV.dh.177,Skin colour changes to black after taking ritual gifts and returns to fair at a mantra.,A4,P4
 CL.sj_1.144,AT.sj_1.144,EV.sj_1.144,A leafy tree withers instantly from enchanted grain.,A4,P4
-CL.sj_1.145,AT.sj_1.145,EV.sj_1.145,Invoked spirits strike their sender; the dying man recovers fully at a glance.,A3,P4
-CL.sj_1.146,AT.sj_1.146,EV.sj_1.145,"A visible spirit-deity is kept off by his presence, flees at his look and carries his message to the sender.",A4,P4
+CL.sj_1.145,AT.sj_1.145,EV.sj_1.144,Invoked spirits strike their sender; the dying man recovers fully at a glance.,A3,P4
+CL.sj_1.146,AT.sj_1.146,EV.sj_1.144,"A visible spirit-deity is kept off by his presence, flees at his look and carries his message to the sender.",A4,P4
 CL.sj_1.149,AT.sj_1.149,EV.sj_1.149,"Beings invisible even to yogis are seen, and they in turn see him as God in their hearts.",A1,P4
 CL.sj_1.150,AT.sj_1.150,EV.sj_1.150,A sage of remote antiquity is alive in person and hosts him for a month.,A4,P4
 CL.sj_1.153,AT.sj_1.153,EV.dh.179,By Krishna's will and maya thousands of armed ascetics destroy each other over two months.,A3,P4
@@ -2695,7 +3215,7 @@ CL.sk_a.048,AT.sk_a.048,EV.sj_5b.110,Foreknowledge of own death,A2,P4
 CL.sk_a.051,AT.sk_a.051,EV.sk_a.051,Voluntary stopping of the pulse,A3,P4
 CL.sk_a.053,AT.sk_a.053,EV.sk_a.053,Promise that no devotee will die at this time,A2,P4
 CL.sk_a.054,AT.sk_a.054,EV.sj_5b.110,Celestial escort at death,A1,P4
-CL.sk_a.055,AT.sk_a.055,EV.sk_a.055,Voluntary death by inner force of yoga,A3,P4
+CL.sk_a.055,AT.sk_a.055,EV.gv.123,Voluntary death by inner force of yoga,A3,P4
 CL.sk_a.056,AT.sk_a.056,EV.gv.123,Experience in the other world and a sign to prove it,A1,P4
 CL.sk_b.014,AT.sk_b.014,EV.dh.184,Sectarians see own deities in trance,A1,P6
 CL.sk_b.016,AT.sk_b.016,EV.sk_b.016,Mass simultaneous trance by sight,A1,P6
@@ -2734,7 +3254,7 @@ CL.sv_b.061,AT.sv_b.061,EV.sv_b.061,God (understood as Swaminarayan) was present
 CL.sv_b.068,AT.sv_b.068,EV.sv_a.036,"He lives on past his allotted span, will not die, and foretells his hearers' deaths within ten years.",A2,P1
 CL.sv_b.069,AT.sv_b.069,EV.sv_b.069,He was seen as Krishna and gave a trance of the highest abode.,A1,P4
 CL.sv_b.070,AT.sv_b.070,EV.sv_b.070,Constant inner vision of the divine form in the last month of life.,A1,P4
-CL.sv_b.071,AT.sv_b.071,EV.sv_b.071,He appeared to Muktanand in the form of the dead guru Ramanand.,A1,P6
+CL.sv_b.071,AT.sv_b.071,EV.bc_08.055,He appeared to Muktanand in the form of the dead guru Ramanand.,A1,P6
 CL.sv_b.077,AT.sv_b.077,EV.sv_b.077,The monk's madness followed from scorning Gunatitanand.,A3,P1
 CL.sv_b.081,AT.sv_b.081,EV.sv_b.081,Personified Ignorance took the bodies of old women and was seen by a monk.,A1,P4
 CL.sv_b.096,AT.sv_b.096,EV.sv_b.096,An inner light accompanied sudden understanding.,A1,P1
@@ -2782,7 +3302,7 @@ CL.sv_c.146,AT.sv_c.146,EV.gv.042,"A child in trance answered a stranger's quest
 CL.sv_c.149,AT.sv_c.149,EV.gv.044,Group trance with one doctrinal vision settled a dispute over rank.,A1,P4
 CL.sv_c.153,AT.sv_c.153,EV.bc_08.032,Twenty-four divine figures appeared at a thought and merged into one.,A1,P4
 CL.sv_c.155,AT.sv_c.155,EV.sv_c.155,Gods visibly attended and offered vengeance.,A1,P4
-CL.sv_c.158,AT.sv_c.158,EV.gv.057,A monk travelled through heavens in trance and defeated giants.,A1,P4
+CL.sv_c.158,AT.sv_c.158,EV.nk_c.067,A monk travelled through heavens in trance and defeated giants.,A1,P4
 CL.sv_c.159,AT.sv_c.159,EV.nk_c.067,All beings in hell were freed by a monk at Swaminarayan's word.,A1,P4
 CL.sv_c.160,AT.sv_c.160,EV.sv_c.160,"Public trances at a verse, ended by a glance.",A1,P4
 CL.sv_c.162,AT.sv_c.162,EV.sv_c.162,Ants were transformed and carried to heaven at a man's wish.,A1,P4
@@ -2823,7 +3343,7 @@ CL.vc1_a.029,AT.vc1_a.029,EV.hd_b.019,Vision; foreknown death,A1,P4
 CL.vc1_a.030,AT.vc1_a.030,EV.dh.177,Skin colour changes through sin and is restored,A4,P4
 CL.vc1_a.031,AT.vc1_a.031,EV.sj_1.137,Endures three days unmoved,A3,P4
 CL.vc1_a.032,AT.vc1_a.032,EV.sj_1.139,Sorcery reversed by a look,A3,P4
-CL.vc1_a.033,AT.vc1_a.033,EV.sj_1.145,Man lying like dead raised by glance; spirit seen by many,A4,P4
+CL.vc1_a.033,AT.vc1_a.033,EV.sj_1.144,Man lying like dead raised by glance; spirit seen by many,A4,P4
 CL.vc1_a.036,AT.vc1_a.036,EV.dh.180,Stone drinks water,A4,P4
 CL.vc1_a.037,AT.vc1_a.037,EV.dh.181,Gods appear as travellers,A1,P4
 CL.vc1_a.038,AT.vc1_a.038,EV.bc_03.032,Sees another's mental image,A2,P4
@@ -2847,7 +3367,7 @@ CL.vc1_a.066,AT.vc1_a.066,EV.vc1_a.066,No wonder performed,A0,P4
 CL.vc1_a.068,AT.vc1_a.068,EV.hcs_02c.032,No reaction to burning coal,A3,P4
 CL.vc1_a.069,AT.vc1_a.069,EV.lc_b.017,Knew of the wager without being told,A2,P4
 CL.vc1_a.070,AT.vc1_a.070,EV.avk_c.029,Returns from Badrikashram rising from a tank,A4,P4
-CL.vc1_a.074,AT.vc1_a.074,EV.vc1_a.074,Visit to another realm; continuous vision; prediction,A1,P4
+CL.vc1_a.074,AT.vc1_a.074,EV.bh_a.095,Visit to another realm; continuous vision; prediction,A1,P4
 CL.vc1_a.075,AT.vc1_a.075,EV.nk_c.060,Departs through water to another realm,A4,P4
 CL.vc1_a.076,AT.vc1_a.076,EV.vc1_a.076,Knows of the Nawab's coming (death) at a distance,A2,P4
 CL.vc1_a.078,AT.vc1_a.078,EV.vc1_a.078,Giant serpent canopy,A4,P4
@@ -2930,7 +3450,7 @@ CL.vc1_c.025,AT.vc1_c.025,EV.vc1_c.025,Heavenly beings present at a festival,A1,
 CL.vc1_c.026,AT.vc1_c.026,EV.vc1_c.026,"Looks toward every person at once, including those behind",A1,P1
 CL.vc1_c.032,AT.vc1_c.032,EV.vc1_c.032,Rain coincides with the rain melody (no cause stated),A3,P4
 CL.vc1_c.036,AT.vc1_c.036,EV.bc_10.090,Possession ends when conviction in his divinity arises,A3,P4
-CL.vc1_c.041,AT.vc1_c.041,EV.vc1_c.041,Appeared to and protected a woman who leapt from a height,A3,P4
+CL.vc1_c.041,AT.vc1_c.041,EV.avk_b.106,Appeared to and protected a woman who leapt from a height,A3,P4
 CL.vc1_c.042,AT.vc1_c.042,EV.bc_07.065,Knew day of own death five days ahead; took another with him,A2,P4
 CL.vc1_c.044,AT.vc1_c.044,EV.hcs_10a.036,A rival entertainer's puppets failed because of Swaminarayan's will,A3,P4
 CL.vc1_c.049,AT.vc1_c.049,EV.vc1_c.049,"Divine beings present, seen by entranced devotees",A1,P4
@@ -2944,7 +3464,7 @@ CL.vc1_c.070,AT.vc1_c.070,EV.vc1_c.070,"A mass of light, and the river goddess p
 CL.vc1_c.073,AT.vc1_c.073,EV.vc1_c.073,Cosmic gods visited and conversed; many temples foretold,A1,P4
 CL.vc2_a.006,AT.vc2_a.006,EV.vc2_a.006,Unseen heavenly guests fed; a monk enters trance,A1,P4
 CL.vc2_a.007,AT.vc2_a.007,EV.vc2_a.007,Correct forecast of a summons by calculation,A3,P4
-CL.vc2_a.012,AT.vc2_a.012,EV.vc2_a.012,Mass trance,A1,P5
+CL.vc2_a.012,AT.vc2_a.012,EV.sj_4a.047,Mass trance,A1,P5
 CL.vc2_a.013,AT.vc2_a.013,EV.sj_4a.047,Images emit light,A3,P4
 CL.vc2_a.015,AT.vc2_a.015,EV.vc2_a.015,Mass trance,A1,P5
 CL.vc2_a.016,AT.vc2_a.016,EV.vc2_a.016,"Irreverence followed by arrest, implied as effect of his words",A3,P4
@@ -3038,7 +3558,7 @@ CL.vc2_c.080,AT.vc2_c.080,EV.vc2_c.080,Images act and the dead appear to people.
 CL.vc2_c.081,AT.vc2_c.081,EV.vc2_c.081,A sight private to two entranced men; others saw clouds.,A1,P1
 CL.vc2_c.082,AT.vc2_c.082,EV.vc2_c.082,A death announced a day ahead occurs on time.,A3,P4
 CL.vc2_c.083,AT.vc2_c.083,EV.vc2_c.083,Two women die on a stated schedule.,A3,P4
-CL.vc2_c.084,AT.vc2_c.084,EV.vc2_c.084,A dead animal revives.,A4,P4
+CL.vc2_c.084,AT.vc2_c.084,EV.nk_c.064,A dead animal revives.,A4,P4
 CL.vc2_c.085,AT.vc2_c.085,EV.vc2_c.085,A dead man returns after judgement.,A4,P4
 CL.vc2_c.086,AT.vc2_c.086,EV.vc2_c.086,A distant living or dead person is bodily seen and holds masonry.,A4,P4
 CL.vc2_c.094,AT.vc2_c.094,EV.nk_c.073,"A bound, locked man is said to be elsewhere and report news.",A4,P4

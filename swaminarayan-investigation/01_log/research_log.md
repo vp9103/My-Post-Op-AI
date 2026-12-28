@@ -110,3 +110,9 @@
 - The first draft said that nobody who was in the room stands behind any version. That was wrong: by its editors' account Ramji's book goes back to Mulji Sheth, who is named as present. The draft was corrected before it was entered, and the point was then tested: the Haricharitramrut Sagar has Mulji Sheth in his service in just those weeks.
 - Mulji Sheth's own book is said to survive in part. It was not found online (G24, W066).
 - The readers have finished the Purushottam Lila (802 pages) and the talks of Aksharanand (1,034 pages). Their records are being checked and paired.
+
+### 19:45-20:10 UTC
+
+- The Purushottam Lila (802 pages) and the talks of Aksharanand (1,034 pages) are entered: 530 reports, 10 of them from modern lives and not counted. Five smaller-model readers compared every report with the earlier works (860 lines of judgement). The lead model read through all pairs judged the same and a random sample of the doubtful and the rejected ones, and changed five where one record covers two scenes. All places where a new report joined two episodes that had been separate were looked at one by one.
+- New case D35, the helper on the road. It began with two stories in Aksharanand's talks about the monk Bhayatmanand, whose own memoir was then searched. A first draft said that the memoir is silent. That was not all: talk 57 of the memoir has a return from Udaipur in which Swaminarayan asks and is told (IMG65).
+- A first count of the stories (25 in twelve books) was too high. The list under the table in D35 has 22 in ten books.

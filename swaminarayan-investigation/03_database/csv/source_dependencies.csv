@@ -163,3 +163,14 @@ D34,K1,R1,unknown,"Same questioner, the liquor, the face turned away. Another vi
 D34,V1,R1,independent,"Another village and another questioner; no liquor, no gesture, no hour, no statement that the nawab has died."
 D34,V1,K1,unknown,"Same village, little else in common."
 D34,H1,B1,unknown,"Both have Dabhan, Kariyana, Holi, Kutch. The Sagar's halts on the way are different and far more numerous. Its author knew the older books."
+D35,H1,H2,dependent,"One author, one pattern, in part the same words: 'that was I'; 'signs of the road'."
+D35,H3,H4,partly dependent,One journey. The later book turns the hint of H3 into a plain statement.
+D35,H7,H8,unknown,One rescue. In the book issued by the rescued man Swaminarayan does not say that he was there.
+D35,H9,H10,partly dependent,"One story in the two related collections. They differ on the point that matters, who mentions the thorn and the water first."
+D35,H2,H15,partly dependent,The poem is the older. The prose adds the halts of the nights.
+D35,H11,H14,dependent,The modern preface to the memoir tells the Dhoraji night in much the same words as the talks.
+D35,H19,H16,partly dependent,"One talk at Loya, with the same people in the same order. The queen, the leap and the protection are only in the later book."
+D35,H16,H6,unknown,One queen. The older short version has a leap and no guide; the other has a guide and no leap.
+D35,H6,H17,unknown,"One queen and one Brahmin guide. The later version joins leap and guide and adds three wonders; the goal is Kariyani, not Vadtal."
+D35,H18,H12,unknown,"Two returns of one monk from Rajasthan. The offered letter, the question on return and the journey into the unknown are in both. In his own book he has to tell; in the later one Swaminarayan knows."
+D35,H12,H14,unknown,"One journey to the village of Khan. The saying has the refusal and the suffering, and no helper."

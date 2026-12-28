@@ -1,198 +1,229 @@
 person_id,normalised,spellings,original_script,prior_affiliation_reported,expertise_reported,mentions,match_basis
-PE.MuktanandSwami,Muktanand Swami,"Muktanand Swami | Muktanand | Muktanand Muni | Mukunddas, later Muktanand | Muktanand, Nityanand and Gopalanand Swamis (seen in the vision) | Muktanand Swami and the student monks | Muktanand (an earlier monk) | Muktananda | Muktanand Muni, leader of Ramanand's ascetics",મુક્તાનંદસ્વામી | મુક્તાનંદ સ્વામી | મુક્તાનંદ | मुक्तानन्दः | મુક્તાનંદજી | મુક્તાનંદ મુનિ | મુકુંદદાસ (મુક્તાનંદ),devotee | sceptic | senior disciple of Ramanand; opposed the trances at first according to other works | senior monk | disciple,senior monk | monk | senior sadhu | sadhu of the Margi house at Sardhar,132,reviewed alias list
-PE.GopalanandSwamiKhushalBhatt,Gopalanand Swami (Khushal Bhatt),"Gopalanand Swami | Gopalanand | Khushal, later Gopalanand Swami | Gopalanand Swami (before initiation: Khushal Bhakta) | Khushal Bhatt (later Gopalanand: coder's check, confirmed by 11.22) | Gopalanand Muni | Khushalbhai | Khushalbhai (later Gopalanand) | Khushal (Kachhiya vegetable grower) | Khushal Bhakta (later Gopalanand) | Khushal Bhatt (Gopalanand Swami) | Khushal Bhakta (Gopalanand)",ગોપાળાનંદસ્વામી | ખુશાલ ભક્ત | ખુશાલ / ગોપાળાનંદ | ગોપાળાનંદ | ગોપાળાનંદ સ્વામી | ખુશાલ ભટ્ટ | ખુશાલભાઈ,devotee | disciple,"yogi, village schoolmaster | brahmin scholar of Todla | young sadhu versed in scripture | yogi monk",106,reviewed alias list
-PE.SachchidanandSwami,Sachchidanand Swami,"Sachchidanand Swami | Sachchidanand | Sachchidanand Muni | Sachchidananda Muni | Motabhai, later Sachchidanand Swami | Motabhai, later Sachchidanand | Ayodhya relatives and Sachchidanand Muni | Sachchidanand Swami (then a householder)",સચ્ચિદાનંદસ્વામી | સચ્ચિદાનંદ | સચ્ચિદાનંદ સ્વામી | सच्चिदानन्द | મોટાભાઈ (સચ્ચિદાનંદ) | સચ્ચિદાનંદ (મોટાભાઈ) | અયોધ્યાવાસી,devotee,monk known for trances | monk known for long trances | monk | ascetic; earlier described as firm in samadhi,98,reviewed alias list
-PE.BrahmanandSwami,Brahmanand Swami,Brahmanand Swami | Brahmanand | Brahmananda,બ્રહ્માનંદસ્વામી | બ્રહ્માનંદ | બ્રહ્માનંદ સ્વામી | બ્રહ્માનંદજી | ब्रह्मानन्दः,devotee | sceptic,poet monk | monk | poet-monk | singer,77,reviewed alias list
-PE.DadaKhacharUttamsinh,Dada Khachar (Uttamsinh),"Dada Khachar | Dada Khachar (Uttam Raja) | Ghela Dhadhal, Dada Khachar's maternal uncle | Uttam (Dada Khachar)(?) | Uttam (Dada Khachar) | Dada Khachar (heard of it) | Sumadevi (Sumabai), aunt of Dada Khachar | Dada Khachar, aged twelve | Uttam Raja (Dada Khachar, so named at 32.1) | Uttam | Uttam raja | Dada Khachar (Uttam)",દાદા ખાચર | ઉત્તમરાજા | ઉત્તમરાજા / દાદા ખાચર | ઘેલો ધાધલ | દાદાખાચર | ઉત્તમ | દાદા ખાચર / ઉત્તમરાજા | સુમાદેવી,devotee | ruler,"local chief, host | chief's minister | chief of Gadhada | ruler",69,reviewed alias list
-PE.JivubaMotibaJaya,"Jivuba (Motiba, Jaya)","Jivubai | Jaya | Jivuba | Jivubai (Motiba) | Motiba | Jivubai (Jivuba) | Jivuba and Laduba | Jivubai and two other women | Jivuba (Motiba) | Motiba (Jivuba) | Jaya and Lalita, his sisters","જીવુબાઈ | જીવુબા | જયા | જીવુબાઈ (મોટીબા) | जया | મોટીબા | જીવુબા, લાડુબા",devotee | unknown,hostess at Gadhada | his daughter | sister of Dada Khachar | leading woman devotee of Gadhada,66,reviewed alias list
+PE.MuktanandSwami,Muktanand Swami,"Muktanand Swami | Muktanand | Muktanand Muni | Mukunddas, later Muktanand | Muktanand, Nityanand and Gopalanand Swamis (seen in the vision) | Muktanand Swami and the student monks | Muktanand (an earlier monk) | Muktananda | Muktanand Muni, leader of Ramanand's ascetics",મુક્તાનંદસ્વામી | મુક્તાનંદ સ્વામી | મુક્તાનંદ | मुक्तानन्दः | મુક્તાનંદજી | મુક્તાનંદ મુનિ | મુકુંદદાસ (મુક્તાનંદ),devotee | sceptic | senior disciple of Ramanand; opposed the trances at first according to other works | senior monk | disciple,senior monk | monk | senior sadhu | scholar monk,148,reviewed alias list
+PE.GopalanandSwamiKhushalBhatt,Gopalanand Swami (Khushal Bhatt),"Gopalanand Swami | Gopalanand | Khushal, later Gopalanand Swami | Gopalanand Swami (before initiation: Khushal Bhakta) | Khushal Bhatt (later Gopalanand: coder's check, confirmed by 11.22) | Gopalanand Muni | Khushalbhai | Khushalbhai (later Gopalanand) | Khushal (Kachhiya vegetable grower) | Khushal Bhakta (later Gopalanand) | Khushal Bhatt (Gopalanand Swami) | Khushal Bhakta (Gopalanand)",ગોપાળાનંદસ્વામી | ગોપાળાનંદ સ્વામી | ખુશાલ ભક્ત | ખુશાલ / ગોપાળાનંદ | ગોપાળાનંદ | ખુશાલ ભટ્ટ | ખુશાલભાઈ,devotee | monastic | disciple,"yogi, village schoolmaster | brahmin scholar of Todla | scholar monk | young sadhu versed in scripture",122,reviewed alias list
+PE.SachchidanandSwami,Sachchidanand Swami,"Sachchidanand Swami | Sachchidanand | Sachchidanand Muni | Sachchidananda Muni | Motabhai, later Sachchidanand Swami | Motabhai, later Sachchidanand | Ayodhya relatives and Sachchidanand Muni | Sachchidanand Swami (then a householder)",સચ્ચિદાનંદસ્વામી | સચ્ચિદાનંદ | સચ્ચિદાનંદ સ્વામી | सच्चिदानन्द | મોટાભાઈ (સચ્ચિદાનંદ) | સચ્ચિદાનંદ (મોટાભાઈ) | અયોધ્યાવાસી,devotee,monk known for trances | monk | sadhu | monk known for long trances,107,reviewed alias list
+PE.BrahmanandSwami,Brahmanand Swami,Brahmanand Swami | Brahmanand | Brahmananda,બ્રહ્માનંદસ્વામી | બ્રહ્માનંદ | બ્રહ્માનંદ સ્વામી | બ્રહ્માનંદજી | ब्रह्मानन्दः,devotee | sceptic | monastic | outsider,poet monk | monk | poet-monk | temple builder,88,reviewed alias list
+PE.DadaKhacharUttamsinh,Dada Khachar (Uttamsinh),"Dada Khachar | Dada Khachar (Uttam Raja) | Ghela Dhadhal, Dada Khachar's maternal uncle | Uttam (Dada Khachar)(?) | Uttam (Dada Khachar) | Dada Khachar (heard of it) | Sumadevi (Sumabai), aunt of Dada Khachar | Dada Khachar, aged twelve | Uttam Raja (Dada Khachar, so named at 32.1) | Uttam | Uttam raja | Dada Khachar (Uttam)",દાદા ખાચર | ઉત્તમરાજા | ઉત્તમરાજા / દાદા ખાચર | ઘેલો ધાધલ | દાદાખાચર | ઉત્તમ | દાદા ખાચર / ઉત્તમરાજા | સુમાદેવી,devotee | ruler,"local chief, host | chief's minister | chief of Gadhada | ruler",75,reviewed alias list
+PE.JivubaMotibaJaya,"Jivuba (Motiba, Jaya)","Jivubai | Motiba | Jaya | Jivuba | Jivubai (Motiba) | Jivubai (Jivuba) | Jivuba and Laduba | Jivubai and two other women | Jivuba (Motiba) | Motiba (Jivuba) | Jaya and Lalita, his sisters","જીવુબાઈ | મોટીબા | જીવુબા | જયા | જીવુબાઈ (મોટીબા) | जया | જીવુબા, લાડુબા",devotee | unknown,woman devotee | hostess at Gadhada | his daughter | sister of Dada Khachar,74,reviewed alias list
 PE.Dharmadev,Dharmadev,"Dharmadev | Dharmadev (father) | Dharmadev (Devsharma) | Dharmadev, called Hariprasad | Dharmadev, father (17.4: saw 'such a divine child') | Dharmadev (Hariprasad), father | Dharmadev, father | Devasharma",ધર્મદેવ | ધર્મ | ધર્મદેવ (હરિપ્રસાદ) | ધર્મદેવ (દેવશર્મા) | દેવશર્મા,devotee | father | unknown | family,learned in scripture | astrology books,56,reviewed alias list
-PE.mlj,Mulji Sheth,Mulji Sheth | Mulji | Muljibhai | Mulji Bhakta | Mulji (Luhana) | Mulji (pala) | Mulji (guard) | Mulji Patel | Muliji,મૂળજી શેઠ | મૂળજી | મૂળજીભાઈ | મૂળજી ભક્ત | મુળજી,devotee | outsider,"merchant, former Jain scholar | leader of thieves | known for trance | poor porter of Kanthkot",49,consonant skeleton only; may join different people
-PE.RamanandSwami,Ramanand Swami,Ramanand Swami | Ramanand Muni (called Uddhava) | Ramanand's ascetics at Loj | Ramanand Swami (then at Bhuj) | Ramanand Swami (figure that appeared) | Ramanand Swami (deceased) | Ramanand Swami (deceased guru) | Ramanand (deceased guru) | a Brahmin who turns out to be Ramanand | a sky-traveller said to be Ramanand,રામાનંદ સ્વામી | रामानन्दः / उद्धवः | રામાનંદસ્વામી | सन्तः / साधवः | રામાન'દસ્વામી | સ્વામી રામાનંદ | રામાનંદ,devotee | unknown | guru,guru | trained in yoga | religious teacher | yoga pupil,45,reviewed alias list
-PE.Rampratap,Rampratap,"Rampratap | Rampratap, elder brother | Rampratapbhai | Rampratap (elder brother) | Rampratap, Hari's elder brother | Rampratapji | Rampratap (brother) | Rampratapji, elder brother | Rampratap and Ichchharam, his brothers","રામપ્રતાપભાઈ | રામપ્રતાપજી | રામપ્રતાપ | रामप्रतापः | રામપ્રતાપજીભાઈ | रामप्रतापः, इच्छारामः",devotee | sceptic | family | unknown | relative,elder brother | elder brother of Swaminarayan | kin | his elder brother,44,reviewed alias list
-PE.JivaKhachar,Jiva Khachar,"Jiva Khachar | Jivo Khachar | Jivo Khachar of Gadhada, on the other side | Darbar Jiva Khachar | brother-in-law of Jiva Khachar (name blank) | merchant, agent of Jiva Khachar (unnamed)",જીવા ખાચર | જીવો ખાચર | જીવાખાચર,devotee | unknown | opponent | sceptic,"local chief | landholder | chief's kinsman, host | co-sharer of Gadhada",42,reviewed alias list
+PE.mlj,Mulji Sheth,Mulji Sheth | Mulji | Muljibhai | Mulji Bhakta | Mulji (Luhana) | Mulji (pala) | Mulji (guard) | Mulji Patel | Mulji Thakkar | Muliji,મૂળજી શેઠ | મૂળજી | મૂળજીભાઈ | મૂળજી ભક્ત | ઠક્કર મૂળજીભક્ત | મુળજી,devotee | outsider,"merchant, former Jain scholar | leader of thieves | known for trance | poor porter of Kanthkot",52,consonant skeleton only; may join different people
+PE.Rampratap,Rampratap,"Rampratap | Rampratapbhai | Rampratap, elder brother | Rampratap (elder brother) | Rampratap, Hari's elder brother | Rampratapji | Rampratap (brother) | Rampratapji, elder brother | Rampratap and Ichchharam, his brothers","રામપ્રતાપભાઈ | રામપ્રતાપજી | રામપ્રતાપ | रामप्रतापः | રામપ્રતાપજીભાઈ | रामप्रतापः, इच्छारामः",devotee | sceptic | family | unknown | relative,elder brother | elder brother of Swaminarayan | kin | his elder brother,48,reviewed alias list
+PE.RamanandSwami,Ramanand Swami,Ramanand Swami | Ramanand Muni (called Uddhava) | Ramanand's ascetics at Loj | Ramanand Swami (then at Bhuj) | Ramanand Swami (figure that appeared) | Ramanand Swami (deceased) | Ramanand Swami (deceased guru) | Ramanand (deceased guru) | a Brahmin who turns out to be Ramanand | a sky-traveller said to be Ramanand,રામાનંદ સ્વામી | रामानन्दः / उद्धवः | રામાનંદસ્વામી | सन्तः / साधवः | રામાન'દસ્વામી | સ્વામી રામાનંદ | રામાનંદ,devotee | unknown | guru,"guru | trained in yoga | the former guru, dead | religious teacher",46,reviewed alias list
+PE.JivaKhachar,Jiva Khachar,"Jiva Khachar | Jivo Khachar | Jivo Khachar of Gadhada, on the other side | Darbar Jiva Khachar | brother-in-law of Jiva Khachar (name blank) | merchant, agent of Jiva Khachar (unnamed)",જીવા ખાચર | જીવો ખાચર | જીવાખાચર,devotee | unknown | opponent | sceptic,"local chief | chief | landholder | chief's kinsman, host",45,reviewed alias list
+PE.LadubaLalita,Laduba (Lalita),"Ladubai | Lalita | Laduba | Ladubai, Kathi woman of Goradka | Ladubai (had the well consecrated)",લાડુબાઈ | લાડુબા | ललिता | લલિતા,devotee,daughter of Abhay,43,reviewed alias list
+PE.SuraKhachar,Sura Khachar,Sura Khachar | Suro Khachar,સુરા ખાચર | સુરો ખાચર | સુરાખાચર,devotee,"chief, joker of the court | horseman | chief | landholder; asked for the fruit",43,reviewed alias list
 PE.BhaktimataPremavati,Bhaktimata (Premavati),"Bhakti | Bhaktidevi | Bhaktimata | Bhakti (Premvati) | Bhakti (Premvati), mother | Bhaktidevi (mother) | Bhakti (mother) | Bhakti / Premvati / Bala (mother) | Bhaktimata (Premvati), mother | Bhaktimata (Premvati) | Bhakti Devi (mother, asleep on her bed) | Bhaktimata (Swaminarayan's mother)",ભક્તિ | ભક્તિદેવી | ભક્તિમાતા | ભક્તિ (પ્રેમવતી) | ભક્તિમાતા / પ્રેમવતી | માતા ભક્તિદેવી,devotee | mother | unknown | family,mother,41,reviewed alias list
-PE.LadubaLalita,Laduba (Lalita),Ladubai | Lalita | Laduba | Ladubai (had the well consecrated),લાડુબાઈ | ललिता | લલિતા | લાડુબા,devotee,daughter of Abhay,39,reviewed alias list
-PE.SuraKhachar,Sura Khachar,Sura Khachar | Suro Khachar,સુરા ખાચર | સુરો ખાચર | સુરાખાચર,devotee,"chief, joker of the court | horseman | landholder; asked for the fruit | landholder",33,reviewed alias list
-PE.VyapkanandSwami,Vyapkanand Swami,"Vyapkanand Swami | Vyapkanand | Vyapakanand Swami | Vyapkanand Muni | Shitaldas, later Vyapkanand | Vyapakanand",વ્યાપકાનંદસ્વામી | વ્યાપકાનંદ | વ્યાપકાનંદ સ્વામી | શીતલદાસ (વ્યાપકાનંદ),devotee | outsider | sceptic,ascetic | north Indian ascetic seeking Ramanand | monk known for trance,31,reviewed alias list
-PE.NityanandSwami,Nityanand Swami,"Nityanand Swami | Nityanand | Nityanand, a sannyasi visitor",નિત્યાનંદસ્વામી | નિત્યાનંદ | नित्यानन्दः | નિત્યાનંદ સ્વામી | નિત્યાનંદ સંન્યાસી,devotee | unknown,"monk, the author's guru | monk | monk; asleep",31,reviewed alias list
+PE.NityanandSwami,Nityanand Swami,"Nityanand Swami | Nityanand | Nityanand, a sannyasi visitor",નિત્યાનંદસ્વામી | નિત્યાનંદ | नित्यानन्दः | નિત્યાનંદ સ્વામી | નિત્યાનંદ સંન્યાસી,devotee | unknown,"monk | monk, the author's guru | sadhu | monk; asleep",36,reviewed alias list
+PE.EbhalKhacharAbhay,Ebhal Khachar (Abhay),"Ebhal Khachar | Abhay | Ebhal and family | Ebhal Khachar (Abhayraja), chief of Gadhada | Abhay Raja (Gadhada chief, Ebhal Khachar by coder's background; not so named here) | King Abhay (of Gadhada) | Abhay (Dada Khachar) | Abhay Khachar",એભલ ખાચર | અભય રાજા | अभयः | એભલ | એભલખાચર | અભય,devotee | sceptic | unknown | opponent,chief | ruler of Gadhada | householder | their father,33,reviewed alias list
+PE.VyapkanandSwami,Vyapkanand Swami,"Vyapkanand Swami | Vyapkanand | Vyapakanand Swami | Vyapkanand Muni | Shitaldas, later Vyapkanand | Vyapakanand",વ્યાપકાનંદસ્વામી | વ્યાપકાનંદ | વ્યાપકાનંદ સ્વામી | શીતલદાસ (વ્યાપકાનંદ) | વ્યાપકાનંદમુનિ,devotee | monastic | outsider | sceptic,ascetic | north Indian ascetic seeking Ramanand | monk known for trance,33,reviewed alias list
+PE.NajoJogiyo,Najo Jogiyo,"Naja Jogiya | Najo Jogiyo | Najo Jogiya | Najo Jogiyo of Lakhanka | Najo Jogiyo, horseman",નાજો જોગિયો | નાજા જોગિયા,devotee,attendant | armed attendant | horseman | rider messenger,31,reviewed alias list
+PE.Parvatbhai,Parvatbhai,"Parvatbhai | Parvatbhai Patel | Mayaram Bhatt, Parvatbhai, Mancha Khachar, Nanabhai | Parvat, chief devotee | Parvatbhai of Agatrai","પર્વતભાઈ | પરવતભાઈ | પર્વતભાઈ પટેલ | મયારામ ભક્ત, પર્વતભાઈ, માંચાખાચર, નાનાભાઈ | पर्वतः",devotee,heard the account | girl's father | farmer (Kanbi) | farmer,31,reviewed alias list
+PE.Santdas,Santdas,Santdas | Santdasji | Sadhu Santdas | Santdas (called muniraj),સંતદાસજી | સંતદાસ,devotee,ascetic | trance-adept monk | naked ascetic | said to have inner light,31,reviewed alias list
 PE.GunatitanandSwami,Gunatitanand Swami,"Gunatitanand Swami | Gunatitanand | Gunatitanand, Bhayatmanand | Gunatitanand Swami (speaker)",ગુણાતીતાનંદ સ્વામી | ગુણાતીતાનંદસ્વામી | ભાયાત્માનંદસ્વામી,devotee,head of Junagadh temple | sadhu,31,reviewed alias list
-PE.EbhalKhacharAbhay,Ebhal Khachar (Abhay),"Ebhal Khachar | Abhay | Ebhal and family | Ebhal Khachar (Abhayraja), chief of Gadhada | Abhay Raja (Gadhada chief, Ebhal Khachar by coder's background; not so named here) | King Abhay (of Gadhada) | Abhay (Dada Khachar)",એભલ ખાચર | અભય રાજા | अभयः | એભલ | એભલખાચર | અભય,devotee | sceptic | unknown | opponent,chief | ruler of Gadhada | chief of Gadhada | chieftain of Gadhada,30,reviewed alias list
 PE.MukundBrahmachari,Mukund Brahmachari,"Mukund Brahmachari | Mukundanand Brahmachari | Mukund (Mulji) Brahmachari | Mukund Brahmachari, Maharaj's attendant | Mukundanand Varni | Mukundanand varni | Mukundanand brahmachari | Mukunda",મુકુંદ બ્રહ્મચારી | મુકુંદસ્વામી | મુકુંદાનંદ | મુકુંદાનંદ બ્રહ્મચારી | મુકુંદાનંદ વર્ણી | મુકુંદાનંદજી | मुकुन्द,devotee,attendant on this journey | attendant | personal attendant | saw him set out,29,reviewed alias list
-PE.NajoJogiyo,Najo Jogiyo,"Naja Jogiya | Najo Jogiyo | Najo Jogiya | Najo Jogiyo of Lakhanka | Najo Jogiyo, horseman",નાજો જોગિયો | નાજા જોગિયા,devotee,armed attendant | horseman | rider messenger | saw him arrive,28,reviewed alias list
-PE.Santdas,Santdas,Santdas | Santdasji | Sadhu Santdas | Santdas (called muniraj),સંતદાસજી | સંતદાસ,devotee,ascetic | trance-adept monk | naked ascetic | said to have inner light,28,reviewed alias list
-PE.Bhaguji,Bhaguji,"Bhaguji | Bhaguji and other attendants | Bhaguji (attendant) | Bhaguji, armed attendant",ભગુજી,devotee | guard,armed attendant | bodyguard | marksman | attendant,26,reviewed alias list
-PE.AlaiyaKhachar,Alaiya Khachar,Alaiya Khachar | Alaiya Bhagat | Alaiya Kahar | Alaiya's uncle | Alaiya's uncle (unnamed),અલૈયા ખાચર | અલૈયો ભગત | અલૈયો ખાચર | અલૈયા કહર,devotee | sceptic,"attendant | horseman | Kathi landholder | landowner, host",26,reviewed alias list
-PE.Parvatbhai,Parvatbhai,"Parvatbhai | Parvatbhai Patel | Mayaram Bhatt, Parvatbhai, Mancha Khachar, Nanabhai | Parvat, chief devotee | Parvatbhai of Agatrai","પર્વતભાઈ | પરવતભાઈ | પર્વતભાઈ પટેલ | મયારામ ભક્ત, પર્વતભાઈ, માંચાખાચર, નાનાભાઈ | पर्वतः",devotee,farmer (Kanbi) | farmer | farmer devotee,25,reviewed alias list
+PE.AlaiyaKhachar,Alaiya Khachar,Alaiya Khachar | Alaiya Bhagat | Alaiya Kahar | Alaiya's uncle | Alaiya's uncle (unnamed),અલૈયા ખાચર | અલૈયો ભગત | અલૈયો ખાચર | અલૈયા કહર,devotee | sceptic,"attendant | horseman | Kathi landholder | landowner, host",28,reviewed alias list
+PE.Bhaguji,Bhaguji,"Bhaguji | Bhaguji and other attendants | Bhaguji (attendant) | Bhaguji, armed attendant",ભગુજી,devotee | guard,armed attendant | attendant | bodyguard | messenger,28,reviewed alias list
+PE.Raghuvirji,Raghuvirji,"Raghuvirji Maharaj | Raghuvirji | Raghuvir | Acharya Raghuvirji | Raghuvir, adopted son/acharya | Raghuvirji Maharaj, nephew and adopted son | Acharya Raghuvir",રઘુવીરજી મહારાજ | રઘુવીરજી | રઘુવીર | શ્રી રઘુવીરજી | શ્રીરઘુવીરજી મહારાજ,devotee | family,"Acharya | acharya | acharya, adopted son | Hari's nephew, later acharya",25,reviewed alias list
+PE.Rajbai,Rajbai,Rajbai | Rajbai's husband,રાજબાઈ,devotee | outsider,woman devotee,24,reviewed alias list
+PE.MuljiBrahmachari,Mulji Brahmachari,Mulji Brahmachari,મૂળજી બ્રહ્મચારી,devotee | monastic,attendant | cook,23,reviewed alias list
+PE.SwarupanandSwami,Swarupanand Swami,Swarupanand Swami | Swarupanand Muni | Swarupanand,સ્વરૂપાનંદસ્વામી | સ્વરૂપાનંદ સ્વામી | સ્વરૂપાનંદ | સ્વરૂપાનંદ મુનિ,"devotee | monastic | ascetic, meditator | unknown","monk | trance monk | ascetic who, the text says, used to see the atma",23,reviewed alias list
+PE.NishkulanandSwamiLaljiSuthar,Nishkulanand Swami (Lalji Suthar),"Nishkulanand Swami | unnamed servant in ch. 55; Lalji Suthar per BC 134.24 | Lalji Suthar | Nishkulanand (Lalji Suthar) | Lalji-das Sheth | Lalji Suthar (later Nishkulanand Swami, the author) | Lalji Suthar (the author) | Nishkulanand (author) | Nishkulanand Swami (Lalji Suthar) | Lalji Suthar (of Shekhpat), travelling attendant | Nishkulanand Muni | Lalji Suthar of Shekhpat",નિષ્કુળાનંદસ્વામી | લાલજી સુતાર | લાલદાસ | નિષ્કુલાનંદ | નિષ્કુળાનંદસ્વામી (લાલજી સુતાર) | લાલજી સુથાર | નિષ્કુળાનંદ મુનિ,devotee | disciple,"carpenter (suthar) by name | carpenter | craftsman | ascetic, poet",23,reviewed alias list
 PE.AdbhutanandSwami,Adbhutanand Swami,"Adbhutanand Swami | Kalyandas, later Adbhutanand | Adbhutanand Swami, copyist, in white clothes | Adbhutanand Muni",અદ્ભુતાનંદસ્વામી | અદ્ભુતાનંદ સ્વામી | કલ્યાણદાસ (અદ્ભુતાનંદ) | સ્વામી | અદ્ભુતાનંદ,devotee,"teller of the book | monk, teller | then Kalyandas of Kadu | one of the arriving men",23,reviewed alias list
-PE.Rajbai,Rajbai,Rajbai | Rajbai's husband,રાજબાઈ,devotee | outsider,,22,reviewed alias list
-PE.MayaramBhatt,Mayaram Bhatt,"Mayaram Bhatt | Mayaram Bhakta | Mayaram | Mayaram Bhatt of Dabhan | Mayaram (Bhatt) | Mayaram Vipra | Mayaram, Pragji Dave, Prabhashankar, Bechar, Nanabhai","મયારામ | મયારામ ભટ્ટ | મયારામ ભક્ત | ભક્ત મયારામ | મયારામ, પ્રાગજી દવે, પ્રભાશંકર, બેચર, નાનાભાઈ | मयराम",devotee | unknown,"brahmin | Brahmin | Brahmin, ritual learned | confirms",21,reviewed alias list
-PE.SwarupanandSwami,Swarupanand Swami,Swarupanand Swami | Swarupanand Muni | Swarupanand,સ્વરૂપાનંદસ્વામી | સ્વરૂપાનંદ સ્વામી | સ્વરૂપાનંદ | સ્વરૂપાનંદ મુનિ,"devotee | ascetic, meditator | unknown","monk | trance monk | ascetic who, the text says, used to see the atma",21,reviewed alias list
-PE.NishkulanandSwamiLaljiSuthar,Nishkulanand Swami (Lalji Suthar),"Nishkulanand Swami | unnamed servant in ch. 55; Lalji Suthar per BC 134.24 | Lalji Suthar | Nishkulanand (Lalji Suthar) | Lalji Suthar (later Nishkulanand Swami, the author) | Lalji Suthar (the author) | Nishkulanand (author) | Nishkulanand Swami (Lalji Suthar) | Lalji Suthar (of Shekhpat), travelling attendant | Nishkulanand Muni | Lalji Suthar of Shekhpat",નિષ્કુળાનંદસ્વામી | લાલજી સુતાર | નિષ્કુલાનંદ | નિષ્કુળાનંદસ્વામી (લાલજી સુતાર) | લાલજી સુથાર | નિષ્કુળાનંદ મુનિ,devotee | disciple,"carpenter (suthar) by name | carpenter | craftsman | ascetic, poet",21,reviewed alias list
-PE.Raghuvirji,Raghuvirji,"Raghuvirji Maharaj | Raghuvirji | Acharya Raghuvirji | Raghuvir | Raghuvir, adopted son/acharya | Raghuvirji Maharaj, nephew and adopted son | Acharya Raghuvir",રઘુવીરજી મહારાજ | રઘુવીરજી | રઘુવીર | શ્રી રઘુવીરજી | શ્રીરઘુવીરજી મહારાજ,devotee | family,"acharya, adopted son | Hari's nephew, later acharya | acharya of Vartal",21,reviewed alias list
+PE.ld,Ladha Thakkar,"Ladha Thakkar | Ladhibai | Ladho Thakkar | Ladhibai (Kayastha) | Ladho | Ladha Thakkar, steward | Ladho Thakkar, steward | Ladha Bhakta | Ladhiba",લાધા ઠક્કર | લાધીબાઈ | લાધો ઠક્કર | લાધો | લાધો ભક્ત | લાધા ઠકર | લાધીબા,devotee | official | sceptic | opponent,steward | deaf potter of Barvala | wife of Mulji Sheth | minister of Vadhvan,22,consonant skeleton only; may join different people
+PE.MayaramBhatt,Mayaram Bhatt,"Mayaram Bhatt | Mayaram Bhakta | Mayaram | Mayaram Bhatt of Dabhan | Mayaram (Bhatt) | Mayaram Vipra | Mayaram, Pragji Dave, Prabhashankar, Bechar, Nanabhai","મયારામ | મયારામ ભક્ત | મયારામ ભટ્ટ | ભક્ત મયારામ | મયારામ, પ્રાગજી દવે, પ્રભાશંકર, બેચર, નાનાભાઈ | मयराम",devotee | unknown,"brahmin | Brahmin | Brahmin, ritual learned | confirms",22,reviewed alias list
+PE.hrj,Harji Thakkar,"Harji Thakkar | Hirji | Thakkar Harji | Harji, potter | Hirji carpenter | Hirjibhai | Hirjibhai Suthar",હરજી ઠક્કર | હીરજીભાઈ | હીરજી | હરજી | ઠકર હરજી,devotee | sceptic | opponent,"opium trader | king's servant, goddess worshipper | bought goods on credit",21,consonant skeleton only; may join different people
+PE.ShukanandSwami,Shukanand Swami,"Shukanand Muni | Shukmuni | Shukanand Swami | Shukmuni (Shukanand) | boy, later Shukanand Swami | boy, later Shukanand Muni | Shukanand",શુકમુનિ | શુકાનંદ મુનિ | શુકાનંદસ્વામી | શુકાનંદમુનિ | છોકરો | शुकानन्दः,devotee,monk scribe | scribe,21,reviewed alias list
+PE.Ayodhyaprasadji,Ayodhyaprasadji,"Ayodhyaprasad | Ayodhyaprasadji | Ayodhyaprasadji Maharaj | Ayodhyaprasadji Maharaj, acharya | Ayodhyaprasadji, later acharya | Ayodhyaprasad and Raghuvir, the acharyas","અયોધ્યાપ્રસાદજી | અયોધ્યાપ્રસાદજી મહારાજ | અયોધ્યાપ્રસાદ | अयोध्याप्रसादः, रघुवीरः",devotee | ruler | family,acharya | acharya of Ahmedabad,21,reviewed alias list
+PE.AtmanandSwami,Atmanand Swami,"Atmanand Swami | Atmanand Swami (Bhai Atmanand, the author) | Atmanand | Atmanand Muni | Atmanand of Mangrol | Atmanand Swami (Bhaiswami) | Atmananda",આત્માનંદસ્વામી | આત્માનંદ | આત્માનંદ મુનિ | આતમાનંદ | આત્માનંદસ્વામી (ભાઈસ્વામી) | आत्मानन्दः,devotee | unknown | opponent | seeker,"yoga teacher | almshouse head | senior monk, once of Ramanand's circle",21,reviewed alias list
+PE.sndr,Sundarji,Sundarji | Sundarji Suthar | Sundar (Sundarji) Suthar | Sundari (maternal aunt) | Sundarji carpenter | Sunderji,સુંદરજીભાઈ | સુંદરજી | સુંદર / સુંદરજી | સુંદરજીભાઈ સુતાર | સુંદરી | સુંદરજીભાઇ | સુંદરજી સુતાર,devotee | outsider,"court artisan | Bhuj minister, if the usual one | carpenter by craft; king's minister; host of the party",21,consonant skeleton only; may join different people
+PE.Kashidas,Kashidas,"Kashidas | Kashidas of Bochasan | Kashidas Mota of Bochasan | Kashidas, messenger | Kashidas Mota | Kashidas Patel | Kashidas Patel of Bochasan",કાશીદાસ | કાશીદાસ મોટા,devotee,headman's son | farmer | farmer; did not see it | treasurer,19,reviewed alias list
 PE.DevanandSwami,Devanand Swami,"Devanand Swami | Devanand | Shripat Devanand | Devanand Dandi | Devanand Shripat, sannyasi | Shripat Devanand Swami | Devanand Swami (dandi) | Devanand Swami (sannyasi) | Devanand Swami the sannyasi",દેવાનંદસ્વામી | દેવાનંદ સ્વામી | દેવાનંદ | દેવાનંદ દંડી | દેવાનંદ શ્રીપાત | દેવાનંદ સ્વામી સંન્યાસી,devotee,monk | ascetic | sannyasi,18,reviewed alias list
-PE.Kashidas,Kashidas,Kashidas | Kashidas Mota of Bochasan | Kashidas of Bochasan | Kashidas Mota | Kashidas Patel | Kashidas Patel of Bochasan,કાશીદાસ | કાશીદાસ મોટા,devotee,headman's son | farmer | farmer; did not see it | treasurer,17,reviewed alias list
-PE.AtmanandSwami,Atmanand Swami,"Atmanand Swami | Atmanand Swami (Bhai Atmanand, the author) | Atmanand Muni | Atmanand | Atmanand of Mangrol | Atmanand Swami (Bhaiswami) | Atmananda",આત્માનંદસ્વામી | આત્માનંદ | આત્માનંદ મુનિ | આતમાનંદ | આત્માનંદસ્વામી (ભાઈસ્વામી) | आत्मानन्दः,devotee | unknown | opponent | seeker,"yoga teacher | almshouse head | senior monk, once of Ramanand's circle",17,reviewed alias list
 PE.SomlaKhachar,Somla Khachar,Somla Khachar,સોમલા ખાચર | સોમલો ખાચર,devotee | sceptic,"horseman | Kathi chief, on guard | chief | landowner",17,reviewed alias list
-PE.ShukanandSwami,Shukanand Swami,Shukanand Muni | Shukanand Swami | Shukmuni (Shukanand) | Shukmuni | Shukanand,શુકાનંદ મુનિ | શુકમુનિ | શુકાનંદસ્વામી | શુકાનંદમુનિ | शुकानन्दः,devotee,scribe,17,reviewed alias list
-PE.Ayodhyaprasadji,Ayodhyaprasadji,"Ayodhyaprasadji | Ayodhyaprasad | Ayodhyaprasadji Maharaj | Ayodhyaprasadji Maharaj, acharya | Ayodhyaprasadji, later acharya | Ayodhyaprasad and Raghuvir, the acharyas","અયોધ્યાપ્રસાદજી | અયોધ્યાપ્રસાદજી મહારાજ | અયોધ્યાપ્રસાદ | अयोध्याप्रसादः, रघुवीरः",devotee | ruler | family,acharya of Ahmedabad,17,reviewed alias list
+PE.gpl,Gopaldas,"Gopaldas | Gopalji | Gopala | Gopaldas sadhu | Gopal (of the Ayodhya family) | Sadhu Gopaldas | Gopaldas (attendant ascetic) | Gopaldas, his attendant",ગોપાળદાસ | गोपाल | ગોપાળ | ગોપાળજી મહારાજ | ગોપાળજી | ગોપાલજીભાઈ | ગોપાલજી,devotee | unknown | attendant,nephew of Swaminarayan | personal attendant | Nilkanth's attendant,17,consonant skeleton only; may join different people
 PE.drmhrfather,"Dharma (Devasharma, Hariprasad), Hari's father","Dharma (Devasharma, Hariprasad), Hari's father",धर्मः / देवशर्मा / हरिप्रसादः,devotee,,17,consonant skeleton only; may join different people
-PE.ld,Ladha Thakkar,"Ladha Thakkar | Ladhibai | Ladho Thakkar | Ladho | Ladha Thakkar, steward | Ladho Thakkar, steward | Ladha Bhakta | Ladhiba",લાધા ઠક્કર | લાધો ઠક્કર | લાધીબાઈ | લાધો | લાધો ભક્ત | લાધા ઠકર | લાધીબા,devotee | official | opponent,deaf potter of Barvala | steward | wife of Mulji Sheth | minister of Vadhvan,16,consonant skeleton only; may join different people
-PE.gpl,Gopaldas,"Gopaldas | Gopalji | Gopala | Gopaldas sadhu | Gopal (of the Ayodhya family) | Sadhu Gopaldas | Gopaldas (attendant ascetic) | Gopaldas, his attendant",ગોપાળદાસ | गोपाल | ગોપાળ | ગોપાળજી મહારાજ | ગોપાળજી | ગોપાલજી,devotee | unknown | attendant,nephew of Swaminarayan | personal attendant | Nilkanth's attendant,16,consonant skeleton only; may join different people
+PE.nt,Natho,"Natho | Nathu Bhatt | Natha Khachar | Nathu (Bhat) | Natho, a mute | Natho, mute boy | Nath Bhagat | Nath bhakta | Natha (Gando) | Nathu | Nathubhai | Nathu Patel",નાથો | નથુ | નાથ ભગત | નથ્થુ ભટ્ટ | નાથા | નાથો ખાચર | નથુભાઈ,devotee | unknown | other-faith | sceptic,poor Brahmin | Kanbi boy servant,16,consonant skeleton only; may join different people
+PE.rmj,Ramji Sheth,Ramji Sheth | Ramji Bhagat | Ramji Patel (Kanbi) | Ramjibhai | Ramji,રામજી શેઠ | રામજીભગત | રામજી / રામ પટેલ | રામજીભાઈ | રામજી,devotee,mason/devotee | merchant of Memka; dictated the book | cotton owner | merchant; author of the book,15,consonant skeleton only; may join different people
 PE.Pibaik,Pibaik,"Pibaik | Pibaika, Shakta Brahmin and spell-caster | Pibaik's relatives (unnamed) | Pibaik's relatives",પિબૈક | पिबैकः,opponent | unknown,"leader of local Shaktas | Kali worshipper, tantric | Brahmin sorcerer, Shakti worshipper | Kali worshipper, tantric (Kaularnava)",15,reviewed alias list
-PE.sndr,Sundarji,Sundarji | Sundarji Suthar | Sundar (Sundarji) Suthar | Sundari (maternal aunt) | Sundarji carpenter | Sunderji,સુંદરજીભાઈ | સુંદરજી | સુંદર / સુંદરજી | સુંદરજીભાઈ સુતાર | સુંદરી | સુંદરજીભાઇ | સુંદરજી સુતાર,devotee | outsider,"court artisan | Bhuj minister, if the usual one | carpenter by craft; king's minister; host of the party",15,consonant skeleton only; may join different people
-PE.MuljiBrahmachari,Mulji Brahmachari,Mulji Brahmachari,મૂળજી બ્રહ્મચારી,devotee,,15,reviewed alias list
-PE.nt,Nathu Bhatt,"Nathu Bhatt | Natha Khachar | Nathu (Bhat) | Natho, a mute | Natho, mute boy | Nath Bhagat | Nath bhakta | Natha (Gando) | Nathu | Nathubhai | Nathu Patel | Natho",નથુ | નાથો | નાથ ભગત | નથ્થુ ભટ્ટ | નાથા | નાથો ખાચર | નથુભાઈ,devotee | unknown | other-faith | sceptic,poor Brahmin | Kanbi boy servant,15,consonant skeleton only; may join different people
-PE.nryn,Narayanji,"Narayanji | Narayanji, deceased father | Narayandas | Narayanji (Brahmin of Burhanpur) | Narayanji, clock-man | Narayan Brahmin (of Akha) | Narayanji (Vanik of Bharuch) | Narayanji (dead father)",નારાયણજી | નારાયણદાસ | નારાયણજી ઘડિયાળી | નારાયણ બ્રાહ્મણ,devotee | met him then | outsider,trance monk | kept the clock | Brahmin | merchant,14,consonant skeleton only; may join different people
+PE.nryn,Narayanji,"Narayanji | Narayanji, deceased father | Narayandas | Narayanji (Brahmin of Burhanpur) | Narayanji, clock-man | Narayan Brahmin (of Akha) | Narayanji (Vanik of Bharuch) | Narayanji (dead father) | Thakkar Narayan",નારાયણજી | નારાયણદાસ | નારાયણજી ઘડિયાળી | નારાયણ બ્રાહ્મણ | ઠક્કર નારાયણ,devotee | met him then | outsider,trance monk | kept the clock | Brahmin | merchant,15,consonant skeleton only; may join different people
+PE.JobanPagi,Joban Pagi,Joban Pagi | Joban of Vadtal | Joban Pagi of Vadtal,જોબન પગી | જોબન વરતાલો | જોબનપગી,outsider | devotee | opponent,thief | former thief | former thief who reads omens | robber,14,reviewed alias list
+PE.ZinabhaiofPanchala,Zinabhai of Panchala,Jhinabhai | Zinabhai | Jhinabhai of Panchala | Jhinabhai of Junagadh | Jinabhai | Jhinabhai of Panchala (died 15-20 days earlier) | Zinabhai (Hemantsinh) | Zinabhai of Panchala/Junagadh | Zinabhai (Junagadh thakor),ઝીણાભાઈ | ઝીણોભાઈ | જીણાભાઈ | ઝીણાભાઈ (હેમંતસિંહ),devotee | leading devotee,"landholder | chief of Panchala | Sorath landholder | chief of Panchala family, Junagadh",14,reviewed alias list
+PE.Meghjit,Meghjit,"Meghji | Meghajit | Meghjit | Meghji kandoi | Meghjit (vanik) | Meghjit (Vanik) | Meghji, Mulchand, Anandji, Umedsinh | kothari Meghji","મેઘજી | મેઘજીત | मेघजित् | મેઘજીત્‌ | મેઘજી, મૂળચંદ, આણંદજી, ઉમેદસિંહ",opponent | devotee,"merchant; senior disciple of Ramanand, practised in samadhi | trance adept of Ramanand who called himself God | sweet-maker, Hanuman-vir practitioner | samadhi adept, Ramanand's disciple",14,reviewed alias list
 PE.SiddhanandSwami,Siddhanand Swami,Siddhanand Swami | Siddhanand | Siddhanand Muni (the author),સિદ્ધાનંદસ્વામી | સિદ્ધાનંદમુનિ,devotee | devotee sadhu,scribe,14,reviewed alias list
 PE.ShatanandMuni,Shatanand Muni,"Shatanand Muni | Suvrata, pupil of Shatanand | Shatanand Swami",शतानन्दः | શતાનંદ | શતાનંદમુનિ | શતાનંદ મુનિવર્ય | सुव्रतः | શતાનંદસ્વામી,devotee | outsider,"celibate student from Mithila; later author of this work | Sanskrit scholar | learned sadhu, author of this work | reciter of the book",14,reviewed alias list
-PE.Meghjit,Meghjit,"Meghji | Meghajit | Meghjit | Meghji kandoi | Meghjit (vanik) | Meghjit (Vanik) | Meghji, Mulchand, Anandji, Umedsinh | kothari Meghji","મેઘજી | મેઘજીત | मेघजित् | મેઘજીત્‌ | મેઘજી, મૂળચંદ, આણંદજી, ઉમેદસિંહ",opponent | devotee,"merchant; senior disciple of Ramanand, practised in samadhi | trance adept of Ramanand who called himself God | sweet-maker, Hanuman-vir practitioner | samadhi adept, Ramanand's disciple",13,reviewed alias list
-PE.JobanPagi,Joban Pagi,Joban of Vadtal | Joban Pagi | Joban Pagi of Vadtal,જોબન વરતાલો | જોબન પગી | જોબનપગી,devotee | outsider | opponent,thief | former thief | former thief who reads omens | robber,13,reviewed alias list
-PE.ZinabhaiofPanchala,Zinabhai of Panchala,Jhinabhai | Zinabhai | Jhinabhai of Panchala | Jhinabhai of Junagadh | Jinabhai | Jhinabhai of Panchala (died 15-20 days earlier) | Zinabhai (Hemantsinh) | Zinabhai of Panchala/Junagadh | Zinabhai (Junagadh thakor),ઝીણાભાઈ | ઝીણોભાઈ | જીણાભાઈ | ઝીણાભાઈ (હેમંતસિંહ),devotee | leading devotee,"landholder | chief of Panchala | Sorath landholder | chief of Panchala family, Junagadh",13,reviewed alias list
+PE.rtn,Ratanbai,"Ratanbai | Ratanji | Ratna Bhakta | Ratna, head mason | Ratno | Ratno, a devotee householder | Ratno Patel",રતનજી | રતનબાઈ | રતનો | રત્નો ભક્ત | રત્નોભક્ત | રત્નાભક્ત | રતનો પટેલ | રતના ભક્ત,devotee,host at Bhadra | hand cut off at wrist,13,consonant skeleton only; may join different people
+PE.bg,Bhaga Sheth,"Bhaga Sheth | Bhago Patel | Bhago Bhagat | Bhago (goldsmith, son of Nag) | Bhagu (buyer of others' lawsuits/quarrels) | Bhago Sheth | Bhago Bhakta | Bhaga (Surat vaishya) | Bhago",ભગા શેઠ | ભગો | ભગો પટેલ | ભગોભગત | ભગુ | ભગો શેઠ | ભગો ભક્ત,devotee | unknown,goldsmith | merchant | his brother,13,consonant skeleton only; may join different people
 PE.Ichchharam,Ichchharam,"Ichchharam | Ichcharam (younger brother) | Ichchharam (brother) | Ichchharam, younger brother | Ichchharam (younger brother) | Ichchharam, Hari's younger brother | Ichharambhai",ઇચ્છારામ | ઇચ્છારામજી | ઇશ્છારામજી | इच्छारामः | ઇચ્છારામભાઈ,devotee | family | relative | brother,,13,reviewed alias list
-PE.rmj,Ramji Sheth,Ramji Sheth | Ramji Patel (Kanbi) | Ramjibhai | Ramji,રામજી શેઠ | રામજી / રામ પટેલ | રામજીભાઈ | રામજી,devotee,merchant of Memka; dictated the book | cotton owner | merchant; author of the book,13,consonant skeleton only; may join different people
+PE.lk,Lakho (son of Kishordas),"Lakho (son of Kishordas) | Lakhu | Luki (Luhar) | Lakhu the confectioner | Lakho Bhagat | Raval Lakhu | Lakha, attendant | Luki the blacksmith",લખો | લખુ | લુકિ | લખુ કંદોઈ | લાખો ભગત | રાવલ લખુ | લુકી,devotee | unknown | outsider,"Brahmin, family priest of the Halvad ruler",13,consonant skeleton only; may join different people
+PE.ShobharamShastri,Shobharam Shastri,"Shobharam | Shobharam (Vanik Vaishnava) | Shobharam Shastri | Shobharam Shastri (Brahmin) | Shobharam (Nagar Brahmin) | Shobharam, rich Nagar Brahmin of Visnagar | Shobharam (learned brahmin) | Shobharam (vania, Vallabh sect) | Shobharam Vyas",શોભારામ | શોભારામ શાસ્ત્રી,opponent | devotee | sceptic | Shakta brahmin,shastri,12,reviewed alias list
 PE.RamdasSwami,Ramdas Swami,"Ramdas Swami | Ramdas | Ravji, later Ramdas | Kasiabhai Ramdas | Ramdas Vaidya | Ramdas sadhu | Ramdas Muni",રવજી (રામદાસ) | કસિયાભાઈ રામદાસ | રામદાસ વૈદ્ય | મને સ્વપ્ન આવ્યું | રામદાસ,devotee | opponent | unknown,trance adept | official at Vaso | physician (vaidya),12,reviewed alias list
 PE.kldt,Kalidatta,"Kalidatta | Kalidatt | Kalidatta, teacher of the hostile sorcerers | Kalidatt, their guru (named at 17.34) | Kalidatt, guru of the 'asuras'",કાલિદત્ત | કાલીદત્ત | कालीदत्तः | કાળીદત્ત,opponent,ritual specialist | tantric preceptor | said to be a master of spells | described as an asura practising maya,12,consonant skeleton only; may join different people
-PE.hrj,Harji Thakkar,Harji Thakkar | Hirji | Thakkar Harji | Hirji carpenter | Hirjibhai | Hirjibhai Suthar,હરજી ઠક્કર | હીરજીભાઈ | હીરજી | ઠકર હરજી,devotee | opponent,"king's servant, goddess worshipper | bought goods on credit | opium trader",12,consonant skeleton only; may join different people
+PE.prgj,Pragji Dave,Pragji Dave | Pragji,પ્રાગજી દવે,devotee,"Brahmin | Sanskrit student, reciter | Bhagavata reciter | asked the question that prompted the account",12,consonant skeleton only; may join different people
 PE.bkthrmother,"Bhakti (Premavati), Hari's mother","Bhakti (Premavati), Hari's mother",भक्तिः / प्रेमवती,devotee,,12,consonant skeleton only; may join different people
+PE.sm,Shambai (Khatri),Shambai (Khatri) | Shamo Patel | Somabai | Shamdas Sheth | Som (Khachar) | Sumabai | Shambai | Soma,શામબાઈ | શામો પટેલ | સોમાબાઈ | શામદાસ | સોમ | સુમાબાઈ | सोम,devotee,"her mother, trance subject | farmer of Memka",11,consonant skeleton only; may join different people
+PE.SayajiraoGaekwad,Sayajirao Gaekwad,"Sayajirao Gaekwad | Sayajirao | Kanuba Gaekwad | Gangadhar Shastri, Gaekwad minister | Mir Saheb, 'Mir Safraali', Gaekwad officer | unnamed Pathan military officer of the Gaekwad | Baba Saheb, diwan of the Gaekwad",સયાજીરાવ | સિયાજીરાવ | કાનુબા ગાયકવાડ | સયાજીમહારાજ | ગંગાધર શાસ્ત્રી | મીરસાહેબ (મીર સફરાઅલી) | પઠાણ | બાબા સાહેબ,ruler | other-faith | official,held at Padra by Sayajirao Gaekwad | state official | state officer | army officer; Quran student,11,reviewed alias list
+PE.lksmrm,Lakshmiram,Lakshmiram | Shastri Lakshmiram (the author) | Lakshmiram Shastri | Lakshmiram (Brahmin) | Lakshmiram (vaidya),લક્ષ્મીરામ | શાસ્ત્રી લક્ષ્મીરામ,devotee,Brahmin scholar | knower of Puranas | physician | the author himself,11,consonant skeleton only; may join different people
+PE.rmcndr,"Ramchandra (Brahmin, physician)","Ramchandra (Brahmin, physician) | Ramachandra | Ramchandra | Ramchandra vaidya | Ramchandra, physician",રામચંદ્ર | रामचन्द्रः | રામચંદ્ર વૈદ | રામચંદ્ર વૈદ્ય,devotee | opponent,vaidya | physician | Ayurvedic physician | court vaidya of Vadodara,11,consonant skeleton only; may join different people
+PE.pj,Puja bhakta,Puja bhakta | Pujabhai | Pujaji | Puja Sheth | Pujibai,પૂજા | પૂજાભાઈ | પૂજાજી | પુજા શેઠ | પુજાભાઈ | પુજીબાઈ,devotee | seeker,received money | landholder | Kshatriya of Panvi,11,consonant skeleton only; may join different people
+PE.bgvn,Bhagwandas,"Bhagwandas | Bhagvanji | Bhagvandas, father | Bhagvandas",ભગવાનદાસ | ભગવાનજી | ભગવાનજીભાઈ,devotee,his follower,11,consonant skeleton only; may join different people
 PE.sdvlb,King Siddhavallabh,King Siddhavallabh | Raja Siddhavallabh,સિદ્ધવલ્લભ | સિદ્ધ વલ્લભ,ruler | unknown | devotee,,11,consonant skeleton only; may join different people
-PE.bg,Bhaga Sheth,"Bhaga Sheth | Bhago Patel | Bhago (goldsmith, son of Nag) | Bhagu (buyer of others' lawsuits/quarrels) | Bhago Sheth | Bhago Bhakta | Bhaga (Surat vaishya) | Bhago",ભગો | ભગા શેઠ | ભગો પટેલ | ભગુ | ભગો શેઠ | ભગો ભક્ત,devotee | unknown,goldsmith | merchant | his brother,11,consonant skeleton only; may join different people
-PE.ShobharamShastri,Shobharam Shastri,"Shobharam (Vanik Vaishnava) | Shobharam Shastri | Shobharam Shastri (Brahmin) | Shobharam (Nagar Brahmin) | Shobharam, rich Nagar Brahmin of Visnagar | Shobharam (learned brahmin) | Shobharam (vania, Vallabh sect) | Shobharam Vyas | Shobharam",શોભારામ | શોભારામ શાસ્ત્રી,devotee | opponent | sceptic | Shakta brahmin,shastri,11,reviewed alias list
-PE.rtn,Ratanji,"Ratanji | Ratanbai | Ratna, head mason | Ratno | Ratno, a devotee householder | Ratno Patel | Ratna Bhakta",રતનજી | રતનો | રત્નો ભક્ત | રતનબાઈ | રતનો પટેલ | રતના ભક્ત,devotee,host at Bhadra | hand cut off at wrist,10,consonant skeleton only; may join different people
+PE.bcr,Bechar,Bechar | Bechar (Kachhiya child) | Bechar Patel | Bechar (Kanbi cultivator) | Bechar (weaver),બેચર | બેચર પટેલ,devotee | outsider | unknown,"merchant of Mangrol, Kanam | maternal uncle | Brahmin cook",10,consonant skeleton only; may join different people
+PE.ktrky,Khaiya Khatri,Khaiya Khatri | Khaya Khatri | Khayo Khatri | Khaiyo Khatri,ખૈયા ખત્રી | ખયો ખત્રી | ક્ષયો ક્ષત્રી | ખયો ખતરી | ખૈયો ખત્રી,devotee | sceptic | opponent,learned Vedantin of Mandvi | Vedanta guru with many disciples | learned Vedanti teacher with many pupils,10,consonant skeleton only; may join different people
 PE.Umaiyabai,Umaiyabai,Umaiyabai (daughter of Sadashiv) | Umaiyabai (Vanik),ઉમૈયા | ઉમૈયા બાઈ,devotee,,10,reviewed alias list
-PE.rmcndr,"Ramchandra (Brahmin, physician)","Ramchandra (Brahmin, physician) | Ramachandra | Ramchandra | Ramchandra, physician",રામચંદ્ર | रामचन्द्रः | રામચંદ્ર વૈદ્ય,devotee | opponent,vaidya | Ayurvedic physician | court vaidya of Vadodara | court vaidya,10,consonant skeleton only; may join different people
-PE.lk,Lakho (son of Kishordas),"Lakho (son of Kishordas) | Luki (Luhar) | Lakhu the confectioner | Lakho Bhagat | Raval Lakhu | Lakha, attendant",લખો | લુકિ | લખુ કંદોઈ | લાખો ભગત | રાવલ લખુ,devotee | unknown | outsider,"Brahmin, family priest of the Halvad ruler",10,consonant skeleton only; may join different people
+PE.jb,Jijiba,Jijiba | Jibhai (Kshatriya) | Jibhai | Jebhai (kshatriya),જીભાઈ | જીજીબા,devotee,armed landholder of Gudel | practised in trance,10,consonant skeleton only; may join different people
 PE.Ladkibai,Ladkibai,Ladkibai | Ladkibai (of the Bhat community) | Ladkibai of Meghpar | Ladkiba (Ladkibai),લાડકીબાઈ,devotee,trance adept | Bhat woman,10,reviewed alias list
-PE.lksmrm,Lakshmiram,Lakshmiram | Shastri Lakshmiram (the author) | Lakshmiram Shastri | Lakshmiram (Brahmin) | Lakshmiram (vaidya),લક્ષ્મીરામ | શાસ્ત્રી લક્ષ્મીરામ,devotee,Brahmin scholar | knower of Puranas | physician | the author himself,10,consonant skeleton only; may join different people
+PE.pnc,Panchubai,Panchubai | Panchu | Panchuba,પાંચુબાઈ | પાંચું | પાંચુબા,devotee,child of 5-6,9,consonant skeleton only; may join different people
+PE.rm,Rama,Rama | Rama Khachar | Ramu | King Ram,રમા | रमा | રામા ખાચર | રામું | રામો ખાચર | રામ,devotee | ruler,child of 5-6,9,consonant skeleton only; may join different people
+PE.bytmnd,Bhayatmanand,Bhayatmanand | Bhayatmanand Swami,ભાયાત્માનંદસ્વામી,devotee,sadhu,9,consonant skeleton only; may join different people
 PE.hnmn,Hanuman (family deity),Hanuman (family deity) | Hanuman | Hanuman (as a young brahmachari) | Hanuman in Brahmin form,हनुमान् / मारुतिः | હનુમાન | હનુમંત દેવ | मारुतिः | हनुमान्,unknown,,9,consonant skeleton only; may join different people
 PE.bp,Bapubhai,"Bapubhai | Bapubhai (Sarav brahmin) | Bapu (their only son) | Bapubhai (Brahmin) | Bapubhai (Nagar) | Bapubhai (vania) | Bapu, their son",બાપુભાઈ | બાપુ,devotee | unknown,"accountant | Nagar of Ahmedabad, kept offerings",9,consonant skeleton only; may join different people
-PE.bgvn,Bhagwandas,"Bhagwandas | Bhagvandas, father | Bhagvandas",ભગવાનદાસ,devotee,,9,consonant skeleton only; may join different people
-PE.bcr,Bechar,Bechar | Bechar (Kachhiya child) | Bechar (Kanbi cultivator) | Bechar (weaver),બેચર,devotee | outsider | unknown,"merchant of Mangrol, Kanam | maternal uncle | Brahmin cook",9,consonant skeleton only; may join different people
 PE.dyl,Dayalji (goldsmith's son),Dayalji (goldsmith's son) | Dayalji | Dayalji (Vanik of Bharuch),દયાળજી,devotee | outsider,merchant | leader of bowmen,9,consonant skeleton only; may join different people
-PE.sm,Shambai (Khatri),Shambai (Khatri) | Shamo Patel | Som (Khachar) | Sumabai | Shambai | Soma,શામબાઈ | શામો પટેલ | સોમ | સુમાબાઈ | सोम,devotee,"her mother, trance subject | farmer of Memka",9,consonant skeleton only; may join different people
-PE.jb,Jijiba,Jijiba | Jibhai (Kshatriya) | Jibhai | Jebhai (kshatriya),જીભાઈ | જીજીબા,devotee,armed landholder of Gudel | practised in trance,9,consonant skeleton only; may join different people
-PE.pj,Puja bhakta,Puja bhakta | Pujabhai | Pujaji,પૂજા | પૂજાભાઈ | પૂજાજી | પુજાભાઈ,devotee | seeker,landholder | Kshatriya of Panvi,9,consonant skeleton only; may join different people
-PE.SayajiraoGaekwad,Sayajirao Gaekwad,"Sayajirao Gaekwad | Kanuba Gaekwad | Gangadhar Shastri, Gaekwad minister | Mir Saheb, 'Mir Safraali', Gaekwad officer | unnamed Pathan military officer of the Gaekwad | Baba Saheb, diwan of the Gaekwad | Sayajirao",સયાજીરાવ | કાનુબા ગાયકવાડ | સયાજીમહારાજ | ગંગાધર શાસ્ત્રી | મીરસાહેબ (મીર સફરાઅલી) | પઠાણ | બાબા સાહેબ,ruler | other-faith | official,held at Padra by Sayajirao Gaekwad | state official | state officer | army officer; Quran student,8,reviewed alias list
+PE.vjsr,Vajsur Khachar,Vajsur Khachar | Vajsur Khachar (chief of Jasdan),વાજસુર ખાચર,ruler | sceptic | interested,Kathi chief of Jasdan | chief of Bhoyra | asked where he came from | chief,8,consonant skeleton only; may join different people
+PE.mnc,Mancha Khachar,Mancha Khachar | Mancha Bhakta | Mancho (devotee accompanying the Lord) | Mancha,માંચા ખાચર | માંચાખાચર | માંચો | માંચોભક્ત | માંચા ભક્ત | માંચો ભક્ત,devotee,chief of Kariyani,8,consonant skeleton only; may join different people
+PE.akndnd,Akhandanand Swami,"Akhandanand Swami | Akhandanand Muni | Akhandanand | Akhandanand Brahmachari | Elder Akhandanand Swami, 'of samadhi' | Akhandanand Swami (dead)",અખંડાનંદ | અખંડાનંદસ્વામી | અખંડાનંદ સ્વામી | મોટા અખંડાનંદસ્વામી,devotee | monastic,ascetic,8,consonant skeleton only; may join different people
+PE.sdsv,Sadashiv,Sadashiv | Sadashiv (her father) | Sadashiv brahman | Sadashiv (Brahmin),સદાશિવ | સદાશિવભાઈ,devotee,brahmin of Vadodara,8,consonant skeleton only; may join different people
 PE.GopalYogi,Gopal Yogi,Gopal Yogi,ગોપાળયોગી | ગોપાળચોગી,devotee | unknown | yoga teacher,adept of eightfold yoga | yoga practitioner | yogi,8,reviewed alias list
-PE.rm,Rama,Rama | Ramu | Rama Khachar | King Ram,રમા | रमा | રામું | રામો ખાચર | રામ,devotee | ruler,child of 5-6,8,consonant skeleton only; may join different people
 PE.rgnt,Raghunathdas,Raghunathdas | Raghunath | Raghnathdas Patel | Raghunath (vania),રઘુનાથદાસ | રગનાથ | રગનાથદાસ પટેલ,opponent | devotee | sceptic,farmer,8,consonant skeleton only; may join different people
+PE.MahanubhavanandSwami,Mahanubhavanand Swami,Mahanubhavanand Swami | Mahanubhavanand,મહાનુભાવાનંદસ્વામી,devotee,monk | messenger,8,reviewed alias list
 PE.rmds,Ramdasbhai,Ramdasbhai | Bhai Ramdasji | Bhai Ramdasji (Ramdas Swami) | Bhai Ramdasji Swami | Ramdasji,રામદાસભાઈ | રામદાસજી | ભાઈરામદાસજી | ભાઈ રામદાસજીસ્વામી,devotee,"senior monk, pupil of Ramanand | sadhu",8,consonant skeleton only; may join different people
-PE.prgj,Pragji Dave,Pragji Dave | Pragji,પ્રાગજી દવે,devotee,"Brahmin | Sanskrit student, reciter | asked the question that prompted the account",8,consonant skeleton only; may join different people
 PE.ml,Mulu Khachar,"Mulu Khachar | Mulo Bhagat, groom | Darbar Mulubhai | Mulubhai | Mulo",મૂળુ ખાચર | મૂળો ભગત | મૂળુભાઈ | મૂળો,devotee | unknown,chief,8,consonant skeleton only; may join different people
-PE.mnc,Mancha Khachar,Mancha Khachar | Mancha Bhakta | Mancho (devotee accompanying the Lord) | Mancha,માંચા ખાચર | માંચાખાચર | માંચો | માંચોભક્ત | માંચા ભક્ત | માંચો ભક્ત,devotee,chief of Kariyani,7,consonant skeleton only; may join different people
+PE.gngrmml,Gangaram Malla,Gangaram Malla | Gangaram Mall,ગંગારામ મલ્લ,devotee | sceptic | outsider,wrestler | chief of the ruler's two hundred wrestlers | chief of the ruler's wrestlers,7,consonant skeleton only; may join different people
+PE.amr,Amarbai,Amarbai | Amara Khachar | Amra Bhagat | Amra Khachar | Amari (her attendant) | Amari,અમરા ખાચર | અમરબાઈ | અમરાભગત | अमरी,devotee,poor | Brahmin girl who served the image,7,consonant skeleton only; may join different people
+PE.andnd,Anandanand Swami,"Anandanand Swami | Anandanand Brahmachari | Anandanand and monks | Anandanand, mahant",આનંદાનંદસ્વામી | આનંદાનંદ | આનંદાનંદ બ્રહ્મચારી | આનંદાનંદ સ્વામી | આનંદસ્વામી,devotee,brahmachari | stores | head of the temple,7,consonant skeleton only; may join different people
+PE.dvs,Devshi Bhagat,"Devshi Bhagat | Devshi Bhagat, blacksmith | Devshi, his son",દેવશીભગત | દેવશી,devotee,blacksmith,7,consonant skeleton only; may join different people
+PE.vst,Vasta Khachar,Vasta Khachar | Vasta Raval | Vasta the carpenter | Vasta Kanbi,વસ્તા ખાચર | વસ્તા રાવળ | વસ્તાભાઈ સુતાર | વસ્તો ખાચર | વસ્તા કણબી,devotee,,7,consonant skeleton only; may join different people
+PE.dnt,Dinanath Bhakta,"Dinanath Bhakta | Dinanath Bhatt | Dinanath Bhatt (Brahmin of Amod, author of hymns to Hari) | Dinanath Bhakta (pandit) | Pandit Dinanath",દીનાનાથ ભક્ત | દીનાનાથ ભટ્ટ | દીનાનાથ,devotee | sceptic | other,"Sanskrit pandit | brahmin pandit of Amod | knows 18,000 verses",7,consonant skeleton only; may join different people
 PE.and,Anand Swami,Anand Swami | Anandibai | Anandji | Andabhai's servant,આનંદસ્વામી | આણદિબાઈ | આણંદજી,devotee,kept the accounts | manager of stores | turner of Mangrol,7,consonant skeleton only; may join different people
 PE.sv,Shiva (as a Kapdi mendicant),"Shiva (as a Kapdi mendicant) | Shiva (seen by Swaminarayan only) | Shiva | Shaiva gosain mahant | Shivabai, his wife | Shiva (seen in vision) | Shiv",શિવ | શિવજી | ગોસાઈ મહંત,unknown | none | outsider | devotee,daughter of Ramji Sheth,7,consonant skeleton only; may join different people
-PE.akndnd,Akhandanand Muni,"Akhandanand Muni | Akhandanand | Akhandanand Brahmachari | Akhandanand Swami | Elder Akhandanand Swami, 'of samadhi' | Akhandanand Swami (dead)",અખંડાનંદ | અખંડાનંદસ્વામી | મોટા અખંડાનંદસ્વામી,devotee,ascetic,7,consonant skeleton only; may join different people
-PE.pnc,Panchubai,Panchubai | Panchu | Panchuba,પાંચુબાઈ | પાંચું | પાંચુબા,devotee,child of 5-6,7,consonant skeleton only; may join different people
 PE.vsrm,Vashram,Vashram | Vashram Suthar | Vishram Suthar | Vishram (maternal uncle) | Vashram Bhakta,વશરામ | વિશ્રામ સુતાર | વિશ્રામ | વશરામ ભક્ત | સુતાર વશરામ,devotee,carpenter,7,consonant skeleton only; may join different people
-PE.MahanubhavanandSwami,Mahanubhavanand Swami,Mahanubhavanand Swami | Mahanubhavanand,મહાનુભાવાનંદસ્વામી,devotee,monk | messenger,7,reviewed alias list
-PE.bytmnd,Bhayatmanand,Bhayatmanand | Bhayatmanand Swami,ભાયાત્માનંદસ્વામી,devotee,,7,consonant skeleton only; may join different people
+PE.rncd,Ranchhod,Ranchhod | Ranchhodbhai | Ranchhod (vania) | Ranchhod Soni,રણછોડભાઈ | રણછોડ | રણછોડ સોની,devotee | outsider,,7,consonant skeleton only; may join different people
+PE.pbk,Pibek,Pibek | Pibek (Shakta brahmin),પિબેક | પિખેક,opponent | tantric brahmin,mantra practitioner,7,consonant skeleton only; may join different people
 PE.gvrdn,Govardhanbhai,Govardhanbhai | Govardhan | Govardhan nagarsheth | Sheth Govardhan,ગોવર્ધનભાઈ | ગોવર્ધન | ગોવર્ધનભક્ત | ગોવર્ધન શેઠ,devotee | unknown,"merchant | merchant, follower of Ramanand Swami",7,consonant skeleton only; may join different people
-PE.vjsr,Vajsur Khachar,Vajsur Khachar | Vajsur Khachar (chief of Jasdan),વાજસુર ખાચર,ruler | sceptic | interested,Kathi chief of Jasdan | chief of Bhoyra | asked where he came from | chief,7,consonant skeleton only; may join different people
+PE.bcrcvd,Bechar Chavda,"Bechar Chavda | Bechar Chavdo | Bechar Chavda, aged 16",બેચર ચાવડો | બેચર ચાવડા,devotee,trained six weeks in fencing by Swaminarayan,6,consonant skeleton only; may join different people
+PE.pnb,Panbai,Panbai,પાનબાઈ,devotee,mother of Ramji Sheth,6,consonant skeleton only; may join different people
+PE.mnb,Minbai,Minbai | Manbai,મીણબાઈ | માનબાઈ,devotee | unknown,samadhi-prone devotee,6,consonant skeleton only; may join different people
+PE.amrt,Amrutbai (his wife),Amrutbai (his wife) | Amratbai | Amrutbai | Amrutbai (daughter of Khushal) | Amrita,અમૃતબાઈ | અમરતબાઈ | અમૃતા,devotee,,6,consonant skeleton only; may join different people
+PE.gvnd,Govind Swami,Govind Swami | Govind Patel | Govind kanbi | Govind,ગોવિંદસ્વામી | ગોવિંદ | ગોવિંદ પટેલ,devotee | sceptic | outsider,sadhu | monk,6,consonant skeleton only; may join different people
+PE.rjgr,Rana Rajgar,Rana Rajgar | Rajgar brahmin | Raja Rajgar | Rana Rajagar,રાણા રાજગર | રાજગર બ્રાહ્મણ | રાજો રાજગર | રાણો રાજગર,devotee,,6,consonant skeleton only; may join different people
+PE.aksrnd,Aksharanandji,Aksharanandji | Aksharanand Swami | Aksharanand Swami (Jadeja Ranmalji) | Aksharanand Brahmachari (formerly Pitambar Tarvadi),અક્ષરાનંદજી | અક્ષરાનંદસ્વામી | અક્ષરાનંદસ્વામી (જાડેજા રણમલજી) | અક્ષરાનંદ,devotee | brahmachari,brahmachari,6,consonant skeleton only; may join different people
 PE.svsn,Suvasini,Suvasini | Suvasinibai | Suvasini (elder brother's wife),સુવાસિની | સુવાસિની બાઈ | સુવાસિનીબાઈ,devotee | unknown,sister-in-law,6,consonant skeleton only; may join different people
 PE.jgjvn,Jagjivan,Jagjivan,જગજીવન,devotee | opponent,"minister of the Bhuj ruler, a Nagar | minister | merchant in state service",6,consonant skeleton only; may join different people
-PE.ktrky,Khaya Khatri,Khaya Khatri | Khayo Khatri | Khaiya Khatri,ખયો ખત્રી | ક્ષયો ક્ષત્રી | ખૈયા ખત્રી | ખયો ખતરી,sceptic | devotee | opponent,learned Vedantin of Mandvi | Vedanta guru with many disciples | learned Vedanti teacher with many pupils,6,consonant skeleton only; may join different people
 PE.vsn,Vishnudas,"Vishnudas | Vasandas, carpenter | Vasandas (Kanbi, deceased) | Vasandas | Vishnu Shastri, his son",વિષ્ણુદાસ | વસનદાસ | વાસણદાસ સુતાર,devotee | outsider | other,monk | carpenter | of Changa,6,consonant skeleton only; may join different people
 PE.ChaitanyanandSwami,Chaitanyanand Swami,Chaitanyanand Swami,ચૈતન્યાનંદસ્વામી | ચૈતન્યાનંદ સ્વામી,devotee,sat by him | senior monk,6,reviewed alias list
-PE.sdsv,Sadashiv,Sadashiv | Sadashiv (her father) | Sadashiv (Brahmin),સદાશિવ,devotee,brahmin of Vadodara,6,consonant skeleton only; may join different people
 PE.nrpnt,Narupant Nana,"Narupant Nana | Narupant Nana (Deccani Brahmin, state official) | Narupant | Narupant (king's officer)",નારુપંત નાના | નારુપંથ નાના | નારૂપંત | નારુપંતનાના,devotee | official,in state service | minister of Sayajirao,6,consonant skeleton only; may join different people
-PE.dnt,Dinanath Bhatt,"Dinanath Bhatt | Dinanath Bhatt (Brahmin of Amod, author of hymns to Hari) | Dinanath Bhakta (pandit) | Pandit Dinanath | Dinanath Bhakta",દીનાનાથ ભટ્ટ | દીનાનાથ ભક્ત | દીનાનાથ,devotee | sceptic | other,"Sanskrit pandit | brahmin pandit of Amod | knows 18,000 verses",6,consonant skeleton only; may join different people
 PE.bmnd,Bhumanand Swami (author),Bhumanand Swami (author) | Bhumanand Swami | Bhumanand,ભૂમાનંદસ્વામી | ભૂમાનંદ સ્વામી,devotee,"letter carrier, poet",6,consonant skeleton only; may join different people
 PE.ndrm,Nandarama,Nandarama | Nandramji | Nandram | Nandaram,नन्दराम | નંદરામ | નંદરામજી,devotee,elder nephew of Swaminarayan,6,consonant skeleton only; may join different people
 PE.dv,Devubai,Devubai | Devubai's blind mother | Devo | Devidas (Maganiram) | Dhuva devotees | Devidas,દેવુબાઈ | દેવુબાઈની મા | દેવો | દેવીદાસ (મગનીરામ) | દેવીદાસ,devotee | opponent | outsider,"guard captain | ascetic, guru of Sayajirao of Vadodara",6,consonant skeleton only; may join different people
 PE.vr,Viro Bhakta,Viro Bhakta | Veribhai | Verabhai,વેરીભાઈ | વેરાભાઈ | વીરો ભક્ત | વીરોભક્ત,devotee,"guard | attendant | guard, wounded",6,consonant skeleton only; may join different people
-PE.pbk,Pibek,Pibek | Pibek (Shakta brahmin),પિખેક | પિબેક,opponent | tantric brahmin,mantra practitioner,6,consonant skeleton only; may join different people
-PE.vst,Vasta Khachar,Vasta Khachar | Vasta Raval | Vasta the carpenter | Vasta Kanbi,વસ્તા રાવળ | વસ્તાભાઈ સુતાર | વસ્તો ખાચર | વસ્તા કણબી | વસ્તા ખાચર,devotee,,6,consonant skeleton only; may join different people
-PE.gngrmml,Gangaram Malla,Gangaram Malla | Gangaram Mall,ગંગારામ મલ્લ,devotee | sceptic,wrestler | chief of the ruler's two hundred wrestlers | chief of the ruler's wrestlers,5,consonant skeleton only; may join different people
+PE.km,Khima Suthar,Khima Suthar | Khima Sheth,ખીમો સુતાર | ખીમા સુતાર | ખીમા શેઠ,devotee,carpenter,5,consonant skeleton only; may join different people
+PE.brvdjd,Jodha Bharwad,"Jodha Bharwad | Jodha Bharvad, herdsman | Jodha Bharvad | Jodha the Bharwad",જોધો ભરવાડ | જોધો | જોધા ભરવાડ,devotee | sceptic | unknown | outsider,herdsman | strong shepherd,5,consonant skeleton only; may join different people
+PE.mnsy,"Manashiyo (Kathi, non-follower)","Manashiyo (Kathi, non-follower) | Mansiyo, a Kathi | Mansiya Khachar | Mansiyo",માણસિયો | માણશિયો | માણસિયો ખાચર,outsider | devotee,,5,consonant skeleton only; may join different people
+PE.krynmnb,Minbai of Kariyana,Minbai of Kariyana,મીણબાઈ,devotee,hostess,5,consonant skeleton only; may join different people
+PE.kndlrb,Raibai of Kundal,Raibai of Kundal | Raiba of Kundal,રાઈબાઈ | રાઈબા,devotee,,5,consonant skeleton only; may join different people
+PE.jtn,Jatan Fai,"Jatan Fai | Jatan (Kanbi woman, Sankhya-yogi) | Jatanba | Jatanbai",જતન ફઈ | જતન,devotee,,5,consonant skeleton only; may join different people
+PE.dn,Dan Bhagat,"Dan Bhagat | Dhanubai, his wife | Dhana, his wife | Patel Dhana | Dhano",દાનભગત | ધનુબાઈ | પટેલ ધનો | ધનો,devotee,"Kanbi farmer, ill with fever",5,consonant skeleton only; may join different people
+PE.gvndrm,Govindram,Govindram | Govindram (brahmin messenger) | Govindram Bhatt (Mayaram's brother) | Vyas Govindram,ગોવિંદરામ | ગોવિંદરામ (ગોવિંદ સ્વામી) | ગોવિંદરામ ભટ | વ્યાસ ગોવિંદરામ,devotee | outsider,mahant of four hundred bawas from Hanuman Gadhi,5,consonant skeleton only; may join different people
+PE.amb,Amba Sheth,Amba Sheth | Ambabai | Ambabai (Deccani woman) | Ambabai (deceased) | Amba,અંબાબાઈ | આંબા શેઠ | અંબા,devotee | Brahmin woman devotee,,5,consonant skeleton only; may join different people
+PE.bm,Bhimbhai,Bhimbhai | Bhim (Rajguru Brahmin) | Bhimo | Bhim parshad | Bhima,ભીમ | ભીમભાઈ | ભીમો,devotee,guard captain,5,consonant skeleton only; may join different people
+PE.sk,Shuk Swami,Shuk Swami | Shekhji,શુકસ્વામી | શેખજી,devotee | monastic,"monk, scribe | scribe",5,consonant skeleton only; may join different people
+PE.rgv,Raghav,"Raghav | Raghavji, kothari | Raghavji Brahmin | Raghavji",રાઘવજીભાઈ | રાઘવ | રાઘવજી બ્રાહ્મણ | રાઘવજી,devotee,,5,consonant skeleton only; may join different people
+PE.vjn,Vignandas,Vignandas | Vignandas sadhu | Vignandas (pre-ascetic name Ratno Bhakta),વિજ્ઞાનદાસજીસ્વામી | વિજ્ઞાનદાસ | વિજ્ઞાનદાસજી,devotee | monastic,sadhu,5,consonant skeleton only; may join different people
+PE.ArdesharKotwal,Ardeshar Kotwal,Ardeshar Sheth | Ardeshar Parsi (Kotwal) of Surat | Ardeshar (Parsi of Surat) | Ardeshar,અરદેશરજી | અરદેશર શેઠ | અરદેશર,devotee | official,official | 'hakem' at Surat,5,reviewed alias list
+PE.kd,Khodabhai,"Khodabhai | Khoda Khachar | Khodabhai, his son | Khodo",ખોડાભાઈ | ખોડા ખાચર | ખોડો,devotee | unknown,Kanbi,5,consonant skeleton only; may join different people
+PE.rvj,Ravji Suthar,Ravji Suthar | Ravaji | Ravjibhai,રવજી સુતાર | રવાજી | રવજીભાઈ | સુતાર રવજી,devotee,carpenter | parshad,5,consonant skeleton only; may join different people
+PE.krpnd,Kripanand,Kripanand | Krupanand Swami | Kripanand Muni | Krupanand,કૃપાનંદસ્વામી | કૃપાનંદમુનિ,devotee | outsider,,5,consonant skeleton only; may join different people
+PE.dngr,Dungarji,Dungarji | Dungarji (attendant),ડુંગરજી,devotee,armed attendant,5,consonant skeleton only; may join different people
 PE.vlj,Valji,Valji | Valji (Brahmin of Piplana),વાલજી,devotee | unknown,cart driver | court wrestler of Bhuj,5,consonant skeleton only; may join different people
 PE.prnd,Purnanand Swami,Purnanand Swami,પૂર્ણાનંદસ્વામી,devotee,monk,5,consonant skeleton only; may join different people
-PE.bcrcvd,Bechar Chavda,"Bechar Chavda | Bechar Chavdo | Bechar Chavda, aged 16",બેચર ચાવડા | બેચર ચાવડો,devotee,trained six weeks in fencing by Swaminarayan,5,consonant skeleton only; may join different people
 PE.jn,Jain traders,Jain traders | Jain shravaks | Jain monk | Jani | Jain relatives (unnamed),ઢુંઢિયા વાણિયા,sceptic | outsider | opponent | devotee,,5,consonant skeleton only; may join different people
 PE.mrkndy,Markandeya,"Markandeya | Markandeya Muni | Markandeya, visiting ascetic astrologer",માર્કંડેય | માર્કંડ | માર્કંડેય મુનિ | मार्कण्डेयः,outsider | unknown | visiting astrologer,"astrologer; described as knowing past, present and future | astrologer | astrology | says he has studied Veda and especially astrology",5,consonant skeleton only; may join different people
 PE.sdvlbsrpr,King Siddhavallabha of Sirpur,"King Siddhavallabha of Sirpur | Siddhavallabh, king of Sirpur",सिद्धवल्लभः | સિદ્ધવલ્લભ,ruler,,5,consonant skeleton only; may join different people
 PE.jvr,Jhaver,Jhaver | Zaverbhai (child) | Jhaverdas | Jhaverdas's two sisters | Jhaver Bhakta,ઝવેર | ઝવેરભાઈ | ઝવેર ભક્ત,devotee | outsider,,5,consonant skeleton only; may join different people
 PE.ntj,Nathji (Nathbhakta),Nathji (Nathbhakta),નાથજી | नाथजित्,devotee,,5,consonant skeleton only; may join different people
 PE.trkm,"Trikamji (goldsmith, his father)","Trikamji (goldsmith, his father) | Trikam (Sathvara) | Trikambhai Patel",ત્રિકમજી | ત્રિકમ | ત્રિકમભાઈ,devotee,goldsmith,5,consonant skeleton only; may join different people
-PE.rncd,Ranchhod,Ranchhod | Ranchhod (vania) | Ranchhod Soni | Ranchhodbhai,રણછોડભાઈ | રણછોડ | રણછોડ સોની,devotee | outsider,,5,consonant skeleton only; may join different people
 PE.mng,Monghibai (Nagar Brahmin woman),Monghibai (Nagar Brahmin woman),મોંઘીબાઈ,devotee,,5,consonant skeleton only; may join different people
 PE.krsn,Krishna Bhat,Krishna Bhat | Bhat Karshanji | Karshan | Krishnadas,કૃષ્ણ ભાટ | ભાટ કરશનજી | કરશન | કૃષ્ણદાસ,devotee | unknown,hereditary bard | Kanbi,5,consonant skeleton only; may join different people
+PE.ds,Dosabhai,Dosabhai | Patel Desaibhai | Dosa Bhakta,ડોસાભાઈ | પટેલ દેસાઈભાઈ | ડોસા ભક્ત,devotee | unknown,farmer,5,consonant skeleton only; may join different people
 PE.PremanandSwami,Premanand Swami,"Premanand Swami | Premanand, Devanand, Gnananand, Hariyanand","પ્રેમાનંદસ્વામી | પ્રેમાનંદ, દેવાનંદ, જ્ઞાનાનંદ, હરિયાનંદ",devotee,singer | singers,5,reviewed alias list
 PE.kml,"Kamalbai, mother","Kamalbai, mother | Kamalbai | Kamla (vania woman) | Kamala",કામળબાઈ | कमला,devotee | outsider,,5,consonant skeleton only; may join different people
+PE.vl,"Vela Soni, goldsmith","Vela Soni, goldsmith | Valibhai | Vala Patel | Vala Sheth | Jijibhai of Velal",વેલા સોની | વાલો પટેલ | વાલો શેઠ | જીજીભાઈ,devotee | opponent,Jain merchant,5,consonant skeleton only; may join different people
 PE.almhmd,Ali Mohammad,Ali Mohammad,અલીમહંમદ,outsider,Muslim horse dealer,5,consonant skeleton only; may join different people
-PE.rjgr,Rana Rajgar,Rana Rajgar | Raja Rajgar | Rana Rajagar,રાણા રાજગર | રાજો રાજગર | રાણો રાજગર,devotee,,5,consonant skeleton only; may join different people
 PE.vjnds,Vignandasji,Vignandasji | Vignandasji (earlier Ratna Bhakta),વિજ્ઞાનદાસજી,devotee,sadhu,5,consonant skeleton only; may join different people
-PE.mnb,Minbai,Minbai | Manbai,મીણબાઈ | માનબાઈ,devotee | unknown,samadhi-prone devotee,5,consonant skeleton only; may join different people
-PE.pnb,Panbai,Panbai,પાનબાઈ,devotee,mother of Ramji Sheth,5,consonant skeleton only; may join different people
-PE.gvndrm,Govindram,Govindram | Govindram Bhatt (Mayaram's brother) | Vyas Govindram,ગોવિંદરામ (ગોવિંદ સ્વામી) | ગોવિંદરામ ભટ | ગોવિંદરામ | વ્યાસ ગોવિંદરામ,devotee,mahant of four hundred bawas from Hanuman Gadhi,4,consonant skeleton only; may join different people
-PE.dngr,Dungarji,Dungarji | Dungarji (attendant),ડુંગરજી,devotee,armed attendant,4,consonant skeleton only; may join different people
-PE.amb,Ambabai,Ambabai | Ambabai (Deccani woman) | Ambabai (deceased) | Amba,અંબાબાઈ | અંબા,devotee | Brahmin woman devotee,,4,consonant skeleton only; may join different people
-PE.kd,Khodabhai,"Khodabhai | Khodabhai, his son | Khodo",ખોડાભાઈ | ખોડો,devotee,Kanbi,4,consonant skeleton only; may join different people
-PE.krynmnb,Minbai of Kariyana,Minbai of Kariyana,મીણબાઈ,devotee,hostess,4,consonant skeleton only; may join different people
-PE.sk,Shuk Swami,Shuk Swami | Shekhji,શુકસ્વામી | શેખજી,devotee,"monk, scribe | scribe",4,consonant skeleton only; may join different people
+PE.kcr,Kachra Bhakta,Kachra Bhakta | Kachra | Kachra Bhagat | Kachra Thakkar,કચરાભક્ત | કચરોભક્ત | કચરાભગત,devotee,,5,consonant skeleton only; may join different people
+PE.srb,Surbai,Surbai,સુરબાઈ,devotee,Dada Khachar's mother | widow,4,consonant skeleton only; may join different people
+PE.hr,Hira Sheth,"Hira Sheth | Hirabhai, mason | Hirabai (rebirth of Jignasanand's mother)",હીરા શેઠ | હીરાભાઈ | હિરાબાઈ,devotee,father,4,consonant skeleton only; may join different people
+PE.hmr,Hamir Khachar,Hamir Khachar | Hamir Bhagat,હમીર ખાચર | હમીરભગત,devotee,footman of Swaminarayan,4,consonant skeleton only; may join different people
+PE.nrs,Narsibhai,Narsibhai | Narshi Dave | Narshi the blacksmith,નરસીભાઈ | નરશી દવે | નરશીભાઈ,devotee,farmer,4,consonant skeleton only; may join different people
+PE.kl,Kala (son),Kala (son) | Kalo (Kanbi farmer) | Kalidas Brahmachari | Kala bhakta,કલા | કલો | કાળીદાસ | કલાભક્ત,devotee,merchant of Kundal,4,consonant skeleton only; may join different people
 PE.klyn,Kalyanbhai,Kalyanbhai | Kalyanji,કલ્યાણભાઈ | કલ્યાણજી ભક્ત | કલ્યાણજી,devotee,farmer,4,consonant skeleton only; may join different people
 PE.mrc,Marichi and other sages in Brahmin birth (unnamed as individuals),"Marichi and other sages in Brahmin birth (unnamed as individuals) | Marichi and other sages | Marichi and other sages (the monks, under mythic names) | Marichi and other sages in Brahmin form",મરીચ્યાદિ મુનિ | મરીચિ | મરિચ્યાદિ મુનિ | मरीचिप्रमुखा मुनयः,devotee | unknown,,4,consonant skeleton only; may join different people
 PE.rn,Rano,Rano,રાણો,devotee,,4,consonant skeleton only; may join different people
 PE.Jivram,Jivram,Jivram (Brahmin trader) | relatives of Jivram | Jivram,જીવરામ,devotee | unknown,Brahmin grain trader of Wankaner,4,reviewed alias list
-PE.bm,Bhim (Rajguru Brahmin),Bhim (Rajguru Brahmin) | Bhimo | Bhim parshad | Bhima,ભીમ | ભીમો,devotee,guard captain,4,consonant skeleton only; may join different people
 PE.Jamunabai,Jamunabai,"Jamuna (daughter of Dadobhai) | Jamuna (Brahmin woman) | Jamunabai (Brahmin woman) | Jamunabai (Tamboli, betel-seller caste)",જમુના | જમુનાબાઈ,devotee,,4,reviewed alias list
-PE.amrt,Amrutbai (his wife),Amrutbai (his wife) | Amrutbai (daughter of Khushal) | Amrita,અમૃતબાઈ | અમૃતા,devotee,,4,consonant skeleton only; may join different people
 PE.lksm,Lakshmibai (Vanik),Lakshmibai (Vanik) | Lakshmidas (vaishya) | Lakshmidas (nephew | Lakshmi,લક્ષ્મીબાઈ | लक्ष्मी,devotee | unknown,princess of Rajkot,4,consonant skeleton only; may join different people
-PE.ArdesharKotwal,Ardeshar Kotwal,Ardeshar Sheth | Ardeshar (Parsi of Surat) | Ardeshar,અરદેશર શેઠ | અરદેશરજી | અરદેશર,devotee | official,'hakem' at Surat,4,reviewed alias list
 PE.bnd,Binda's aunt (unnamed),Binda's aunt (unnamed) | Binda (Luhar) | Bindu (blacksmith) | Bindo,બિંદા | બિંદો,devotee | opponent | sceptic,merchant of Burhanpur,4,consonant skeleton only; may join different people
-PE.dn,"Dhanubai, his wife","Dhanubai, his wife | Dhana, his wife | Patel Dhana | Dhano",ધનુબાઈ | પટેલ ધનો | ધનો,devotee,"Kanbi farmer, ill with fever",4,consonant skeleton only; may join different people
 PE.prnt,Prannath (Luhar),"Prannath (Luhar) | Prannath (Luhar), son | Prannath | Prannath's relatives",પ્રાણનાથ,devotee,,4,consonant skeleton only; may join different people
 PE.ngr,Nagardas (Kanbi of Meghva),Nagardas (Kanbi of Meghva) | Nagar | Nagardas | Nagar Brahmin woman (unnamed),નાગરદાસ | નાગર,opponent | devotee,,4,consonant skeleton only; may join different people
 PE.isvr,Ishwar(ji) (Brahmin of Mumadha),Ishwar(ji) (Brahmin of Mumadha) | Ishvar Dave | Ishwarbhai | Ishwar (Brahmin of Mumadha),ઈશ્વર | ઈશ્વર દવે | ઈશ્વરભાઈ,outsider | unknown | new devotee,Brahmin of Mumdha (Mahudha) | Kheda Brahmin,4,consonant skeleton only; may join different people
-PE.mnsy,"Manashiyo (Kathi, non-follower)","Manashiyo (Kathi, non-follower) | Mansiya Khachar | Mansiyo",માણશિયો | માણસિયો ખાચર | માણસિયો,outsider | devotee,,4,consonant skeleton only; may join different people
 PE.sr,Sura (Khachar),Sura (Khachar) | Sarabhai | Suro Bhagat | Sura Bhakta,સુરા | સારાભાઈ | સુરોભગત | સૂરાભક્ત,devotee | opponent,horseman-companion,4,consonant skeleton only; may join different people
-PE.ds,Dosabhai,Dosabhai | Patel Desaibhai | Dosa Bhakta,ડોસાભાઈ | પટેલ દેસાઈભાઈ | ડોસા ભક્ત,devotee | unknown,farmer,4,consonant skeleton only; may join different people
-PE.andnd,Anandanand Swami,Anandanand Swami | Anandanand and monks,આનંદાનંદસ્વામી | આનંદાનંદ સ્વામી,devotee,stores | head of the temple,4,consonant skeleton only; may join different people
 PE.myptgr,Mamaiya Patgar,Mamaiya Patgar | Mamaiya Patgir | Mamaiyo Patgir,મામૈયો પટગીર (editor's bracket) | મામૈયો પટગર | મામૈયા પટગર,devotee,Kathi,4,consonant skeleton only; may join different people
 PE.mg,Megho Patel,"Megho Patel | Maghobhai (Kanthariya) | Megh, a confectioner",મેઘો પટેલ | મેઘ હલવાઇ,devotee,professional confectioner | host,4,consonant skeleton only; may join different people
 PE.dmdr,Damodar,Damodar | Damodarbhai | Damodar Bhakta,દામોદર | દામોદરભાઈ | દામોદર ભક્ત,devotee,attendant | merchant,4,consonant skeleton only; may join different people
-PE.brvdjd,Jodha Bharwad,"Jodha Bharwad | Jodha Bharvad, herdsman | Jodha Bharvad | Jodha the Bharwad",જોધો ભરવાડ | જોધા ભરવાડ,sceptic | unknown | devotee | outsider,herdsman | strong shepherd,4,consonant skeleton only; may join different people
-PE.vl,"Vela Soni, goldsmith","Vela Soni, goldsmith | Valibhai | Vala Sheth | Jijibhai of Velal",વેલા સોની | વાલો શેઠ | જીજીભાઈ,devotee | opponent,Jain merchant,4,consonant skeleton only; may join different people
 PE.prmj,Premji Thakkar,Premji Thakkar | Premji Suthar,પ્રેમજી ઠક્કર | પ્રેમજી સુતાર,devotee | unknown,carpenter,4,consonant skeleton only; may join different people
 PE.bgds,Bhaga Doshi,Bhaga Doshi,ભગા દોશી,devotee,merchant,4,consonant skeleton only; may join different people
 PE.hmntsnh,Hemantsinh,"Hemantsinh | Hemantsinh (raja, host) | Hemantsinh bhat",हेमन्तसिंहः | હેમ'તસિ'હ,devotee | ruler,,4,consonant skeleton only; may join different people
 PE.ks,King of Kashi (unnamed),King of Kashi (unnamed) | Kashi sannyasi (unnamed) | Kashi Bhakta | Keshaba,સંન્યાસી (કાશી) | કાશી ભક્ત | કેશાબા,ruler | Advaita opponent | opponent | sceptic,scholar | mother of Jalamsinh of Devaliya,4,consonant skeleton only; may join different people
 PE.vjrdn,Vajruddin,Vajruddin | Vajradin (ruler of Mangrol) | Vajradin,વજ્રુદીન | વજ્રદીન | वज्रदीन,ruler,ruler of Mangrol | Nawab of Mangrol | Muslim ruler of Mangrol,4,consonant skeleton only; may join different people
 PE.ingls,English king,English king | English ruler (unnamed) | English 'king' (official),અંગ્રેજ રાજા,outsider | official,,4,consonant skeleton only; may join different people
-PE.amr,Amarbai,Amarbai | Amari (her attendant) | Amari,અમરબાઈ | अमरी,devotee,Brahmin girl who served the image,4,consonant skeleton only; may join different people
 PE.smnt,Samantji,Samantji,સામંતજી,sceptic | devotee,"blind chief, teacher of Vedantins | blind chief | blind chief, newly converted",4,consonant skeleton only; may join different people
 PE.nrsnhnd,Narsinhanand,Narsinhanand | Narsinhanand (then a Vaishnav mahant at Ayodhya) | Nrusinhanand Swami,નરસિંહાનંદસ્વામી | નૃસિહાનંદ સ્વામી,outsider | devotee,,4,consonant skeleton only; may join different people
 PE.lvnmlj,Mulji Luvana,Mulji Luvana | Mulji Luvano,મૂળજી લુવાણા | મૂળજી લુવાણો,devotee | unknown,,4,consonant skeleton only; may join different people
 PE.jnlksmrm,Lakshmiram Jani,Lakshmiram Jani | Laxmiram Jani,લક્ષ્મીરામ જાની,devotee,,4,consonant skeleton only; may join different people
+PE.bvngrvjsnh,Thakor Vajesinh of Bhavnagar,"Thakor Vajesinh of Bhavnagar | Vajesinh, ruler of Bhavnagar",ઠાકોર વજેસંગજી | વજેસિંહ,ruler,ruler,3,consonant skeleton only; may join different people
+PE.vg,Vagha Khachar,Vagha Khachar,વાઘા ખાચર,devotee | unknown,poor | son of Mangalbai; did not take vows,3,consonant skeleton only; may join different people
+PE.bgbtd,Bhaga Sheth of Botad,Bhaga Sheth of Botad,ભગા શેઠ | ભગાશેઠ,devotee,merchant,3,consonant skeleton only; may join different people
+PE.jv,Jivibai (Kanbi),Jivibai (Kanbi) | Jiva Sheth,જીવીબાઈ | જીવો શેઠ,devotee,,3,consonant skeleton only; may join different people
+PE.jmk,Jhamkubai,Jhamkubai | Queen Zamkubai,ઝમકુબાઈ,outsider | devotee,wife in the Rana's household,3,consonant skeleton only; may join different people
+PE.pgtk,Takha Pagi,Takha Pagi,તખા પગી | તખાપગી,outsider | opponent,robber | thief,3,consonant skeleton only; may join different people
+PE.bknbvsr,Bhukhan Bhavsar,Bhukhan Bhavsar,ભુખણ ભાવસાર | ભૂખણ ભાવસાર,devotee,host,3,consonant skeleton only; may join different people
+PE.pnj,"Punji, widow","Punji, widow | Punjobhai (Kshatriya) | Punjabhai",પૂંજી | પુંજોભાઈ | પૂંજાભાઈ,unknown | outsider | devotee,,3,consonant skeleton only; may join different people
+PE.klmkvn,Kalo Makvano,Kalo Makvano,કાળો મકવાણો,devotee,,3,consonant skeleton only; may join different people
+PE.und,Unad Khachar,Unad Khachar | Unnad Khachar,ઉનડ ખાચર | ઉન્નડ ખાચર,devotee | ruler,,3,consonant skeleton only; may join different people
+PE.mvj,Mavji Patel,Mavji Patel | Mavjibhai | Mavji Suthar,માવજી પટેલ | માવજીભાઈ | માવજી,devotee,"carpenter, nephew of Nishkulanand",3,consonant skeleton only; may join different people
+PE.bgvdnd,Bhagvadanand Swami,Bhagvadanand Swami | Bhagavadanand Swami | Bhagvadanand,ભગવદાનંદસ્વામી,devotee,sadhu,3,consonant skeleton only; may join different people
+PE.mnj,Manji Thakkar,Manji Thakkar | Monji Bhakta | Monji,મનજી ઠક્કર | ભક્ત મોનો | મોનજીભાઈ,devotee,son,3,consonant skeleton only; may join different people
+PE.gvndnd,Govindanand Swami,Govindanand Swami,ગોવિંદાનંદસ્વામી | ગોવિંદસ્વામી | ગોવિંદાનંદ સ્વામી,devotee,sadhu | letter carrier,3,consonant skeleton only; may join different people
+PE.jrm,Jeram,Jeram | Jeram brahman,જેરામ,outsider | devotee,forest boy,3,consonant skeleton only; may join different people
+PE.amrs,Amarshi,Amarshi | Amarshi Patel,અમરશી | અમરશી પટેલ,devotee,"farmer | bridegroom, later scribe | grandson and scribe",3,consonant skeleton only; may join different people
 PE.grdn,Gordhanbhai,Gordhanbhai | Gordhan Sheth,ગોરધનભાઈ શેઠ | ગોરધન શેઠ,devotee,"merchant of Mangrol, already adept in trance under Ramanand Swami | merchant",3,consonant skeleton only; may join different people
 PE.vtl,Vitthal,Vitthal | Vithalji | Vitthalbhai,વિઠ્ઠલ | વિઠ્ઠલજી | વિઠ્ઠલભાઈ,devotee | outsider,"poor Brahmin, later sadhu Vitthalanand | Brahmin",3,consonant skeleton only; may join different people
 PE.gns,Ganeshbhai,Ganeshbhai | Ganeshji | Ganesh (vania),ગણેશભાઈ શેઠ | ગણેશજી,devotee | opponent,merchant | minister of the Nandod raja,3,consonant skeleton only; may join different people
 PE.dngrdngrv,Dungarji of Dangarva,Dungarji of Dangarva,ડુંગરજી,devotee,armed attendant,3,consonant skeleton only; may join different people
+PE.svrpnd,Svarupanand Swami,Svarupanand Swami | Swaroopanand Swami,સ્વરૂપાનંદસ્વામી,devotee,leader of the group,3,consonant skeleton only; may join different people
 PE.gdsrjlmknt,"Jalam Khant, Thakor of Ghodasar","Jalam Khant, Thakor of Ghodasar",જાલમ ખાંટ,ruler,,3,consonant skeleton only; may join different people
-PE.kndlrb,Raibai of Kundal,Raibai of Kundal | Raiba of Kundal,રાઈબાઈ | રાઈબા,devotee,,3,consonant skeleton only; may join different people
 PE.mtr,Mataro,Mataro | Mathurabai (aged about five) | Mathura (age five),મતારો | મથુરાબાઈ,devotee | opponent,,3,consonant skeleton only; may join different people
 PE.brhmns,Brahmins of the city,Brahmins of the city | Brahmins with a cart of provisions | Brahmins,શહેરના બ્રાહ્મણ | એક જાતિના બ્રાહ્મણ,outsider | unknown,forty kitchens,3,consonant skeleton only; may join different people
+PE.vjb,Vajiba,Vajiba,વજીબાઈ | વજીબા,devotee,,3,consonant skeleton only; may join different people
 PE.mdvnd,Madhavanand Muni,Madhavanand Muni | Madhavanand Swami,માધવાનંદ | માધવાનંદસ્વામી,devotee,nurse,3,consonant skeleton only; may join different people
 PE.hmrjsh,Himraj Shah,Himraj Shah | Hemraj Shah | Hemraj Shah (Jain vania),હીમરાજ શા | હેમરાજ શાહ,opponent | outsider,Jain merchant of Gadhada | Pushtimarg Vaishnav merchant,3,consonant skeleton only; may join different people
 PE.brv,Bhairav (blood-smeared spirit lord),Bhairav (blood-smeared spirit lord) | Bhairava with ghosts and female fiends | Bhairav,ભૈરવ | भैरवः,opponent | unknown,,3,consonant skeleton only; may join different people
 PE.dlj,Daluji,Daluji,દલુજી,devotee | unknown,,3,consonant skeleton only; may join different people
 PE.jdv,Jadavji (Vanik),"Jadavji (Vanik) | Jadavji | Jadav, her husband",જાદવજી,devotee | sceptic,merchant of Manavadar,3,consonant skeleton only; may join different people
-PE.rgv,Raghav,Raghav | Raghavji Brahmin,રાઘવ | રાઘવજી બ્રાહ્મણ,devotee,,3,consonant skeleton only; may join different people
-PE.kl,Kalo (Kanbi farmer),Kalo (Kanbi farmer) | Kalidas Brahmachari | Kala bhakta,કલો | કાળીદાસ | કલાભક્ત,devotee,merchant of Kundal,3,consonant skeleton only; may join different people
 PE.bl,"Bhulo (Kanbi, very old and simple)","Bhulo (Kanbi, very old and simple) | Bhulabhai Kanbi | Bhulo (groom)",ભુલો | ભલુાભાઇ,devotee,,3,consonant skeleton only; may join different people
 PE.ksl,Kushalbai (Kanbi woman),Kushalbai (Kanbi woman) | Kushalba (brahmin woman) | Kasalibai,કુશળબાઈ | કસળીબાઈ,devotee,,3,consonant skeleton only; may join different people
 PE.rj,Rajobhai (Kshatriya),Rajobhai (Kshatriya) | Raiji (brother living with Nathji) | Rajabhai,રાજોભાઈ | રાયજી | રાજાભાઈ,devotee,with the ruler,3,consonant skeleton only; may join different people
 PE.rp,Rupobhai,Rupobhai | Rupabhai | Rupo Patel,રૂપોભાઈ | રૂપાભાઈ | રૂપો પટેલ,devotee,"Bhavnagar host, with the ruler | host",3,consonant skeleton only; may join different people
-PE.jtn,"Jatan (Kanbi woman, Sankhya-yogi)","Jatan (Kanbi woman, Sankhya-yogi) | Jatanba | Jatanbai",જતન,devotee,,3,consonant skeleton only; may join different people
 PE.prb,Prabhudas (Kanbi),Prabhudas (Kanbi) | Prabha (wife of minister Jagjivan) | Prabhudas,પ્રભુદાસ | પ્રભા,devotee,,3,consonant skeleton only; may join different people
 PE.bpsrvry,"Bapu Sarvariyo (Brahmin, soldier)","Bapu Sarvariyo (Brahmin, soldier)",બાપુ સરવરિયો,devotee,sipahi,3,consonant skeleton only; may join different people
 PE.rmsvk,Ramsevak (son of Bapu Sarvariyo),Ramsevak (son of Bapu Sarvariyo) | Ramsevak,રામસેવક,devotee,,3,consonant skeleton only; may join different people
 PE.gng,Gangabai (apparently Bapu's wife),Gangabai (apparently Bapu's wife) | Gangubai (Luhar),ગંગાબાઈ | ગાંગુબાઈ,devotee,,3,consonant skeleton only; may join different people
+PE.vlb,Valbai,Valbai | Vallabhji (goldsmith),વાલબાઈ | વલ્લભજી,devotee,goldsmith,3,consonant skeleton only; may join different people
 PE.prbtgr,"Prabhatgar (Gosain ascetic, reputed siddha)","Prabhatgar (Gosain ascetic, reputed siddha) | Prabhatgiri (also Pratapgiri), ascetic with disciples | Prabhatgiri",પ્રભાતગર,devotee | sceptic,,3,consonant skeleton only; may join different people
+PE.smj,"Shamji, his brother","Shamji, his brother | Sameja ploughman | Patel Shamji",શામજી,outsider | devotee,,3,consonant skeleton only; may join different people
 PE.pgsndr,Sundar Pagi,Sundar Pagi | Sundarji Pagi,સુંદરપગી | સુંદરજી પગી | સુંદર પગી,opponent | devotee | outsider,"robber | thief, omen reading",3,consonant skeleton only; may join different people
-PE.srb,Surbai,Surbai,સુરબાઈ,devotee,widow,3,consonant skeleton only; may join different people
+PE.dj,Dajibhai,Dajibhai | Daji (ruler's brother-in-law) | Dajibhai (thakor of Machhiyav),દાજીભાઈ | ડાજી,devotee | official | ruler,Thakor of Machhiyav,3,consonant skeleton only; may join different people
 PE.jsng,Jesangbhai,Jesangbhai,જેસંગભાઈ,devotee,host at Vahelal | Patidar host,3,consonant skeleton only; may join different people
 PE.utm,Uttamdas Patel,Uttamdas Patel | King Uttam | Uttama (Dada Khachar),ઓત્તમદાસ પટેલ | ઉત્તમ | उत्तम,devotee | sceptic,village Patel,3,consonant skeleton only; may join different people
 PE.dlgl,Ghela Dhadhal,Ghela Dhadhal | Ghelo Dhadhal,ઘેલા ધાધલ | ઘેલો ધાધલ,devotee,horseman,3,consonant skeleton only; may join different people
-PE.hmr,Hamir Khachar,Hamir Khachar | Hamir Bhagat,હમીર ખાચર | હમીરભગત,devotee,footman of Swaminarayan,3,consonant skeleton only; may join different people
 PE.lkrm,Lakhiram,Lakhiram,લખીરામ,devotee,,3,consonant skeleton only; may join different people
 PE.bgmlptvd,Bhago and Mulo of Pithavadi,"Bhago and Mulo of Pithavadi | Bhago and Mulo, farmer brothers of Pithvadi | Bhaga and Mula of Pithavadi",ભગો-મૂળો | ભગો-મુળો,devotee | devotees,farmers,3,consonant skeleton only; may join different people
 PE.andsvm,Anandswami,Anandswami,આનંદસ્વામી,devotee,,3,consonant skeleton only; may join different people
@@ -200,39 +231,70 @@ PE.dvrm,Devram Suthar,Devram Suthar | Devrambhai | Devram (Bhuj carpenter),દ�
 PE.mdv,Madhavdas,Madhavdas | Madhavji (brahmin host),માધવદાસજી | માધવજી,devotee,,3,consonant skeleton only; may join different people
 PE.bsyrt,Rata Basiya,"Rata Basiya | Rato Basiyo, a simple-minded friend",રતો બસિયો | રતો,devotee,"Kathi youth, 15-16",3,consonant skeleton only; may join different people
 PE.uk,Uka Khachar,Uka Khachar | Uka Bhagat (Khachar),ઉકા ખાચર | ઉકાભગત,devotee,former raider,3,consonant skeleton only; may join different people
-PE.aksrnd,Aksharanand Swami (Jadeja Ranmalji),Aksharanand Swami (Jadeja Ranmalji) | Aksharanand Swami | Aksharanand Brahmachari (formerly Pitambar Tarvadi),અક્ષરાનંદસ્વામી (જાડેજા રણમલજી) | અક્ષરાનંદસ્વામી | અક્ષરાનંદ,devotee,,3,consonant skeleton only; may join different people
 PE.hsn,"Hasanbhai, scout","Hasanbhai, scout | Hasan, crippled boy | Hasanbhai",હસનભાઈ | હસન,devotee | other-faith,,3,consonant skeleton only; may join different people
 PE.gb,Gebi,"Gebi | Gebi, a guru called a fraud",ગેબી,opponent | rival,Shakta/bij-marg bard,3,consonant skeleton only; may join different people
 PE.srbmother,"Surbai, mother of Dada Khachar","Surbai, mother of Dada Khachar | Surbai, Dada Khachar's mother",સુરબાઈ,devotee,,3,consonant skeleton only; may join different people
 PE.dlrpnj,Punjoji of Dholera,Punjoji of Dholera | Punjaji (Punjabhai) of Dholera,પૂંજોજી | પૂંજાજી,devotee,,3,consonant skeleton only; may join different people
 PE.ksrsnhujnvr,Kesarisinh Virabhai of Ujjain,Kesarisinh Virabhai of Ujjain,કેસરીસિંહ વીરાભાઈ,devotee,Jain merchant,3,consonant skeleton only; may join different people
 PE.mnbv,Munibava,Munibava,મુનિબાવા,devotee | outsider,"Surat party | Vedanti sannyasi, Sanskrit teacher",3,consonant skeleton only; may join different people
-PE.km,Khima Suthar,Khima Suthar,ખીમો સુતાર,devotee,carpenter,3,consonant skeleton only; may join different people
 PE.aml,Amulabai,Amulabai | Amala,અમુલાબાઈ | અમૂલાબાઈ | अमला,devotee,Jiva Khachar's daughter | his daughter,3,consonant skeleton only; may join different people
 PE.knvr,Kunvarbai,Kunvarbai | Kunvarji Thakkar,કુંવરબાઈ | કુંવરજી ઠક્કર,devotee,,3,consonant skeleton only; may join different people
 PE.adrnd,Adharanand Swami,Adharanand Swami,આધારાનંદસ્વામી | આધારાનંદ સ્વામી,devotee,monk-poet,3,consonant skeleton only; may join different people
 PE.lkmn,Lakhman,"Lakhman | Lakhman, a child",લખમણ,devotee,subject of samadhi,3,consonant skeleton only; may join different people
 PE.abl,Abhal Khachar,Abhal Khachar | Abhel Khachar,એભલ ખાચર | અભય નરેશ,devotee | sceptic,"village chief (darbar) | ruler of Gadhada, father of Dada Khachar",3,consonant skeleton only; may join different people
+PE.ad,Adabhai,Adabhai | Adabhai (Jadeja darbar),અદાભાઈ,devotee | unknown,local ruler,3,consonant skeleton only; may join different people
 PE.svrm,Shivram Bhakta (Brahmin),Shivram Bhakta (Brahmin) | Shivram Bhakta | Shivaram,શિવરામ ભક્ત | शिवरामः,devotee | outsider,"learned Brahmin and poet, envoy of King Harisinh",3,consonant skeleton only; may join different people
 PE.amrsnh,Amarsinh Bhat,Amarsinh Bhat | Amarsinhji,અમરસિંહ ભાટ | અમરસિંહજી,devotee | ruler,chief of Dhrangadhra,3,consonant skeleton only; may join different people
 PE.rdsndv,Ruda Sindhav,Ruda Sindhav | Rudo Sindhav,રૂડા સિંધવ | રૂડો સિંધવ,devotee,farmer,3,consonant skeleton only; may join different people
-PE.rvj,Ravaji,Ravaji | Ravjibhai | Ravji Suthar,રવાજી | રવજીભાઈ,devotee,parshad,3,consonant skeleton only; may join different people
 PE.strdrm,Raja Satradharma,Raja Satradharma | King Satradharma,સત્રધર્મા,ruler,,3,consonant skeleton only; may join different people
 PE.mljt,Muljit,Muljit | Muljit (Vaishya devotee),મૂળજીત,devotee,,3,consonant skeleton only; may join different people
-PE.krpnd,Kripanand,Kripanand | Kripanand Muni,,devotee,,3,consonant skeleton only; may join different people
+PE.bjnd,Bhajananand,Bhajananand | Bhajanand,ભજનાનંદ | ભજનાનંદસ્વામી | भजनानन्दः,devotee,medicine giver,3,consonant skeleton only; may join different people
 PE.mn,Monabhai (brahmin messenger),Monabhai (brahmin messenger) | Mani (Mulibai) | Manubhai,મનુભાઈ,devotee | ruler,father of Hemantsinhji,3,consonant skeleton only; may join different people
+PE.nj,Naja (parshad),Naja (parshad) | Naja Bhagat | Nanji Patel,નાજા ભગત | નાનજી,devotee,,3,consonant skeleton only; may join different people
+PE.sj,Sejibai,Sejibai | Sejubai,સેજીબાઈ | સેજુબાઈ,outsider | devotee,,3,consonant skeleton only; may join different people
 PE.psvshb,"Bhau Saheb, Peshwa's governor","Bhau Saheb, Peshwa's governor",ભાઉસાહેબ,opponent,ruler,3,consonant skeleton only; may join different people
 PE.jsnryn,Narayanji Joshi,Narayanji Joshi | Narayan Joshi,નારાયણજી (જોષી) | નારાયણ જોષી,outsider,learned Brahmin,3,consonant skeleton only; may join different people
 PE.vgyn,Sadhu Vigyandas,Sadhu Vigyandas,વિજ્ઞાનદાસજી,devotee,,3,consonant skeleton only; may join different people
 PE.vsmn,Visaman,Visaman,વિસામણ | વિસામણ ભક્ત,sceptic | ascetic | influence,,3,consonant skeleton only; may join different people
 PE.mk,Moka Khachar,Moka Khachar | Mako Bhakta | Kanbi old woman of Memka (unnamed),મોકા ખાચર | મકોભક્ત,devotee | outsider,,3,consonant skeleton only; may join different people
-PE.vjn,Vignandas,Vignandas,વિજ્ઞાનદાસજીસ્વામી,devotee,,3,consonant skeleton only; may join different people
+PE.nrsmhnd,Nrisimhanand (junior),Nrisimhanand (junior) | Nrisimhanand (senior) | Nrusimhanand,નૃસિંહાનંદસ્વામી,outsider,,3,consonant skeleton only; may join different people
 PE.dsyvn,"Doso, a Yavan (Muslim)","Doso, a Yavan (Muslim)",ડોસો યવન,outsider,,3,consonant skeleton only; may join different people
+PE.gngrmjt,Jethi Gangaram,Jethi Gangaram | Gangaram Jethi,જેઠી ગંગારામભાઈ | ગંગારામ | ગંગારામભાઈ,devotee,wrestler,3,consonant skeleton only; may join different people
+PE.mhtsvrm,Shivram Mehta,Shivram Mehta | Mehta Shivram,શિવરામ મહેતા,devotee,,3,consonant skeleton only; may join different people
+PE.jgjvnmht,Jagjivan Mehta,Jagjivan Mehta,જગજીવન મહેતો,opponent | official,state minister | minister at Bhuj,3,consonant skeleton only; may join different people
 PE.vrv,Varvo Sheth,Varvo Sheth,વરવો શેઠ,outsider | sceptic | devotee,Jain merchant of Limbdi,3,consonant skeleton only; may join different people
 PE.hrsnkr,Harishankarbhai,Harishankarbhai | Harishankar Bhakta,હરિશંકરભાઈ | હરિશંકર ભક્ત,devotee | unknown,illiterate Brahmin,3,consonant skeleton only; may join different people
 PE.gplyg,Gopala Yogi,Gopala Yogi,गोपालः / गोपालयोगी,unknown,yoga teacher,3,consonant skeleton only; may join different people
 PE.mnsrm,Manasarama,Manasarama,मानसाराम,devotee,older member of the party,3,consonant skeleton only; may join different people
-PE.jrm,Jeram,Jeram,જેરામ,outsider,forest boy,2,consonant skeleton only; may join different people
+PE.prmnd,Paramanand Swami,Paramanand Swami | Parmanand Swami (senior),પરમાનંદસ્વામી,devotee | outsider,monk,2,consonant skeleton only; may join different people
+PE.bgptvd,Bhago of Pithvadi,Bhago of Pithvadi,ભગો,devotee,farmer,2,consonant skeleton only; may join different people
+PE.mt,Motabhai (later Sachchidanand Swami),Motabhai (later Sachchidanand Swami) | Mithabai,મોટાભાઈ | મીઠાબાઈ,devotee,,2,consonant skeleton only; may join different people
+PE.bdlbn,Bhan Khachar of Bhadli,Bhan Khachar of Bhadli,ભાણ ખાચર,opponent,chief | landholder,2,consonant skeleton only; may join different people
+PE.sdnd,Sadanand Swami,Sadanand Swami,સદાનંદસ્વામી,devotee,monk,2,consonant skeleton only; may join different people
+PE.dvj,"Devji, potter","Devji, potter | Devji Bhakta",દેવજી | દેવજી ભક્ત,sceptic | outsider,,2,consonant skeleton only; may join different people
+PE.dsml,Muli Doshi,Muli Doshi | Mali Doshi,મુળી ડોશી | માલી ડોશી,devotee,,2,consonant skeleton only; may join different people
+PE.dlmtr,Matra Dhadhal,Matra Dhadhal,માતરો ધાધલ,devotee | unknown,,2,consonant skeleton only; may join different people
+PE.gngm,Gangama,Gangama,ગંગામા,devotee,cook,2,consonant skeleton only; may join different people
+PE.pr,Puribai,"Puribai | Puribai, an old woman",પુરીબાઈ | પૂરીબાઈ,devotee | unknown,,2,consonant skeleton only; may join different people
+PE.cnd,Chandaba,Chandaba | Chandbai,ચાંદાબા | ચાંદબાઈ,devotee,sankhya-yogi ascetic,2,consonant skeleton only; may join different people
+PE.ptl,Putalibai,Putalibai | Putlibai,પુતળીબાઈ | પૂતળીબાઈ,unknown | outsider,"Jain nun, sister of Panbai",2,consonant skeleton only; may join different people
+PE.nvbsrt,Nawab of Surat,Nawab of Surat,નવાબ | નવાબ સાહેબ,ruler,,2,consonant skeleton only; may join different people
+PE.jmn,Jamna,Jamna | Jamnabai,જમના | જમનાબાઈ,devotee,,2,consonant skeleton only; may join different people
+PE.ndtkr,Nandu Thakar,Nandu Thakar,નંદુ ઠાકર,devotee,host at Umreth,2,consonant skeleton only; may join different people
+PE.jrj,Jeraj Patel,Jeraj Patel,જેરાજ પટેલ,devotee,farmer,2,consonant skeleton only; may join different people
+PE.sng,Sangha Patel,Sangha Patel,સંઘા પટેલ,devotee,host,2,consonant skeleton only; may join different people
+PE.jhl,"Jehlo, servant","Jehlo, servant | Jehlo, his servant",જેહલો,devotee,,2,consonant skeleton only; may join different people
+PE.jtsr,Jethsur Khachar,Jethsur Khachar,જેઠસુર ખાચર,sceptic,,2,consonant skeleton only; may join different people
+PE.dntjmndaughter,"Jamna, Dinanath's daughter","Jamna, Dinanath's daughter | Jamuna, daughter of Dinanath Bhatt",જમના | જમુના,devotee | unknown,,2,consonant skeleton only; may join different people
+PE.bjdvrm,"Devrambhai, carpenter of Bhuj","Devrambhai, carpenter of Bhuj | Devrambhai, carpenter-watchmaker of Bhuj",દેવરામભાઈ,devotee,,2,consonant skeleton only; may join different people
+PE.bcrsrml,Bechar Shrimali,Bechar Shrimali,બેચર શ્રીમાળી,unknown | devotee,,2,consonant skeleton only; may join different people
+PE.mrl,Meral Bhau,Meral Bhau,મેરાલ ભાઉ | મેરાલભાઉ,unknown | outsider,very rich Deccani Brahmin,2,consonant skeleton only; may join different people
+PE.prsnd,Purushanand Swami,Purushanand Swami | Purushanand,પુરુષાનંદસ્વામી,devotee,attendant,2,consonant skeleton only; may join different people
+PE.ksv,Keshavdas,Keshavdas | Sadhu Keshavdas,કેશવદાસજી,devotee,sadhu,2,consonant skeleton only; may join different people
+PE.andj,Anandjibhai,Anandjibhai,આણંદજીભાઈ,devotee,heard the account,2,consonant skeleton only; may join different people
+PE.vdtrnd,Vidhatranand Swami,Vidhatranand Swami,વિધાત્રાનંદસ્વામી,devotee,,2,consonant skeleton only; may join different people
+PE.dypj,Puja Dodiya,Puja Dodiya,પુજા ડોડિયા,devotee,Rajput farmer,2,consonant skeleton only; may join different people
+PE.btdsvl,Shivlalbhai of Botad,Shivlalbhai of Botad,શિવલાલભાઈ | શીવલાલભાઈ,devotee,merchant,2,consonant skeleton only; may join different people
 PE.knd,Khandhoji,Khandhoji | Kanudo,ખાંધોજી,unknown | devotee,landholder,2,consonant skeleton only; may join different people
 PE.brhmnsmngrl,Brahmins of Mangrol,Brahmins of Mangrol,,sceptic | unknown,town Brahmins,2,consonant skeleton only; may join different people
 PE.blnd,Balanand,Balanand | Balanand (child),બાલાનંદ,outsider | devotee,the infant,2,consonant skeleton only; may join different people
@@ -240,13 +302,11 @@ PE.bj,Bhojabhai,Bhojabhai | Bajibhai Patel,ભોજાભાઈ,devotee | outsi
 PE.jtb,Jituba,Jituba | Jitba,જીતુબા | જીતબા,devotee,daughter,2,consonant skeleton only; may join different people
 PE.kndnd,Kanudanand Swami,Kanudanand Swami | Kanadanand Swami,કાનુડાનંદ સ્વામી | કાનડાનંદસ્વામી,devotee,guest,2,consonant skeleton only; may join different people
 PE.trvkrmnd,Trivikramanand Swami,Trivikramanand Swami,ત્રિવિક્રમાનંદ સ્વામી | ત્રીવિક્રમાનંદસ્વામી,devotee,spokesman of the north Indian monks,2,consonant skeleton only; may join different people
-PE.svrpnd,Svarupanand Swami,Svarupanand Swami,સ્વરૂપાનંદસ્વામી,devotee,leader of the group,2,consonant skeleton only; may join different people
 PE.bdjht,"Hathibhai, darbar of Budhej","Hathibhai, darbar of Budhej",હઠીભાઈ,sceptic | devotee,landholder,2,consonant skeleton only; may join different people
 PE.bvnryngr,Narayangar Bava,Narayangar Bava,નારાયણગર બાવો,devotee,,2,consonant skeleton only; may join different people
 PE.krsnd,Krishnanand Swami,Krishnanand Swami,કૃષ્ણાનંદસ્વામી,devotee,monk | attending,2,consonant skeleton only; may join different people
 PE.nrnrynd,Naronarayananand Swami,Naronarayananand Swami | Naronarayananand,નરોનારાયણાનંદસ્વામી | નરોનારાયણાનંદ સ્વામી,devotee,monk,2,consonant skeleton only; may join different people
 PE.ndumrt,Nandubhai of Umreth,"Nandubhai of Umreth | Nandlal of Umreth, Brahmin",નંદુભાઈ | નંદલાલ,devotee,host,2,consonant skeleton only; may join different people
-PE.jmk,Jhamkubai,Jhamkubai,ઝમકુબાઈ,outsider,wife in the Rana's household,2,consonant skeleton only; may join different people
 PE.knds,"Kandas, his father","Kandas, his father | Kandas",કાનદાસ,sceptic | outsider,farmer,2,consonant skeleton only; may join different people
 PE.dvlydvsng,Devisingh of Devaliya,Devisingh of Devaliya,દેવીસંઘ,opponent,"landholder, blind",2,consonant skeleton only; may join different people
 PE.hrmother,Hirabhai's mother,Hirabhai's mother,હીરાભાઈનાં મા,devotee,hostess,2,consonant skeleton only; may join different people
@@ -255,6 +315,7 @@ PE.irnshb,Eran Saheb,Eran Saheb | Eran Sahib,એરણસાહેબ | એર�
 PE.aj,Ajubhai,Ajubhai | Ajo Patel,અજુભાઈ | અજો પટેલ,devotee,Amin of Mahudha,2,consonant skeleton only; may join different people
 PE.gdvsv,Shivo Gadhvi,Shivo Gadhvi | Shiva Gadhvi,શિવો ગઢવી | શિવા ગઢવી,devotee | outsider,bard of Vaso | bard,2,consonant skeleton only; may join different people
 PE.sd,Siddha who cast the spell,Siddha who cast the spell | Siddha who cast the spell (unnamed),,opponent,,2,consonant skeleton only; may join different people
+PE.tlng,Telang Brahmin (unnamed),Telang Brahmin (unnamed) | Tailang brahmin,વિપ્ર તૈલંગ,outsider,"learned in Veda, shastra and purana",2,consonant skeleton only; may join different people
 PE.klbrv,Kalbhairav,"Kalbhairav | Kalabhairava, spirit deity",કાળભૈરવ | कालभैरवः,opponent,,2,consonant skeleton only; may join different people
 PE.rmnjcry,Ramanujacharya (seen in dream),Ramanujacharya (seen in dream) | Ramanujacharya (centuries dead; dream figure),રામાનુજાચાર્ય | रामानुजाचार्यः,unknown,,2,consonant skeleton only; may join different people
 PE.ht,Hathibhai,Hathibhai,હઠીભાઈ,devotee | outsider,,2,consonant skeleton only; may join different people
@@ -265,16 +326,14 @@ PE.jvrmmother,Jivram's mother (unnamed),Jivram's mother (unnamed) | Jivram's mot
 PE.Pranvallabh,Pranvallabh,Pranvallabh (Brahmin) | Pranvallabh (Ahmedabad brahmin),પ્રાણવલ્લભ,devotee,,2,reviewed alias list
 PE.dyrm,Dayaram (Brahmin),Dayaram (Brahmin) | Dayaram (brahmin),દયારામ,devotee,,2,consonant skeleton only; may join different people
 PE.jyt,Joyto (Brahmin),Joyto (Brahmin),જોયતો / જોઈતો | જોયતો,devotee,,2,consonant skeleton only; may join different people
-PE.pnj,Punjobhai (Kshatriya),Punjobhai (Kshatriya) | Punjabhai,પુંજોભાઈ | પૂંજાભાઈ,outsider | devotee,,2,consonant skeleton only; may join different people
 PE.trm,Titaram (Brahmin),Titaram (Brahmin) | Titaram (brahmin),તિતારામ,devotee,,2,consonant skeleton only; may join different people
+PE.knj,"Kanji (Kansara, coppersmith)","Kanji (Kansara, coppersmith) | Suthar Kanji",કાનજી | સુતાર કાનજી,devotee,coppersmith/brazier,2,consonant skeleton only; may join different people
 PE.kbr,Kabir-panthis (unnamed),Kabir-panthis (unnamed) | Dave Kuberji,કબીરિયા | દવે કુબેરજી,opponent | devotee,host,2,consonant skeleton only; may join different people
 PE.avl,Avalbai (Kanbi woman),"Avalbai (Kanbi woman) | Aval (Kanbi woman, Sankhya-yogi)",અવલબાઈ | અવલ,sceptic | devotee,,2,consonant skeleton only; may join different people
 PE.ksr,"Kishordas (Kanbi, his father)","Kishordas (Kanbi, his father) | Kishordas",કિશોરદાસ,devotee,,2,consonant skeleton only; may join different people
 PE.ptmbr,Pitambardas,"Pitambardas | Pitambar, his brother",પીતાંબરદાસ | પીતાંબર,devotee,,2,consonant skeleton only; may join different people
 PE.lds,Laldas,Laldas,લાલદાસ,devotee | unknown,,2,consonant skeleton only; may join different people
-PE.vlb,Vallabhji (goldsmith),Vallabhji (goldsmith) | Valbai,વલ્લભજી | વાલબાઈ,devotee,goldsmith,2,consonant skeleton only; may join different people
 PE.prvt,Parvatibai (goldsmith woman),Parvatibai (goldsmith woman) | Parvatibai,પારવતી,devotee,,2,consonant skeleton only; may join different people
-PE.jv,Jivibai (Kanbi),Jivibai (Kanbi),જીવીબાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.skr,Sakarbai (Kanbi),Sakarbai (Kanbi),સાકરબાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.dvn,"Dada Diwan (Brahmin, not a satsangi)","Dada Diwan (Brahmin, not a satsangi) | Divine attendants and gods",દાદો દિવાન,outsider | unknown,,2,consonant skeleton only; may join different people
 PE.hrmnrynson,"Hariram, young son of Narayanji","Hariram, young son of Narayanji",હરિરામ,devotee,,2,consonant skeleton only; may join different people
@@ -284,13 +343,13 @@ PE.rb,Raibai (Kanbi woman of Jetalpur),Raibai (Kanbi woman of Jetalpur) | Raibai
 PE.vrds,Virdas (devotee accompanying the Lord),Virdas (devotee accompanying the Lord) | Virdas,વીરદાસ,devotee | opponent,leader of the Visaman sect,2,consonant skeleton only; may join different people
 PE.hm,Himo (Vanik of a Dhundhiya/Sthanakvasi Jain family),"Himo (Vanik of a Dhundhiya/Sthanakvasi Jain family) | Hemo Sheth, town merchant head",હીમો | હેમાશા શેઠ,outsider | opponent,,2,consonant skeleton only; may join different people
 PE.brhmnsumrt,Brahmins of Umreth,Brahmins of Umreth | Brahmins of Umreth (unnamed),ઉમરેઠના બ્રાહ્મણો,sceptic,Vedic community | Vedic Brahmins,2,consonant skeleton only; may join different people
-PE.pgtk,Takha Pagi,Takha Pagi,તખાપગી | તખા પગી,opponent | outsider,robber | thief,2,consonant skeleton only; may join different people
-PE.dj,Dajibhai,Dajibhai | Daji (ruler's brother-in-law),દાજીભાઈ | ડાજી,devotee | official,Thakor of Machhiyav,2,consonant skeleton only; may join different people
+PE.tj,Tejabhai,"Tejabhai | Teja, his son",તેજાભાઈ | તેજા,devotee,,2,consonant skeleton only; may join different people
 PE.nrbrm,Narbheram Shastri,Narbheram Shastri | Narbheram Dave,નરભેરામ શાસ્ત્રી | નરભેરામ દવે,unknown | devotee,scholar,2,consonant skeleton only; may join different people
 PE.bcrwife,Bechar's wife (a Brahmin follower),Bechar's wife (a Brahmin follower) | Bechar's wife (unnamed),બેચર ભક્તની સ્ત્રી,devotee,,2,consonant skeleton only; may join different people
 PE.svymprksnd,Svayamprakashanand Swami,Svayamprakashanand Swami | Swayamprakashanand,સ્વયંપ્રકાશાનંદસ્વામી,devotee | outsider,mahant,2,consonant skeleton only; may join different people
 PE.trgntnd,Trigunatitanand Swami,Trigunatitanand Swami,ત્રિગુણાતીતાનંદસ્વામી,devotee,,2,consonant skeleton only; may join different people
 PE.strvlj,Valji Sutar,Valji Sutar,,devotee,,2,consonant skeleton only; may join different people
+PE.prgjwife,Pragji's wife,Pragji's wife,,devotee,,2,consonant skeleton only; may join different people
 PE.nrsng,Narsangji,Narsangji,નારસંગજી,opponent | sceptic,chief of Chaska,2,consonant skeleton only; may join different people
 PE.bdrrtn,Ratno Bhagat of Bhadra,Ratno Bhagat of Bhadra | Ratna Bhakta of Bhadra,રત્નો ભગત | રતના ભક્ત,devotee,,2,consonant skeleton only; may join different people
 PE.ngjn,Nagajan Raval,Nagajan Raval,નાગાજણ રાવળ | નાગજણ રાવલ,devotee,singer,2,consonant skeleton only; may join different people
@@ -298,37 +357,32 @@ PE.myn,Miyanji,Miyanji,મિયાંજી,devotee,,2,consonant skeleton only;
 PE.krvst,Vasta Bhagat of Khokhra,Vasta Bhagat of Khokhra,વસ્તો ભગત,sceptic,,2,consonant skeleton only; may join different people
 PE.bgvnsnhkd,Bhagvansinh of Kukad,Bhagvansinh of Kukad,ભગવાનસિંહ,sceptic,,2,consonant skeleton only; may join different people
 PE.jnb,Janbai,Janbai | Janubha,જાનબાઈ | જનુબા,devotee | official,knew music,2,consonant skeleton only; may join different people
-PE.und,Unad Khachar,Unad Khachar | Unnad Khachar,ઉનડ ખાચર | ઉન્નડ ખાચર,ruler | devotee,,2,consonant skeleton only; may join different people
 PE.mncrm,Manchharam,Manchharam | Manchharam (cousin),મંછારામ,devotee,,2,consonant skeleton only; may join different people
 PE.jswife,"Jasubai, wife of Dada Khachar","Jasubai, wife of Dada Khachar",જસુબાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.ksrsnh,"Kesarisinh, archer","Kesarisinh, archer | Kesarisinh",કેસરીસિંઘ,devotee,marksman,2,consonant skeleton only; may join different people
 PE.mnsnh,"Mansinh, archer","Mansinh, archer | King Mansinh (of Mengani)",માનસિંઘ,devotee,marksman | ruler,2,consonant skeleton only; may join different people
 PE.prmhnsnd,Paramhansanand Swami,Paramhansanand Swami,પરમહંસાનંદસ્વામી,devotee,kept the cows,2,consonant skeleton only; may join different people
-PE.hr,"Hirabhai, mason","Hirabhai, mason | Hirabai (rebirth of Jignasanand's mother)",હીરાભાઈ | હિરાબાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.cl,Chela Khachar,Chela Khachar,ચેલા ખાચર,devotee,,2,consonant skeleton only; may join different people
 PE.js,Jasubai,Jasubai,જસુબાઈ,devotee,gave the grain,2,consonant skeleton only; may join different people
-PE.bgvdnd,Bhagavadanand Swami,Bhagavadanand Swami | Bhagvadanand,ભગવદાનંદસ્વામી,devotee,,2,consonant skeleton only; may join different people
 PE.gmn,"Gumanji, attendant","Gumanji, attendant | Gumanji",ગુમાનજી,devotee,,2,consonant skeleton only; may join different people
 PE.ngml,"Nagmalo, her husband","Nagmalo, her husband | Nagmala",નાગમાલો | નાગમાલા,devotee,takes the mare to Vadodara,2,consonant skeleton only; may join different people
 PE.dlrtd,"Rathod Dhadhal, groom","Rathod Dhadhal, groom | Nana Rathod Dhadhal",રાઠોડ ધાધલ | નાનો રાઠોડ ધાધલ,devotee,,2,consonant skeleton only; may join different people
-PE.bvngrvjsnh,Thakor Vajesinh of Bhavnagar,Thakor Vajesinh of Bhavnagar,ઠાકોર વજેસંગજી,ruler,ruler,2,consonant skeleton only; may join different people
+PE.gngrmjtml,Jethimal Gangaram,Jethimal Gangaram | Jethi Gangaram Mall,જેઠીમલ ગંગારામ | જેઠી ગંગારામ,unknown | devotee,court wrestler of Bhuj,2,consonant skeleton only; may join different people
 PE.krj,Kurji Thakkar,Kurji Thakkar,કુરજી ઠક્કર,devotee,"steward | steward, Khoja background",2,consonant skeleton only; may join different people
 PE.bcndsrt,Bhaichand Sheth of Surat,Bhaichand Sheth of Surat,ભાઈચંદશેઠ,devotee,merchant,2,consonant skeleton only; may join different people
 PE.bprybrd,Bapurayji (Bapuramji) of Baroda,Bapurayji (Bapuramji) of Baroda | Bapurayji of Baroda,બાપુરાયજી,devotee,host of the feast,2,consonant skeleton only; may join different people
 PE.bmml,Bhima Mala,Bhima Mala,ભીમો માલો | ભીમમાલો,devotee | sceptic,,2,consonant skeleton only; may join different people
 PE.ngdn,Nagdan,Nagdan,નાગદાન,devotee,goldsmith of Rajula,2,consonant skeleton only; may join different people
 PE.lksmn,Lakshman (Raval),Lakshman (Raval) | Lakshman,લક્ષ્મણ | લક્ષ્મણ ભક્ત,devotee,,2,consonant skeleton only; may join different people
+PE.vrjwife,"Virji's wife, unnamed","Virji's wife, unnamed | Virji's wife",વિરજીની સ્ત્રી,devotee,,2,consonant skeleton only; may join different people
 PE.dsfather,Doso's father,Doso's father,,opponent,,2,consonant skeleton only; may join different people
 PE.vgj,Darbar Vaghjibhai,Darbar Vaghjibhai | Vaghjibhai,વાઘજીભાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.ckshrcnd,Hirachand Choksi,Hirachand Choksi,હીરાચંદ ચોકસી | હિરાચંદ ચોકસી,devotee,,2,consonant skeleton only; may join different people
-PE.vg,Vagha Khachar,Vagha Khachar,વાઘા ખાચર,unknown | devotee,son of Mangalbai; did not take vows,2,consonant skeleton only; may join different people
 PE.dhmother,Daha Khachar's mother,Daha Khachar's mother,દાહા ખાચરની મા,devotee,,2,consonant skeleton only; may join different people
-PE.ad,Adabhai (Jadeja darbar),Adabhai (Jadeja darbar) | Adabhai,અદાભાઈ,devotee | unknown,local ruler,2,consonant skeleton only; may join different people
 PE.hrcnd,Hirachand the merchant,Hirachand the merchant | Hirachand (vaniya),હીરાચંદ વણિક | હિરચંદ ભક્ત,unknown | devotee,,2,consonant skeleton only; may join different people
 PE.jlmsnh,Raja Jalamsinhji,Raja Jalamsinhji | King Jalamsinh,જાલમસિંહજી | જાલમસિંહ,"ruler | Bhil chief, new follower",,2,consonant skeleton only; may join different people
 PE.prntskl,Prannath Shukla,Prannath Shukla,પ્રાણનાથ શુક્લ,devotee,,2,consonant skeleton only; may join different people
 PE.gndlht,"Hathibhai, king of Gondal","Hathibhai, king of Gondal | Hathibhai, ruler named as of Gondal",હઠીભાઈ,ruler | devotee,,2,consonant skeleton only; may join different people
-PE.mvj,Mavjibhai,Mavjibhai | Mavji Suthar,માવજીભાઈ | માવજી,devotee,"carpenter, nephew of Nishkulanand",2,consonant skeleton only; may join different people
 PE.mhdt,King Mahadatta,King Mahadatta | Raja Mahadatta,મહાદત્ત,ruler,,2,consonant skeleton only; may join different people
 PE.mydv,Mayadevi (king's sister),Mayadevi (king's sister) | Mayadevi,માયાદેવી,unknown | devotee,,2,consonant skeleton only; may join different people
 PE.mhtnrsnh,Narsinh Mehta,Narsinh Mehta,નરસિંહ મહેતા,devotee,Brahmin,2,consonant skeleton only; may join different people
@@ -341,13 +395,11 @@ PE.prvtsv,Shiva and Parvati as ascetic couple,Shiva and Parvati as ascetic coupl
 PE.ktvng,King Khatvanga,King Khatvanga | Khatvang,ખટ્વાંગ | खट्वाङ्गः,ruler | devotee,"landholder of Karyayana, celibate",2,consonant skeleton only; may join different people
 PE.jg,Jagu Bhat,Jagu Bhat | Jaga Bhakta,જગુ ભાટ | જાગાભક્ત,devotee,,2,consonant skeleton only; may join different people
 PE.brhmnsdvrkgl,Gugli Brahmins of Dwarka,Gugli Brahmins of Dwarka,ગુગળી બ્રાહ્મણો,opponent | sceptic,,2,consonant skeleton only; may join different people
-PE.bjnd,Bhajanand,Bhajanand | Bhajananand,ભજનાનંદ | भजनानन्दः,devotee,,2,consonant skeleton only; may join different people
 PE.mtb,Motabha,Motabha,મોટાભા,devotee,"Kshatriya, samadhi-seer | Kshatriya",2,consonant skeleton only; may join different people
 PE.vsnvnd,Vaishnavanand,Vaishnavanand,વૈષ્ણવાનંદ,devotee,,2,consonant skeleton only; may join different people
 PE.indrjt,"Indrajit (brahmin, king's officer)","Indrajit (brahmin, king's officer) | Indrajit",ઇન્દ્રજીત,outsider | official,,2,consonant skeleton only; may join different people
 PE.hrdt,"Hardatt, his son","Hardatt, his son | Hardatt",હરદત્ત,outsider | unknown,,2,consonant skeleton only; may join different people
 PE.sbnsnh,Subhanusinh (king),Subhanusinh (king) | Shobhansinh,શોભાનસિંહ,ruler | devotee,leader from Bundelkhand,2,consonant skeleton only; may join different people
-PE.nj,Naja (parshad),Naja (parshad) | Naja Bhagat,નાજા ભગત,devotee,,2,consonant skeleton only; may join different people
 PE.dvds,Devdas,Devdas | Devdas's friend (vania),,devotee | outsider,,2,consonant skeleton only; may join different people
 PE.arpnd,Arupanand Swami,Arupanand Swami,અરૂપાનંદ સ્વામી,devotee,,2,consonant skeleton only; may join different people
 PE.ntbkt,Nathbhakta (vaishya),Nathbhakta (vaishya) | Nathbhakt,નાથભક્ત,devotee,,2,consonant skeleton only; may join different people
@@ -357,7 +409,6 @@ PE.jgjvnktcmht,"Jagjivan Mehta, minister of Kutch","Jagjivan Mehta, minister of 
 PE.ktcmhmdpth,"Fateh Muhammad, military commander of Kutch","Fateh Muhammad, military commander of Kutch",ફતેમહંમદ જમાદાર,outsider,official,2,consonant skeleton only; may join different people
 PE.mdvsh,Madhav Shah,Madhav Shah,માધવ શાહ,devotee,only follower in the village | merchant host,2,consonant skeleton only; may join different people
 PE.gjkrn,Gajakarna,Gajakarna,ગજકર્ણ,opponent,"Brahmin sorcerer from Telang country, many pupils | sorcerer",2,consonant skeleton only; may join different people
-PE.mnj,Monji Bhakta,Monji Bhakta | Monji,ભક્ત મોનો | મોનજીભાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.vrjynd,Varjyanand Swami,Varjyanand Swami | Varjyanand,વર્જ્યાનંદસ્વામી,devotee,,2,consonant skeleton only; may join different people
 PE.lmblmlj,Sheth Muljibhai of Limbli,Sheth Muljibhai of Limbli,મૂળજીભાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.sgrm,Sagram Bhakta,Sagram Bhakta | Sagram,સગરામ,devotee,,2,consonant skeleton only; may join different people
@@ -366,27 +417,142 @@ PE.vs,Visha the merchant,Visha the merchant | Viso,વીશો | વિસો �
 PE.bjsndrj,Sundarjibhai of Bhuj,Sundarjibhai of Bhuj,સુંદરજીભાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.shb,"Tata Saheb, a southerner","Tata Saheb, a southerner | Saheb (unnamed Englishman)",તાતા સાહેબ | સાહેબ,sceptic | official,,2,consonant skeleton only; may join different people
 PE.ky,Khaiyo,Khaiyo | Rana Kayabhai,ખૈયો | રાણા કાયાભાઈ,devotee | unknown,her brother,2,consonant skeleton only; may join different people
-PE.nrsmhnd,Nrisimhanand (junior),Nrisimhanand (junior) | Nrisimhanand (senior),નૃસિંહાનંદસ્વામી,outsider,,2,consonant skeleton only; may join different people
 PE.jnsnd,Jignasanand,Jignasanand,જિજ્ઞાસાનંદસ્વામી,devotee | unknown,,2,consonant skeleton only; may join different people
 PE.mnkcndprk,Parekh Manekchand,Parekh Manekchand | Manekchand Parekh,માણેકચંદ | માણેકચંદ પારેખ,sceptic,merchant of Sayla,2,consonant skeleton only; may join different people
 PE.vn,Venibhai,Venibhai | Venidas Patel,વેણીભાઈ | વેણીદાસ (editor's bracket),devotee,,2,consonant skeleton only; may join different people
 PE.dvkrsnupdy,Devkrishna Upadhyay,Devkrishna Upadhyay,દેવકૃષ્ણ | દેવકૃષ્ણ ઉપાધ્યાય,devotee,Brahmin of Vadhvan,2,consonant skeleton only; may join different people
-PE.nrs,Narsibhai,Narsibhai,નરસીભાઈ,devotee,,2,consonant skeleton only; may join different people
 PE.blkrsn,Balkrishnadas,Balkrishnadas,બાલકૃષ્ણદાસજી,devotee,,2,consonant skeleton only; may join different people
 PE.vktsng,Vakhatsingh,Vakhatsingh,વખતસંઘજી,ruler,,2,consonant skeleton only; may join different people
+PE.ntstr,Natha Sutar,Natha Sutar,સુતાર નાથા | નાથા સુતાર,devotee,,2,consonant skeleton only; may join different people
+PE.kmj,Khimji,Khimji | Khimji Sheth,ખીમજી | ખીમજી શેઠ,sceptic | opponent,merchant,2,consonant skeleton only; may join different people
+PE.sndrstr,Sundarji Sutar,Sundarji Sutar,સુંદરજીભાઈ,devotee,,2,consonant skeleton only; may join different people
+PE.hrjstr,Hirji Sutar,Hirji Sutar,હીરજીભાઈ,devotee,,2,consonant skeleton only; may join different people
+PE.hrb,Harbai,Harbai,હરબાઈ,devotee,woman leader of an older group,2,consonant skeleton only; may join different people
+PE.hrbm,Harbham Suthar,Harbham Suthar | Harbham,હરભમ સુતાર | હરભમ,devotee,Nadoda Rajput,2,consonant skeleton only; may join different people
+PE.kbrsng,Kubersang,Kubersang,કુબેરસંગ,devotee,,2,consonant skeleton only; may join different people
+PE.mtj,Mataji,Mataji | Mataji (queen of Udaipur),માતાજી,devotee,,2,consonant skeleton only; may join different people
+PE.hnsrj,Hansraj,Hansraj,હંસરાજ,devotee,Gurjar carpenter,2,consonant skeleton only; may join different people
 PE.cmps,Champsi Sheth,Champsi Sheth,ચાંપસી શેઠ,opponent | sceptic,merchant | merchant of Limbdi,2,consonant skeleton only; may join different people
 PE.tlks,Talakshi Sheth,Talakshi Sheth,તળકશી શેઠ | તલકસી શેઠ,opponent | sceptic,merchant | merchant of Limbdi,2,consonant skeleton only; may join different people
 PE.vkt,Vakhatba,Vakhatba,વખતબા,devotee,his sister,2,consonant skeleton only; may join different people
-PE.jgjvnmht,Jagjivan Mehta,Jagjivan Mehta,જગજીવન મહેતો,opponent | official,minister at Bhuj,2,consonant skeleton only; may join different people
-PE.bknbvsr,Bhukhan Bhavsar,Bhukhan Bhavsar,ભૂખણ ભાવસાર,devotee,host,2,consonant skeleton only; may join different people
 PE.kngrsndv,Khengar Sindhav,Khengar Sindhav,ખેંગાર સિંધવ (પટેલ),devotee,,2,consonant skeleton only; may join different people
-PE.amrs,Amarshi,Amarshi,અમરશી,devotee,"bridegroom, later scribe | grandson and scribe",2,consonant skeleton only; may join different people
 PE.mnslt,Muno Salat,Muno Salat,મુનો સલાટ,unknown,mason of Vadhvan | mason,2,consonant skeleton only; may join different people
 PE.skt,Shakta Brahmin (unnamed),Shakta Brahmin (unnamed) | Shakta and other siddhas,शाक्तादयः सिद्धाः,opponent,spell-casters,2,consonant skeleton only; may join different people
 PE.pl,Lalo Palo,Lalo Palo | Phulibai,લાલો પાળો | ફૂલીબાઈ,devotee,personal attendant,2,consonant skeleton only; may join different people
 PE.sndrj,Sundarjibhai,Sundarjibhai,સુંદરજીભાઈ,devotee,host,2,consonant skeleton only; may join different people
 PE.jgnd,Joganand Swami,Joganand Swami,જોગાનંદસ્વામી,devotee,yogi living in the garden,2,consonant skeleton only; may join different people
 PE.gvndlhnrntl,"Govindbhai, Luhana of Renthal","Govindbhai, Luhana of Renthal",ગોવિંદભાઈ,devotee,,2,consonant skeleton only; may join different people
+PE.kmlsvny,Kamalshi Vaniya,Kamalshi Vaniya,કમળશી વાણિયો,devotee,merchant,1,consonant skeleton only; may join different people
+PE.hsnsrdr,Hasanbhai of Sardhar,Hasanbhai of Sardhar,હસનભાઈ,outsider,,1,consonant skeleton only; may join different people
+PE.nrnj,Naranjibhai,Naranjibhai,નારણજીભાઈ,devotee,sculptor,1,consonant skeleton only; may join different people
+PE.btdkn,Kana Soni of Botad,Kana Soni of Botad,કાના સોની,devotee,goldsmith,1,consonant skeleton only; may join different people
+PE.ambrmbnsjl,Ambaram Maharaj of Bhensjal,Ambaram Maharaj of Bhensjal,અંબારામ,devotee,student,1,consonant skeleton only; may join different people
+PE.mlptvd,Mulo of Pithvadi,Mulo of Pithvadi,મુળો,devotee,farmer,1,consonant skeleton only; may join different people
+PE.bmjnbktmother,"Janbai, mother of Kheta and Bhima","Janbai, mother of Kheta and Bhima",જાનબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.kt,Kheto,Kheto,ખેતો,devotee,son,1,consonant skeleton only; may join different people
+PE.jnbsrmltrps,"Janbai, Shrimali Brahmin of Trapas","Janbai, Shrimali Brahmin of Trapas",જાનબાઈ,devotee,sankhya-yogi,1,consonant skeleton only; may join different people
+PE.hrpncdaughter,"Hirubai, Panchuba's daughter","Hirubai, Panchuba's daughter",હીરુબાઈ,,child,1,consonant skeleton only; may join different people
+PE.gdkm,"Khima, carpenter of Gadhada","Khima, carpenter of Gadhada",ખીમા સુતાર,devotee,carpenter,1,consonant skeleton only; may join different people
+PE.ahrgylngl,"Goya, Ahir of Langala","Goya, Ahir of Langala",ગોયા ભગત,,,1,consonant skeleton only; may join different people
+PE.ahrdn,"Dan, Ahir","Dan, Ahir",દાન ભગત,,,1,consonant skeleton only; may join different people
+PE.gvndrmrvupdy,Govindram Upadhyay of Reva,Govindram Upadhyay of Reva,ગોવિંદરામ ઉપાધ્યાય,sceptic,Brahmin,1,consonant skeleton only; may join different people
+PE.bgvngrbvvd,"Bhagvangar, a Bava of Vavdi","Bhagvangar, a Bava of Vavdi",ભગવાનગર,sceptic,ascetic,1,consonant skeleton only; may join different people
+PE.grsvk,"Vaka, Garasia","Vaka, Garasia",વકાભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.bgstpd,Bhago of Satpada,Bhago of Satpada,ભગા ભગત,sceptic,,1,consonant skeleton only; may join different people
+PE.bgvnsnhgrskd,"Bhagvansinh, Garasia of Kukad","Bhagvansinh, Garasia of Kukad",ભગવાનસિંહ,sceptic,,1,consonant skeleton only; may join different people
+PE.hrsnh,Harisinh,Harisinh,હરિસિંહ,sceptic,,1,consonant skeleton only; may join different people
+PE.drlbrmvrmgm,Durlabhram of Viramgam,Durlabhram of Viramgam,દુર્લભરામ,sceptic,Sanskrit scholar,1,consonant skeleton only; may join different people
+PE.kmsvr,Kameshvar,Kameshvar,કામેશ્વર,sceptic,Sanskrit scholar,1,consonant skeleton only; may join different people
+PE.amrltls,Tulsi Dave of Amreli,Tulsi Dave of Amreli,તુલસી દવે,,relative,1,consonant skeleton only; may join different people
+PE.dbrykmptvjl,Khima Dobariya of Pithvajal,Khima Dobariya of Pithvajal,ખીમા ડોબરિયા,sceptic,farmer,1,consonant skeleton only; may join different people
+PE.amdamrlkj,"Amad, a Khoja of Amreli","Amad, a Khoja of Amreli",આમદ,sceptic,,1,consonant skeleton only; may join different people
+PE.kjmkn,"Makan, Khoja","Makan, Khoja",મકન,sceptic,,1,consonant skeleton only; may join different people
+PE.ngrpncrpsnkrmother,"Panchibai, mother of Rupshankar Nagar","Panchibai, mother of Rupshankar Nagar",પાંચીબાઈ,sceptic,,1,consonant skeleton only; may join different people
+PE.bnjnjvdrjv,"Jiva, Bania of Zinzavadar","Jiva, Bania of Zinzavadar",જીવો શેઠ,sceptic,shopkeeper,1,consonant skeleton only; may join different people
+PE.mtumrl,Mota Bhakta of Umrala,Mota Bhakta of Umrala,મોટા ભક્ત,devotee,Brahmin,1,consonant skeleton only; may join different people
+PE.hrnvd,Hira Sheth of Navda,Hira Sheth of Navda,હીરા શેઠ,devotee,"merchant, temple builder",1,consonant skeleton only; may join different people
+PE.hrjnson,"Jhina, Hira's son","Jhina, Hira's son",ઝીણાભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.bmnvgrsnrj,"Naruji, Garasia of Bamanva","Naruji, Garasia of Bamanva",નારુજી,devotee,landholder,1,consonant skeleton only; may join different people
+PE.brhmnskdvlumrt,Khedaval Brahmins of Umreth,Khedaval Brahmins of Umreth,ખેડાવાળ બ્રાહ્મણો,sceptic,Brahmin,1,consonant skeleton only; may join different people
+PE.sklsmb,Shambhu Shukla,Shambhu Shukla,શંભુ શુક્લ,devotee,priest,1,consonant skeleton only; may join different people
+PE.krsnldkbrother,"Karsanji, bard, Ladkibai's brother","Karsanji, bard, Ladkibai's brother",કરશનજી ભાટ,devotee,bard,1,consonant skeleton only; may join different people
+PE.klbls,"Khalbalsha, a fakir","Khalbalsha, a fakir",ખલબલશા,sceptic,fakir,1,consonant skeleton only; may join different people
+PE.ahrhrjmbd,"Hira, Ahir of Jambuda","Hira, Ahir of Jambuda",હીરા આયર,devotee,,1,consonant skeleton only; may join different people
+PE.vhrl,Viharilalji,Viharilalji,વિહારીલાલજી,devotee,acharya,1,consonant skeleton only; may join different people
+PE.agrjdngrv,Agroji of Dangarva,Agroji of Dangarva,અગરોજી,devotee,landholder,1,consonant skeleton only; may join different people
+PE.amrj,"Amroji, nephew","Amroji, nephew",અમરોજી,devotee,landholder,1,consonant skeleton only; may join different people
+PE.prstmrjk,Purushottam of Rojka,Purushottam of Rojka,પુરુષોત્તમ ખાખદાસ,devotee,Brahmin,1,consonant skeleton only; may join different people
+PE.svsnkr,Shivshankar,Shivshankar,શિવશંકર,devotee,,1,consonant skeleton only; may join different people
+PE.mldnrpdy,Moldan Refadiya,Moldan Refadiya,મોળદાન રેફડિયો,devotee,,1,consonant skeleton only; may join different people
+PE.jtmny,Jetha Maniya,Jetha Maniya,જેઠા માણિયા,devotee,,1,consonant skeleton only; may join different people
+PE.jtprrmb,Rambai of Jetpur,Rambai of Jetpur,રામબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.stb,Sitbai,Sitbai,સીતબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.jsmt,Jasmat Patel,Jasmat Patel,જસમત,devotee,,1,consonant skeleton only; may join different people
+PE.htyptgr,Hathiya Patgar,Hathiya Patgar,હાથિયો પટગર,devotee,,1,consonant skeleton only; may join different people
+PE.kmr,Kamarbai,Kamarbai,કમરબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.smvdr,Shambai of Vadodara,Shambai of Vadodara,શામબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.bnjmt,Bhanji Meto,Bhanji Meto,ભાણજી મેતો,unknown,,1,consonant skeleton only; may join different people
+PE.jsmn,Mona Joshi,Mona Joshi,મોના જોશી,devotee,,1,consonant skeleton only; may join different people
+PE.hrvny,Hiro Vaniya,Hiro Vaniya,હીરો વાણિયો,devotee,,1,consonant skeleton only; may join different people
+PE.hlydmvj,Mavji of Haliyad,Mavji of Haliyad,માવજી,devotee,,1,consonant skeleton only; may join different people
+PE.jdvtrvd,Jadavji Travadi,Jadavji Travadi,જાદવજી ત્રવાડી,devotee,,1,consonant skeleton only; may join different people
+PE.mtrm,Motiram,Motiram,મોતીરામ,devotee,,1,consonant skeleton only; may join different people
+PE.brtjgrp,Jagrup Barot,Jagrup Barot,જગરૂપ બારોટ,devotee,,1,consonant skeleton only; may join different people
+PE.bmnykrsn,Karsan Bamniya,Karsan Bamniya,કરશન બામણિયો,devotee,,1,consonant skeleton only; may join different people
+PE.mslm,Muslim neighbour,Muslim neighbour,મુસલમાન,outsider,,1,consonant skeleton only; may join different people
+PE.vkrms,Vikramshi Khachar,Vikramshi Khachar,વિક્રમશી ખાચર,devotee,,1,consonant skeleton only; may join different people
+PE.mnsr,Mansur Khachar,Mansur Khachar,માણસુર ખાચર,devotee,,1,consonant skeleton only; may join different people
+PE.vj,Vajibai,Vajibai,વજીબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.gmrhj,Haja Gamaro,Haja Gamaro,હાજો ગમારો,devotee,,1,consonant skeleton only; may join different people
+PE.bvknds,Kandas of Buva,Kandas of Buva,કાનદાસ,sceptic,,1,consonant skeleton only; may join different people
+PE.ktdptvl,Pithavala of Kotda,Pithavala of Kotda,પીઠાવાળા,outsider,,1,consonant skeleton only; may join different people
+PE.cndgdrncd,Ranchhodji of Chandgadh,Ranchhodji of Chandgadh,રણછોડજી મહારાજ,devotee,,1,consonant skeleton only; may join different people
+PE.andwife,Anandji's wife,Anandji's wife,આણંદજીની ઘરવાળી,hostile,,1,consonant skeleton only; may join different people
+PE.andsngd,Anandji Sanghedia,Anandji Sanghedia,આણંદજી સુતાર,devotee,,1,consonant skeleton only; may join different people
+PE.mngrlnvb,Nawab of Mangrol,Nawab of Mangrol,માંગરોળના નવાબ,outsider,,1,consonant skeleton only; may join different people
+PE.kmbrptmbr,Pitambar Kumbhar,Pitambar Kumbhar,પીતાંબર કુંભાર,devotee,,1,consonant skeleton only; may join different people
+PE.brhnprmtrm,Motiram of Burhanpur,Motiram of Burhanpur,મોતીરામ,devotee,,1,consonant skeleton only; may join different people
+PE.bngrs,"Bhanabhai, Girasia","Bhanabhai, Girasia",ભાણાભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.bhcr,Bahechar Patel,Bahechar Patel,બહેચર પટેલ,devotee,,1,consonant skeleton only; may join different people
+PE.kn,Kana Patel (later Kandanand),Kana Patel (later Kandanand),કાનાભાઈ પટેલ,unknown,,1,consonant skeleton only; may join different people
+PE.ksrm,Kashiram brahman,Kashiram brahman,કાશીરામ,outsider,owner of Mahabharata manuscript,1,consonant skeleton only; may join different people
+PE.pc,Pocho Bhakta,Pocho Bhakta,પોચા ભક્ત,sceptic,pupil,1,consonant skeleton only; may join different people
+PE.bnj,Bhanji Vyas,Bhanji Vyas,ભાણજી વ્યાસ,devotee,pupil,1,consonant skeleton only; may join different people
+PE.krsnrm,Krishnaram Shastri,Krishnaram Shastri,કૃષ્ણારામ શાસ્ત્રી,devotee,scholar,1,consonant skeleton only; may join different people
+PE.andbvjptdr,Bavajibhai Patidar of Anand,Bavajibhai Patidar of Anand,બાવાજીભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.rjrm,Shastri Rajaram,Shastri Rajaram,શાસ્ત્રી રાજારામ,devotee,student,1,consonant skeleton only; may join different people
+PE.blnt,Shastri Bholanath,Shastri Bholanath,શાસ્ત્રી ભોળાનાથ,devotee,student,1,consonant skeleton only; may join different people
+PE.blptdr,Bhulo Bhagat Patidar,Bhulo Bhagat Patidar,ભુલો ભગત,devotee,,1,consonant skeleton only; may join different people
+PE.rjksvsnkr,Shivshankar of Rojka,Shivshankar of Rojka,શિવશંકર ભક્ત,devotee,,1,consonant skeleton only; may join different people
+PE.gvndkrd,Govindji brahman of Kharad,Govindji brahman of Kharad,ગોવિંદજી,outsider,Jagannath worshipper,1,consonant skeleton only; may join different people
+PE.dlrgrsypj,Pujabhai Garasiya of Dholera,Pujabhai Garasiya of Dholera,પુજાભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.hmrj,Hemraj Sheth,Hemraj Sheth,હેમરાજ શેઠ,outsider,"royal physician, Vaishnav leader",1,consonant skeleton only; may join different people
+PE.pjs,Pujasha,Pujasha,પુજાશા,devotee,son,1,consonant skeleton only; may join different people
+PE.trmbknt,Trambaknath,Trambaknath,ત્રંબકનાથ,devotee,student,1,consonant skeleton only; may join different people
+PE.ap,Appa Shastri,Appa Shastri,આપાશાસ્ત્રી,outsider,teacher,1,consonant skeleton only; may join different people
+PE.ksyptdrptld,"Kasiyaji Patidar, amin of Petlad","Kasiyaji Patidar, amin of Petlad",કસીયાજી,opponent,official,1,consonant skeleton only; may join different people
+PE.rmcndrvdr,Ramchandra vaidya of Vadodara,Ramchandra vaidya of Vadodara,રામચંદ્ર વૈદ,outsider,physician,1,consonant skeleton only; may join different people
+PE.htnlvnmljmly,Mulji Luvana of Maliya-Hatina,Mulji Luvana of Maliya-Hatina,મૂળજી,outsider,thief,1,consonant skeleton only; may join different people
+PE.klvdy,Kalu Vavadiya,Kalu Vavadiya,કાળુ વાવડિયા,devotee,,1,consonant skeleton only; may join different people
+PE.ngrrngl,"Rangildas, Nagar official","Rangildas, Nagar official",રંગીલદાસ,official,,1,consonant skeleton only; may join different people
+PE.nbvd,"Nanbha, Darbar of Vavdi","Nanbha, Darbar of Vavdi",નાનભા,unknown,,1,consonant skeleton only; may join different people
+PE.amcnd,Amichand Sheth,Amichand Sheth,અમીચંદ શેઠ,devotee,,1,consonant skeleton only; may join different people
+PE.rlyt,Raliyatba,Raliyatba,રળિયાતબા,devotee,,1,consonant skeleton only; may join different people
+PE.ntsrml,Nathu Shrimali,Nathu Shrimali,નથુ શ્રીમાળી,unknown,,1,consonant skeleton only; may join different people
+PE.jsnkr,Jeshankar,Jeshankar,જેશંકર,devotee,,1,consonant skeleton only; may join different people
+PE.ambgvnd,Govind Amba Sheth,Govind Amba Sheth,ગોવિંદ આંબા,mixed,merchant,1,consonant skeleton only; may join different people
+PE.grdrvny,Girdhar Vaniya,Girdhar Vaniya,ગિરધર વાણિયો,devotee,,1,consonant skeleton only; may join different people
+PE.andbvsr,Anand Bhavsar,Anand Bhavsar,આણંદ ભાવસાર,devotee,,1,consonant skeleton only; may join different people
+PE.gypjson,Pujo son of Goyo,Pujo son of Goyo,પુજો,devotee,farmer,1,consonant skeleton only; may join different people
+PE.dl,Dala Patel,Dala Patel,દલા પટેલ,devotee,,1,consonant skeleton only; may join different people
+PE.cdhrsnkr,Harishankar of Chuda,Harishankar of Chuda,હરિશંકર,opponent,rival holy man,1,consonant skeleton only; may join different people
+PE.bvngruj,"Gaga Oza (Gaurishankar), diwan of Bhavnagar","Gaga Oza (Gaurishankar), diwan of Bhavnagar",ગગા ઓઝા,outsider,official,1,consonant skeleton only; may join different people
+PE.bktvlbktr,Kothari Bhaktivallabhdas,Kothari Bhaktivallabhdas,ભક્તિવલ્લભદાસજી,devotee,temple storekeeper,1,consonant skeleton only; may join different people
+PE.acryvhrl,Acharya Viharilalji,Acharya Viharilalji,વિહારીલાલજી મહારાજ,devotee,acharya,1,consonant skeleton only; may join different people
+PE.arjnstvr,Arjan Sathvara,Arjan Sathvara,અરજણ સથવારા,unknown,,1,consonant skeleton only; may join different people
+PE.kmnug,Uga Khuman,Uga Khuman,ઉગા ખુમાણ,opponent,landholder,1,consonant skeleton only; may join different people
+PE.ambdvs,"Devshi Bhagat, blacksmith of Amba","Devshi Bhagat, blacksmith of Amba",દેવશીભગત,devotee,lohar,1,consonant skeleton only; may join different people
+PE.dvrj,Devraj Patel,Devraj Patel,દેવરાજ,devotee,,1,consonant skeleton only; may join different people
 PE.symjs,Syamjasi,Syamjasi,સયામજસી,outsider,Jeram's mother,1,consonant skeleton only; may join different people
 PE.bvstrm,Sitaram Bawa,Sitaram Bawa,સીતારામ બાવો,outsider,servant of the Lakshminarayan temple,1,consonant skeleton only; may join different people
 PE.klynsrdr,Kalyandas of Sardhar,Kalyandas of Sardhar,કલ્યાણદાસ,unknown,head of the Margi house,1,consonant skeleton only; may join different people
@@ -412,7 +578,6 @@ PE.ahmdbdgngrm,"Gangaram, goldsmith of Ahmedabad","Gangaram, goldsmith of Ahmeda
 PE.bmrlpgtk,Takha Pagi of Bamroli,Takha Pagi of Bamroli,તખા પગી,devotee,village watchman,1,consonant skeleton only; may join different people
 PE.ajbdlr,Ajuba of Dholera,Ajuba of Dholera,અજુબા,devotee,,1,consonant skeleton only; may join different people
 PE.krm,Karim Bhagat,Karim Bhagat,કરીમ ભગત,devotee,cart driver,1,consonant skeleton only; may join different people
-PE.bdlbn,Bhan Khachar of Bhadli,Bhan Khachar of Bhadli,ભાણ ખાચર,opponent,landholder,1,consonant skeleton only; may join different people
 PE.brhnprbvj,Bhavjibhai of Burhanpur,Bhavjibhai of Burhanpur,ભવજીભાઈ,sceptic,Brahmakshatriya,1,consonant skeleton only; may join different people
 PE.dsrglj,Galuji of Dadusar,Galuji of Dadusar,ગલુજી,devotee,Rajput,1,consonant skeleton only; may join different people
 PE.jmnumrt,Jamnabai of Umreth,Jamnabai of Umreth,જમનાબાઈ,devotee,,1,consonant skeleton only; may join different people
@@ -426,7 +591,6 @@ PE.albyrjsdn,Ala Khachar of Jasdan-Bhoyra,Ala Khachar of Jasdan-Bhoyra,આલો
 PE.al,Alo Khachar (footnote: the Vajsur Khachar of other books),Alo Khachar (footnote: the Vajsur Khachar of other books),આલો ખાચર,ruler,chief of Jasdan,1,consonant skeleton only; may join different people
 PE.bprtn,Bapu Ratanji,Bapu Ratanji,બાપુ રતનજી,devotee,,1,consonant skeleton only; may join different people
 PE.kbd,Khabad,Khabad,ખબડ,opponent,,1,consonant skeleton only; may join different people
-PE.vjb,Vajiba,Vajiba,વજીબા,devotee,,1,consonant skeleton only; may join different people
 PE.aklbrhmndsvrnd,Akhilbrahmandeshwaranand Swami,Akhilbrahmandeshwaranand Swami,અખિલબ્રહ્માંડેશ્વરાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.prbvnd,Prabhavanand Swami,Prabhavanand Swami,પ્રભવાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.bk,Bhikhabhai,Bhikhabhai,ભીખાભાઈ,unknown,farmer of Chitravadi,1,consonant skeleton only; may join different people
@@ -444,7 +608,6 @@ PE.rsdnt,Resident ascetics (unnamed),Resident ascetics (unnamed),,outsider,pract
 PE.srynryn,Suryanarayan,Suryanarayan,સૂર્યનારાયણ,unknown,,1,consonant skeleton only; may join different people
 PE.cvhrds,Cowherds (unnamed),Cowherds (unnamed),,outsider,,1,consonant skeleton only; may join different people
 PE.rvl,Rival siddhas (unnamed),Rival siddhas (unnamed),,opponent,tantric mantra practitioners,1,consonant skeleton only; may join different people
-PE.tlng,Telang Brahmin (unnamed),Telang Brahmin (unnamed),વિપ્ર તૈલંગ,outsider,"learned in Veda, shastra and purana",1,consonant skeleton only; may join different people
 PE.armdsvvmvsnv,"Armed ascetics, Shaiva, Vaishnava and Vami (unnamed)","Armed ascetics, Shaiva, Vaishnava and Vami (unnamed)",,opponent,,1,consonant skeleton only; may join different people
 PE.mns,King of Manasa (unnamed),King of Manasa (unnamed),,ruler,,1,consonant skeleton only; may join different people
 PE.asrsmns,Asuras of Manasa (unnamed),Asuras of Manasa (unnamed),,opponent,,1,consonant skeleton only; may join different people
@@ -463,7 +626,6 @@ PE.jytsister,Joyto's sister (unnamed),Joyto's sister (unnamed),,devotee,,1,conso
 PE.dylj,"Dyalji (carpenter, Suthar)","Dyalji (carpenter, Suthar)",દ્યાળજી / દયાળજી,devotee,carpenter,1,consonant skeleton only; may join different people
 PE.ng,"Nag (goldsmith, Soni)","Nag (goldsmith, Soni)",નાગ,devotee,goldsmith,1,consonant skeleton only; may join different people
 PE.mlvhr,"Mullaji, a Vohra / 'Yavan' (unnamed)","Mullaji, a Vohra / 'Yavan' (unnamed)",મુલાંજી / વોરો,opponent,,1,consonant skeleton only; may join different people
-PE.knj,"Kanji (Kansara, coppersmith)","Kanji (Kansara, coppersmith)",કાનજી,devotee,coppersmith/brazier,1,consonant skeleton only; may join different people
 PE.htb,Hetbai (Brahmin woman),Hetbai (Brahmin woman),હેતબાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.jkrn,Jekarna (Kanbi),Jekarna (Kanbi),જેકર્ણ,devotee,,1,consonant skeleton only; may join different people
 PE.jkrnwife,Jekarna's wife (unnamed),Jekarna's wife (unnamed),,devotee,,1,consonant skeleton only; may join different people
@@ -492,7 +654,6 @@ PE.ksrskr,"Keshar (Kesharbai), niece of Sakarbai","Keshar (Kesharbai), niece of 
 PE.skvl,"Sheikh Valibhai (Muslim, outcaste for his satsang)","Sheikh Valibhai (Muslim, outcaste for his satsang)",શેખ વલિભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.urcrd,Orchard/field watchman (unnamed),Orchard/field watchman (unnamed),,outsider,,1,consonant skeleton only; may join different people
 PE.prsns,Persons in samadhi (unnamed),Persons in samadhi (unnamed),,devotee,,1,consonant skeleton only; may join different people
-PE.smj,"Shamji, his brother","Shamji, his brother",શામજી,devotee,,1,consonant skeleton only; may join different people
 PE.vynktrm,"Vyankatram, friend of the father","Vyankatram, friend of the father",વ્યંકટરામ,sceptic,,1,consonant skeleton only; may join different people
 PE.jnsvrvynktrmbrother,"Jnaneshwar, Vyankatram's brother","Jnaneshwar, Vyankatram's brother",જ્ઞાનેશ્વર,sceptic,,1,consonant skeleton only; may join different people
 PE.brhnpr,"Burhanpur pilgrims (men, women, old, children; unnamed)","Burhanpur pilgrims (men, women, old, children; unnamed)",,devotee,,1,consonant skeleton only; may join different people
@@ -504,10 +665,8 @@ PE.ksrprntfather,"Keshar, father of Prannath (Kabirpanthi)","Keshar, father of P
 PE.ksrwife,Keshar's wife (unnamed),Keshar's wife (unnamed),,unknown,,1,consonant skeleton only; may join different people
 PE.kndsksfather,"Kandas, father of Kashidas","Kandas, father of Kashidas",કાનદાસ,sceptic,,1,consonant skeleton only; may join different people
 PE.mgvtrd,Third possessed man of Meghva (unnamed),Third possessed man of Meghva (unnamed),,unknown,,1,consonant skeleton only; may join different people
-PE.dntjmndaughter,"Jamuna, daughter of Dinanath Bhatt","Jamuna, daughter of Dinanath Bhatt",જમુના,unknown,,1,consonant skeleton only; may join different people
 PE.stsngsvsngr,Satsangis of Visnagar (unnamed),Satsangis of Visnagar (unnamed),,devotee,,1,consonant skeleton only; may join different people
 PE.mv,"Mavo (tailor, not a satsangi)","Mavo (tailor, not a satsangi)",માવો,outsider,,1,consonant skeleton only; may join different people
-PE.pr,"Puribai, an old woman","Puribai, an old woman",પૂરીબાઈ,unknown,,1,consonant skeleton only; may join different people
 PE.avdprsd,"Avadhprasad (Ayodhyaprasad), adopted son/acharya","Avadhprasad (Ayodhyaprasad), adopted son/acharya",અવધ્યપ્રસાદ,devotee,,1,consonant skeleton only; may join different people
 PE.myrtn,"Ratan, Miya and other parshads (attendants)","Ratan, Miya and other parshads (attendants)",રત્નમિયાદિ,devotee,,1,consonant skeleton only; may join different people
 PE.mrng,Mourning devotees (unnamed),Mourning devotees (unnamed),,devotee,,1,consonant skeleton only; may join different people
@@ -522,15 +681,10 @@ PE.agrjdbdngrv,Dabhi Agraji of Dangarva,Dabhi Agraji of Dangarva,ડાભી �
 PE.jnsv,Shiv Jani,Shiv Jani,શિવ જાની,devotee,,1,consonant skeleton only; may join different people
 PE.bvprbtgrrn,"Prabhatgar, Bava of Ranu","Prabhatgar, Bava of Ranu",પ્રભાતગર,sceptic,ascetic,1,consonant skeleton only; may join different people
 PE.bvnsnkrvs,"Bhavanishankar, Brahmin of Vaso","Bhavanishankar, Brahmin of Vaso",ભવાનીશંકર,sceptic,,1,consonant skeleton only; may join different people
-PE.gvnd,Govind Swami,Govind Swami,ગોવિંદસ્વામી,devotee,monk,1,consonant skeleton only; may join different people
-PE.gngm,Gangama,Gangama,ગંગામા,devotee,cook,1,consonant skeleton only; may join different people
-PE.ndtkr,Nandu Thakar,Nandu Thakar,નંદુ ઠાકર,devotee,host at Umreth,1,consonant skeleton only; may join different people
 PE.dbnrgnt,Patel Raghunathdas of Dabhan,Patel Raghunathdas of Dabhan,રઘુનાથદાસ,devotee,landholder,1,consonant skeleton only; may join different people
-PE.tj,Tejabhai,Tejabhai,તેજાભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.rysng,Raysangji,Raysangji,રાયસંગજી,devotee,Raja of Vansda,1,consonant skeleton only; may join different people
 PE.bvglbgr,Gulabgar Bavo,Gulabgar Bavo,ગુલાબગર બાવો,sceptic,ascetic,1,consonant skeleton only; may join different people
 PE.jtmht,Jita Mehta,Jita Mehta,જીતા મહેતા,outsider,leading merchant of Vadnagar,1,consonant skeleton only; may join different people
-PE.nvbsrt,Nawab of Surat,Nawab of Surat,નવાબ સાહેબ,ruler,,1,consonant skeleton only; may join different people
 PE.jvnshb,Javan Sahib,Javan Sahib,જવન સાહેબ,official,,1,consonant skeleton only; may join different people
 PE.pjsister,Pujabhai's sister,Pujabhai's sister,પુજાભાઈની બોન,devotee,,1,consonant skeleton only; may join different people
 PE.nrynd,Narayananand Swami,Narayananand Swami,નારાયણાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
@@ -539,7 +693,6 @@ PE.bndyml,Mulubhai Bandhiya,Mulubhai Bandhiya,,devotee,,1,consonant skeleton onl
 PE.brvd,Bharvad herdsman,Bharvad herdsman,,outsider,,1,consonant skeleton only; may join different people
 PE.dbdngrv,Dangarva Dabhi,Dangarva Dabhi,,devotee,,1,consonant skeleton only; may join different people
 PE.bshb,Bhausaheb,Bhausaheb,,official,,1,consonant skeleton only; may join different people
-PE.prgjwife,Pragji's wife,Pragji's wife,,devotee,,1,consonant skeleton only; may join different people
 PE.dnjstr,Dhanji Sutar,Dhanji Sutar,,devotee,,1,consonant skeleton only; may join different people
 PE.rvjstr,Ravji Sutar,Ravji Sutar,,devotee,,1,consonant skeleton only; may join different people
 PE.gnc,Ghanchi,Ghanchi,,outsider,,1,consonant skeleton only; may join different people
@@ -607,7 +760,6 @@ PE.hrbpncdaughter,"Hirbai, daughter of Panchubai","Hirbai, daughter of Panchubai
 PE.mhmdpr,"Pir Mahmad, horse-dealer","Pir Mahmad, horse-dealer",પીર મહમદ,other-faith,horse-dealer,1,consonant skeleton only; may join different people
 PE.mslmsk,"Shekhji, a Muslim follower","Shekhji, a Muslim follower",શેખજી,devotee,,1,consonant skeleton only; may join different people
 PE.krmmtsrdr,"Moto Karim, oil-presser of Sardhar, their uncle","Moto Karim, oil-presser of Sardhar, their uncle",મોટો કરીમ,other-faith,,1,consonant skeleton only; may join different people
-PE.gngrmjtml,Jethimal Gangaram,Jethimal Gangaram,જેઠીમલ ગંગારામ,unknown,court wrestler of Bhuj,1,consonant skeleton only; may join different people
 PE.alrk,Allarakha,Allarakha,અલ્લારખાં,opponent,leader of the ruler's guards,1,consonant skeleton only; may join different people
 PE.srk,Sairakha,Sairakha,સાંઈરખો,opponent,,1,consonant skeleton only; may join different people
 PE.bvngr,Ruler of Bhavnagar (Vajesinh),Ruler of Bhavnagar (Vajesinh),ભાવનગરના રાજા (વજેસંગજી),opponent,ruler,1,consonant skeleton only; may join different people
@@ -622,7 +774,6 @@ PE.dbry,Raya Dabhi,Raya Dabhi,રયો ડાભી,devotee,,1,consonant skelet
 PE.mtrptgr,Matara Patgar,Matara Patgar,માતરો પટગર,devotee,,1,consonant skeleton only; may join different people
 PE.byrvsr,Vasur Khachar of Bhoyra,Vasur Khachar of Bhoyra,વસુર ખાચર,opponent,chief,1,consonant skeleton only; may join different people
 PE.dlgd,Godad Dhadhal,Godad Dhadhal,ગોદડ ધાધલ,devotee,,1,consonant skeleton only; may join different people
-PE.dsml,Mali Doshi,Mali Doshi,માલી ડોશી,devotee,,1,consonant skeleton only; may join different people
 PE.bgdjs,Jasa Khachar of Bagad,Jasa Khachar of Bagad,જસા ખાચર,devotee,chief,1,consonant skeleton only; may join different people
 PE.brdbshb,"Babasaheb, minister of Baroda","Babasaheb, minister of Baroda",બાબાસાહેબ,opponent,minister,1,consonant skeleton only; may join different people
 PE.pm,Pama the potter,Pama the potter,પામો કુંભાર,devotee,,1,consonant skeleton only; may join different people
@@ -637,7 +788,6 @@ PE.bddl,Budha Dhadhal,Budha Dhadhal,બુઢો ધાધલ,opponent,"kinsman,
 PE.jgl,"Jugal, Brahmin boy","Jugal, Brahmin boy",જુગલ,unknown,,1,consonant skeleton only; may join different people
 PE.kdv,Kadvabhai,Kadvabhai,કડવાભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.lvngyvrj,Virji Lavingiya,Virji Lavingiya,વિરજી લવિંગિયા,unknown,clerk of Ebhal Khachar,1,consonant skeleton only; may join different people
-PE.vrjwife,"Virji's wife, unnamed","Virji's wife, unnamed",વિરજીની સ્ત્રી,devotee,,1,consonant skeleton only; may join different people
 PE.hmsh,Hemo Shah,Hemo Shah,હેમો શા,outsider,Jain merchant,1,consonant skeleton only; may join different people
 PE.dvjgsly,Devji Gosaliya,Devji Gosaliya,દેવજી ગોસલિયા,opponent,Jain merchant,1,consonant skeleton only; may join different people
 PE.btdhrb,Hirbai of Botad,Hirbai of Botad,હીરબાઈ,devotee,,1,consonant skeleton only; may join different people
@@ -702,9 +852,7 @@ PE.rmcndrvdy,Ramchandra Vaidya,Ramchandra Vaidya,રામચંદ્ર વૈ
 PE.amrptgr,Amara Patgir,Amara Patgir,અમરા પટગીર,devotee,,1,consonant skeleton only; may join different people
 PE.hrsrptgr,Harsur Patgir (son),Harsur Patgir (son),હરસુર પટગીર,devotee,,1,consonant skeleton only; may join different people
 PE.ajbpnjsister,"Ajuba, sister of darbar Punjabhai","Ajuba, sister of darbar Punjabhai",અજુબા,devotee,,1,consonant skeleton only; may join different people
-PE.gvndnd,Govindanand Swami,Govindanand Swami,ગોવિંદાનંદ સ્વામી,devotee,letter carrier,1,consonant skeleton only; may join different people
 PE.jskn,Jaskin saheb,Jaskin saheb,જાસ્કિન સાહેબ,official,English officer,1,consonant skeleton only; may join different people
-PE.bjdvrm,"Devrambhai, carpenter-watchmaker of Bhuj","Devrambhai, carpenter-watchmaker of Bhuj",દેવરામભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.nrynj,Narayanjibhai (Devram's brother),Narayanjibhai (Devram's brother),નારાયણજીભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.bktprmvt,Premvati / Bhakti (mother),Premvati / Bhakti (mother),પ્રેમવતી / ભકિતદેવી,devotee,,1,consonant skeleton only; may join different people
 PE.vjdn,Vajdin (ruler of Mangrol),Vajdin (ruler of Mangrol),વજદીન,ruler,,1,consonant skeleton only; may join different people
@@ -791,7 +939,6 @@ PE.tjvt,Tejovati,Tejovati,,devotee,,1,consonant skeleton only; may join differen
 PE.jnt,Jananti (kshatriya woman),Jananti (kshatriya woman),,devotee,,1,consonant skeleton only; may join different people
 PE.jtrm,Joitaram (brahmin),Joitaram (brahmin),,devotee,,1,consonant skeleton only; may join different people
 PE.pndtrm,Panditram (brahmin),Panditram (brahmin),,devotee,,1,consonant skeleton only; may join different people
-PE.sj,Sejibai,Sejibai,સેજીબાઈ,outsider,,1,consonant skeleton only; may join different people
 PE.lksmdt,"Lakshmidatt, a Brahmin","Lakshmidatt, a Brahmin",લક્ષ્મીદત્ત,devotee,,1,consonant skeleton only; may join different people
 PE.ksvrm,Keshavram,Keshavram,કેશવરામ,opponent,diwan of Visnagar,1,consonant skeleton only; may join different people
 PE.bldv,Baldev,Baldev,બળદેવ,devotee,Brahmin host,1,consonant skeleton only; may join different people
@@ -803,12 +950,10 @@ PE.snkyg,Sankhyayogi woman whose husband had died,Sankhyayogi woman whose husban
 PE.jtpg,Joita Pagi,Joita Pagi,જોઈતા પગી,devotee,poor landholder of Utavada,1,consonant skeleton only; may join different people
 PE.bvngrks,Kashi Bhakta of Bhavnagar,Kashi Bhakta of Bhavnagar,કાશી ભક્ત,opponent,owner of a Mahabharata manuscript,1,consonant skeleton only; may join different people
 PE.hrhryndprsndsrvnvsndvjytmnd,"Hariharyanand, Vijayatmanand, Sarvanivasanand, Purushanand","Hariharyanand, Vijayatmanand, Sarvanivasanand, Purushanand",,devotee,,1,consonant skeleton only; may join different people
-PE.ksv,Sadhu Keshavdas,Sadhu Keshavdas,કેશવદાસજી,devotee,,1,consonant skeleton only; may join different people
 PE.djptdr,Patidar Dajibhai,Patidar Dajibhai,દાજીભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.ngdksr,Sura Bhakta of Nagadka,Sura Bhakta of Nagadka,સુરા ભક્ત,devotee,,1,consonant skeleton only; may join different people
 PE.krsnrmprsnd,"Purushanand, Shastri Krishnaram","Purushanand, Shastri Krishnaram",,devotee,,1,consonant skeleton only; may join different people
 PE.ksptld,Kashiabhai of Petlad,Kashiabhai of Petlad,કશિયાભાઈ,official,,1,consonant skeleton only; may join different people
-PE.vdtrnd,Vidhatranand Swami,Vidhatranand Swami,વિધાત્રાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.hrjpl,Harji Pala,Harji Pala,હરજી પાળો,devotee,,1,consonant skeleton only; may join different people
 PE.hrjmnj,Monji and Harji,Monji and Harji,મોનજી,devotee,,1,consonant skeleton only; may join different people
 PE.ajmtn,Ajobhai of Methan (later Purnanand),Ajobhai of Methan (later Purnanand),પૂર્ણાનંદસ્વામી,outsider,,1,consonant skeleton only; may join different people
@@ -819,8 +964,6 @@ PE.jnjtpr,Jain laymen of Jetpur,Jain laymen of Jetpur,,sceptic,,1,consonant skel
 PE.jnmother,Zinabhai's mother,Zinabhai's mother,,devotee,,1,consonant skeleton only; may join different people
 PE.ahmdbdshb,Bhau Saheb of Ahmedabad,Bhau Saheb of Ahmedabad,ભાઉ સાહેબ,ruler,,1,consonant skeleton only; may join different people
 PE.gvlyjt,Jetha Govaliyo,Jetha Govaliyo,જેઠો ગોવાળિયો,opponent,,1,consonant skeleton only; may join different people
-PE.bgptvd,Bhago of Pithvadi,Bhago of Pithvadi,ભગો,devotee,,1,consonant skeleton only; may join different people
-PE.prsnd,Purushanand,Purushanand,પુરુષાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.mtnpnj,Punjabhai of Methan,Punjabhai of Methan,પૂજાભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.gbknptmrvr,"Gebi, Marwari Kanphata ascetic","Gebi, Marwari Kanphata ascetic",ગેબી,opponent,,1,consonant skeleton only; may join different people
 PE.krlmnrbkt,Patel Manorbhakta of Kharol,Patel Manorbhakta of Kharol,મનોરભક્ત,devotee,,1,consonant skeleton only; may join different people
@@ -831,7 +974,6 @@ PE.srdrnd,Shridharanand,Shridharanand,શ્રીધરાનંદસ્વા
 PE.bndyjhj,Jehaji of Bandhiya,Jehaji of Bandhiya,જેહાજી,devotee,,1,consonant skeleton only; may join different people
 PE.jslklnvd,Lakha Joshi of Lunawada,Lakha Joshi of Lunawada,લખા જોશી,devotee,,1,consonant skeleton only; may join different people
 PE.prstm,Purushottam,Purushottam,પુરુષોત્તમ,devotee,,1,consonant skeleton only; may join different people
-PE.btdsvl,Shivlalbhai of Botad,Shivlalbhai of Botad,શીવલાલભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.smbvyr,Patel Shambhudas of Vyar,Patel Shambhudas of Vyar,શંભુદાસ,devotee,,1,consonant skeleton only; may join different people
 PE.nrgn,Nirgundas (author),Nirgundas (author),નિર્ગુણદાસ,devotee,,1,consonant skeleton only; may join different people
 PE.ndsryrm,Suryaram of Nadiad,Suryaram of Nadiad,સૂર્યરામ,devotee,,1,consonant skeleton only; may join different people
@@ -849,8 +991,6 @@ PE.srptvmnsvm,Shripat Vamanswami,Shripat Vamanswami,શ્રીપાતવા�
 PE.vsr,Vasur Khachar,Vasur Khachar,વાસુર ખાચર,sceptic,,1,consonant skeleton only; may join different people
 PE.prmgynd,Paramgyananand,Paramgyananand,પરમજ્ઞાનાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.vrndvn,Vrindavandas,Vrindavandas,વૃંદાવનદાસજી,devotee,,1,consonant skeleton only; may join different people
-PE.bcrsrml,Bechar Shrimali,Bechar Shrimali,બેચર શ્રીમાળી,devotee,,1,consonant skeleton only; may join different people
-PE.jhl,"Jehlo, his servant","Jehlo, his servant",જેહલો,devotee,,1,consonant skeleton only; may join different people
 PE.ujmvdngr,Ujam of Vadnagar,Ujam of Vadnagar,ઉજમ,devotee,,1,consonant skeleton only; may join different people
 PE.ptmbrtrvd,Pitambar Trivedi,Pitambar Trivedi,પિતાંબર ત્રવાડી,devotee,casts out ghosts,1,consonant skeleton only; may join different people
 PE.nl,Nilo Soni,Nilo Soni,નીલો સોની,devotee,,1,consonant skeleton only; may join different people
@@ -859,7 +999,6 @@ PE.bcrdrsr,Becher Derasari,Becher Derasari,બેચર દેરાસરી,de
 PE.kmstr,Khima Sutar,Khima Sutar,ખીમો સુતાર,devotee,,1,consonant skeleton only; may join different people
 PE.vsdv,Vasudev Brahmachari,Vasudev Brahmachari,વાસુદેવ બ્રહ્મચારી,devotee,,1,consonant skeleton only; may join different people
 PE.mtrmtkr,Motiram Thakar,Motiram Thakar,મોતીરામ ઠાકર,devotee,,1,consonant skeleton only; may join different people
-PE.prmnd,Parmanand Swami (senior),Parmanand Swami (senior),પરમાનંદસ્વામી,outsider,,1,consonant skeleton only; may join different people
 PE.smb,Sombai,Sombai,સોમબાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.nrnd,Naranand Swami,Naranand Swami,નરાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.krprm,Kruparam,Kruparam,કૃપારામ,devotee,,1,consonant skeleton only; may join different people
@@ -893,19 +1032,71 @@ PE.vsdvnd,Vasudevanand,Vasudevanand,વાસુદેવાનંસ્વા�
 PE.vnrm,Veniram,Veniram,વેણીરામ,neighbour,,1,consonant skeleton only; may join different people
 PE.srtnsng,Rana Sartansingh,Rana Sartansingh,રાણા સરતાનસંઘજી,ruler,,1,consonant skeleton only; may join different people
 PE.srdrsng,Sardarsingh,Sardarsingh,સરદારસંઘજી,ruler,,1,consonant skeleton only; may join different people
-PE.cnd,Chandbai,Chandbai,ચાંદબાઈ,devotee,sankhya-yogi ascetic,1,consonant skeleton only; may join different people
+PE.vrbdrnd,Virbhadranand,Virbhadranand,વીરભદ્રાનંદમુનિ,outsider,,1,consonant skeleton only; may join different people
+PE.amrhrjwife,"Amarbai, wife of Hirji","Amarbai, wife of Hirji",અમરબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.nrynstr,Narayanji Sutar,Narayanji Sutar,સુતાર નારાયણજી,devotee,,1,consonant skeleton only; may join different people
+PE.bmj,Bhimji,Bhimji,ભીમજી,sceptic,,1,consonant skeleton only; may join different people
+PE.mdtl,Talo Modh,Talo Modh,વિપ્ર તલો,devotee,,1,consonant skeleton only; may join different people
+PE.lksmstr,Lakshmibai Sutar,Lakshmibai Sutar,લક્ષ્મીબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.gngrmvdvn,Gangaram of Vadhvan,Gangaram of Vadhvan,ગંગારામ,sceptic,,1,consonant skeleton only; may join different people
+PE.rnb,Ranbai,Ranbai,રાણબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.gngdr,Gangadhar Thakkar,Gangadhar Thakkar,ઠક્કર ગંગાધર,devotee,,1,consonant skeleton only; may join different people
+PE.dvb,Devbai,Devbai,દેવબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.blndsn,Bhula of Nandasan,Bhula of Nandasan,ભુલાભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.jtvlj,Jethi Valji,Jethi Valji,જેઠી વાલજી,devotee,,1,consonant skeleton only; may join different people
+PE.jtsng,Jethi Sango,Jethi Sango,જેઠી સંગો,devotee,,1,consonant skeleton only; may join different people
+PE.jtml,Jethi Mallo,Jethi Mallo,જેઠી મલ્લો,devotee,,1,consonant skeleton only; may join different people
+PE.ktrkyvdntn,"Khaiyo Khatri, Vedantin","Khaiyo Khatri, Vedantin",ખૈયો ખત્રી,opponent,,1,consonant skeleton only; may join different people
+PE.grsymdjsgd,Modji Garasiya of Shishagadh,Modji Garasiya of Shishagadh,મોડજી,devotee,,1,consonant skeleton only; may join different people
+PE.smtsrvy,Samatji Sarvaiya,Samatji Sarvaiya,સામતજી સરવૈયો,devotee,,1,consonant skeleton only; may join different people
+PE.adrydn,Raydhanji of Adhoi,Raydhanji of Adhoi,રાયધણજી,devotee,,1,consonant skeleton only; may join different people
+PE.dnj,Dhanji Suthar,Dhanji Suthar,ધનજી,devotee,,1,consonant skeleton only; may join different people
+PE.gnptrmmht,Mehta Ganpatram,Mehta Ganpatram,,devotee,,1,consonant skeleton only; may join different people
+PE.kltlvtr,Tera and Kala Talav devotees,Tera and Kala Talav devotees,,devotee,,1,consonant skeleton only; may join different people
+PE.krn,Karniba,Karniba,કરણીબા,devotee,,1,consonant skeleton only; may join different people
+PE.rydn,Raydhanji,Raydhanji,,devotee,,1,consonant skeleton only; may join different people
+PE.kntkt,Kanthkot chief,Kanthkot chief,,ruler,,1,consonant skeleton only; may join different people
+PE.dsl,Desalji (Garasia),Desalji (Garasia),દેસલજી,devotee,,1,consonant skeleton only; may join different people
+PE.dnlpshb,Dunlop Saheb,Dunlop Saheb,દુર્લભ(ડનલોપ) સાહેબ,official,,1,consonant skeleton only; may join different people
+PE.vjsnkr,Vajeshankar,Vajeshankar,વજેશંકર,outsider,,1,consonant skeleton only; may join different people
+PE.ntbktvdr,Nathbhakta of Vadodara,Nathbhakta of Vadodara,નાથભક્ત,devotee,,1,consonant skeleton only; may join different people
+PE.jhnmlclmsr,Sir John Malcolm,Sir John Malcolm,સર માલ્કમ,official,,1,consonant skeleton only; may join different people
+PE.bln,Blane,Blane,બ્લેન,official,,1,consonant skeleton only; may join different people
+PE.smjsrvy,Shamji Sarvaiya,Shamji Sarvaiya,શામજી સરવૈયા,devotee,,1,consonant skeleton only; may join different people
+PE.vp,Vipa Sheth,Vipa Sheth,વિપો શેઠ,devotee,,1,consonant skeleton only; may join different people
+PE.brmldaughter,"Bharmal's daughter, about seven","Bharmal's daughter, about seven",,outsider,,1,consonant skeleton only; may join different people
+PE.brml,Sheth Bharmal,Sheth Bharmal,ભારમલ,outsider,,1,consonant skeleton only; may join different people
+PE.dvkrsnupdyvdvn,Upadhyay Devkrishna of Wadhwan,Upadhyay Devkrishna of Wadhwan,દેવકૃષ્ણ,devotee,,1,consonant skeleton only; may join different people
+PE.mlvlj,Valji Mall,Valji Mall,વાલજી મલ્લ,devotee,,1,consonant skeleton only; may join different people
+PE.kltlvrvj,Ravji Suthar of Kalatalav,Ravji Suthar of Kalatalav,રવજી સુતાર,devotee,,1,consonant skeleton only; may join different people
+PE.crnudrm,Uderam Charan,Uderam Charan,ઉદેરામ,opponent,,1,consonant skeleton only; may join different people
+PE.lhnmy,Mumaiyo Lohana,Mumaiyo Lohana,મુમૈયો,outsider,,1,consonant skeleton only; may join different people
+PE.pdms,Padamshi,Padamshi,પદમશીભક્ત,devotee,,1,consonant skeleton only; may join different people
+PE.my,"Mumaiyo, cart driver","Mumaiyo, cart driver",મુમૈયો,outsider,,1,consonant skeleton only; may join different people
+PE.hrjvnmht,Mehta Harjivan,Mehta Harjivan,હરજીવનભાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.mgprrmj,Patel Ramji of Meghpur,Patel Ramji of Meghpur,રામજી,outsider,,1,consonant skeleton only; may join different people
+PE.ldrrjgr,Rajgor Liladhar,Rajgor Liladhar,લીલાધર,devotee,,1,consonant skeleton only; may join different people
+PE.jsvrj,Virji Joshi,Virji Joshi,વીરજી જોશી,devotee,,1,consonant skeleton only; may join different people
+PE.sdb,Sadaba,Sadaba,સદાબા,devotee,,1,consonant skeleton only; may join different people
+PE.krmn,Karman,Karman,કરમણ ભક્ત,devotee,,1,consonant skeleton only; may join different people
+PE.jdjrydn,Jadeja Raydhanji,Jadeja Raydhanji,જાડેજા રાયધણજી,devotee,,1,consonant skeleton only; may join different people
+PE.jvvrmgm,Patel Jiva Viramgama,Patel Jiva Viramgama,જીવા પટેલ,devotee,,1,consonant skeleton only; may join different people
+PE.ksnt,Pandit Kashinath,Pandit Kashinath,કાશીનાથ પંડિત,unknown,,1,consonant skeleton only; may join different people
+PE.utmnd,Uttamanand,Uttamanand,ઉત્તમાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
+PE.gngj,Gangajiba,Gangajiba,ગંગાજીબા,devotee,,1,consonant skeleton only; may join different people
+PE.pljr,Fulzharibai,Fulzharibai,ફૂલઝરીબાઈ,devotee,,1,consonant skeleton only; may join different people
+PE.pyr,Pyarelal Suthar,Pyarelal Suthar,પ્યારાલાલ,devotee,,1,consonant skeleton only; may join different people
+PE.rjbhdr,Rajbahadur,Rajbahadur,રાજબહાદુર,devotee,,1,consonant skeleton only; may join different people
+PE.bcrktr,Bechar Kothari,Bechar Kothari,બેચર કોઠારી,devotee,,1,consonant skeleton only; may join different people
 PE.ajrmr,Ajramarji,Ajramarji,અજરામરજી,opponent,learned head of Sthanakvasi Jains at Limbdi,1,consonant skeleton only; may join different people
 PE.hmj,Himji Sheth,Himji Sheth,હિમજી શેઠ,opponent,merchant,1,consonant skeleton only; may join different people
-PE.kmj,Khimji Sheth,Khimji Sheth,ખીમજી શેઠ,opponent,merchant,1,consonant skeleton only; may join different people
 PE.ksmother,Kashidas's mother (unnamed),Kashidas's mother (unnamed),,devotee,,1,consonant skeleton only; may join different people
 PE.ksryml,Mulubhai Kesariyo,Mulubhai Kesariyo,મૂળુભાઈ કેસરિયો,sceptic,Rajput,1,consonant skeleton only; may join different people
 PE.ksrmy,Kesarmiya,Kesarmiya,કેસરમિયાં,devotee,soldier of Vadhvan,1,consonant skeleton only; may join different people
 PE.vhmn,Vihaman,Vihaman,વિહામણ,opponent,,1,consonant skeleton only; may join different people
-PE.sng,Sangha Patel,Sangha Patel,સંઘા પટેલ,devotee,host,1,consonant skeleton only; may join different people
 PE.dnmother,Dhana's mother and four old women,Dhana's mother and four old women,,unknown,,1,consonant skeleton only; may join different people
 PE.jngdnvb,Nawab of Junagadh,Nawab of Junagadh,જૂનાગઢવાળો નવાબ,ruler,,1,consonant skeleton only; may join different people
 PE.strm,Sitaramji,Sitaramji,સીતારામજી,unknown,child,1,consonant skeleton only; may join different people
-PE.hnsrj,Hansraj,Hansraj,હંસરાજ,devotee,Gurjar carpenter,1,consonant skeleton only; may join different people
 PE.aglsm,Samo Agalo,Samo Agalo,સામો અગાલો,devotee,Kanbi,1,consonant skeleton only; may join different people
 PE.knsgrsm,Samo Kansagaro,Samo Kansagaro,સામો કણસાગરો,devotee,Kanbi,1,consonant skeleton only; may join different people
 PE.bvj,Bavoji (Babaji),Bavoji (Babaji),બાવોજી,official,Gaekwad commander,1,consonant skeleton only; may join different people
@@ -917,16 +1108,13 @@ PE.njbrother,Naja's brother (unnamed),Naja's brother (unnamed),,devotee,,1,conso
 PE.bvngrrp,Rupabhai of Bhavnagar,Rupabhai of Bhavnagar,રૂપાભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.nrn,Naran,Naran,નારણ,devotee,his son,1,consonant skeleton only; may join different people
 PE.nrndaughter,Naran's daughter (unnamed),Naran's daughter (unnamed),,devotee,child,1,consonant skeleton only; may join different people
-PE.ptl,Putlibai,Putlibai,પૂતળીબાઈ,outsider,"Jain nun, sister of Panbai",1,consonant skeleton only; may join different people
 PE.sntk,Santokbai,Santokbai,સંતોકબાઈ,devotee,niece of Ramji Sheth,1,consonant skeleton only; may join different people
 PE.dvl,Diwali,Diwali,દિવાળી,devotee,niece of Ramji Sheth,1,consonant skeleton only; may join different people
 PE.snkl,Sankali,Sankali,સાંકળી,devotee,granddaughter,1,consonant skeleton only; may join different people
 PE.ctrbj,Chatrabhuj,Chatrabhuj,ચત્રભુજ,devotee,nephew of Ramji Sheth,1,consonant skeleton only; may join different people
-PE.mrl,Meral Bhau,Meral Bhau,મેરાલભાઉ,outsider,very rich Deccani Brahmin,1,consonant skeleton only; may join different people
 PE.sbvdc,Vedic priest of the Suba (unnamed),Vedic priest of the Suba (unnamed),,sceptic,Vedic scholar,1,consonant skeleton only; may join different people
 PE.ahmdbdsb,Suba of Ahmedabad (unnamed),Suba of Ahmedabad (unnamed),,official,Deccani Brahmin governor,1,consonant skeleton only; may join different people
 PE.mkrjpt,Rajput old woman of Memka (unnamed),Rajput old woman of Memka (unnamed),,outsider,follower of Ramanandi monks,1,consonant skeleton only; may join different people
-PE.hrbm,Harbham,Harbham,હરભમ,devotee,Nadoda Rajput,1,consonant skeleton only; may join different people
 PE.at,Atit of the village (unnamed),Atit of the village (unnamed),,outsider,,1,consonant skeleton only; may join different people
 PE.klblskrsn,"Karshanji, called Khalbalsha","Karshanji, called Khalbalsha",કરશનજી (ખલબલશા),devotee,bard's boy,1,consonant skeleton only; may join different people
 PE.abds,Abdasha,Abdasha,અબડાશા,outsider,fakir learned in the Quran,1,consonant skeleton only; may join different people
@@ -939,12 +1127,10 @@ PE.isvrmhd,Ishvar of Mahudha,Ishvar of Mahudha,ઈશ્વર (editor's bracket
 PE.pnjrrj,Rajo Pinjaro,Rajo Pinjaro,રાજો પિંજારો,devotee,"cotton carder (Muslim caste), trance subject",1,consonant skeleton only; may join different people
 PE.rjson,Rajo's son (unnamed),Rajo's son (unnamed),,unknown,,1,consonant skeleton only; may join different people
 PE.ngdk,Kathi woman of Nagadka (unnamed),Kathi woman of Nagadka (unnamed),,unknown,,1,consonant skeleton only; may join different people
-PE.sdnd,Sadanand Swami,Sadanand Swami,સદાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.bn,Bhandas,Bhandas,ભાણદાસ,opponent,Ramanandi ascetic,1,consonant skeleton only; may join different people
 PE.dvnngrvsngr,Nagar Diwan of Visnagar (unnamed),Nagar Diwan of Visnagar (unnamed),,opponent,Gaekwad official,1,consonant skeleton only; may join different people
 PE.udyknvr,Udaykunvar,Udaykunvar,ઉદયકુંવર (editor's bracket),devotee,the Diwan's sister,1,consonant skeleton only; may join different people
 PE.ujm,"Ujam, Brahmin","Ujam, Brahmin",ઉજમ (editor's bracket),devotee,,1,consonant skeleton only; may join different people
-PE.hrb,Harbai,Harbai,હરબાઈ,devotee,woman leader of an older group,1,consonant skeleton only; may join different people
 PE.lngr,Lolangar bawa,Lolangar bawa,લોલંગર બાવો,opponent,head of armed ascetics,1,consonant skeleton only; may join different people
 PE.asvtmmhbrt,"Ashvatthama, Mahabharata warrior","Ashvatthama, Mahabharata warrior",अश्वत्थामा / द्रौणिः,opponent,,1,consonant skeleton only; may join different people
 PE.brhm,Brahma and other gods,Brahma and other gods,ब्रह्मादिदेवाः,unknown,,1,consonant skeleton only; may join different people
@@ -971,12 +1157,9 @@ PE.mgnrm,Maganiram,Maganiram,મગનીરામ,opponent,goddess worshipper,1
 PE.mlclmsr,Sir Malcolm,Sir Malcolm,સર માલ્કમ,official,,1,consonant skeleton only; may join different people
 PE.mnjnmnsnh,Raja Mansinh of Mengni,Raja Mansinh of Mengni,માનસિંહ,ruler,,1,consonant skeleton only; may join different people
 PE.mslmsksnd,"Shekhji, a Sindhi Muslim devotee","Shekhji, a Sindhi Muslim devotee",શેખજી,devotee,,1,consonant skeleton only; may join different people
-PE.dvj,Devji Bhakta,Devji Bhakta,દેવજી ભક્ત,outsider,,1,consonant skeleton only; may join different people
-PE.andj,Anandjibhai,Anandjibhai,,devotee,,1,consonant skeleton only; may join different people
 PE.mjnrm,Magniram (Advaitanand),Magniram (Advaitanand),,opponent,,1,consonant skeleton only; may join different people
 PE.vsngr,Visnagar women,Visnagar women,,devotee,,1,consonant skeleton only; may join different people
 PE.brtvjpr,Barot of Vijapur,Barot of Vijapur,,sceptic,,1,consonant skeleton only; may join different people
-PE.kcr,Kachra Thakkar,Kachra Thakkar,,devotee,,1,consonant skeleton only; may join different people
 PE.dvnpthmhmd,Diwan Fatehmahmad,Diwan Fatehmahmad,,official,,1,consonant skeleton only; may join different people
 PE.gngrm,Gangaram,Gangaram,,devotee,,1,consonant skeleton only; may join different people
 PE.prtpsnh,Pratapsinh,Pratapsinh,પ્રતાપસિંહ,devotee,,1,consonant skeleton only; may join different people
@@ -984,9 +1167,7 @@ PE.kslkvr,Kushalkuvarbai (ruler of Dharampur),Kushalkuvarbai (ruler of Dharampur
 PE.ksy,Kasiyo,Kasiyo,કસિયો,sceptic,,1,consonant skeleton only; may join different people
 PE.gdljb,Jibhai of Gudel,Jibhai of Gudel,જીભાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.jtnrtn,Ratan and Jatan,Ratan and Jatan,રતન અને જતન,devotees,,1,consonant skeleton only; may join different people
-PE.mtj,Mataji (queen of Udaipur),Mataji (queen of Udaipur),માતાજી,devotee,,1,consonant skeleton only; may join different people
 PE.ngrvjsnkr,Nagar Vajeshankar,Nagar Vajeshankar,વજેશંકર,unknown,,1,consonant skeleton only; may join different people
-PE.kbrsng,Kubersang,Kubersang,કુબેરસંગ,devotee,,1,consonant skeleton only; may join different people
 PE.prsdnd,Prasadanand Swami,Prasadanand Swami,પ્રસાદાનંદસ્વામી,author,,1,consonant skeleton only; may join different people
 PE.hrjjnbmother,"Janbai, mother of Harji Thakkar","Janbai, mother of Harji Thakkar",જાનબાઈ,devotee,,1,consonant skeleton only; may join different people
 PE.hrngr,Haribhai Nagar,Haribhai Nagar,હરિભાઈ નાગર,devotee,,1,consonant skeleton only; may join different people
@@ -996,7 +1177,6 @@ PE.umd,Umed,Umed,ઉમેદ,devotee,,1,consonant skeleton only; may join diffe
 PE.prs,Pirusha (Ardeshar's brother),Pirusha (Ardeshar's brother),પીરુશા,outsider,,1,consonant skeleton only; may join different people
 PE.prbtnd,Prabhutanand Swami,Prabhutanand Swami,પ્રભુતાનંદસ્વામી,devotee,,1,consonant skeleton only; may join different people
 PE.lmbd,Sheth of Limbdi,Sheth of Limbdi,લીંબડીવાળા શેઠ,opponent,,1,consonant skeleton only; may join different people
-PE.dlmtr,Matra Dhadhal,Matra Dhadhal,માતરો ધાધલ,unknown,,1,consonant skeleton only; may join different people
 PE.andgdv,Anand Gadhvi,Anand Gadhvi,આણદ ગઢવી,opponent,,1,consonant skeleton only; may join different people
 PE.gv,Gova Patel,Gova Patel,ગોવો પટેલ,devotee,,1,consonant skeleton only; may join different people
 PE.vknt,Vaikunth Brahmachari,Vaikunth Brahmachari,વૈકુંઠ બ્રહ્મચારી,devotee,,1,consonant skeleton only; may join different people

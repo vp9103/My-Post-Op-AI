@@ -1,4 +1,404 @@
 attestation_id,person_id,name_original,name_english,role,prior_affiliation,expertise
+AT.ak_a.017,PE.JivubaMotibaJaya,મોટીબા,Motiba,witness,devotee,
+AT.ak_a.018,,વૈદ,the vaid (animal doctor),witness,outsider,healer
+AT.ak_a.019,PE.prmnd,પરમાનંદસ્વામી,Paramanand Swami,recipient,devotee,monk
+AT.ak_a.019,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,witness,devotee,attendant
+AT.ak_a.020,PE.EbhalKhacharAbhay,એભલ ખાચર,Ebhal Khachar,recipient,devotee,householder
+AT.ak_a.020,PE.JivubaMotibaJaya,મોટીબા,Motiba,informant,devotee,
+AT.ak_a.020,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand Swami,companion,devotee,monk
+AT.ak_a.021,PE.RamanandSwami,રામાનંદસ્વામી,Ramanand Swami,recipient,,"the former guru, dead"
+AT.ak_a.027,PE.LadubaLalita,લાડુબા,Laduba,recipient,devotee,
+AT.ak_a.029,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,witness,devotee,monk
+AT.ak_a.029,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,witness,devotee,
+AT.ak_a.030,PE.bcrcvd,બેચર ચાવડો,Bechar Chavda,companion,devotee,
+AT.ak_a.031,PE.kmlsvny,કમળશી વાણિયો,Kamalshi Vaniya,recipient,devotee,merchant
+AT.ak_a.032,PE.gngrmml,ગંગારામ મલ્લ,Gangaram Malla,recipient,devotee,wrestler
+AT.ak_a.037,PE.srb,સુરબાઈ,Surbai,witness,devotee,Dada Khachar's mother
+AT.ak_a.037,PE.sm,સોમાબાઈ,Somabai,companion,devotee,
+AT.ak_a.038,PE.pnc,પાંચુબાઈ,Panchubai,witness,devotee,
+AT.ak_a.038,PE.Rampratap,રામપ્રતાપજી,Rampratap,witness,devotee,elder brother of Swaminarayan
+AT.ak_a.039,PE.hsnsrdr,હસનભાઈ,Hasanbhai of Sardhar,recipient,outsider,
+AT.ak_a.039,PE.nt,નાથો,Natho,recipient,,
+AT.ak_a.040,PE.SwarupanandSwami,સ્વરૂપાનંદસ્વામી,Swarupanand Swami,recipient,devotee,monk
+AT.ak_a.041,PE.JivaKhachar,જીવા ખાચર,Jiva Khachar,opponent,devotee,
+AT.ak_a.041,PE.DadaKhacharUttamsinh,દાદા ખાચર,Dada Khachar,recipient,devotee,
+AT.ak_a.041,PE.ld,લાધા ઠક્કર,Ladha Thakkar,witness,devotee,steward
+AT.ak_a.041,PE.bvngrvjsnh,વજેસિંહ,"Vajesinh, ruler of Bhavnagar",official,ruler,ruler
+AT.ak_a.042,PE.JivubaMotibaJaya,મોટીબા,Motiba,witness,devotee,
+AT.ak_a.042,PE.LadubaLalita,લાડુબા,Laduba,recipient,devotee,
+AT.ak_a.043,PE.vg,વાઘા ખાચર,Vagha Khachar,recipient,devotee,poor
+AT.ak_a.043,PE.amr,અમરા ખાચર,Amara Khachar,recipient,devotee,poor
+AT.ak_a.044,PE.andnd,આનંદાનંદ,Anandanand Brahmachari,companion,devotee,brahmachari
+AT.ak_a.044,PE.nrnj,નારણજીભાઈ,Naranjibhai,companion,devotee,sculptor
+AT.ak_a.045,PE.btdkn,કાના સોની,Kana Soni of Botad,recipient,devotee,goldsmith
+AT.ak_a.045,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,companion,devotee,
+AT.ak_a.052,PE.JivubaMotibaJaya,મોટીબા,Motiba,recipient,devotee,
+AT.ak_a.052,PE.LadubaLalita,લાડુબા,Laduba,recipient,devotee,
+AT.ak_a.052,PE.EbhalKhacharAbhay,એભલ ખાચર,Ebhal Khachar,witness,sceptic,their father
+AT.ak_a.054,PE.ambrmbnsjl,અંબારામ,Ambaram Maharaj of Bhensjal,recipient,devotee,student
+AT.ak_a.055,PE.km,ખીમા સુતાર,Khima Suthar,recipient,devotee,carpenter
+AT.ak_a.056,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,recipient,devotee,
+AT.ak_a.057,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,recipient,devotee,monk poet
+AT.ak_a.057,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,companion,devotee,monk
+AT.ak_a.058,PE.bgptvd,ભગો,Bhago of Pithvadi,recipient,devotee,farmer
+AT.ak_a.058,PE.mlptvd,મુળો,Mulo of Pithvadi,recipient,devotee,farmer
+AT.ak_a.059,PE.mt,મોટાભાઈ,Motabhai (later Sachchidanand Swami),recipient,devotee,
+AT.ak_a.059,PE.bdlbn,ભાણ ખાચર,Bhan Khachar of Bhadli,opponent,opponent,chief
+AT.ak_a.060,PE.brvdjd,જોધો,Jodha Bharwad,witness,devotee,herdsman
+AT.ak_a.068,PE.bmjnbktmother,જાનબાઈ,"Janbai, mother of Kheta and Bhima",recipient,devotee,
+AT.ak_a.068,PE.kt,ખેતો,Kheto,witness,devotee,son
+AT.ak_a.068,,ઘાંચણ બાઈ,an oil-presser woman,witness,sceptic,
+AT.ak_a.069,PE.jnbsrmltrps,જાનબાઈ,"Janbai, Shrimali Brahmin of Trapas",recipient,devotee,sankhya-yogi
+AT.ak_a.069,PE.hrj,હરજી ઠક્કર,Harji Thakkar,witness,devotee,
+AT.ak_a.070,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand Swami,informant,devotee,monk
+AT.ak_a.071,PE.sdnd,સદાનંદસ્વામી,Sadanand Swami,recipient,devotee,monk
+AT.ak_a.071,PE.DadaKhacharUttamsinh,દાદા ખાચર,Dada Khachar,witness,devotee,
+AT.ak_a.072,PE.hrj,હરજી ઠક્કર,Harji Thakkar,recipient,devotee,
+AT.ak_a.072,PE.hrpncdaughter,હીરુબાઈ,"Hirubai, Panchuba's daughter",recipient,,child
+AT.ak_a.072,PE.pnc,પાંચુબાઈ,Panchubai,witness,devotee,
+AT.ak_a.073,PE.ShukanandSwami,શુકમુનિ,Shukmuni,witness,devotee,monk scribe
+AT.ak_a.075,,કણબી બાઈ,a Kanbi woman of Rajpipala near Gadhada,recipient,sceptic,
+AT.ak_a.086,PE.bgbtd,ભગા શેઠ,Bhaga Sheth of Botad,recipient,devotee,merchant
+AT.ak_a.086,PE.JivaKhachar,જીવા ખાચર,Jiva Khachar,witness,devotee,chief
+AT.ak_a.087,PE.gdkm,ખીમા સુતાર,"Khima, carpenter of Gadhada",recipient,devotee,carpenter
+AT.ak_a.087,,બ્રાહ્મણ,"a Brahmin, maybe a Vairagi",opponent,sceptic,black magic
+AT.ak_a.088,PE.mnsy,માણસિયો,"Mansiyo, a Kathi",other,,
+AT.ak_a.089,,સંત,an unnamed monk with fever,recipient,devotee,monk
+AT.ak_a.090,PE.andnd,આનંદાનંદ બ્રહ્મચારી,Anandanand Brahmachari,recipient,devotee,brahmachari
+AT.ak_a.091,PE.JivubaMotibaJaya,મોટીબા,Motiba,recipient,devotee,woman devotee
+AT.ak_a.091,PE.rtn,રતનબાઈ,Ratanbai,witness,devotee,
+AT.ak_a.091,PE.pnb,પાનબાઈ,Panbai,witness,devotee,
+AT.ak_a.092,PE.Rajbai,રાજબાઈ,Rajbai,recipient,devotee,woman devotee
+AT.ak_a.093,PE.Rajbai,રાજબાઈ,Rajbai,recipient,devotee,woman devotee
+AT.ak_a.093,PE.DadaKhacharUttamsinh,દાદા ખાચર,Dada Khachar,witness,devotee,chief
+AT.ak_a.094,PE.krynmnb,મીણબાઈ,Minbai of Kariyana,recipient,devotee,
+AT.ak_a.095,PE.JivubaMotibaJaya,મોટીબા,Motiba,recipient,devotee,
+AT.ak_a.095,PE.mnb,મીણબાઈ,Minbai,recipient,devotee,
+AT.ak_a.095,PE.kndlrb,રાઈબાઈ,Raibai of Kundal,recipient,devotee,
+AT.ak_a.096,PE.ahrgylngl,ગોયા ભગત,"Goya, Ahir of Langala",recipient,,
+AT.ak_a.096,PE.ahrdn,દાન ભગત,"Dan, Ahir",recipient,,
+AT.ak_a.097,PE.gvndrmrvupdy,ગોવિંદરામ ઉપાધ્યાય,Govindram Upadhyay of Reva,recipient,sceptic,Brahmin
+AT.ak_a.098,PE.bgvngrbvvd,ભગવાનગર,"Bhagvangar, a Bava of Vavdi",recipient,sceptic,ascetic
+AT.ak_a.098,PE.grsvk,વકાભાઈ,"Vaka, Garasia",informant,devotee,
+AT.ak_a.099,PE.bgstpd,ભગા ભગત,Bhago of Satpada,recipient,sceptic,
+AT.ak_a.100,PE.bgvnsnhgrskd,ભગવાનસિંહ,"Bhagvansinh, Garasia of Kukad",recipient,sceptic,
+AT.ak_a.100,PE.hrsnh,હરિસિંહ,Harisinh,recipient,sceptic,
+AT.ak_a.100,,ચારણ,a bard with them,witness,sceptic,bard
+AT.ak_a.101,,ત્રણ બ્રાહ્મણ,three Brahmins of Ghoghabara,recipient,sceptic,Brahmin
+AT.ak_a.105,PE.hrj,હરજી,"Harji, potter",recipient,sceptic,
+AT.ak_a.105,PE.dvj,દેવજી,"Devji, potter",recipient,sceptic,
+AT.ak_a.105,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand,witness,devotee,monk
+AT.ak_a.106,PE.drlbrmvrmgm,દુર્લભરામ,Durlabhram of Viramgam,recipient,sceptic,Sanskrit scholar
+AT.ak_a.106,PE.kmsvr,કામેશ્વર,Kameshvar,recipient,sceptic,Sanskrit scholar
+AT.ak_a.106,PE.amrltls,તુલસી દવે,Tulsi Dave of Amreli,other,,relative
+AT.ak_a.107,PE.dbrykmptvjl,ખીમા ડોબરિયા,Khima Dobariya of Pithvajal,recipient,sceptic,farmer
+AT.ak_a.108,,ચૌદ વેદિયા,fourteen Vedic Brahmins of Halvad,recipient,sceptic,Veda reciters
+AT.ak_a.109,PE.amdamrlkj,આમદ,"Amad, a Khoja of Amreli",recipient,sceptic,
+AT.ak_a.109,PE.kjmkn,મકન,"Makan, Khoja",recipient,sceptic,
+AT.ak_a.110,PE.ngrpncrpsnkrmother,પાંચીબાઈ,"Panchibai, mother of Rupshankar Nagar",recipient,sceptic,
+AT.ak_a.110,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,witness,devotee,cook
+AT.ak_a.111,PE.bnjnjvdrjv,જીવો શેઠ,"Jiva, Bania of Zinzavadar",recipient,sceptic,shopkeeper
+AT.ak_a.111,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,witness,devotee,chief
+AT.ak_a.112,PE.mtumrl,મોટા ભક્ત,Mota Bhakta of Umrala,recipient,devotee,Brahmin
+AT.ak_a.113,PE.LadubaLalita,લાડુબાઈ,"Ladubai, Kathi woman of Goradka",recipient,devotee,
+AT.ak_a.119,PE.dvs,દેવશીભગત,"Devshi Bhagat, blacksmith",witness,devotee,blacksmith
+AT.ak_a.119,PE.NityanandSwami,નિત્યાનંદસ્વામી,Nityanand Swami,other,devotee,monk
+AT.ak_a.121,PE.hrnvd,હીરા શેઠ,Hira Sheth of Navda,recipient,devotee,"merchant, temple builder"
+AT.ak_a.121,,એક બાઈ,a woman who fetched monks' water,informant,devotee,
+AT.ak_a.121,PE.hrjnson,ઝીણાભાઈ,"Jhina, Hira's son",witness,devotee,
+AT.ak_a.122,,સંત,three unnamed bands of monks,recipient,devotee,monk
+AT.ak_a.123,PE.amr,અમરાભગત,Amra Bhagat,recipient,devotee,
+AT.ak_a.123,,વાણિયો,a shopkeeper,opponent,,
+AT.ak_a.124,PE.bmnvgrsnrj,નારુજી,"Naruji, Garasia of Bamanva",recipient,devotee,landholder
+AT.ak_a.124,PE.Ayodhyaprasadji,અયોધ્યાપ્રસાદજી,Ayodhyaprasad,witness,devotee,acharya
+AT.ak_a.124,PE.Raghuvirji,રઘુવીરજી,Raghuvir,witness,devotee,acharya
+AT.ak_a.125,PE.brhmnskdvlumrt,ખેડાવાળ બ્રાહ્મણો,Khedaval Brahmins of Umreth,opponent,sceptic,Brahmin
+AT.ak_a.125,,મૂંગો,a mute villager,recipient,,
+AT.ak_a.126,,હરિ ભક્ત,Hari Bhakt of Chuda,recipient,devotee,illiterate Brahmin
+AT.ak_a.126,PE.sklsmb,શંભુ શુક્લ,Shambhu Shukla,witness,devotee,priest
+AT.ak_a.127,PE.krsnldkbrother,કરશનજી ભાટ,"Karsanji, bard, Ladkibai's brother",recipient,devotee,bard
+AT.ak_a.127,PE.klbls,ખલબલશા,"Khalbalsha, a fakir",opponent,sceptic,fakir
+AT.ak_a.128,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand,recipient,devotee,monk
+AT.ak_a.128,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand,witness,devotee,scholar monk
+AT.ak_a.128,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદસ્વામી,Gopalanand,witness,devotee,scholar monk
+AT.ak_a.129,,દરજી,an unnamed tailor,recipient,devotee,tailor
+AT.ak_a.130,PE.ahrhrjmbd,હીરા આયર,"Hira, Ahir of Jambuda",recipient,devotee,
+AT.ak_a.130,PE.vhrl,વિહારીલાલજી,Viharilalji,witness,devotee,acharya
+AT.ak_a.131,,સોની,a goldsmith of Botad,recipient,devotee,goldsmith
+AT.ak_a.132,,ડોશી,an old woman of Dabhan,recipient,devotee,
+AT.ak_a.133,PE.agrjdngrv,અગરોજી,Agroji of Dangarva,other,devotee,landholder
+AT.ak_a.133,PE.amrj,અમરોજી,"Amroji, nephew",witness,devotee,landholder
+AT.ak_a.134,PE.prstmrjk,પુરુષોત્તમ ખાખદાસ,Purushottam of Rojka,recipient,devotee,Brahmin
+AT.ak_a.134,PE.svsnkr,શિવશંકર,Shivshankar,witness,devotee,
+AT.ak_b.002,PE.jv,જીવો શેઠ,Jiva Sheth,recipient,devotee,
+AT.ak_b.003,PE.mldnrpdy,મોળદાન રેફડિયો,Moldan Refadiya,recipient,devotee,
+AT.ak_b.004,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,witness,devotee,
+AT.ak_b.012,PE.jtmny,જેઠા માણિયા,Jetha Maniya,recipient,devotee,
+AT.ak_b.013,PE.dsml,મુળી ડોશી,Muli Doshi,recipient,devotee,
+AT.ak_b.013,PE.bg,ભગોભગત,Bhago Bhagat,witness,devotee,
+AT.ak_b.014,PE.jtprrmb,રામબાઈ,Rambai of Jetpur,recipient,devotee,
+AT.ak_b.015,PE.amrt,અમરતબાઈ,Amratbai,recipient,devotee,
+AT.ak_b.015,,દરવાણી,gatekeeper,witness,unknown,
+AT.ak_b.016,PE.jmk,ઝમકુબાઈ,Queen Zamkubai,recipient,devotee,
+AT.ak_b.017,PE.JivubaMotibaJaya,મોટીબા,Motiba,witness,devotee,
+AT.ak_b.018,PE.stb,સીતબાઈ,Sitbai,recipient,devotee,
+AT.ak_b.018,PE.vst,વસ્તા ખાચર,Vasta Khachar,witness,devotee,
+AT.ak_b.018,PE.dlmtr,માતરો ધાધલ,Matra Dhadhal,witness,devotee,
+AT.ak_b.019,PE.gngm,ગંગામા,Gangama,recipient,devotee,
+AT.ak_b.020,PE.jsmt,જસમત,Jasmat Patel,recipient,devotee,
+AT.ak_b.021,PE.kndlrb,રાઈબાઈ,Raibai of Kundal,recipient,devotee,
+AT.ak_b.021,PE.htyptgr,હાથિયો પટગર,Hathiya Patgar,companion,devotee,
+AT.ak_b.027,PE.kmr,કમરબાઈ,Kamarbai,recipient,devotee,
+AT.ak_b.028,PE.pr,પુરીબાઈ,Puribai,recipient,devotee,
+AT.ak_b.028,PE.mlj,મૂળજી,Mulji,companion,devotee,
+AT.ak_b.029,PE.smvdr,શામબાઈ,Shambai of Vadodara,recipient,devotee,
+AT.ak_b.029,PE.SayajiraoGaekwad,સયાજીરાવ,Sayajirao,recipient,ruler,
+AT.ak_b.030,PE.jtn,જતન ફઈ,Jatan Fai,witness,devotee,
+AT.ak_b.030,PE.gvnd,ગોવિંદ પટેલ,Govind Patel,witness,devotee,
+AT.ak_b.031,PE.dn,દાનભગત,Dan Bhagat,witness,devotee,
+AT.ak_b.032,PE.cnd,ચાંદાબા,Chandaba,recipient,devotee,
+AT.ak_b.041,PE.NajoJogiyo,નાજા જોગિયા,Naja Jogiya,recipient,devotee,
+AT.ak_b.041,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,companion,devotee,
+AT.ak_b.041,PE.bnjmt,ભાણજી મેતો,Bhanji Meto,witness,unknown,
+AT.ak_b.041,PE.vjsr,વાજસુર ખાચર,Vajsur Khachar,opponent,ruler,
+AT.ak_b.042,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,recipient,devotee,
+AT.ak_b.043,PE.jsmn,મોના જોશી,Mona Joshi,recipient,devotee,
+AT.ak_b.044,PE.hrvny,હીરો વાણિયો,Hiro Vaniya,recipient,devotee,
+AT.ak_b.044,PE.bg,ભગા શેઠ,Bhaga Sheth,witness,devotee,
+AT.ak_b.045,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.ak_b.046,PE.hlydmvj,માવજી,Mavji of Haliyad,recipient,devotee,
+AT.ak_b.054,,ભરવાડ,herdsman,witness,unknown,
+AT.ak_b.055,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,witness,devotee,
+AT.ak_b.056,PE.jdvtrvd,જાદવજી ત્રવાડી,Jadavji Travadi,recipient,devotee,
+AT.ak_b.056,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.ak_b.057,PE.ptl,પુતળીબાઈ,Putalibai,recipient,unknown,
+AT.ak_b.058,PE.nvbsrt,નવાબ,Nawab of Surat,opponent,ruler,
+AT.ak_b.058,PE.gvndrm,ગોવિંદરામ,Govindram (brahmin messenger),witness,outsider,
+AT.ak_b.059,PE.JobanPagi,જોબન પગી,Joban Pagi,witness,outsider,
+AT.ak_b.059,PE.pgtk,તખા પગી,Takha Pagi,witness,outsider,
+AT.ak_b.060,,ઘોડાસરના રાજાની મા,mother of the Ghodasar raja,recipient,sceptic,
+AT.ak_b.067,,કચ્છના હરિજન,devotees from Kutch,witness,devotee,
+AT.ak_b.067,PE.NityanandSwami,નિત્યાનંદસ્વામી,Nityanand Swami,witness,devotee,
+AT.ak_b.068,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.ak_b.069,PE.ShobharamShastri,શોભારામ,Shobharam,opponent,opponent,
+AT.ak_b.069,PE.mtrm,મોતીરામ,Motiram,witness,devotee,
+AT.ak_b.070,,ચાબુક,groom,witness,outsider,
+AT.ak_b.071,PE.brtjgrp,જગરૂપ બારોટ,Jagrup Barot,recipient,devotee,
+AT.ak_b.072,PE.bknbvsr,ભુખણ ભાવસાર,Bhukhan Bhavsar,recipient,devotee,
+AT.ak_b.072,PE.jmn,જમના,Jamna,recipient,devotee,
+AT.ak_b.074,,ગરાસણી બાઈ,a garasia woman,recipient,devotee,
+AT.ak_b.078,PE.gngrmml,ગંગારામ મલ્લ,Gangaram Malla,recipient,outsider,wrestler
+AT.ak_b.079,,મહંત,mahant of the bava seat,recipient,outsider,
+AT.ak_b.079,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,companion,devotee,
+AT.ak_b.088,PE.bmnykrsn,કરશન બામણિયો,Karsan Bamniya,recipient,devotee,
+AT.ak_b.089,,બ્રાહ્મણ,a brahmin of Akha-Piplana,recipient,devotee,
+AT.ak_b.090,PE.sm,શામદાસ,Shamdas Sheth,recipient,devotee,
+AT.ak_b.090,,કંદોઈ,sweet-maker,witness,unknown,
+AT.ak_b.091,PE.ndtkr,નંદુ ઠાકર,Nandu Thakar,recipient,devotee,
+AT.ak_b.092,PE.bcr,બેચર પટેલ,Bechar Patel,recipient,devotee,
+AT.ak_b.092,PE.mslm,મુસલમાન,Muslim neighbour,witness,outsider,
+AT.ak_b.093,PE.NishkulanandSwamiLaljiSuthar,લાલદાસ,Lalji-das Sheth,recipient,devotee,
+AT.ak_b.094,PE.gvnd,ગોવિંદ,Govind kanbi,recipient,sceptic,
+AT.ak_b.094,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.ak_b.104,PE.vkrms,વિક્રમશી ખાચર,Vikramshi Khachar,recipient,devotee,
+AT.ak_b.104,PE.pnj,પૂંજી,"Punji, widow",witness,unknown,
+AT.ak_b.104,,શેઠ,house-holding merchant,witness,unknown,
+AT.ak_b.105,PE.mnsr,માણસુર ખાચર,Mansur Khachar,recipient,devotee,
+AT.ak_b.105,PE.jrj,જેરાજ પટેલ,Jeraj Patel,recipient,devotee,
+AT.ak_b.106,PE.mnc,માંચા ખાચર,Mancha Khachar,witness,devotee,
+AT.ak_b.106,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,witness,devotee,
+AT.ak_b.107,,જૈન પૂજ,two Jain monks,recipient,opponent,
+AT.ak_b.108,PE.vj,વજીબાઈ,Vajibai,recipient,devotee,
+AT.ak_b.109,PE.jtn,જતન ફઈ,Jatan Fai,witness,devotee,
+AT.ak_b.109,,નાનાભાઈની દીકરી,Nanabhai's daughter,recipient,devotee,
+AT.ak_b.118,PE.JivaKhachar,જીવા ખાચર,Jiva Khachar,recipient,devotee,
+AT.ak_b.119,PE.gmrhj,હાજો ગમારો,Haja Gamaro,recipient,devotee,
+AT.ak_b.119,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,witness,devotee,
+AT.ak_b.120,PE.rjgr,રાજગર બ્રાહ્મણ,Rajgar brahmin,recipient,devotee,
+AT.ak_b.121,PE.bvknds,કાનદાસ,Kandas of Buva,recipient,sceptic,
+AT.ak_b.122,,નટ,puppet showman,recipient,outsider,conjurer/showman
+AT.ak_b.123,PE.sng,સંઘા પટેલ,Sangha Patel,witness,devotee,
+AT.ak_b.123,,મેથાણના પટેલ,patel of Methan,recipient,devotee,
+AT.ak_b.124,PE.rm,રામા ખાચર,Rama Khachar,recipient,devotee,
+AT.ak_b.134,PE.jhl,જેહલો,"Jehlo, servant",subject,devotee,
+AT.ak_b.134,PE.AlaiyaKhachar,અલૈયા ખાચર,Alaiya Khachar,witness,devotee,
+AT.ak_b.134,PE.jtsr,જેઠસુર ખાચર,Jethsur Khachar,witness,sceptic,
+AT.ak_b.135,PE.jtsr,જેઠસુર ખાચર,Jethsur Khachar,recipient,sceptic,
+AT.ak_b.136,PE.klmkvn,કાળો મકવાણો,Kalo Makvano,recipient,devotee,
+AT.ak_b.136,,સોની,goldsmith,witness,unknown,
+AT.ak_b.137,,વડોદરાના દીવાનજી,diwan of Vadodara,witness,opponent,
+AT.ak_b.137,PE.und,ઉનડ ખાચર,Unad Khachar,witness,devotee,
+AT.ak_b.137,PE.ktdptvl,પીઠાવાળા,Pithavala of Kotda,recipient,outsider,
+AT.ak_b.138,PE.klmkvn,કાળો મકવાણો,Kalo Makvano,recipient,devotee,
+AT.ak_b.139,PE.klmkvn,કાળો મકવાણો,Kalo Makvano,recipient,devotee,
+AT.ak_b.140,PE.hr,હીરા શેઠ,Hira Sheth,recipient,devotee,
+AT.ak_b.141,,જમાદાર,jamadar from Hyderabad,recipient,outsider,
+AT.ak_b.142,PE.AlaiyaKhachar,અલૈયા ખાચર,Alaiya Khachar,recipient,devotee,
+AT.ak_b.143,,કુંભાર,potter,subject,outsider,
+AT.ak_b.144,PE.VyapkanandSwami,વ્યાપકાનંદ સ્વામી,Vyapkanand Swami,agent,monastic,
+AT.ak_b.144,PE.hmr,હમીર ખાચર,Hamir Khachar,witness,devotee,
+AT.ak_b.151,PE.amb,આંબા શેઠ,Amba Sheth,recipient,devotee,
+AT.ak_b.152,PE.Parvatbhai,પર્વતભાઈ,Parvatbhai,recipient,devotee,
+AT.ak_b.153,PE.Parvatbhai,પર્વતભાઈ,Parvatbhai,agent,devotee,
+AT.ak_b.153,,સાંતીવાળ,plough-hand,witness,unknown,
+AT.ak_b.154,PE.Parvatbhai,પર્વતભાઈ,Parvatbhai,recipient,devotee,
+AT.ak_b.155,PE.Parvatbhai,પર્વતભાઈ,Parvatbhai,agent,devotee,
+AT.ak_b.156,PE.dntjmndaughter,જમના,"Jamna, Dinanath's daughter",recipient,devotee,
+AT.ak_b.156,PE.dnt,દીનાનાથ ભક્ત,Dinanath Bhakta,witness,devotee,
+AT.ak_b.156,PE.MayaramBhatt,મયારામ ભક્ત,Mayaram Bhakta,agent,devotee,
+AT.ak_b.157,PE.SwarupanandSwami,સ્વરૂપાનંદ સ્વામી,Swarupanand Swami,agent,monastic,
+AT.ak_b.157,PE.bm,ભીમભાઈ,Bhimbhai,recipient,devotee,
+AT.ak_b.158,PE.cndgdrncd,રણછોડજી મહારાજ,Ranchhodji of Chandgadh,agent,devotee,
+AT.ak_b.165,PE.andwife,આણંદજીની ઘરવાળી,Anandji's wife,recipient,hostile,
+AT.ak_b.166,PE.andsngd,આણંદજી સુતાર,Anandji Sanghedia,recipient,devotee,
+AT.ak_b.166,PE.mngrlnvb,માંગરોળના નવાબ,Nawab of Mangrol,witness,outsider,
+AT.ak_b.167,PE.kmbrptmbr,પીતાંબર કુંભાર,Pitambar Kumbhar,recipient,devotee,
+AT.ak_b.168,PE.bjdvrm,દેવરામભાઈ,"Devrambhai, carpenter of Bhuj",subject,devotee,
+AT.ak_b.168,PE.ZinabhaiofPanchala,ઝીણાભાઈ,Jhinabhai,subject,devotee,
+AT.ak_b.169,PE.brhnprmtrm,મોતીરામ,Motiram of Burhanpur,recipient,devotee,
+AT.ak_b.170,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.171,PE.sk,શુકસ્વામી,Shuk Swami,agent,monastic,
+AT.ak_b.171,PE.km,ખીમા શેઠ,Khima Sheth,recipient,devotee,
+AT.ak_b.180,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.181,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.181,PE.akndnd,અખંડાનંદ સ્વામી,Akhandanand Swami,witness,monastic,
+AT.ak_b.182,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.182,PE.BrahmanandSwami,બ્રહ્માનંદ સ્વામી,Brahmanand Swami,witness,monastic,
+AT.ak_b.183,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.183,PE.rgv,રાઘવજીભાઈ,"Raghavji, kothari",recipient,devotee,
+AT.ak_b.184,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.184,PE.bngrs,ભાણાભાઈ,"Bhanabhai, Girasia",recipient,devotee,
+AT.ak_b.185,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.185,PE.hrj,હરજી ઠક્કર,Harji Thakkar,witness,devotee,
+AT.ak_b.186,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.186,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,witness,monastic,
+AT.ak_b.187,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.187,PE.vjn,વિજ્ઞાનદાસ,Vignandas sadhu,recipient,monastic,
+AT.ak_b.188,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.189,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.189,PE.mvj,માવજી પટેલ,Mavji Patel,witness,devotee,
+AT.ak_b.189,PE.bhcr,બહેચર પટેલ,Bahechar Patel,witness,devotee,
+AT.ak_b.190,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદ સ્વામી,Gopalanand Swami,agent,monastic,
+AT.ak_b.190,PE.Kashidas,કાશીદાસ,"Kashidas, messenger",witness,devotee,
+AT.ak_c.002,PE.hrj,હરજી ઠક્કર,Harji Thakkar,recipient,devotee,opium trader
+AT.ak_c.007,PE.sdsv,સદાશિવભાઈ,Sadashiv,recipient,devotee,
+AT.ak_c.009,PE.bgvdnd,ભગવદાનંદસ્વામી,Bhagvadanand Swami,witness,devotee,sadhu
+AT.ak_c.014,PE.kn,કાનાભાઈ પટેલ,Kana Patel (later Kandanand),recipient,unknown,
+AT.ak_c.015,PE.sdsv,સદાશિવ,Sadashiv brahman,witness,devotee,
+AT.ak_c.018,PE.ksrm,કાશીરામ,Kashiram brahman,opponent,outsider,owner of Mahabharata manuscript
+AT.ak_c.018,PE.lksmrm,લક્ષ્મીરામ,Lakshmiram,companion,devotee,
+AT.ak_c.022,PE.pc,પોચા ભક્ત,Pocho Bhakta,recipient,sceptic,pupil
+AT.ak_c.022,PE.bnj,ભાણજી વ્યાસ,Bhanji Vyas,witness,devotee,pupil
+AT.ak_c.023,PE.vjn,વિજ્ઞાનદાસજી,Vignandas (pre-ascetic name Ratno Bhakta),informant,devotee,sadhu
+AT.ak_c.023,PE.bcrsrml,બેચર શ્રીમાળી,Bechar Shrimali,witness,unknown,
+AT.ak_c.024,PE.krsnrm,કૃષ્ણારામ શાસ્ત્રી,Krishnaram Shastri,recipient,devotee,scholar
+AT.ak_c.024,PE.NityanandSwami,નિત્યાનંદસ્વામી,Nityanand Swami,witness,devotee,sadhu
+AT.ak_c.025,PE.SayajiraoGaekwad,સિયાજીરાવ,Sayajirao Gaekwad,recipient,ruler,
+AT.ak_c.029,PE.andbvjptdr,બાવાજીભાઈ,Bavajibhai Patidar of Anand,recipient,devotee,
+AT.ak_c.030,PE.mrl,મેરાલ ભાઉ,Meral Bhau,recipient,unknown,
+AT.ak_c.035,PE.rjrm,શાસ્ત્રી રાજારામ,Shastri Rajaram,recipient,devotee,student
+AT.ak_c.035,PE.blnt,શાસ્ત્રી ભોળાનાથ,Shastri Bholanath,recipient,devotee,student
+AT.ak_c.037,PE.blptdr,ભુલો ભગત,Bhulo Bhagat Patidar,witness,devotee,
+AT.ak_c.038,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,witness,devotee,temple builder
+AT.ak_c.039,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,witness,devotee,
+AT.ak_c.041,PE.rjksvsnkr,શિવશંકર ભક્ત,Shivshankar of Rojka,witness,devotee,
+AT.ak_c.043,PE.prsnd,પુરુષાનંદસ્વામી,Purushanand Swami,recipient,devotee,attendant
+AT.ak_c.044,PE.hrj,હરજી ઠક્કર,Harji Thakkar,recipient,devotee,
+AT.ak_c.044,PE.mnj,મનજી ઠક્કર,Manji Thakkar,witness,devotee,son
+AT.ak_c.046,PE.gvndkrd,ગોવિંદજી,Govindji brahman of Kharad,recipient,outsider,Jagannath worshipper
+AT.ak_c.046,PE.bgbtd,ભગાશેઠ,Bhaga Sheth of Botad,witness,devotee,
+AT.ak_c.052,PE.dlrgrsypj,પુજાભાઈ,Pujabhai Garasiya of Dholera,witness,devotee,
+AT.ak_c.052,PE.bgbtd,ભગા શેઠ,Bhaga Sheth of Botad,witness,devotee,
+AT.ak_c.052,PE.gvndnd,ગોવિંદાનંદસ્વામી,Govindanand Swami,recipient,devotee,sadhu
+AT.ak_c.054,,,unnamed brahman vaidya of Patva,recipient,opponent,physician
+AT.ak_c.054,PE.Raghuvirji,રઘુવીરજી મહારાજ,Raghuvirji Maharaj,witness,devotee,Acharya
+AT.ak_c.055,PE.hmrj,હેમરાજ શેઠ,Hemraj Sheth,recipient,outsider,"royal physician, Vaishnav leader"
+AT.ak_c.055,PE.pjs,પુજાશા,Pujasha,witness,devotee,son
+AT.ak_c.058,PE.ArdesharKotwal,અરદેશરજી,Ardeshar Parsi (Kotwal) of Surat,witness,devotee,official
+AT.ak_c.058,PE.ksv,કેશવદાસજી,Keshavdas,recipient,devotee,sadhu
+AT.ak_c.058,PE.NityanandSwami,નિત્યાનંદસ્વામી,Nityanand Swami,witness,devotee,
+AT.ak_c.058,PE.Raghuvirji,રઘુવીરજી મહારાજ,Raghuvirji,witness,devotee,Acharya
+AT.ak_c.060,PE.trmbknt,ત્રંબકનાથ,Trambaknath,recipient,devotee,student
+AT.ak_c.060,PE.ap,આપાશાસ્ત્રી,Appa Shastri,witness,outsider,teacher
+AT.ak_c.063,PE.SayajiraoGaekwad,સિયાજીરાવ,Sayajirao Gaekwad,recipient,ruler,
+AT.ak_c.066,PE.nrs,નરશી દવે,Narshi Dave,witness,devotee,farmer
+AT.ak_c.068,PE.rmj,રામજીભગત,Ramji Bhagat,witness,devotee,mason/devotee
+AT.ak_c.069,PE.rmj,રામજીભગત,Ramji Bhagat,witness,devotee,
+AT.ak_c.071,PE.ksyptdrptld,કસીયાજી,"Kasiyaji Patidar, amin of Petlad",recipient,opponent,official
+AT.ak_c.073,PE.rmcndrvdr,રામચંદ્ર વૈદ,Ramchandra vaidya of Vadodara,recipient,outsider,physician
+AT.ak_c.073,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.ak_c.075,PE.rmcndr,રામચંદ્ર વૈદ,Ramchandra vaidya,witness,devotee,physician
+AT.ak_c.077,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,recipient,sceptic,senior sadhu
+AT.ak_c.077,PE.Parvatbhai,પર્વતભાઈ,Parvatbhai,witness,devotee,heard the account
+AT.ak_c.077,PE.andj,આણંદજીભાઈ,Anandjibhai,witness,devotee,heard the account
+AT.ak_c.081,PE.ShukanandSwami,શુકમુનિ,Shukmuni,witness,devotee,
+AT.ak_c.083,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.ak_c.089,PE.htnlvnmljmly,મૂળજી,Mulji Luvana of Maliya-Hatina,recipient,outsider,thief
+AT.ak_c.090,PE.mlj,મૂળજી,Mulji,recipient,devotee,
+AT.ak_c.091,PE.gvndnd,ગોવિંદસ્વામી,Govindanand Swami,opponent,devotee,sadhu
+AT.ak_c.091,PE.Parvatbhai,પર્વતભાઈ,Parvatbhai,witness,devotee,girl's father
+AT.ak_c.093,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,witness,devotee,builder
+AT.ak_c.093,PE.Bhaguji,ભગુજી,Bhaguji,informant,devotee,messenger
+AT.ak_c.094,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,recipient,devotee,
+AT.ak_c.098,PE.klvdy,કાળુ વાવડિયા,Kalu Vavadiya,recipient,devotee,
+AT.ak_c.099,PE.ngrrngl,રંગીલદાસ,"Rangildas, Nagar official",opponent,official,
+AT.ak_c.101,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,witness,devotee,builder
+AT.ak_c.107,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,companion,devotee,
+AT.ak_c.111,PE.amrt,અમૃતબાઈ,Amrutbai,informant,devotee,
+AT.ak_c.111,PE.pj,પુજા શેઠ,Puja Sheth,witness,devotee,received money
+AT.ak_c.112,PE.vdtrnd,વિધાત્રાનંદસ્વામી,Vidhatranand Swami,witness,devotee,
+AT.ak_c.116,PE.jrm,જેરામ,Jeram brahman,recipient,devotee,
+AT.ak_c.117,PE.nbvd,નાનભા,"Nanbha, Darbar of Vavdi",recipient,unknown,
+AT.ak_c.119,PE.amcnd,અમીચંદ શેઠ,Amichand Sheth,recipient,devotee,
+AT.ak_c.120,PE.rlyt,રળિયાતબા,Raliyatba,recipient,devotee,
+AT.ak_c.120,PE.hr,હીરા શેઠ,Hira Sheth,witness,devotee,father
+AT.ak_c.122,PE.ntsrml,નથુ શ્રીમાળી,Nathu Shrimali,recipient,unknown,
+AT.ak_c.123,PE.jsnkr,જેશંકર,Jeshankar,recipient,devotee,
+AT.ak_c.124,PE.ambgvnd,ગોવિંદ આંબા,Govind Amba Sheth,recipient,mixed,merchant
+AT.ak_c.125,PE.grdrvny,ગિરધર વાણિયો,Girdhar Vaniya,recipient,devotee,
+AT.ak_c.126,PE.andbvsr,આણંદ ભાવસાર,Anand Bhavsar,recipient,devotee,
+AT.ak_c.127,PE.kd,ખોડા ખાચર,Khoda Khachar,recipient,unknown,
+AT.ak_c.128,PE.gypjson,પુજો,Pujo son of Goyo,witness,devotee,farmer
+AT.ak_c.129,PE.amr,અમરા ખાચર,Amra Khachar,other,devotee,
+AT.ak_c.130,PE.amrs,અમરશી પટેલ,Amarshi Patel,recipient,devotee,farmer
+AT.ak_c.130,PE.aksrnd,અક્ષરાનંદજી,Aksharanandji,witness,devotee,brahmachari
+AT.ak_c.131,PE.aksrnd,અક્ષરાનંદજી,Aksharanandji,witness,devotee,brahmachari
+AT.ak_c.133,PE.dl,દલા પટેલ,Dala Patel,recipient,devotee,
+AT.ak_c.134,PE.cdhrsnkr,હરિશંકર,Harishankar of Chuda,target,opponent,rival holy man
+AT.ak_c.134,PE.bgvn,ભગવાનજી,Bhagvanji,witness,devotee,his follower
+AT.ak_c.138,PE.bvngruj,ગગા ઓઝા,"Gaga Oza (Gaurishankar), diwan of Bhavnagar",witness,outsider,official
+AT.ak_c.143,PE.bktvlbktr,ભક્તિવલ્લભદાસજી,Kothari Bhaktivallabhdas,witness,devotee,temple storekeeper
+AT.ak_c.145,PE.acryvhrl,વિહારીલાલજી મહારાજ,Acharya Viharilalji,witness,devotee,acharya
+AT.ak_c.148,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand,witness,devotee,sadhu
+AT.ak_c.150,PE.jrj,જેરાજ પટેલ,Jeraj Patel,recipient,devotee,farmer
+AT.ak_c.152,PE.arjnstvr,અરજણ સથવારા,Arjan Sathvara,target,unknown,
+AT.ak_c.159,PE.hrj,હરજી ઠક્કર,Harji Thakkar,witness,devotee,
+AT.ak_c.162,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand Swami,subject,devotee,sadhu
+AT.ak_c.165,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand Swami,subject,devotee,sadhu
+AT.ak_c.167,PE.bytmnd,ભાયાત્માનંદસ્વામી,Bhayatmanand Swami,witness,devotee,sadhu
+AT.ak_c.168,PE.rvj,રવજી સુતાર,Ravji Suthar,target,devotee,carpenter
+AT.ak_c.168,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદસ્વામી,Gopalanand Swami,informant,devotee,
+AT.ak_c.169,PE.bytmnd,ભાયાત્માનંદસ્વામી,Bhayatmanand Swami,informant,devotee,sadhu
+AT.ak_c.169,PE.gvnd,ગોવિંદસ્વામી,Govind Swami,witness,devotee,sadhu
+AT.ak_c.175,PE.kmnug,ઉગા ખુમાણ,Uga Khuman,recipient,opponent,landholder
+AT.ak_c.175,PE.krpnd,કૃપાનંદસ્વામી,Krupanand Swami,other,devotee,
+AT.ak_c.177,PE.dypj,પુજા ડોડિયા,Puja Dodiya,subject,devotee,Rajput farmer
+AT.ak_c.178,PE.dypj,પુજા ડોડિયા,Puja Dodiya,subject,devotee,
+AT.ak_c.178,PE.Bhaguji,ભગુજી,Bhaguji,informant,devotee,attendant
+AT.ak_c.179,PE.NajoJogiyo,નાજા જોગિયા,Naja Jogiya,witness,devotee,attendant
+AT.ak_c.183,PE.btdsvl,શિવલાલભાઈ,Shivlalbhai of Botad,witness,devotee,merchant
+AT.ak_c.187,PE.ambdvs,દેવશીભગત,"Devshi Bhagat, blacksmith of Amba",witness,devotee,lohar
+AT.ak_d.002,PE.dvs,દેવશીભગત,Devshi Bhagat,informant,devotee,
+AT.ak_d.003,PE.dvs,દેવશીભગત,Devshi Bhagat,witness,devotee,
+AT.ak_d.003,PE.kl,કલા,Kala (son),recipient,devotee,
+AT.ak_d.004,PE.dvrj,દેવરાજ,Devraj Patel,recipient,devotee,
+AT.ak_d.004,PE.dvs,દેવશીભગત,Devshi Bhagat,companion,devotee,
+AT.ak_d.005,PE.Meghjit,મેઘજી,Meghji,recipient,devotee,
+AT.ak_d.005,PE.dvs,દેવશીભગત,Devshi Bhagat,informant,devotee,
+AT.ak_d.006,PE.gvnd,ગોવિંદ,Govind,recipient,outsider,
+AT.ak_d.006,PE.dvs,દેવશીભગત,Devshi Bhagat,companion,devotee,
+AT.ak_d.025,PE.aksrnd,અક્ષરાનંદસ્વામી,Aksharanand Swami,"narrator, leader of the band",brahmachari,
+AT.ak_d.025,,ભરવાડ,unnamed shepherd at Madhiya,dog's owner,unknown,
 AT.av_a.056,PE.Rampratap,રામપ્રતાપજી,Rampratap,witness,unknown,elder brother
 AT.av_a.057,,વાળંદ,several barbers,recipient,outsider,barbers who extract thorns
 AT.av_a.057,PE.Rampratap,રામપ્રતાપજી,Rampratap,witness,unknown,elder brother
@@ -3112,6 +3512,214 @@ AT.nk_c.073,PE.dsfather,,Doso's father,opponent,opponent,
 AT.nk_c.074,PE.dsyvn,ડોસો યવન,"Doso, a Yavan (Muslim)",recipient,outsider,
 AT.nk_c.085,,અસુર,"'asuras', evil-minded men (unnamed)",opponent,outsider,
 AT.nk_c.104,PE.dlrpnj,પૂંજાજી,Punjaji (Punjabhai) of Dholera,recipient,devotee,
+AT.pl_a.022,PE.Rampratap,રામપ્રતાપભાઈ,Rampratap,witness,devotee,
+AT.pl_a.024,PE.tlng,,Tailang brahmin,recipient,outsider,
+AT.pl_a.025,PE.pbk,પિબેક,Pibek,opponent,opponent,
+AT.pl_a.033,PE.krpnd,કૃપાનંદમુનિ,Krupanand,recipient,outsider,
+AT.pl_a.033,PE.vrbdrnd,વીરભદ્રાનંદમુનિ,Virbhadranand,recipient,outsider,
+AT.pl_a.034,PE.bgvn,ભગવાનજીભાઈ,Bhagvanji,witness,devotee,
+AT.pl_a.034,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand,witness,devotee,
+AT.pl_a.036,PE.ld,લાધીબાઈ,Ladhibai (Kayastha),recipient,sceptic,
+AT.pl_a.036,PE.gngrmjt,જેઠી ગંગારામભાઈ,Jethi Gangaram,companion,devotee,
+AT.pl_a.038,PE.ld,લાધીબાઈ,Ladhibai,recipient,devotee,
+AT.pl_a.038,PE.amrhrjwife,અમરબાઈ,"Amarbai, wife of Hirji",witness,devotee,
+AT.pl_a.038,PE.nrynstr,સુતાર નારાયણજી,Narayanji Sutar,witness,devotee,
+AT.pl_a.038,,,hypocrite trance-monk,opponent,opponent,
+AT.pl_a.039,PE.mlj,ઠક્કર મૂળજીભક્ત,Mulji Thakkar,recipient,devotee,
+AT.pl_a.040,PE.ntstr,સુતાર નાથા,Natha Sutar,recipient,devotee,
+AT.pl_a.041,PE.lk,લખુ,Lakhu,witness,devotee,
+AT.pl_a.041,PE.kmj,ખીમજી,Khimji,witness,sceptic,
+AT.pl_a.041,PE.bmj,ભીમજી,Bhimji,witness,sceptic,
+AT.pl_a.049,PE.lk,લખુ,Lakhu,recipient,devotee,
+AT.pl_a.050,PE.sndrstr,સુંદરજીભાઈ,Sundarji Sutar,recipient,devotee,
+AT.pl_a.050,PE.hrjstr,હીરજીભાઈ,Hirji Sutar,recipient,devotee,
+AT.pl_a.051,PE.mdtl,વિપ્ર તલો,Talo Modh,recipient,devotee,
+AT.pl_a.052,PE.lksmstr,લક્ષ્મીબાઈ,Lakshmibai Sutar,witness,devotee,
+AT.pl_a.054,PE.hrb,હરબાઈ,Harbai,recipient,devotee,
+AT.pl_a.055,PE.rncd,રણછોડભાઈ,Ranchhod,recipient,devotee,
+AT.pl_a.055,PE.hrj,હીરજીભાઈ,Hirji,witness,devotee,
+AT.pl_a.056,PE.sj,સેજીબાઈ,Sejibai,recipient,outsider,
+AT.pl_a.057,,હરિભાઈ,infant Haribhai,recipient,devotee,
+AT.pl_a.058,PE.gngrmvdvn,ગંગારામ,Gangaram of Vadhvan,recipient,sceptic,
+AT.pl_a.059,PE.prgj,પ્રાગજી દવે,Pragji Dave,recipient,devotee,
+AT.pl_a.060,PE.MuljiBrahmachari,મૂળજી બ્રહ્મચારી,Mulji Brahmachari,witness,devotee,
+AT.pl_a.060,PE.dngr,ડુંગરજી,Dungarji,witness,devotee,
+AT.pl_a.062,PE.smj,,Sameja ploughman,recipient,outsider,
+AT.pl_a.068,,,a Muslim,recipient,outsider,
+AT.pl_a.070,PE.nj,નાનજી,Nanji Patel,recipient,devotee,
+AT.pl_a.071,PE.ntstr,નાથા સુતાર,Natha Sutar,recipient,devotee,
+AT.pl_a.072,PE.Santdas,સંતદાસજી,Santdas,recipient,devotee,
+AT.pl_a.073,PE.rnb,રાણબાઈ,Ranbai,recipient,devotee,
+AT.pl_a.073,PE.gngdr,ઠક્કર ગંગાધર,Gangadhar Thakkar,recipient,devotee,
+AT.pl_a.076,PE.dvb,દેવબાઈ,Devbai,recipient,devotee,
+AT.pl_a.084,PE.blndsn,ભુલાભાઈ,Bhula of Nandasan,witness,devotee,
+AT.pl_a.085,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,recipient,devotee,
+AT.pl_a.085,PE.NajoJogiyo,નાજો જોગિયો,Naja Jogiya,witness,devotee,
+AT.pl_a.086,PE.AtmanandSwami,આત્માનંદસ્વામી,Atmanand,recipient,devotee,
+AT.pl_a.097,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand,recipient,devotee,
+AT.pl_a.111,PE.jtvlj,જેઠી વાલજી,Jethi Valji,recipient,devotee,
+AT.pl_a.111,PE.jtsng,જેઠી સંગો,Jethi Sango,recipient,devotee,
+AT.pl_a.111,PE.jtml,જેઠી મલ્લો,Jethi Mallo,recipient,devotee,
+AT.pl_a.112,PE.prgj,પ્રાગજી દવે,Pragji Dave,recipient,devotee,
+AT.pl_a.113,PE.sndrstr,સુંદરજીભાઈ,Sundarji Sutar,recipient,devotee,
+AT.pl_a.119,PE.ktrkyvdntn,ખૈયો ખત્રી,"Khaiyo Khatri, Vedantin",doubter,opponent,
+AT.pl_a.120,PE.ktrky,ખૈયો ખત્રી,Khaiyo Khatri,recipient,opponent,
+AT.pl_a.121,,ખત્રી,unnamed khatri,recipient,opponent,
+AT.pl_a.123,,ખૈયો ખત્રી,,requester,devotee,
+AT.pl_a.123,PE.grsymdjsgd,મોડજી,Modji Garasiya of Shishagadh,doubter,devotee,
+AT.pl_a.125,PE.smtsrvy,સામતજી સરવૈયો,Samatji Sarvaiya,witness,devotee,
+AT.pl_a.127,PE.adrydn,રાયધણજી,Raydhanji of Adhoi,recipient,devotee,
+AT.pl_a.129,,ફકીર,fakir of Bhachau,rival wonder-worker,opponent,
+AT.pl_a.137,PE.ShukanandSwami,છોકરો,"boy, later Shukanand Swami",witness,devotee,
+AT.pl_a.144,PE.ShukanandSwami,શુકાનંદમુનિ,"boy, later Shukanand Muni",witness,devotee,
+AT.pl_a.144,PE.SuraKhachar,સુરા ખાચર,Sura Khachar,witness,devotee,
+AT.pl_a.145,,ડોસી,herdswoman and daughter,recipient,devotee,
+AT.pl_a.146,PE.NishkulanandSwamiLaljiSuthar,લાલજી સુતાર,"Lalji Sutar, later Nishkulanand",recipient,devotee,
+AT.pl_a.149,PE.hrjstr,હીરજીભાઈ,Hirji Sutar,recipient,devotee,
+AT.pl_a.162,,ઘાંચી,"oilman, wife and daughter",witness,devotee,
+AT.pl_b.003,PE.ld,લાધીબાઈ,Ladhibai (Kayastha),recipient,devotee,
+AT.pl_b.003,PE.mhtsvrm,,Mehta Shivram,witness,devotee,
+AT.pl_b.005,PE.dnj,ધનજી,Dhanji Suthar,witness,devotee,
+AT.pl_b.005,,,disguised vairagi,opponent,outsider,
+AT.pl_b.006,PE.AtmanandSwami,,Atmanand Swami,witness,devotee,
+AT.pl_b.006,PE.prgj,,Pragji,informant,devotee,
+AT.pl_b.011,PE.AtmanandSwami,,Atmanand Swami,witness,devotee,
+AT.pl_b.016,,,boy Kanudo,witness,unknown,
+AT.pl_b.017,PE.gngrmjt,ગંગારામ,Jethi Gangaram,witness,devotee,wrestler
+AT.pl_b.018,PE.sndr,સુંદરજીભાઈ,Sundarji Suthar,recipient,devotee,
+AT.pl_b.018,PE.gnptrmmht,,Mehta Ganpatram,witness,devotee,
+AT.pl_b.020,PE.sndr,સુંદરજીભાઈ,Sundarji Suthar,recipient,devotee,
+AT.pl_b.020,PE.hrj,,Hirji,informant,devotee,
+AT.pl_b.041,PE.Santdas,સંતદાસજી,Santdasji,recipient,devotee,
+AT.pl_b.041,PE.kltlvtr,,Tera and Kala Talav devotees,witness,devotee,
+AT.pl_b.044,PE.krn,કરણીબા,Karniba,recipient,devotee,
+AT.pl_b.044,PE.jb,,Jijiba,recipient,devotee,
+AT.pl_b.044,PE.rydn,,Raydhanji,witness,devotee,
+AT.pl_b.049,PE.hrbm,હરભમ સુતાર,Harbham Suthar,recipient,devotee,
+AT.pl_b.049,PE.MuktanandSwami,,Muktanand Swami,witness,devotee,
+AT.pl_b.052,PE.sndr,સુંદરજીભાઈ,Sundarji,witness,devotee,
+AT.pl_b.052,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand Swami,witness,devotee,
+AT.pl_b.067,PE.prgj,પ્રાગજી દવે,Pragji Dave,recipient,devotee,Bhagavata reciter
+AT.pl_b.067,PE.prgjwife,,Pragji's wife,recipient,devotee,
+AT.pl_b.068,,,Brahmin of Vaso,recipient,sceptic,
+AT.pl_b.070,PE.MahanubhavanandSwami,મહાનુભાવાનંદસ્વામી,Mahanubhavanand Swami,witness,devotee,
+AT.pl_b.070,PE.gvnd,ગોવિંદસ્વામી,Govind Swami,witness,devotee,
+AT.pl_b.072,PE.kntkt,,Kanthkot chief,opponent,ruler,
+AT.pl_b.077,PE.dsl,દેસલજી,Desalji (Garasia),recipient,devotee,
+AT.pl_b.084,PE.jgjvnmht,,Jagjivan Mehta,opponent,opponent,state minister
+AT.pl_b.085,PE.Santdas,સંતદાસજી,Santdas,informant,devotee,
+AT.pl_b.085,PE.svrpnd,સ્વરૂપાનંદસ્વામી,Swaroopanand Swami,companion,devotee,
+AT.pl_b.089,PE.EbhalKhacharAbhay,,Abhay Khachar,recipient,devotee,
+AT.pl_b.090,PE.dj,દાજીભાઈ,Dajibhai (thakor of Machhiyav),recipient,ruler,
+AT.pl_b.091,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand Swami,recipient,devotee,poet-monk
+AT.pl_b.105,PE.DadaKhacharUttamsinh,દાદા ખાચર,Dada Khachar,witness,devotee,
+AT.pl_c.002,,,unnamed sweeper woman,recipient,outsider,
+AT.pl_c.004,PE.vjb,વજીબાઈ,Vajiba,recipient,devotee,
+AT.pl_c.004,PE.JivubaMotibaJaya,મોટીબા,Motiba,witness,devotee,
+AT.pl_c.005,PE.vjb,વજીબાઈ,Vajiba,recipient,devotee,
+AT.pl_c.009,PE.VyapkanandSwami,વ્યાપકાનંદમુનિ,Vyapkanand,recipient,devotee,
+AT.pl_c.013,PE.dnlpshb,દુર્લભ(ડનલોપ) સાહેબ,Dunlop Saheb,witness,official,
+AT.pl_c.015,PE.vjsnkr,વજેશંકર,Vajeshankar,recipient,outsider,
+AT.pl_c.015,PE.kbrsng,કુબેરસંગ,Kubersang,informant,devotee,
+AT.pl_c.043,PE.DadaKhacharUttamsinh,દાદા ખાચર,Dada Khachar,recipient,devotee,
+AT.pl_c.047,PE.ntbktvdr,નાથભક્ત,Nathbhakta of Vadodara,witness,devotee,
+AT.pl_c.047,PE.Kashidas,કાશીદાસ,Kashidas of Bochasan,witness,devotee,
+AT.pl_c.048,PE.jhnmlclmsr,સર માલ્કમ,Sir John Malcolm,witness,official,
+AT.pl_c.048,PE.bln,બ્લેન,Blane,witness,official,
+AT.pl_c.048,PE.ld,લાધા ઠક્કર,Ladha Thakkar,witness,devotee,
+AT.pl_c.048,PE.DadaKhacharUttamsinh,દાદા ખાચર,Dada Khachar,witness,devotee,
+AT.pl_c.051,PE.ld,લાધીબાઈ,Ladhibai,recipient,devotee,
+AT.pl_c.051,PE.mtj,માતાજી,Mataji,recipient,devotee,
+AT.pl_c.052,PE.sndr,સુંદરજીભાઈ,Sundarji Suthar,witness,devotee,
+AT.pl_c.052,PE.rvj,સુતાર રવજી,Ravji Suthar,companion,devotee,
+AT.pl_c.053,PE.sndr,સુંદરજીભાઈ,Sundarji Suthar,recipient,devotee,
+AT.pl_c.054,PE.rncd,રણછોડભાઈ,Ranchhodbhai,recipient,devotee,
+AT.pl_c.054,PE.andnd,આનંદસ્વામી,"Anandanand, mahant",informant,devotee,
+AT.pl_c.054,PE.gngrmjt,ગંગારામભાઈ,Gangaram Jethi,witness,devotee,
+AT.pl_c.055,PE.rgv,રાઘવજી,Raghavji,recipient,devotee,
+AT.pl_c.055,PE.pj,પુજીબાઈ,Pujibai,witness,devotee,
+AT.pl_c.056,PE.nrsmhnd,નૃસિંહાનંદસ્વામી,Nrusimhanand,recipient,outsider,
+AT.pl_c.057,PE.ad,અદાભાઈ,Adabhai,recipient,devotee,
+AT.pl_c.058,PE.ktrky,ખૈયા ખત્રી,Khaiya Khatri,witness,devotee,
+AT.pl_c.058,PE.smjsrvy,શામજી સરવૈયા,Shamji Sarvaiya,informant,devotee,
+AT.pl_c.059,PE.ktrky,ખૈયા ખત્રી,Khaiya Khatri,witness,devotee,
+AT.pl_c.059,,,unnamed sadhu,recipient,devotee,
+AT.pl_c.060,PE.ktrky,ખૈયા ખત્રી,Khaiya Khatri,recipient,devotee,
+AT.pl_c.061,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand,witness,outsider,
+AT.pl_c.063,PE.rtn,રત્નોભક્ત,Ratna Bhakta,recipient,devotee,
+AT.pl_c.064,PE.vl,વાલો પટેલ,Vala Patel,recipient,opponent,
+AT.pl_c.066,PE.kcr,કચરોભક્ત,Kachra Bhakta,recipient,devotee,
+AT.pl_c.066,PE.rtn,રત્નાભક્ત,Ratna Bhakta,companion,devotee,
+AT.pl_c.067,PE.vlb,વાલબાઈ,Valbai,recipient,devotee,
+AT.pl_c.068,PE.vp,વિપો શેઠ,Vipa Sheth,recipient,devotee,
+AT.pl_c.068,PE.hnsrj,હંસરાજ,Hansraj,witness,devotee,
+AT.pl_c.069,PE.brmldaughter,,"Bharmal's daughter, about seven",recipient,outsider,
+AT.pl_c.069,PE.brml,ભારમલ,Sheth Bharmal,witness,outsider,
+AT.pl_c.070,,,unnamed fakir,recipient,outsider,
+AT.pl_c.071,PE.dvkrsnupdyvdvn,દેવકૃષ્ણ,Upadhyay Devkrishna of Wadhwan,recipient,devotee,
+AT.pl_c.072,PE.mlvlj,વાલજી મલ્લ,Valji Mall,recipient,devotee,
+AT.pl_c.073,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand,recipient,devotee,
+AT.pl_c.074,PE.kltlvrvj,રવજી સુતાર,Ravji Suthar of Kalatalav,recipient,devotee,
+AT.pl_c.074,PE.sndr,સુંદરજી,Sundarji,informant,devotee,
+AT.pl_c.074,PE.AtmanandSwami,આત્માનંદસ્વામી,Atmanand,companion,devotee,
+AT.pl_c.076,PE.crnudrm,ઉદેરામ,Uderam Charan,recipient,opponent,
+AT.pl_c.077,PE.lhnmy,મુમૈયો,Mumaiyo Lohana,recipient,outsider,
+AT.pl_c.077,PE.pdms,પદમશીભક્ત,Padamshi,companion,devotee,
+AT.pl_c.078,PE.kcr,કચરાભક્ત,Kachra,witness,devotee,
+AT.pl_c.078,PE.nryn,ઠક્કર નારાયણ,Thakkar Narayan,recipient,devotee,
+AT.pl_c.079,PE.sj,સેજુબાઈ,Sejubai,recipient,devotee,
+AT.pl_c.079,PE.my,મુમૈયો,"Mumaiyo, cart driver",witness,outsider,
+AT.pl_c.082,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand,witness,devotee,
+AT.pl_c.083,PE.kcr,કચરાભક્ત,Kachra Bhakta,recipient,devotee,
+AT.pl_c.084,PE.mhtsvrm,શિવરામ મહેતા,Shivram Mehta,recipient,devotee,
+AT.pl_c.085,PE.smj,શામજી,Patel Shamji,recipient,outsider,
+AT.pl_c.085,PE.dvs,દેવશી,"Devshi, his son",companion,devotee,
+AT.pl_c.086,PE.hrjvnmht,હરજીવનભાઈ,Mehta Harjivan,recipient,devotee,
+AT.pl_c.086,PE.mgprrmj,રામજી,Patel Ramji of Meghpur,witness,outsider,
+AT.pl_c.087,PE.ldrrjgr,લીલાધર,Rajgor Liladhar,recipient,devotee,
+AT.pl_c.087,,,unnamed satsangi vaidya,witness,devotee,physician
+AT.pl_c.088,PE.jsvrj,વીરજી જોશી,Virji Joshi,recipient,devotee,
+AT.pl_c.088,PE.vrjwife,,Virji's wife,recipient,devotee,
+AT.pl_c.089,PE.sdb,સદાબા,Sadaba,recipient,devotee,
+AT.pl_c.090,PE.gngrmjtml,જેઠી ગંગારામ,Jethi Gangaram Mall,recipient,devotee,
+AT.pl_c.090,PE.knj,સુતાર કાનજી,Suthar Kanji,witness,devotee,
+AT.pl_c.091,PE.mhtsvrm,શિવરામ મહેતા,Shivram Mehta,recipient,devotee,
+AT.pl_c.091,PE.ds,ડોસાભાઈ,Dosabhai,companion,devotee,
+AT.pl_c.092,PE.nrs,નરશીભાઈ,Narshi the blacksmith,recipient,devotee,
+AT.pl_c.092,PE.tj,તેજા,"Teja, his son",companion,devotee,
+AT.pl_c.093,PE.kcr,કચરાભગત,Kachra Bhagat,witness,devotee,
+AT.pl_c.093,PE.krmn,કરમણ ભક્ત,Karman,recipient,devotee,
+AT.pl_c.094,PE.jdjrydn,જાડેજા રાયધણજી,Jadeja Raydhanji,recipient,devotee,
+AT.pl_c.094,,,unnamed grocer,witness,unknown,
+AT.pl_c.097,PE.jvvrmgm,જીવા પટેલ,Patel Jiva Viramgama,witness,devotee,
+AT.pl_c.098,PE.Rampratap,રામપ્રતાપભાઈ,Rampratapbhai,witness,devotee,
+AT.pl_c.099,PE.Rampratap,રામપ્રતાપભાઈ,Rampratapbhai,recipient,devotee,
+AT.pl_c.100,,,unnamed Jain,recipient,outsider,
+AT.pl_c.101,PE.ksnt,કાશીનાથ પંડિત,Pandit Kashinath,witness,unknown,
+AT.pl_c.102,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદસ્વામી,Gopalanand,witness,devotee,
+AT.pl_c.102,PE.BrahmanandSwami,બ્રહ્માનંદસ્વામી,Brahmanand,informant,devotee,
+AT.pl_c.105,PE.utmnd,ઉત્તમાનંદસ્વામી,Uttamanand,recipient,devotee,
+AT.pl_c.106,PE.gngj,ગંગાજીબા,Gangajiba,witness,devotee,
+AT.pl_c.107,PE.pljr,ફૂલઝરીબાઈ,Fulzharibai,recipient,devotee,
+AT.pl_c.107,PE.gpl,ગોપાલજીભાઈ,Gopalji,witness,devotee,
+AT.pl_c.108,PE.pyr,પ્યારાલાલ,Pyarelal Suthar,recipient,devotee,
+AT.pl_c.109,PE.rjbhdr,રાજબહાદુર,Rajbahadur,witness,devotee,
+AT.pl_c.109,PE.Ayodhyaprasadji,અયોધ્યાપ્રસાદજી,Ayodhyaprasad,witness,devotee,
+AT.pl_c.110,PE.mt,મીઠાબાઈ,Mithabai,recipient,devotee,
+AT.pl_c.111,PE.jmn,જમનાબાઈ,Jamnabai,recipient,devotee,
+AT.pl_c.111,PE.Ayodhyaprasadji,અયોધ્યાપ્રસાદજી,Ayodhyaprasad,witness,devotee,
+AT.pl_c.113,PE.bcrktr,બેચર કોઠારી,Bechar Kothari,informant,devotee,
+AT.pl_c.113,,,accompanying pala,witness,devotee,
+AT.pl_c.114,PE.lk,લુકી,Luki the blacksmith,recipient,unknown,
+AT.pl_c.120,,,unnamed pulse reader,witness,devotee,
+AT.pl_c.120,PE.bjnd,ભજનાનંદસ્વામી,Bhajananand,companion,devotee,medicine giver
+AT.pl_c.122,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand,recipient,devotee,
+AT.pl_c.123,PE.SachchidanandSwami,સચ્ચિદાનંદસ્વામી,Sachchidanand,recipient,devotee,
+AT.pl_c.127,PE.MuktanandSwami,મુક્તાનંદસ્વામી,Muktanand,recipient,devotee,
+AT.pl_c.128,PE.Ayodhyaprasadji,અયોધ્યાપ્રસાદજી,Ayodhyaprasad,witness,devotee,
+AT.pl_c.128,PE.Raghuvirji,રઘુવીરજી,Raghuvirji,witness,devotee,
+AT.pl_c.128,PE.GopalanandSwamiKhushalBhatt,ગોપાળાનંદસ્વામી,Gopalanand,witness,devotee,
+AT.pl_c.128,PE.NityanandSwami,નિત્યાનંદસ્વામી,Nityanand,witness,devotee,
 AT.pp_a.011,PE.BhaktimataPremavati,માતા ભક્તિદેવી,"Bhakti Devi (mother, asleep on her bed)",companion,devotee,
 AT.pp_a.015,PE.GopalYogi,ગોપાળયોગી,Gopal Yogi,recipient,devotee,yogi
 AT.pp_a.016,,નવલાખ જોગી,the 'nine lakh' yogis,recipient,unknown,yogis

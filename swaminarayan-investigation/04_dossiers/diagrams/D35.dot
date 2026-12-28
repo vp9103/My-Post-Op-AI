@@ -1,0 +1,33 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"H1" [label="H1\nBhaktachintamani 132.30–42\nVS 1887 (1830)"];
+"H2" [label="H2\nBhaktachintamani 137.19–30\nVS 1887 (1830)"];
+"H3" [label="H3\nBhaktachintamani 142.21–26\nVS 1887 (1830)"];
+"H4" [label="H4\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.20.22–40\nVS 1912–15 (1855–58)"];
+"H5" [label="H5\nBhaktachintamani 131.15–22\nVS 1887 (1830)"];
+"H6" [label="H6\nAdbhutanand, talks talk 113\nabout 1877–83"];
+"H7" [label="H7\nBhumanand, Harililamrut (prose) \nbefore c.1883"];
+"H8" [label="H8\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.4.14–33\nVS 1912–15 (1855–58)"];
+"H9" [label="H9\nNirgundas, talks talk 5\nVS 1941 (1885)"];
+"H10" [label="H10\nRamji Sheth, Lilacharitra talks talk 21\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"H11" [label="H11\nAksharanand, talks talk 993\nsecond generation (b. VS 1901)"];
+"H12" [label="H12\nAksharanand, talks talk 996\nsecond generation (b. VS 1901)"];
+"H13" [label="H13\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 1–227\nafter June 1830, before 1858"];
+"H14" [label="H14\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) modern life of the author\nafter June 1830, before 1858"];
+"H19" [label="H19\nVachanamrut Loya 3\ndiscourses 1819–29"];
+"H16" [label="H16\nPrasadanand, Vicharan Lilamrut vishram 50\nVS 1936 (1880)"];
+"H17" [label="H17\nAksharanand, talks talk 308\nsecond generation (b. VS 1901)"];
+"H18" [label="H18\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 57\nafter June 1830, before 1858"];
+"H15" [label="H15\nAchyutdas, Kutch Lila (another edition of the Purushottam Lila) \nsecond generation (monk from VS 1890)"];
+"H1" -> "H2" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"H3" -> "H4" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"H7" -> "H8" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"H9" -> "H10" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"H2" -> "H15" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"H11" -> "H14" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"H19" -> "H16" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"H16" -> "H6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"H6" -> "H17" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"H18" -> "H12" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"H12" -> "H14" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

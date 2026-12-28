@@ -1,14 +1,14 @@
 # Claim-by-claim table
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,513 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
 | established fact | 8 |
-| probable event | 17 |
+| probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 25 |
-| contradicted | 6 |
+| uncertain report | 26 |
+| contradicted | 7 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -86,6 +86,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C60 | Hamid Khan, Nawab of Junagadh, died on 26 February 1811. | **established fact** | EXT056 (dispatch of 9 March 1811), EXT057 (Tarikh-i-Sorath) | The Indian date in the one gives the same day as the other. |
 | C61 | Swaminarayan was at Kariyana about that day and spoke there of the nawab as having come to him. | **probable event** | D34; VC part 1 p. 171, AK talk 274, RJ talk 15, NG talk 456; BH p. 128 and HCS 14.26 for the stay | Two books that do not tell the story have him there. The words differ. |
 | C62 | He knew of the death of the nawab before news of it could reach him. | **uncertain report** | D34; RJ talk 15 against VC part 1 p. 171 and AK talk 274 | One telling says that the hour was compared and agreed. It comes from a man who was there, through his nephew, some 75 years later or more. The oldest telling has only: it seemed to us that the nawab came to us. |
+| C63 | Swaminarayan told several travellers that the stranger who had helped them on the road had been he himself. | **probable event** | D35; BC 132, 137, 142; HLK 11.20; AV talk 113; BH p. 335; NG talk 5; RJ talk 21 | At least six books by different writers. In the books by men who had known him the traveller has told his tale first. |
+| C64 | He knew details of such a journey before the traveller had told them. | **uncertain report** | D35; RJ talk 21; AK talks 993, 996 | Only in books of about 1889 and later. Another version of the first story has the travellers tell him. The memoir of the monk of the other two does not have them; it shows him asking the same monk how another long journey went. |
+| C65 | A traveller recognised him in the helper while he was there. | **contradicted** | D35 | In none of the stories with a later meeting; in several he asks why he was not recognised. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ## Sayings against

@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 34 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 35 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -23,7 +23,7 @@
 | Attack the strongest cases: D05 sweet water, D19 trances with a physician, D23 light at Jetalpur, D21 announced deaths | They carry the answer |
 | Check the translations of the quoted Gujarati and Sanskrit | The machine check proves that the words are in the text, not that they were understood rightly |
 | Test the independence claims in D04, D18 and D25 | The conclusions there rest on who copied whom |
-| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Aksharanand's talks. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
+| Read works nobody has read yet (Part 9) | Purushottam Lila and Aksharanand's talks are now read in full. I read Harililamrut next. Free: Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
 | Look for reports that failed, or that a participant told without the wonder | They weigh as much as successes |
 
 **A form that can be merged back:** `case or report id | your finding | exact quotation in the original | translation | link and page | opened by you: yes/no | does it raise, lower or not change the judgment | why`.
@@ -34,7 +34,7 @@
 * **How the author knew:** P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 * **Six conditions for a demonstrated act:** 1 occurrence; 2 critical observation; 3 observer; 4 timing and provenance; 5 alternatives; 6 principle. All six must be met. *Undetermined* means that the record is silent.
 * **Dates:** V.S. is the Vikram Samvat year. Work codes such as BC or HCS are explained in Part 8.
-* **Numbers:** 32 works read in full; 28 of them hold reports that count. 3,082 reports; 2,185 episodes if doubtful duplicates are joined, 2,322 if they are kept apart.
+* **Numbers:** 34 works read in full; 30 of them hold reports that count. 3,602 reports; 2,513 episodes if doubtful duplicates are joined, 2,718 if they are kept apart.
 
 # Part 1. The short answer
 
@@ -57,6 +57,8 @@
 
 **A death told from afar (D34).** Four books say that at night he spoke of the death of the Nawab of Junagadh, a hundred kilometres away, in the very hour. This is the best placed story of its kind. Outsiders date the death to 26 February 1811, and two books that do not tell the story have him in the right village in those weeks. But no source shows that he spoke before the news came. The oldest version has only "it seemed to us that the nawab came to us". One version says that a companion compared the hour and found that it agreed; it was told by that man's nephew in old age.
 
+**"That was I" (D35).** In 22 stories a stranger helps a follower on the road and vanishes, and in many of them he says later that it was he. In the older books the traveller tells the tale first and he then says so. In later books he knows it all unasked. The monk who is the hero of two of the later stories left a memoir. It has neither, and it shows him asking that same monk how a long journey had gone.
+
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 
 **In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
@@ -71,13 +73,13 @@
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 32 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 34 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-four cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-five cases were examined against six conditions fixed beforehand.
 
-**Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+**Results.** The works contain 3,602 reports of 2,513 to 2,718 distinct episodes. About half (1,291) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
-**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 18 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 16 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
 
 ### 1. The question, and what would answer it
 
@@ -104,7 +106,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 2,292 chapters, discourses or page blocks has an entry, including 1,325 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,210 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,382 chapters, discourses or page blocks has an entry, including 1,348 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 11,069 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -158,7 +160,9 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Harililakalpataru (HLK) | Achintyanand Brahmachari for Acharya Raghuvirji | 28 Nov 1855 - 17 Nov 1858 | 164 chapters | 37 | 373 |
 | Haricharitramrut Sagar (HCS) | Adharanand (Siddhanand) Swami | begun VS 1914, 13 years or more | 517 page blocks | 238 | 482 |
 | Kutch Lila (another edition of the Purushottam Lila) (KL) | Achyutdas Swami | second half of the 19th century | 8 page blocks | 3 | 11 |
+| Purushottam Lila (PL) | Achyutdas Swami | second half of the 19th century | 40 page blocks | 10 | 190 |
 | Haricharitra Chintamani (HC) | Vasudevcharandas (Gumanji of Kauka) | about 1870 | 22 page blocks | 14 | 20 |
+| Aksharanand Swami's talks (AK) | Aksharanand Brahmachari | author VS 1901-1988 (1844-1931) | 50 page blocks | 13 | 330 |
 | Adbhutanand Swami's talks (AV) | talks of Adbhutanand set down by Ghanshyamcharandas and rewritten by Harijivandas | heard about 1878-83; printed 1970s | 35 page blocks | 4 | 178 |
 | Monji Bhagat's talks (MJ) | Monji Bhagat | by order of Acharya Viharilalji (held office about 1879-1899) | 9 page blocks | 2 | 38 |
 | Lilacharitra talks (RJ) | Ramji Sheth of Memka | dictated in old age, one passage VS 1945 or later | 16 page blocks | 2 | 196 |
@@ -167,12 +171,12 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 
 Each work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters.
 
-Not read, or searched by keyword only: 18 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+Not read, or searched by keyword only: 16 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
 
 #### 3.3 Limits of the texts
 
-- **Most of what was read comes through one publisher.** 2,003 of 3,082 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,436 of 2,185 episodes are known here only from these editions.
-- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 176 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
+- **Most of what was read comes through one publisher.** 2,003 of 3,602 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,324 of 2,513 episodes are known here only from these editions.
+- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 186 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
 - **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
 - **The discourses were written down from memory.** The Satsangijivan says that Muktanand and other monks wrote them "after recalling them", 262 in number (5.68.79–80). The printed edition of 1877 closes with a note that four monks, Muktanand, Gopalanand, Nityanand and Shukanand, wrote them down "as they heard them and according to their understanding", and it counts the same 262, place by place. Both were checked on page images. Neither says how soon the writing followed. The twelve texts outside that number, among them the one with the light at Jetalpur, are less securely dated than the rest.
 - **The Bhaktachintamani is stable in print.** Its web text was compared with a printing of 1924. No couplet is missing or added on either side as far as the scan can be read; the machine read 8,413 of 8,527. No manuscript was compared, so changes before printing remain possible.
@@ -184,15 +188,15 @@ Not read, or searched by keyword only: 18 bodies of material in `02_census/unrea
 
 | | Strict rule (lower bound) | Permissive rule (upper bound) |
 |---|---|---|
-| Distinct episodes | 2,185 | 2,322 |
-| Acts credited to Swaminarayan | 1,709 | 1,821 |
-| Acts credited to disciples | 203 | 213 |
-| Experiences credited to his influence | 136 | 139 |
-| Other beings or persons | 137 | 149 |
+| Distinct episodes | 2,513 | 2,718 |
+| Acts credited to Swaminarayan | 1,925 | 2,085 |
+| Acts credited to disciples | 288 | 311 |
+| Experiences credited to his influence | 142 | 148 |
+| Other beings or persons | 158 | 174 |
 
-These are episodes tied to a person or an occasion. A further 698 general statements ("thousands went into trance") are kept apart. 1,763 episodes (81%) are told by one work only, 422 by two or more, and 161 by three or more.
+These are episodes tied to a person or an occasion. A further 718 general statements ("thousands went into trance") are kept apart. 2,020 episodes (80%) are told by one work only, 493 by two or more, and 196 by three or more.
 
-In the earliest work that tells each episode, 717 are private experiences, 378 claims of knowledge, 498 public events within natural variation, 561 claims that would conflict with known limits, and 31 no wonder at all.
+In the earliest work that tells each episode, 799 are private experiences, 443 claims of knowledge, 584 public events within natural variation, 644 claims that would conflict with known limits, and 43 no wonder at all.
 
 #### 4.2 Who saw it (Q4)
 
@@ -200,17 +204,17 @@ In the earliest work that tells each episode, 717 are private experiences, 378 c
 |---|---|
 | Author took part or was present | 92 |
 | Author saw an object or trace | 1 |
-| Author names an informant | 159 |
-| Speech and acts told, source not said | 1,730 |
-| Crowd | 160 |
-| Repeats an older work, or unknown | 43 |
+| Author names an informant | 167 |
+| Speech and acts told, source not said | 2,050 |
+| Crowd | 159 |
+| Repeats an older work, or unknown | 44 |
 
-1,578 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+1,815 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
 
 | Demand | Episodes left |
 |---|---|
-| All episodes, strict rule | 2,185 |
-| Something public or physical is claimed (A3 or A4) | 1,110 |
+| All episodes, strict rule | 2,513 |
+| Something public or physical is claimed (A3 or A4) | 1,291 |
 | … by an author who was there or saw a trace | 38 |
 | … and it would conflict with known limits (A4) | 11 |
 | … and the work was finished by about 1848 | 2 |
@@ -271,8 +275,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
 | D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
 | D34 The death of the Nawab of Junagadh, told a hundred kilometres away | established fact | uncertain report | Words about the death on paper before a messenger came; the hour of death |
+| D35 The helper on the road: 'That was I' | probable event | uncertain report | A traveller who is told the details before he speaks; somebody at his side who notes the day |
 
-All 34 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 35 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -314,6 +319,8 @@ All 34 cases fail the fifth condition or leave it open, because at least one ord
 
 **The death of the Nawab of Junagadh (D34).** Four books tell that he made a sudden sign one night and explained it: the Nawab of Junagadh had died in that hour, some hundred kilometres away, and he had gone to fetch him. No teller gives a date. A British dispatch and the Persian history of a minister of Junagadh do: the nawab died on 26 February 1811. Two books that do not know the story have Swaminarayan at Kariyana in those weeks, and two of the four tellers name Kariyana. A third book has the man who is said to have compared the hour, Mulji Sheth, in his service as book-keeper in January 1811. The story therefore has a sound setting, better than any other of its kind in this corpus. What it lacks is the deciding point. News took two or three days, and nothing shows that he spoke before it came. In the oldest version he says only "it seemed to us that the nawab came to us"; in another he explains himself the next morning; the comparison is in one version alone, told by Mulji Sheth's nephew in old age. A writing by Mulji Sheth himself is said to survive in part. It has not been seen and could move this case either way.
 
+**The helper on the road (D35).** At least 22 stories in ten books have one shape. A traveller in need is fed, guided or carried by a stranger who is then gone, and Swaminarayan, who was elsewhere, says later: that was I. Read side by side they show an order. In the books by men who had known him, the traveller tells his tale first and the claim follows; what he adds, twice, is "signs of the road" that are not listed. In later books he knows the details unasked. One story exists both ways: in the talks of Nirgundas the merchant Mulji Sheth and his companion tell him what happened, and in the book of Mulji's nephew he names the thorn and the water before they do. No traveller recognised him on the way. Two of the later stories have the monk Bhayatmanand as their hero, fed by him at Dhoraji and beyond Mount Abu. That monk's own memoir has neither. It does have a return from Udaipur, where Swaminarayan asks him how it went, and says that he would have given him a letter to a Brahmin he knew there. The queen of Udaipur shows the growth over four books: a name in a list, a leap from the palace and his protection, a Brahmin guide without a leap, and last a fall caught in mid-air, gates that open by themselves and a journey made asleep. The strangers were surely real. That he was any of them rests on his word, or on the traveller's guess.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
@@ -325,7 +332,7 @@ All 34 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 110 traces that a case should have left, 46 were searched for and not found, 26 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 116 traces that a case should have left, 50 were searched for and not found, 27 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -345,13 +352,13 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 86 of 164 links between accounts are unknown, 73 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 32.9% of all reports. 2,155 of 2,513 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 91 of 175 links between accounts are unknown, 79 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 359 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
-For the 161 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
+For the 196 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
 
-This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 338 episodes, 52 move up, 63 move down and 223 stay. Only when the strongest of all later versions is taken do more go up (62) than down (47). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 420 episodes, 64 move up, 80 move down and 276 stay. Only when the strongest of all later versions is taken do more go up (80) than down (54). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
 **One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. The same author used a second source, Bhumanand's year-book, and three more wonders stand only in his version: a meeting with the dead teacher Ramanand, the six months at Tera (D28), and a promise of distant sight to the women of Adhoi. Three others he copied as they were, among them the aerial cars that thousands saw at Machhiyav. He may have had tellers of his own for the additions; he names none. This shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
 
@@ -359,7 +366,7 @@ The same memoirist says near his end why he tells so few wonders: "we have not w
 
 #### 5.4 Selection and failures
 
-The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 542 notes of doubt, 424 of accusation, 354 of failure, 443 of illness and 226 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 567 notes of doubt, 448 of accusation, 377 of failure, 496 of illness and 241 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
 
 #### 5.5 Could the whole be stronger than its parts?
 
@@ -375,10 +382,10 @@ A Bayesian figure is not given. The answer would be set by three numbers nobody 
 |---|---|---|
 | T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
 | T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: 71% |
-| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 52 up and 63 down on the coarse scale |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 64 up and 80 down on the coarse scale |
 | T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
 | T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
-| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,185 (4.2%) |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,513 (3.7%) |
 | T7 | No prediction survives in a record written before the outcome | Held in what was read |
 
 T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
@@ -412,7 +419,7 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 **For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 2,292 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,382 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 
@@ -441,7 +448,7 @@ Any of these would lower it further: an early manuscript of Bhaktachintamani 55 
 4. **Coding is a judgment.** The second reader agreed on the kind of claim in 52 of 59 reports, but both readers are models of one family.
 5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
 6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
-7. **Dates.** Only 270 of 2,185 episodes carry a year, and 45 a day that could be computed.
+7. **Dates.** Only 284 of 2,513 episodes carry a year, and 45 a day that could be computed.
 8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
 
 ### 11. Conclusion
@@ -458,7 +465,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 34 cases
+# Part 3. The 35 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -3101,17 +3108,144 @@ The four agree on the nawab, on the night, on his having taken Swaminarayan's si
 
 **Still open:** Mulji Sheth's papers and his Purushottamcharitragita, said by the editors of Ramji's book to survive in part. The day of arrival at Kariyana. Other dated deaths of rulers in his time, as further tests of the same kind.
 
+## D35. The helper on the road: 'That was I'
+
+**The occasion:** probable event (travellers were helped by strangers); each single journey uncertain. **The wonder:** uncertain report.
+
+A follower on a journey is lost, hungry, stopped by a river or in danger. A stranger appears: a Brahmin, a shepherd, a boatman, a merchant. He feeds, guides or carries him and is then not to be found. Swaminarayan, elsewhere at the time, says later: "That was I." At least 22 stories in ten of the books read have this shape (listed under the table below). The books present them as proof that he could be in two places and knew what happened far away.
+
+Reading them side by side shows four things that no single story shows.
+
+1. **Nobody recognises him on the road.** Mulji Sheth, his own book-keeper, walks ten miles with the shepherd and talks to him about Swaminarayan. Muktanand is taken across a river. A queen travels for days with the Brahmin and says that she would know him. None of them sees Swaminarayan in the man, and he teases them for it.
+2. **In the books by men who had known him, the traveller speaks first.** In all five stories of this group that end with a meeting (told six times), the traveller has told his tale before Swaminarayan says that he was the helper. The one thing he adds of his own in two of them is "signs of the road", which are not listed. He had toured this country for years.
+3. **In later books he knows it unasked.** The shepherd story exists in two versions. In one the travellers "told him what had happened on the road" and he then says who it was. In the other he names the thorn and the water before they do. In the talks of Aksharanand, who was born about fourteen years after his death, he tells two such stories to the monk himself, down to the dogs that ate the flour.
+
+4. **The wonder grows from book to book.** The Vachanamrut and the poem of 1830 name Jhamkubai, called Mataji, only as a woman who gave up her comfort for God. In a later book, which claims to report the same talk as the Vachanamrut, she is a queen of Udaipur, leaps from the palace and he appears and protects her. In another there is no leap; she slips out and a Brahmin leads her to Vadtal. In the last she is caught in mid-air, the gates open by themselves, and she falls asleep on the road and wakes at Kariyani.
+
+The monk of the last two stories under point 3, Bhayatmanand, wrote a memoir. It has neither of them. It does have a return from a long journey to Rajasthan, to Udaipur. There Swaminarayan asks him who came with him and how it went, hears that the gates were closed, and says: you left without asking us, or we would have given you a letter; there was a Brahmin there whom we knew, he would have taken you into the court.
+
+**Claim:** He was with the travellers in another body while he sat elsewhere, and he knew what had happened to them without being told.
+
+**Principle at stake:** One body cannot be in two places; no knowledge of distant events without a carrier.
+
+**Sources**
+
+* **H1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 132.30–42; written VS 1887 (1830); P4, tells the setting, no wonder. Three girls of five or six, Panchu, Nanu and Ramu, walk alone to Kariyani. A Brahmin brings water, draws thorns, gives sweets, takes them to the village. Asked who came with them, they tell all of it. He says: that was I; do you not recognise me? He then repeats the thirst, the water and the sweets.
+  * કહ્યું વિપ્ર એક ભેળો હતો, આવ્યો બહુ ચાકરી કરતો; / આપ્યા મોદક ને પાયાં પાણી, કાઢ્યા કાંટા તે પગના તાણી. = "They said: there was a Brahmin with us, he came serving us much; he gave sweet balls and water to drink and pulled the thorns from our feet."
+  * સુખે પહોંચાડ્યાં અમને આંઇ, નહિ તો ભૂલાં પડી જાત ક્યાંઈ; / ત્યારે મહારાજ કહે હતા અમે, કેમ ઓળખતાં નથી તમે. = "He brought us here safely, else we would have lost our way. Then Maharaj says: that was I; why do you not know me?"
+* **H2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 137.19–30; written VS 1887 (1830); P4, tells the setting, no wonder. Bhulo of Nandasan, old and simple, walks to Bhuj with a Brahmin who feeds him. Asked how he came, he tells of the Brahmin, the food and the water. 'That was I, I came looking after you.' He gives signs of the road, of rivers and villages, and they fit.
+  * કહે ભક્ત બ્રાહ્મણ ભેળો હતો, આવ્યો અન્ન ને જળ આપતો; / મને તેડી આવ્યો એહ આંઈ, મેલી મંદિરમાં ગયો ક્યાંઇ. = "The devotee says: there was a Brahmin with me, he came giving food and water; he brought me here, left me in the temple and went off somewhere."
+  * ત્યારે નાથ કહે અમે હતા, આવ્યા તારી ખબર રાખતા; / દીધાં વાટ ઘાટનાં એંધાણ, મળ્યાં નદી ગામનાં નિશાણ. = "Then the Lord says: that was I, I came keeping watch over you; he gave signs of road and landing-place, and the marks of rivers and villages agreed."
+* **H3** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 142.21–26; written VS 1887 (1830); P4, tells the setting, no wonder. Children in trance tell the teacher Khushal that the Lord is coming as a Brahmin to fetch him. A Brahmin goes with him to Jetalpur. Khushal tells the story of the road. Swaminarayan laughs and says: you saw the Brahmin, you are most fortunate; it was a sign for you.
+  * હતા જેતલપુરમાં સ્વામી, નીર્ખ્યા ખુશાલે અંતરજામી; / કહી વાટની વાત ખુશાલે, હસી સાંભળી સરવે વાલે. = "Swami was at Jetalpur; Khushal saw the knower of hearts. Khushal told the tale of the road; the Lord heard it all and laughed."
+  * કહે નાથ બ્રાહ્મણને ભાળી, ભાઈ તું છો મોટો ભાગ્યશાળી; / થયો પરચો તને એ જાણ્યે, બીજી વાત મનમાં મ આણ્યે. = "The Lord says: having seen the Brahmin, brother, you are greatly fortunate; know that a sign was given to you, and think of nothing else."
+* **H4** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.20.22–40 (vol. 4 p. 384); written VS 1912–15 (1855–58); P4, tells the setting, no wonder. The same journey of Khushal. He tells Hari everything that happened on the road. Hearing it, Hari says with a smile that he had cared for him in the form of a Brahmin.
+  * મેં બ્રાહ્મણ સ્વરૂપે માર્ગમાં તમારી સંભાવના કરી હતી. = "In the form of a Brahmin I took care of you on the road."
+* **H5** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 131.15–22; written VS 1887 (1830); P4, narrator says what people said and did. Muktanand, alone at dusk before a flooded river. A Brahmin leads him through and says 'go on, I am coming behind'. He looks back and sees no one. He concludes by himself who it was. No word of Swaminarayan about it is told.
+* **H6** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 113 (pp. 246–247); written about 1877–83; P4, narrator says what people said and did. Jhamkubai, a queen who has fled in man's clothes, is brought to Vadtal by a Brahmin. Swaminarayan sends the assembly away and has her tell everything. She says that she knows the Brahmin. 'That was I.' He then gives all the signs of the road.
+  * એમ કહીને વાટ-ઘાટનાં સર્વે એંધાણ આપ્યાં. = "So saying he gave all the signs of road and landing-place."
+* **H7** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605)  (p. 335); written before c.1883; P4, narrator says what people said and did. Raghuvir tells how a boatman pulled him out of the Mahi, would not say who he was and was gone. Swaminarayan laughs: 'That was I.'
+  * ત્યારે મહારાજ હસીને બોલ્યા જે, “એ તો અમે હતા.” = "Then Maharaj laughed and said: that was I."
+* **H8** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.4.14–33; written VS 1912–15 (1855–58); P4, narrator says what people said and did. The same rescue, in the book issued under Raghuvir's own name. When it is told to him, Hari says only that Narayan saved the uncle and Raghuvir.
+  * રક્ષા નારાયણે જ કરી. = "It was Narayan who protected them."
+* **H9** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 5 (pp. 53–54); written VS 1941 (1885); P4, tells the setting, no wonder. Mulji Sheth and Sagram, lost in the Salemal hills on the way to Kariyana, are led by a shepherd who gives them water and draws thorns. In the village they tell Swaminarayan what happened on the road. He says that if he had not come as a shepherd the outlaws would have robbed them.
+  * તે પછી પોતાનું રસ્તાનું જે વૃત્તાંત મહારાજને કહેતા હતા. = "After that they told Maharaj what had happened to them on the road."
+* **H10** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 21 (pp. 73–75); written VS 1945 (1888-89) or later; one undated manuscript copy; P3, narrator says what people said and did. The same, from the book that goes back to Mulji Sheth. The shepherd says that he has just come from Kariyana and saw Swaminarayan sitting there. Asked by which road they came, they speak only of a shepherd who showed the way for five gau. Swaminarayan himself then names the thorn and the water.
+  * ને તમારો કાંટો કાઢ્યો ને તમને પાણી પાયું, તોય કેમ તમે અમને ઓળખ્યા નહીં = "and I drew your thorn and gave you water, and still you did not recognise me?"
+* **H11** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 993 (scan pp. 762–763); written second generation (b. VS 1901); P4, narrator says what people said and did. Bhayatmanand, hungry in a ruin at Dhoraji on a rainy night, is fed by a man with an umbrella who says that he is a Brahmin. At Gadhada the monk says that he had no trouble. Swaminarayan tells him the ruin, the night, the dish.
+  * તે ભૂલી ગયા = "have you forgotten that?"
+* **H12** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 996 (scan pp. 764–766); written second generation (b. VS 1901); P3, author names a participant as informant. Bhayatmanand refuses to take the name of a village in writing, is lost beyond Mount Abu with one companion and goes three days without food. A man brings sweets, sits with them, names the villages round about, writes the name down and is gone. Six months later the monk says that he had no trouble. Swaminarayan tells it all, the pond, the dogs and the flour. 'So the Swami himself used to tell.'
+  * ત્રણ દિવસ ભૂખ્યા-તરસ્યા તળાવમાં પડ્યું રહેવું પડ્યું હતું, ને કૂતરાં લોટ ખાઈ ગયાં = "For three days, hungry and thirsty, you had to lie in the pond, and dogs ate the flour."
+  * આમ સ્વામી પંડ્યે વાતો કરતા હતા. = "So the Swami himself used to tell."
+* **H13** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talks 1–227 (scan pp. 45–303, searched by word and read in full earlier); written after June 1830, before 1858; P1, tells the setting, no wonder. Bhayatmanand's own memoir. No night at Dhoraji, no Mount Abu, no lost way, no written name. The one long journey to Rajasthan in it is H18.
+* **H14** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) modern life of the author (scan p. 22); written after June 1830, before 1858; P7, how the author knew is not stated. A saying of his in the editors' preface: once he was told to go to the village of Khan and would not have the name written down. 'So much of an order I transgressed, and for that I suffered much.' Nothing about a helper. (The preface has the Dhoraji story on pp. 20–21, in much the same words as H11.)
+  * આટલી આજ્ઞા લોપી તેથી હું ઘણો દુઃખી થયો હતો. = "So much of an order I transgressed, and for that I suffered much."
+* **H19** [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) Loya 3; written discourses 1819–29; P1, tells the setting, no wonder. Swaminarayan lists followers who gave up everything, among them Ladhibai of Bhuj and Mataji. It is a list of names.
+  * ભુજવાળાં લાધીબાઈ ને માતાજી = "Ladhibai of Bhuj and Mataji"
+* **H16** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 50 (part 1 p. 597); written VS 1936 (1880); P4, narrator says what people said and did. The queen again, in one sentence: they began to force liquor on her, she threw herself from the palace, and Maharaj gave his sight and protected her. No Brahmin and no journey.
+  * ત્યારે મહેલ ઉપરથી પડતું મેલ્યું, ત્યારે મહારાજે દર્શન દીધાં ને રક્ષા કરી. = "Then she threw herself from the palace; then Maharaj gave her his sight and protected her."
+* **H17** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 308 (scan pp. 301–302); written second generation (b. VS 1901); P4, tells the setting, no wonder. The queen again. She falls from the third floor at night; he catches her in the air; the gates open; a Brahmin feeds her at a river, she falls asleep and he sets her down at Kariyani. Nobody says 'that was I' in this version; the narrator says it throughout.
+  * શ્રીજીમહારાજે તેમને અધરથી ઝીલી લીધાં. = "Shriji Maharaj caught her in mid-air."
+* **H18** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 57 (scan pp. 89–90); written after June 1830, before 1858; P1, author took part. Bhayatmanand himself comes back from Udaipur to Swaminarayan at Tera. He is asked whether anybody is with him and how it went. He answers that the gates were closed to people in monk's dress. Swaminarayan had not known that he had been sent.
+  * “અમને પૂછ્યા વિના ગયા, નૈ તો કાગળ કરી આપત. તે અમારો ઓળખીતો બ્રાહ્મણ હતો, તે તમને દરબારમાં તેડી જાત.” = "You went without asking us, or else we would have given you a letter. There was a Brahmin known to us, he would have taken you into the court."
+* **H15** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134)  (pp. 93–94); written second generation (monk from VS 1890); P6, repeats another work. Bhulo's journey (H2) retold; Swaminarayan names the places where they spent the nights.
+  * માર્ગમાં જ્યાં રાત્રિ રહ્યા હતા તે સર્વેની એંધાણી આપી. = "He gave the signs of all the places where they had spent the nights on the road."
+
+**Who depends on whom:** The stories have different travellers, and it cannot be shown that one was copied from another, apart from the pairs named above. But the shape is one: helper, disappearance, 'that was I', signs of the road. Once it was known, any kind stranger could be fitted into it, and narrators did so without a word of his (see the list under the table).
+
+* H1 and H2: copied or same author. One author, one pattern, in part the same words: 'that was I'; 'signs of the road'.
+* H3 and H4: probably connected. One journey. The later book turns the hint of H3 into a plain statement.
+* H7 and H8: connection unknown. One rescue. In the book issued by the rescued man Swaminarayan does not say that he was there.
+* H9 and H10: probably connected. One story in the two related collections. They differ on the point that matters, who mentions the thorn and the water first.
+* H2 and H15: probably connected. The poem is the older. The prose adds the halts of the nights.
+* H11 and H14: copied or same author. The modern preface to the memoir tells the Dhoraji night in much the same words as the talks.
+* H19 and H16: probably connected. One talk at Loya, with the same people in the same order. The queen, the leap and the protection are only in the later book.
+* H16 and H6: connection unknown. One queen. The older short version has a leap and no guide; the other has a guide and no leap.
+* H6 and H17: connection unknown. One queen and one Brahmin guide. The later version joins leap and guide and adds three wonders; the goal is Kariyani, not Vadtal.
+* H18 and H12: connection unknown. Two returns of one monk from Rajasthan. The offered letter, the question on return and the journey into the unknown are in both. In his own book he has to tell; in the later one Swaminarayan knows.
+* H12 and H14: connection unknown. One journey to the village of Khan. The saying has the refusal and the suffering, and no helper.
+
+**How the versions differ**
+
+| Story | Book (written) | Who tells the details first | Does he add something? | Where was he? |
+|---|---|---|---|---|
+| three girls (H1) | Nishkulanand, 1830 | the girls | nothing new | Kariyani, not said how long |
+| Bhulo (H2) | Nishkulanand, 1830 | Bhulo | signs of the road, not listed | Bhuj |
+| Khushal (H3) | Nishkulanand, 1830 | Khushal | no | Jetalpur |
+| Khushal (H4) | Harililakalpataru, 1855–58 | Khushal | no | Jetalpur |
+| the queen (H6) | Adbhutanand | the queen | signs of the road, not listed | Vadtal |
+| Raghuvir (H7) | Bhumanand | Raghuvir | no | not said |
+| shepherd (H9) | Nirgundas, 1885 | the travellers | who the outlaws were | Kariyana |
+| shepherd (H10) | Ramji, about 1889 or later | he himself | thorn, water | Kariyana, seen there by the shepherd |
+| Dhoraji (H11) | Aksharanand (born 1844–45, printed 1933) | he himself | everything | Gadhada |
+| Mount Abu (H12) | Aksharanand (born 1844–45, printed 1933) | he himself | everything | Gadhada |
+
+Of the same shape, but with the identification made by the traveller, the hearers or the narrator alone: the minister's ransom at Bhopal (BC 130, HLK 11.25), the merchant Dayalji (HCS 15.28), the merchant of Khambhat (BH pp. 105–106), the kinsmen who free Santdas (BC 129.55–57), the plate at Boriavi (NG p. 335), the shepherds at Diksar and Muli and the man with the cows at Alav (RJ talks 54, 60 and 66), the riders of Pyarelal and Bechar (PL pp. 757 and 765), the merchant at Bhimnath, the police post near Godhra and the watchman at Shamdas's shop (AK talks 365 and 441–442).
+
+**Date and place:** Roads of Gujarat, Kathiawar, Kutch and Marwar between about 1804 and 1829. No story has a date. The merchant who pays a believer's debt belongs to an older tale: BC calls him Shyamlo, the name under which Krishna redeems the bill of the poet Narsinh Mehta.
+
+**People:** Mulji Sheth (led by the shepherd; sceptical: not stated; own account: reported source of H10); Bhayatmanand (Atmanand) (fed twice in the talks of Aksharanand; sceptical: not stated; own account: yes, H13, and silent); Muktanand (taken across a river; sceptical: not stated; own account: none found in his works read); Raghuvir (pulled out of the Mahi; sceptical: not stated; own account: H8 was issued under his name); Jhamkubai (Mataji) (led to Vadtal or Kariyani; sceptical: not stated; own account: none)
+
+**Outside traces**
+
+* Expected: The traveller recognises him while he is there. Looked in: All stories of this shape. Result (searched and absent): In none of the stories with a later meeting does he. In some he appears openly in his own form; those are another kind.
+* Expected: He tells the journey before he is told. Looked in: The books by men who had known him (BC, HLK, BH, AV). Result (searched and absent): In H1–H4, H6 and H7 the traveller speaks first.
+* Expected: Somebody at his side notes that he was there, or absent, at the hour. Looked in: The same stories. Result (searched and absent): Nobody is said to have compared. In H10 the shepherd himself says that he left Swaminarayan sitting at Kariyana.
+* Expected: The two meals in the memoir of the man who is said to have eaten them. Looked in: Bhayatmanand's memoir. Result (searched and absent): Neither is there (H13). The memoir does tell of other things that he took as proofs of his power, such as an unspoken question answered (talk 5) and rain after a departure (talk 58), so that shyness about wonders is not the reason. It is a book of talks, not a full life, and silence alone proves nothing.
+* Expected: The written name of the village (H12). Looked in: Relics and papers of the fellowship. Result (inaccessible archive): Nobody says that it was kept.
+* Expected: How he behaved when this monk really came back from such a journey. Looked in: Bhayatmanand's memoir, talk 57. Result (found): He asks, and is told (H18).
+
+**Competing explanations**
+
+* **Kind strangers, and a teacher who gives God the credit** (positively supported). Predicts: Helpers who behave like people of the country; no recognition; the claim after the tale; a laugh with it. For: H1–H9. The shepherd knows the hills and the outlaws; the boatman does not care to give his name. In H8 he says: Narayan did it. Against: In H10 he names two things that had not been told. Left open: Why he said 'I'.
+* **Somebody he had sent, or he himself on the road** (plausible). Predicts: Short distances; help just where followers were expected. For: The girls near Kariyani; he knew that Mulji Sheth was coming. By H18 he had a Brahmin of his acquaintance at Udaipur who could take people into the court, and the queen of Udaipur was brought to him by a Brahmin. Against: No text says that he sent anyone, and nothing shows that the two Brahmins are one. Left open: nothing.
+* **Word reached him before the traveller did** (plausible). Predicts: He knows details that others in the party know. For: Four of the six companions of H12 had come back from Siddhpur, and the two men had been back among people for six months. Against: Not said in any story. Left open: nothing.
+* **The order of telling was changed in retelling** (positively supported). Predicts: Older versions in which the traveller speaks first. For: H9 against H10; H16 and H6 against H17; H18 against H12; the older books against the talks of Aksharanand; the silence of H13; H14. Against: H10 goes back to a man who was there, through his nephew. Left open: nothing.
+* **Presence in a second body** (asserted). Predicts: A helper who looks like him, or details nobody could have told him, with proof that he was elsewhere. For: H10, H11 and H12 have the details. Against: No likeness; no proof of the hour; the best test case is missing from the man's own memoir. Left open: nothing.
+
+**Strongest case for:** Many travellers, among them sober men such as a merchant and a senior monk, were helped at the moment of need by a man who then could not be found. In two old stories he gave signs of the road that the traveller found right. In the one told by a family that had it from the traveller, he knew of the thorn and of the water.
+
+**Strongest case against:** Each helper did what a man of that country does and left. Nobody recognised him. In the older books he spoke after he had been told. The stories in which he knows everything unasked are the late ones, and the monk who is said to have lived through two of them left them out of his own book.
+
+**Six conditions:** 1 occurrence: *undetermined* (Travellers were surely helped by strangers. No single journey can be confirmed); 2 critical observation: *fail* (No observation shows that the helper was he. The claim is his word, or the traveller's conclusion); 3 observer: *undetermined* (Mulji Sheth is the reported source of one version. The other named traveller with an own book does not mention it); 4 timing and provenance: *fail* (The versions in which he knows it unasked stand in Ramji's book, of about 1889 or later, and in talks by a man born after his death, printed in 1933); 5 alternatives: *fail* (Kind strangers, and a claim made after the tale, explain the older versions); 6 principle: *undetermined* (Presence in two places would conflict with what is known. It is not shown).
+
+**Would raise it:** A traveller's own dated account in which he is told the details of the road before he has spoken, with a third person who had been at Swaminarayan's side on that day.
+
+**Would lower it:** Nothing more is needed for the older stories. For H10, a version by Mulji Sheth himself in which he speaks first.
+
+**Still open:** Mulji Sheth's writings (G24). The unread books may hold more stories of this shape.
+
 # Part 4. Claim by claim
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,513 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
 | established fact | 8 |
-| probable event | 17 |
+| probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 25 |
-| contradicted | 6 |
+| uncertain report | 26 |
+| contradicted | 7 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -3189,6 +3323,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C60 | Hamid Khan, Nawab of Junagadh, died on 26 February 1811. | **established fact** | EXT056 (dispatch of 9 March 1811), EXT057 (Tarikh-i-Sorath) | The Indian date in the one gives the same day as the other. |
 | C61 | Swaminarayan was at Kariyana about that day and spoke there of the nawab as having come to him. | **probable event** | D34; VC part 1 p. 171, AK talk 274, RJ talk 15, NG talk 456; BH p. 128 and HCS 14.26 for the stay | Two books that do not tell the story have him there. The words differ. |
 | C62 | He knew of the death of the nawab before news of it could reach him. | **uncertain report** | D34; RJ talk 15 against VC part 1 p. 171 and AK talk 274 | One telling says that the hour was compared and agreed. It comes from a man who was there, through his nephew, some 75 years later or more. The oldest telling has only: it seemed to us that the nawab came to us. |
+| C63 | Swaminarayan told several travellers that the stranger who had helped them on the road had been he himself. | **probable event** | D35; BC 132, 137, 142; HLK 11.20; AV talk 113; BH p. 335; NG talk 5; RJ talk 21 | At least six books by different writers. In the books by men who had known him the traveller has told his tale first. |
+| C64 | He knew details of such a journey before the traveller had told them. | **uncertain report** | D35; RJ talk 21; AK talks 993, 996 | Only in books of about 1889 and later. Another version of the first story has the travellers tell him. The memoir of the monk of the other two does not have them; it shows him asking the same monk how another long journey went. |
+| C65 | A traveller recognised him in the helper while he was there. | **contradicted** | D35 | In none of the stories with a later meeting; in several he asks why he was not recognised. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ### Sayings against
@@ -3562,14 +3699,12 @@ Not proved. For the SJ, or its draft, being older: SJ chapters are reported by a
 
 One of the two authors had the other's text, or both had a common draft. Where the texts part, one of them changed it. At both pairs of towns the point of parting is the doubling itself. The evidence for simultaneous presence is therefore one author's addition to, or the other's removal from, a shared text, and not the agreement of two monks.
 
-# Part 9. What is still unread (18 bodies of material)
+# Part 9. What is still unread (16 bodies of material)
 
 KW means searched by keyword only; CAT means known from a catalogue only.
 
 | No. | Material | Access from here | Size | Read so far | Why it matters | Chance of changing the findings |
 |---|---|---|---|---|---|---|
-| UN01 | Purushottam Lila (Achyutdas) | downloaded, decoded | 802 pp. | KW | second generation; copies Bhayatmanand's memoir with additions, so it shows how stories change | medium |
-| UN03 | Aksharanand Swamini Vato | downloaded, decoded | 1,034 pp. | KW | speaker born 1844; second generation | medium |
 | UN06 | Harililamrut (verse, Viharilalji) | downloaded web text | 332 vishram | KW and priority chapters | 1884-94; late but influential | low |
 | UN09 | Muktanand: Uddhavgita, Satigita, songs, and works not in the web edition | Uddhavgita and Satigita as web text; page images of one printed volume, text layer unusable | 245 stanzas and songs in the first two; perhaps 16-29 further works | Uddhavgita, Satigita: READ in full on 28 December 2026 (work code MK; no report of anything extraordinary); others NONE | a statement about his conversion could stand in a song or letter | medium |
 | UN10 | Brahmanand works | some volumes online | 6 or more works | NONE | contemporary court poet, trained outsider before joining | medium |
@@ -3654,6 +3789,7 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | ERR32 | The Kutch Lila was listed as an undated compilation by an unknown hand. Its preface says that it is the work of Achyutdas of Bhuj, already listed as Purushottam Lila | reading its preface while tracing copied passages | One work counted as two in the list of works; two dossiers (D05, D18) cited it beside its twin | works, editions and work codes corrected; both dossiers reworded |
 | ERR33 | Protocol rule A9 leaves modern prefaces, lives of the authors and bracketed insertions out of all counts. The paper said this was done. It had been done only for the modern completion of the Haricharitramrut Sagar; 139 other reports of this kind were still counted | checking how the 2014 life of Achintyanand should be entered | Counts of reports and episodes too high by about 4%; more disciples and more stories of unknown origin than the old texts have. The eleven reports that reach the last step of the test, and every judgement on a case, are the same | 03_database/src/excluded_reports.csv lists each excluded report with its reason; build_db.py applies it; all numbers rebuilt |
 | ERR34 | The date of the warning at Nagadka (LC p. 306, Maha sud 5, Samvat 1868) was entered as February 1812. Computed, the day is 18 January 1812. | working out the dates for D33 | One date a month late in one record (AT.lc_a.139). No count changes. | Record corrected. All reports that carry both a full Samvat date and a converted one were then compared with the computed date: eight such records; the other seven agree to within a day, or are the bracketed dates of the editions. |
+| ERR35 | One reader coded 82 stories of the Purushottam Lila as 'relationship unknown' (P7), where the two readers of the rest of the book had coded the same kind of telling as 'narrator attributes without saying how he knows' (P4) | comparing the codes of the three parts before entering them | None in any earlier version; the book had not been counted yet | All 82 set to P4 in the extract file before the first count |
 
 # Part 11. Limits to keep in mind
 

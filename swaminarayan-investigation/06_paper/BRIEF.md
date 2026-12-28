@@ -4,7 +4,7 @@
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 32 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 34 works by followers read in full, and British, Indian and Parsi records: 3,602 reports of 2,513 to 2,718 episodes. In 38 of the 1,291 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -21,10 +21,12 @@
 
 **A death told from afar (D34).** Four books say that at night he spoke of the death of the Nawab of Junagadh, a hundred kilometres away, in the very hour. This is the best placed story of its kind. Outsiders date the death to 26 February 1811, and two books that do not tell the story have him in the right village in those weeks. But no source shows that he spoke before the news came. The oldest version has only "it seemed to us that the nawab came to us". One version says that a companion compared the hour and found that it agreed; it was told by that man's nephew in old age.
 
+**"That was I" (D35).** In 22 stories a stranger helps a follower on the road and vanishes, and in many of them he says later that it was he. In the older books the traveller tells the tale first and he then says so. In later books he knows it all unasked. The monk who is the hero of two of the later stories left a memoir. It has neither, and it shows him asking that same monk how a long journey had gone.
+
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 
 **In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
 
 **Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
 
-**Limits.** Printed and online editions, no manuscripts, no archive visited. 18 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 16 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.

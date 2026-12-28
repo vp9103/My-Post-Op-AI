@@ -8,13 +8,13 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 32 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 34 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-four cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-five cases were examined against six conditions fixed beforehand.
 
-**Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+**Results.** The works contain 3,602 reports of 2,513 to 2,718 distinct episodes. About half (1,291) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
-**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 18 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 16 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
 
 ## 1. The question, and what would answer it
 
@@ -41,7 +41,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 2,292 chapters, discourses or page blocks has an entry, including 1,325 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,210 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,382 chapters, discourses or page blocks has an entry, including 1,348 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 11,069 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -95,7 +95,9 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Harililakalpataru (HLK) | Achintyanand Brahmachari for Acharya Raghuvirji | 28 Nov 1855 - 17 Nov 1858 | 164 chapters | 37 | 373 |
 | Haricharitramrut Sagar (HCS) | Adharanand (Siddhanand) Swami | begun VS 1914, 13 years or more | 517 page blocks | 238 | 482 |
 | Kutch Lila (another edition of the Purushottam Lila) (KL) | Achyutdas Swami | second half of the 19th century | 8 page blocks | 3 | 11 |
+| Purushottam Lila (PL) | Achyutdas Swami | second half of the 19th century | 40 page blocks | 10 | 190 |
 | Haricharitra Chintamani (HC) | Vasudevcharandas (Gumanji of Kauka) | about 1870 | 22 page blocks | 14 | 20 |
+| Aksharanand Swami's talks (AK) | Aksharanand Brahmachari | author VS 1901-1988 (1844-1931) | 50 page blocks | 13 | 330 |
 | Adbhutanand Swami's talks (AV) | talks of Adbhutanand set down by Ghanshyamcharandas and rewritten by Harijivandas | heard about 1878-83; printed 1970s | 35 page blocks | 4 | 178 |
 | Monji Bhagat's talks (MJ) | Monji Bhagat | by order of Acharya Viharilalji (held office about 1879-1899) | 9 page blocks | 2 | 38 |
 | Lilacharitra talks (RJ) | Ramji Sheth of Memka | dictated in old age, one passage VS 1945 or later | 16 page blocks | 2 | 196 |
@@ -104,12 +106,12 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 
 Each work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters.
 
-Not read, or searched by keyword only: 18 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+Not read, or searched by keyword only: 16 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
 
 ### 3.3 Limits of the texts
 
-- **Most of what was read comes through one publisher.** 2,003 of 3,082 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,436 of 2,185 episodes are known here only from these editions.
-- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 176 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
+- **Most of what was read comes through one publisher.** 2,003 of 3,602 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,324 of 2,513 episodes are known here only from these editions.
+- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 186 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
 - **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
 - **The discourses were written down from memory.** The Satsangijivan says that Muktanand and other monks wrote them "after recalling them", 262 in number (5.68.79–80). The printed edition of 1877 closes with a note that four monks, Muktanand, Gopalanand, Nityanand and Shukanand, wrote them down "as they heard them and according to their understanding", and it counts the same 262, place by place. Both were checked on page images. Neither says how soon the writing followed. The twelve texts outside that number, among them the one with the light at Jetalpur, are less securely dated than the rest.
 - **The Bhaktachintamani is stable in print.** Its web text was compared with a printing of 1924. No couplet is missing or added on either side as far as the scan can be read; the machine read 8,413 of 8,527. No manuscript was compared, so changes before printing remain possible.
@@ -121,15 +123,15 @@ Not read, or searched by keyword only: 18 bodies of material in `02_census/unrea
 
 | | Strict rule (lower bound) | Permissive rule (upper bound) |
 |---|---|---|
-| Distinct episodes | 2,185 | 2,322 |
-| Acts credited to Swaminarayan | 1,709 | 1,821 |
-| Acts credited to disciples | 203 | 213 |
-| Experiences credited to his influence | 136 | 139 |
-| Other beings or persons | 137 | 149 |
+| Distinct episodes | 2,513 | 2,718 |
+| Acts credited to Swaminarayan | 1,925 | 2,085 |
+| Acts credited to disciples | 288 | 311 |
+| Experiences credited to his influence | 142 | 148 |
+| Other beings or persons | 158 | 174 |
 
-These are episodes tied to a person or an occasion. A further 698 general statements ("thousands went into trance") are kept apart. 1,763 episodes (81%) are told by one work only, 422 by two or more, and 161 by three or more.
+These are episodes tied to a person or an occasion. A further 718 general statements ("thousands went into trance") are kept apart. 2,020 episodes (80%) are told by one work only, 493 by two or more, and 196 by three or more.
 
-In the earliest work that tells each episode, 717 are private experiences, 378 claims of knowledge, 498 public events within natural variation, 561 claims that would conflict with known limits, and 31 no wonder at all.
+In the earliest work that tells each episode, 799 are private experiences, 443 claims of knowledge, 584 public events within natural variation, 644 claims that would conflict with known limits, and 43 no wonder at all.
 
 ### 4.2 Who saw it (Q4)
 
@@ -137,17 +139,17 @@ In the earliest work that tells each episode, 717 are private experiences, 378 c
 |---|---|
 | Author took part or was present | 92 |
 | Author saw an object or trace | 1 |
-| Author names an informant | 159 |
-| Speech and acts told, source not said | 1,730 |
-| Crowd | 160 |
-| Repeats an older work, or unknown | 43 |
+| Author names an informant | 167 |
+| Speech and acts told, source not said | 2,050 |
+| Crowd | 159 |
+| Repeats an older work, or unknown | 44 |
 
-1,578 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+1,815 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
 
 | Demand | Episodes left |
 |---|---|
-| All episodes, strict rule | 2,185 |
-| Something public or physical is claimed (A3 or A4) | 1,110 |
+| All episodes, strict rule | 2,513 |
+| Something public or physical is claimed (A3 or A4) | 1,291 |
 | … by an author who was there or saw a trace | 38 |
 | … and it would conflict with known limits (A4) | 11 |
 | … and the work was finished by about 1848 | 2 |
@@ -208,8 +210,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
 | D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
 | D34 The death of the Nawab of Junagadh, told a hundred kilometres away | established fact | uncertain report | Words about the death on paper before a messenger came; the hour of death |
+| D35 The helper on the road: 'That was I' | probable event | uncertain report | A traveller who is told the details before he speaks; somebody at his side who notes the day |
 
-All 34 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 35 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -251,6 +254,8 @@ All 34 cases fail the fifth condition or leave it open, because at least one ord
 
 **The death of the Nawab of Junagadh (D34).** Four books tell that he made a sudden sign one night and explained it: the Nawab of Junagadh had died in that hour, some hundred kilometres away, and he had gone to fetch him. No teller gives a date. A British dispatch and the Persian history of a minister of Junagadh do: the nawab died on 26 February 1811. Two books that do not know the story have Swaminarayan at Kariyana in those weeks, and two of the four tellers name Kariyana. A third book has the man who is said to have compared the hour, Mulji Sheth, in his service as book-keeper in January 1811. The story therefore has a sound setting, better than any other of its kind in this corpus. What it lacks is the deciding point. News took two or three days, and nothing shows that he spoke before it came. In the oldest version he says only "it seemed to us that the nawab came to us"; in another he explains himself the next morning; the comparison is in one version alone, told by Mulji Sheth's nephew in old age. A writing by Mulji Sheth himself is said to survive in part. It has not been seen and could move this case either way.
 
+**The helper on the road (D35).** At least 22 stories in ten books have one shape. A traveller in need is fed, guided or carried by a stranger who is then gone, and Swaminarayan, who was elsewhere, says later: that was I. Read side by side they show an order. In the books by men who had known him, the traveller tells his tale first and the claim follows; what he adds, twice, is "signs of the road" that are not listed. In later books he knows the details unasked. One story exists both ways: in the talks of Nirgundas the merchant Mulji Sheth and his companion tell him what happened, and in the book of Mulji's nephew he names the thorn and the water before they do. No traveller recognised him on the way. Two of the later stories have the monk Bhayatmanand as their hero, fed by him at Dhoraji and beyond Mount Abu. That monk's own memoir has neither. It does have a return from Udaipur, where Swaminarayan asks him how it went, and says that he would have given him a letter to a Brahmin he knew there. The queen of Udaipur shows the growth over four books: a name in a list, a leap from the palace and his protection, a Brahmin guide without a leap, and last a fall caught in mid-air, gates that open by themselves and a journey made asleep. The strangers were surely real. That he was any of them rests on his word, or on the traveller's guess.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 ### 4.4 What outside records confirm (Q5)
@@ -262,7 +267,7 @@ All 34 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 110 traces that a case should have left, 46 were searched for and not found, 26 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 116 traces that a case should have left, 50 were searched for and not found, 27 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -282,13 +287,13 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 86 of 164 links between accounts are unknown, 73 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 32.9% of all reports. 2,155 of 2,513 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 91 of 175 links between accounts are unknown, 79 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 359 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 
-For the 161 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
+For the 196 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
 
-This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 338 episodes, 52 move up, 63 move down and 223 stay. Only when the strongest of all later versions is taken do more go up (62) than down (47). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 420 episodes, 64 move up, 80 move down and 276 stay. Only when the strongest of all later versions is taken do more go up (80) than down (54). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
 **One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. The same author used a second source, Bhumanand's year-book, and three more wonders stand only in his version: a meeting with the dead teacher Ramanand, the six months at Tera (D28), and a promise of distant sight to the women of Adhoi. Three others he copied as they were, among them the aerial cars that thousands saw at Machhiyav. He may have had tellers of his own for the additions; he names none. This shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
 
@@ -296,7 +301,7 @@ The same memoirist says near his end why he tells so few wonders: "we have not w
 
 ### 5.4 Selection and failures
 
-The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 542 notes of doubt, 424 of accusation, 354 of failure, 443 of illness and 226 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 567 notes of doubt, 448 of accusation, 377 of failure, 496 of illness and 241 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
 
 ### 5.5 Could the whole be stronger than its parts?
 
@@ -312,10 +317,10 @@ A Bayesian figure is not given. The answer would be set by three numbers nobody 
 |---|---|---|
 | T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
 | T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: 71% |
-| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 52 up and 63 down on the coarse scale |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 64 up and 80 down on the coarse scale |
 | T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
 | T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
-| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,185 (4.2%) |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,513 (3.7%) |
 | T7 | No prediction survives in a record written before the outcome | Held in what was read |
 
 T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
@@ -349,7 +354,7 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 **For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 2,292 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,382 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 
@@ -378,7 +383,7 @@ Any of these would lower it further: an early manuscript of Bhaktachintamani 55 
 4. **Coding is a judgment.** The second reader agreed on the kind of claim in 52 of 59 reports, but both readers are models of one family.
 5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
 6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
-7. **Dates.** Only 270 of 2,185 episodes carry a year, and 45 a day that could be computed.
+7. **Dates.** Only 284 of 2,513 episodes carry a year, and 45 a day that could be computed.
 8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
 
 ## 11. Conclusion
