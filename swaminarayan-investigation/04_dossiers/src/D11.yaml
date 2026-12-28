@@ -1,0 +1,50 @@
+id: D11
+slug: hot_iron
+title: Kala's red-hot iron ordeal over his land
+priority: "§7, the land dispute and ordeal (BC 137)"
+occasion_status: uncertain report; the procedure is historically ordinary
+anomaly_status: uncertain report; injury outcome barely described
+summary: |
+  A farmer whose fields were taken by relatives or neighbours because of his faith carries a red-hot iron ball and wins his land. The older text does not say the hands were looked at afterwards. The later one says the onlookers saw they were not burnt. Hot-iron ordeals were a real way of settling land disputes in western India, and people did sometimes come through them. The size and heat of the ball, the seconds of contact and the state of the palms the next day are not recorded.
+claim: |
+  He held a glowing iron ball in both hands while walking and was not burnt.
+principle: Heat conduction from metal at about 700–900 °C destroys skin within a fraction of a second of firm contact.
+attestations:
+- {ref: G1, work: BC, loc: "137.5–18", prox: P4, basis: attrib, says: "Kala's brothers seize his fields to make him leave the fellowship. The ruler has been bribed. All agree on an oath by ordeal. An iron ball is heated red. Swaminarayan appears and tells him to take it in both hands without fear. He holds it and takes his land.", q: ["@BC 137.14", "@BC 137.16", "@BC 137.17"], tr: ["They heated an iron ball red and said: 'If you are true, take it and walk.' Seeing it Kala thinks: 'Lord, how will you bring me across?'", "The Imperishable came and said: 'Be without fear, servant. Leave fear and take the ball in both hands; you will not be burnt,' so says the Lord.", "Then Kala, holding the ball in his hands, walked and took his own land. All say the fellowship showed itself; the opponents went off with black faces."]}
+- {ref: G2, work: HLK, loc: "11.13", page: "vol. 4 pp. 362–364", prox: P4, basis: attrib, says: "Kala, a merchant-caste devotee of Kundalya. Officials, bribed, deny his title; the king himself orders the test: both hands, twenty steps. Done in front of officials and enemies. The villagers and officials see the hands are not burnt; the officials reward him."}
+- {ref: G3, work: NG, loc: "a prayer", page: "p. 508", prox: P6, basis: repeat, says: "Names three men, the brazier Gopal, Patel Kala and Patel Trikam, as protected from a heated iron ball."}
+edges:
+- {from: G1, to: G2, state: PD, why: "Same man, motive, bribery, ball, promise and outcome; G2 adds caste, distance, officials and the inspection."}
+- {from: G1, to: G3, state: U, why: "Adds two other names, so it draws on something beyond G1."}
+variants: |
+  * **Opponents:** his brothers (G1); fellow villagers (G2).
+  * **Who orders the ordeal:** by common agreement after the ruler gives no judgement (G1); the king (G2).
+  * **Distance:** not given (G1); twenty steps (G2).
+  * **Palms inspected:** not stated (G1); seen unburnt (G2). The decisive observation appears only in the later version.
+  * **Caste:** not stated in G1; vaishya in G2; "Patel" in G3.
+setting: |
+  Village Kundal or Kundalya in Gujarat/Kathiawar (G2), under a local chief whose court is not named. Undated. Private ordeals over fields lay outside the Company's courts in the princely states.
+people:
+- {name: "Kala (Kalo)", role: "underwent the ordeal", affiliation: follower, own: "no"}
+- {name: "opponents", role: "prepared the ball", affiliation: hostile, sceptical: "yes", own: "no"}
+- {name: "officials (G2)", role: "supervised", affiliation: "ruler's servants, bribed", sceptical: "yes", own: "no"}
+dependence_note: "One story in two forms, plus a later list that knows of two more ordeals. Nobody is named as informant."
+traces:
+- {expect: "Land judgement or settlement in Kala's favour", where: "Kathiawar agency and state records", type: inaccessible archive, found: "Village and state cannot be fixed; no index online."}
+- {expect: "Custom of the hot-iron test for boundaries and theft", where: "science_review.md, section on ordeals", type: searched and found, found: "The practice is documented for western India; it commonly involved leaves or paste on the palms and a set number of steps. Such details, if used here, are not told."}
+alternatives:
+- {name: "Real ordeal, protected or brief contact", predicts: "Leaves, sweat, ash or calluses; a quick walk; light or no burns", supports: "Standard procedure elsewhere used leaves; farmers' palms are calloused; brief contact is survivable", against: "The texts mention no leaves", left: "Glowing metal held firmly for twenty steps would still burn badly without protection", standing: plausible, by analogy}
+- {name: "Ordeal accepted on nerve", predicts: "Opponents or officials yield when he picks it up or is ready to", supports: "G1 ends with possession of the land, not inspection of hands", against: "He is said to have held it", left: "", standing: speculative}
+- {name: "Real immunity to heat", predicts: "Examined palms unburnt after firm contact with glowing iron", supports: "G2", against: "G2 is later and may supply what G1 left out", left: "", standing: asserted}
+affirmative: "The test was set and prepared by enemies who had every reason to make it hot and to check his hands."
+sceptical: "The first writer, a carpenter and smith's neighbour who loved such details, does not tell us the one that matters. It turns up a generation later."
+gates:
+  1: [undetermined, "Ordinary procedure; one line, no informant."]
+  2: [fail, "Temperature, contact time, protection and palms are not recorded in the earliest text."]
+  3: [fail, "No named observer other than Kala, who is not cited."]
+  4: [fail, "Undated; no provenance."]
+  5: [undetermined, "Protected or brief contact is not contradicted, but is not described either."]
+  6: [pass, "Heat transfer and burn threshold."]
+raise: "A state record of the ordeal noting distance, leaves or none, and inspection of the hands after a day or more, as custom often required."
+lower: "A record showing a settlement or a protected grip."
+open: "Location of Kundalya; the ordeals of Gopal and Trikam."

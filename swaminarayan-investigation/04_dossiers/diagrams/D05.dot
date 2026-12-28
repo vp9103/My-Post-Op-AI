@@ -1,0 +1,20 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"B1" [label="B1\nBhaktachintamani 55.6–11\nVS 1887 (1830)"];
+"B2" [label="B2\nBhaktachintamani 134.5–24\nVS 1887 (1830)"];
+"B3" [label="B3\nHaricharitramrut Sagar 12.24.7–15\nVS 1914–c.1927 (1858–c.1870)"];
+"B4" [label="B4\nBhumanand, Harililamrut (prose) \nbefore c.1883"];
+"B5" [label="B5\nKutch Lila ch. 29\nprinted compilation; source layer undated"];
+"B6" [label="B6\nRamji Sheth, Lilacharitra talks talk 9\nundated, 19th c."];
+"B7" [label="B7\nAchyutdas, Purushottam Lila ch. 90 §18\nsecond generation (monk from VS 1890)"];
+"B8" [label="B8\nNirgundas, talks talk 432\nVS 1941 (1885)"];
+"B9" [label="B9\nPrasadanand, Vicharan Lilamrut part 2, vishram 85\nVS 1936 (1880)"];
+"B10" [label="B10\nVasudevcharandas, Haricharitra Chintamani kiran 109\nc.1870"];
+"B1" -> "B2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B1" -> "B3" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B2" -> "B8" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"B1" -> "B5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B4" -> "B5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B6" -> "B7" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B5" -> "B6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

@@ -1,0 +1,52 @@
+id: D10
+slug: jivram
+title: Jivram's rescue at sea and foretold return
+priority: "§7, Jivram's maritime rescue and predicted return (BC 136)"
+occasion_status: uncertain report, plausible in every ordinary detail
+anomaly_status: uncertain report (rescue); retrospectively narrated prediction (return)
+summary: |
+  A Brahmin of Wankaner returning from Sindh with rice is robbed by pirates, wounded, thrown overboard and picked up by a boat. News that he is dead reaches home before him. His mother says he is alive and will come tomorrow noon, and he does. The rescue as told needs only a passing boat. The prediction is the interesting part, but it is known only from accounts written after it came true, and the mother had already refused to believe the news.
+claim: |
+  Swaminarayan appeared in the sea with a boat, freed and landed the drowning man, and told his mother a day ahead the hour of his return.
+principle: "No person can appear at a remote place at will; future arrivals cannot be known without information."
+attestations:
+- {ref: F1, work: BC, loc: "136.5–23", prox: P4, basis: attrib, says: "Pirates bind him, strike his head with knives and throw him in alive. Swaminarayan comes with a small boat, unties both hands, seats him and brings him slowly to shore. At home the mother resists the widow's rites; Swaminarayan tells her to wager he will come at noon tomorrow; he comes.", q: ["@BC 136.14", "@BC 136.15", "@BC 136.22"], tr: ["Saying so he became very wretched; then the Lord of life came to help; he brought a fine boat with him and freed both his hands from the bond.", "Taking him by the arm he seated him in the boat, and the merciful one went, taking the servant; the boat went slowly, slowly; the Lord brought him well to the shore.", "'Say it before everyone, stake a wager: he will surely come at noon tomorrow.' Then the old woman said just that; Jivram came, it proved true."]}
+- {ref: F2, work: HLK, loc: "11.6.1–45", page: "vol. 4 pp. 342–345", prox: P4, basis: attrib, says: "Wankaner in Jhalawad. Head cut with a knife, thrown into the sea. Swaminarayan comes disguised as a merchant with a helmsman, feeds him and puts him ashore; a rich merchant nurses him. The family is told he is dead. Swaminarayan appears to the mother: he will come at midday tomorrow. He does."}
+- {ref: F3, work: NG, loc: "a prayer", page: "p. 508", prox: P6, basis: repeat, says: "Lists 'the Brahmin Jivram protected in the sea' among known rescues."}
+- {ref: F4, work: SK, loc: "Lokmangal Namavali 958", page: "p. 342", prox: P6, basis: repeat, says: "Names Jivram among devotees saved from water."}
+edges:
+- {from: F1, to: F2, state: PD, why: "Same town, errand, wounds, false death news, mother, noon arrival; F2 changes the rescuer's form and adds the nurse."}
+- {from: F1, to: F3, state: PD, why: "Allusion after the book was well known."}
+- {from: F1, to: F4, state: U, why: "Bare name; date of the hymn not established."}
+variants: |
+  * **Rescuer:** Swaminarayan recognised at once, with a small boat (F1); a "merchant" with a boat and helmsman (F2). F2 is therefore closer to an ordinary rescue by a trader, identified later.
+  * **After landing:** nothing (F1); a rich merchant nurses him (F2).
+  * **Prediction:** same content in both.
+setting: |
+  Sindh to the Gulf of Kutch; grain trade in rice; pirates of the Kutch and Okhamandal coasts, active until British action in 1816–20. Wankaner was a Jhala state in Jhalawad, Kathiawar. Undated. Piracy fits a date before about 1820, but that is an inference.
+people:
+- {name: Jivram, role: "victim and only possible witness of the rescue", affiliation: follower, own: "no"}
+- {name: "his mother, unnamed", role: "received the vision and announced the return", affiliation: "follower, by implication", own: "no"}
+- {name: relatives, role: "heard the wager", affiliation: "not stated", sceptical: "yes, thought him dead", own: "no"}
+- {name: crew, role: "jumped overboard (F1)", own: "no"}
+dependence_note: "Both full versions descend from one story. Neither says who told it."
+traces:
+- {expect: "Loss of a boat from Sindh with rice", where: "Bombay Marine and Kathiawar agency piracy papers", type: inaccessible archive, found: "Not online; without a year or vessel name a search would be blind."}
+- {expect: "Wankaner state or family record", where: "not online", type: inaccessible archive, found: ""}
+- {expect: "Record of the wager made before noon", where: "All versions", type: searched and absent, found: "The announcement is known only after its success."}
+alternatives:
+- {name: "Rescue by a passing trading boat", predicts: "An unknown merchant with a crew takes him aboard, feeds him and lands him", supports: "F2 says he looked like a merchant with a helmsman; the coast was busy", against: "F1 says the victim knew him", left: "Identification of the stranger as Swaminarayan", standing: positively supported}
+- {name: "Mother's conviction, later sharpened to an hour", predicts: "She refuses the death news before any vision", supports: "F1 136.19: 'my Jivram is not dead', spoken before the vision", against: "The hour is stated in both versions", left: "A coincidence or a messenger ahead of him if the hour is accurate", standing: plausible}
+- {name: "Foreknowledge", predicts: "A record or independent hearer of the wager before noon", supports: "Relatives are said to have heard it", against: "None left a statement", left: "", standing: asserted}
+affirmative: "The mother stakes her standing publicly on a day and hour against all the evidence, before a sceptical family. That is the right shape for a test."
+sceptical: "Everything we know of the test comes from narrators who already knew the result, and the rescue described is done with a boat, rope-untying and slow rowing."
+gates:
+  1: [undetermined, "Plausible; one line, no informant."]
+  2: [fail, "The rescuer was not identified by anyone else; the prediction has no record made before the outcome."]
+  3: [fail, "Neither Jivram nor his mother is cited as informant."]
+  4: [fail, "Undated; first written by 1830."]
+  5: [fail, "A passing boat explains the rescue; F2 almost says so."]
+  6: [pass, "Remote appearance; foreknowledge."]
+raise: "A relative's letter written between the wager and noon."
+lower: "A ship's or agency paper recording the pick-up of a wounded Brahmin."
+open: "Date; vessel; Wankaner family traditions."

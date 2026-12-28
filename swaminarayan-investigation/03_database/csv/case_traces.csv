@@ -1,0 +1,17 @@
+case_id,expected_trace,where,outcome_type,finding
+D04,Two people's own statements fixing the hour at each place,All works listed in the coverage table; keyword search for both village names together over 39 text sets,searched and absent,None. Only narrators speak.
+D04,Mention by the attendant or by Nishkulanand,"HC, BC, PP, HS, HV read in full",informative absence,They tell the visits without the wonder.
+D04,Junagadh court or revenue record of the feasts,not online,inaccessible archive,"Would confirm feasts, not a doubling."
+D05,Known fresh seeps or shallow sweet water on the Maliya–Vandhiya crossing,"J. MacMurdo's description of the Rann (Trans. Lit. Soc. Bombay), in science_review.md",searched and found,He calls the Rann's water 'in no place sweet' but says 'tolerable water is found by digging twelve or fifteen inches in the sand'. That supports lenses of drinkable water within the salt waste.
+D05,Season and tide,All versions,searched and absent,No month or tide given in the versions read.
+D05,A kept sample (B3 says a vessel was filled),All versions,searched and absent,"Nobody reports what the vessel's water tasted like the next day. That was the decisive observation, and it was within reach."
+D06,Physician's attendance (Baroda had court vaidyas),C1–C5,searched and absent,No physician is mentioned in any version.
+D06,Later career of a Vishnu Shastri of Baroda,Gazetteers and printed Baroda documents searched for the scholar's name,unindexed series,Not located; Baroda pandit pension and Dakshina registers would be the place.
+D06,The son's own later statement,All works in the coverage table (name search),searched and absent,None.
+D08,Epidemic among Godavari pilgrims,"Bombay medical reports and histories of cholera, via science_review.md",searched and found in general,Epidemics at pilgrim gatherings are well recorded after 1817. The particular one cannot be fixed without a year.
+D08,Conversion of a group of Brahmins from Ahmedabad,Works in the coverage table,searched and absent,No name or group appears.
+D10,Loss of a boat from Sindh with rice,Bombay Marine and Kathiawar agency piracy papers,inaccessible archive,Not online; without a year or vessel name a search would be blind.
+D10,Wankaner state or family record,not online,inaccessible archive,
+D10,Record of the wager made before noon,All versions,searched and absent,The announcement is known only after its success.
+D11,Land judgement or settlement in Kala's favour,Kathiawar agency and state records,inaccessible archive,Village and state cannot be fixed; no index online.
+D11,Custom of the hot-iron test for boundaries and theft,"science_review.md, section on ordeals",searched and found,"The practice is documented for western India; it commonly involved leaves or paste on the palms and a set number of steps. Such details, if used here, are not told."

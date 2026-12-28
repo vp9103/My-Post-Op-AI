@@ -1,0 +1,8 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"G1" [label="G1\nBhaktachintamani 137.5–18\nVS 1887 (1830)"];
+"G2" [label="G2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.13\nVS 1912–15 (1855–58)"];
+"G3" [label="G3\nNirgundas, talks a prayer\nVS 1941 (1885)"];
+"G1" -> "G2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"G1" -> "G3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

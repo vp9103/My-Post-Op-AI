@@ -1,0 +1,10 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"F1" [label="F1\nBhaktachintamani 136.5–23\nVS 1887 (1830)"];
+"F2" [label="F2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.6.1–45\nVS 1912–15 (1855–58)"];
+"F3" [label="F3\nNirgundas, talks a prayer\nVS 1941 (1885)"];
+"F4" [label="F4\nShukanand volume Lokmangal Namavali 958\nundated, 19th c."];
+"F1" -> "F2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"F1" -> "F3" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"F1" -> "F4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

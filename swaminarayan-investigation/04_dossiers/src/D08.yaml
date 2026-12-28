@@ -1,0 +1,42 @@
+id: D08
+slug: pranvallabh
+title: Pranvallabh on the funeral pyre
+priority: "§7, Pranvallabh on the funeral pyre (BC 137)"
+occasion_status: uncertain report
+anomaly_status: uncertain report
+summary: |
+  A Brahmin of Ahmedabad, on pilgrimage to the Godavari, sickens in an epidemic, is taken for dead, stirs on the stacked wood, speaks, leads a chant and then dies. Two related texts tell it; neither names an informant. Rapid collapse and hurried cremation are typical of cholera, and a short revival before death is what mistaken death looks like. Swaminarayan was not there in any ordinary sense.
+claim: |
+  A dead man's spirit returned to his body long enough to deliver a message.
+principle: Irreversible death is not reversed.
+attestations:
+- {ref: E1, work: BC, loc: "137.41–50", prox: P4, basis: attrib, says: "Falls ill of the epidemic (marki) at the Godavari and dies quickly. Swaminarayan comes for him; he asks leave to tell the others; by then the body is at the burning ground. It stirs in the wood. He speaks, claps, leads the chant, takes leave.", q: ["@BC 137.42", "@BC 137.46", "@BC 137.48"], tr: ["Once he went to the Godavari and fell ill in the marki disease; the illness did not last many days; the soul quickly left the body and went.", "In the stacked wood the body stirred; all were astonished in mind. One says: 'He had died and gone; how has the soul come back?'", "'This force of Death is great, it will kill men and women; therefore say Swaminarayan, then you will all live.'"]}
+- {ref: E2, work: HLK, loc: "11.43", page: "vol. 4 pp. 453–456", prox: P4, basis: attrib, says: "Same story, longer. Travels with Brahmin companions; body put on the pyre; limbs move; he tells of his end and of many deaths to come; they convert; he departs and is cremated."}
+edges:
+- {from: E1, to: E2, state: PD, why: "Same man, place, disease, warning, hand-clapping chant and order; E2 only enlarges the speeches."}
+variants: |
+  In E1 the promise is that chanters will **live** ("તો તમે સર્વે જીવતા રહો"). In E2 the companions are told to worship **for release**, and many deaths are foretold. No test of death or interval is given in either.
+setting: |
+  A bathing place on the Godavari, probably at the time of a pilgrim gathering; undated. Epidemic cholera broke out at pilgrim gatherings in the Deccan in several years after 1817. British or Peshwa/Bombay jurisdiction depending on place and year. Not identifiable further from the text.
+people:
+- {name: Pranvallabh, role: "the man said to have died and revived", affiliation: follower, own: "no; words quoted"}
+- {name: "companions, unnamed", role: "carried him to the burning ground", affiliation: "Brahmin fellow pilgrims; outsiders until then, in E2", sceptical: "not stated", own: "no"}
+dependence_note: "One line of transmission so far as can be shown. The companions are the only possible informants and are not named."
+traces:
+- {expect: "Epidemic among Godavari pilgrims", where: "Bombay medical reports and histories of cholera, via science_review.md", type: searched and found in general, found: "Epidemics at pilgrim gatherings are well recorded after 1817. The particular one cannot be fixed without a year."}
+- {expect: "Conversion of a group of Brahmins from Ahmedabad", where: "Works in the coverage table", type: searched and absent, found: "No name or group appears."}
+alternatives:
+- {name: "Mistaken death in cholera-like collapse", predicts: "Cold, pulseless, still body; hurried cremation; brief revival, then death", supports: "All of this is in the text; nineteenth-century reports of the same are cited in science_review.md", against: "His coherent speech and chant are more than usual", left: "Length of the speech, which a narrator can easily extend", standing: positively supported}
+- {name: "Pious story about a companion's good death", predicts: "Didactic speech, unnamed witnesses, conversions", supports: "E2's growth of the speeches", against: "Real place, disease and home town", left: "", standing: plausible}
+- {name: "Return from death", predicts: "Established death", supports: "The narrator's word", against: "No sign or interval", left: "", standing: asserted}
+affirmative: "Strangers preparing to burn a body are strong witnesses that he seemed dead, and in the later version they changed their religion over it."
+sceptical: "They were wrong that he was dead, by the story's own account, and he died again shortly after. That is exactly the ordinary course of a premature laying-out."
+gates:
+  1: [undetermined, "One line of transmission, no informant; not contradicted."]
+  2: [fail, "No interval, sign or test of death."]
+  3: [fail, "No named observer."]
+  4: [fail, "Undated event; no statement how the author learned it."]
+  5: [fail, "Mistaken death predicts the recorded facts."]
+  6: [pass, "Irreversibility of death."]
+raise: "A companion's dated letter with hours elapsed and unmistakable signs."
+lower: "A dated pilgrim-epidemic record showing the usual same-hour cremations."

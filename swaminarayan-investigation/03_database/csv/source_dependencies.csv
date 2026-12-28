@@ -1,0 +1,23 @@
+case_id,from,to,state,reason
+D04,BHP,A3,dependent,"Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन."
+D04,A3,A4,unknown,"Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read."
+D04,A1,A2,dependent,Translation with an addition.
+D04,A1,A5,partly dependent,"HL 1.2–1.3 lists the Satsangijivan, Harililakalpataru and Haridigvijay among its sources."
+D04,A3,A5,partly dependent,Listed as a source in HL 1.2–1.3.
+D04,A4,A5,partly dependent,Listed as a source in HL 1.2–1.3.
+D05,B1,B2,partly dependent,"Same author, same book; one memory told twice with different details."
+D05,B1,B3,partly dependent,"Same sequence (last water given to a stranger, re-tasting, meeting with Ramanand), but the thirsty person is changed."
+D05,B2,B8,dependent,"Same phrases: like Ganges water, 'how can salt water be drunk?', the salute by a being in the water."
+D05,B1,B5,partly dependent,Stranger asks for water; meeting with Ramanand; Bhumanand-type chronology.
+D05,B4,B5,partly dependent,"Same itinerary sentence by sentence (Bhadra, letters, Pipaliya, Maliya Rann, Vandhiya, Lakadiya, Adhoi)."
+D05,B6,B7,partly dependent,"Same companion, same steps, same vein of Ganga and Jamuna; direction not established."
+D05,B5,B6,unknown,"Share the unusual 'vein of Ganga and Jamuna', but name different companions."
+D06,SHO,C1,partly dependent,The author names him as informant and says he wrote when told.
+D06,SHO,C2,unknown,"No informant named; could come from the family, from C1, or from both."
+D06,C1,C2,unknown,"Same core and same chapter neighbourhood as other BC 133–155 stories retold in Skandha 11, but the boy's name and the floor-laying are new."
+D08,E1,E2,partly dependent,"Same man, place, disease, warning, hand-clapping chant and order; E2 only enlarges the speeches."
+D10,F1,F2,partly dependent,"Same town, errand, wounds, false death news, mother, noon arrival; F2 changes the rescuer's form and adds the nurse."
+D10,F1,F3,partly dependent,Allusion after the book was well known.
+D10,F1,F4,unknown,Bare name; date of the hymn not established.
+D11,G1,G2,partly dependent,"Same man, motive, bribery, ball, promise and outcome; G2 adds caste, distance, officials and the inspection."
+D11,G1,G3,unknown,"Adds two other names, so it draws on something beyond G1."

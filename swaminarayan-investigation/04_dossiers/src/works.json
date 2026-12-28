@@ -1,0 +1,132 @@
+{
+ "BC": {
+  "short": "Bhaktachintamani",
+  "written": "VS 1887 (1830)",
+  "url": "https://www.anirdesh.com/bc/"
+ },
+ "SJ": {
+  "short": "Satsangijivan",
+  "written": "by 1829–31",
+  "url": "https://swaminarayan.faith/scriptures/en/satsangi-jeevan"
+ },
+ "VA": {
+  "short": "Vachanamrut",
+  "written": "discourses 1819–29",
+  "url": "https://www.anirdesh.com/vachanamrut/"
+ },
+ "SV": {
+  "short": "Swamini Vato",
+  "written": "talks, 1840s–60s",
+  "url": "https://www.anirdesh.com/vato/"
+ },
+ "HCS": {
+  "short": "Haricharitramrut Sagar",
+  "written": "VS 1914–c.1927 (1858–c.1870)",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "HLK": {
+  "short": "Harililakalpataru (Achintyanand, for Acharya Raghuvirji)",
+  "written": "VS 1912–15 (1855–58)",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "HD": {
+  "short": "Haridigvijay",
+  "written": "undated (Nityanand Swami)",
+  "url": "https://archive.org/details/shree-hari-digvijay"
+ },
+ "HL": {
+  "short": "Harililamrut (verse)",
+  "written": "c.1884–94",
+  "url": "https://www.anirdesh.com/hla/"
+ },
+ "BH": {
+  "short": "Bhumanand, Harililamrut (prose)",
+  "written": "before c.1883",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "KL": {
+  "short": "Kutch Lila",
+  "written": "printed compilation; source layer undated",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "RJ": {
+  "short": "Ramji Sheth, Lilacharitra talks",
+  "written": "undated, 19th c.",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "PL": {
+  "short": "Achyutdas, Purushottam Lila",
+  "written": "second generation (monk from VS 1890)",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "NG": {
+  "short": "Nirgundas, talks",
+  "written": "VS 1941 (1885)",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "AK": {
+  "short": "Aksharanand, talks",
+  "written": "second generation (b. VS 1901)",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "VC": {
+  "short": "Prasadanand, Vicharan Lilamrut",
+  "written": "VS 1936 (1880)",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "AV": {
+  "short": "Adbhutanand, talks",
+  "written": "about 1877–83",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "HC": {
+  "short": "Vasudevcharandas, Haricharitra Chintamani",
+  "written": "c.1870",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "LC": {
+  "short": "Lakshmiram, Lilachintamani",
+  "written": "from VS 1882 on (colophon)",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "HK": {
+  "short": "Premanand, Harikrishna-Narayan-Charitramrut",
+  "written": "VS 1911 (1854)",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "GP": {
+  "short": "Paramchaitanyanand, Gadhpur Lila",
+  "written": "undated, 19th c.",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "GL": {
+  "short": "Maharajni Lila (ascribed to Gopalanand)",
+  "written": "undated, 19th c.",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "GV": {
+  "short": "Gopalanand, talks",
+  "written": "recorded by disciples; printed 1904",
+  "url": "https://archive.org/details/000-01_202605"
+ },
+ "HS": {
+  "short": "Nishkulanand, Hari Smruti",
+  "written": "c.1828–32",
+  "url": "https://www.anirdesh.com/nishkulanand/"
+ },
+ "PP": {
+  "short": "Nishkulanand, Purushottam Prakash",
+  "written": "1831–46",
+  "url": "https://www.anirdesh.com/nishkulanand/"
+ },
+ "SK": {
+  "short": "Shukanand volume",
+  "written": "undated, 19th c.",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "EXT": {
+  "short": "Outside record",
+  "written": "see entry",
+  "url": "../03_database/external_records.jsonl"
+ }
+}
