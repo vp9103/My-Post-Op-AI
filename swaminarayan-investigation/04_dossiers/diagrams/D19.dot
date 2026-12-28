@@ -16,6 +16,11 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "C7" [label="C7\nPrasadanand, Vicharan Lilamrut vishram 87\nVS 1936 (1880)"];
 "C8" [label="C8\nDharmakhyan 108–109\nfinished Aug 1828 or Aug 1829"];
 "C9" [label="C9\nSatsangijivan 2.8.36–44\nby 1829–31"];
+"T8" [label="T8\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 43\nafter June 1830, before 1858"];
+"C10" [label="C10\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) after talk 56\nafter June 1830, before 1858"];
+"C11" [label="C11\nNityanand, Haridigvijay 27.6–13; 27.34–44\n1830 by its own closing verses; 1830-1851 by HCS 12.2"];
+"T8" -> "T6" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"C9" -> "C11" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "C8" -> "C9" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "C8" -> "C6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "C6" -> "C4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

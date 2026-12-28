@@ -1,6 +1,7 @@
 digraph G {
 rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
 "A1" [label="A1\nSatsangijivan 2.44.20–47 (Sanskrit)\nby 1829–31"];
+"A11" [label="A11\nNityanand, Haridigvijay 34.1–65\nbetween autumn 1828 and June 1830, by its closing verses"];
 "A2" [label="A2\nBhaktachintamani 49.77–78\nVS 1887 (1830)"];
 "A3" [label="A3\nOutside record Bombay Courier, 24 Aug 1822 (EXT001)\ndated 9 Jan 1822"];
 "A4" [label="A4\nAdbhutanand, talks talk 150\nabout 1877–83"];
@@ -10,7 +11,10 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "A8" [label="A8\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.48.1–49; 4.49\nVS 1912–15 (1855–58)"];
 "A9" [label="A9\nSatsang Shiromani adhyay 24\nfinished July 1818 or July 1819"];
 "A10" [label="A10\nNirgundas, talks talk 236\nVS 1941 (1885)"];
+"A12" [label="A12\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 39; verses 1–3\nafter June 1830, before 1858"];
+"A12" -> "A1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A9" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"A1" -> "A11" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "A1" -> "A8" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "A1" -> "A2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A1" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

@@ -8,7 +8,7 @@
 
 ## In short
 
-At least seven works describe someone feeling for a pulse in a person in trance and finding none. The best single case is at Vadtal in the winter of Samvat 1883 (1826–27): the physician Ramchandra, asked to examine an entranced man, finds no pulse, says he could bring a man back from a faint but not from this, and sees him wake at a sign of the finger. Taken together these reports make it probable that people in this fellowship did enter states in which a careful hand could not find a pulse. They do not show that circulation stopped. The same tradition tells of pulses lost in people who were awake and talking, says outright that he taught followers to draw in their pulse and breath, and describes one follower who tried the feat to prove himself and got stuck. That pattern points to a bodily skill or reflex affecting the wrist pulse, which physicians have since recorded in yogis whose heart went on beating normally.
+At least eight works describe someone feeling for a pulse in a person in trance and finding none. The best single case is at Vadtal in the winter of Samvat 1883 (1826–27): the physician Ramchandra, asked to examine an entranced man, finds no pulse, says he could bring a man back from a faint but not from this, and sees him wake at a sign of the finger. A memoir by a monk of the first circle (T8) has the plain form of one of them: Jain laymen at Jetalpur feel a monk's pulse, look for his breath, find neither and are frightened. Taken together these reports make it probable that people in this fellowship did enter states in which a careful hand could not find a pulse. They do not show that circulation stopped. The same tradition tells of pulses lost in people who were awake and talking, says outright that he taught followers to draw in their pulse and breath, and describes one follower who tried the feat to prove himself and got stuck. That pattern points to a bodily skill or reflex affecting the wrist pulse, which physicians have since recorded in yogis whose heart went on beating normally.
 
 ## What exactly is claimed
 
@@ -36,6 +36,9 @@ By his will, people passed into a state without pulse or breath, that is, withou
 | C7 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 87 (part 2 p. 431) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | Breath training at Gadhada. Monks take turns to hold the breath while counting a rosary. Nityanand holds it for three rounds and is told not to practise too much. |
 | C8 | [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 108–109 | finished Aug 1828 or Aug 1829 | P4 | narrator attributes speech to a participant | Muktanand, the former sceptic: he taught some to contract and release pulse and breath at will, had them practise, and taught gazing with fixed eyes. In that state the body can be cut or burnt without pain. |
 | C9 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.8.36–44 | by 1829–31 | P4 | narrator attributes speech to a participant | The Sanskrit parallel: some trances were judged unripe and practised again; the drawing-in of pulse and breath was taught, with fixed eyes. |
+| T8 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 43 (scan pp. 76–77; p. 77 checked on the page image) | after June 1830, before 1858 | P4 | narrator attributes speech to a participant | Jetalpur. Jain laymen say that there is no perfected man (kevali) in this age. He makes a sign to a monk, who goes into samadhi, and says: throw him in water, burn him or bury him. They feel the pulse and look at the breath and find neither. They are frightened and ask that he be woken. 'Can a dead man live? Burn him.' They plead; he wakes the monk. The monk is not named, the time is not given, and the author does not say that he was there. |
+| C10 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) after talk 56 (scan p. 94) | after June 1830, before 1858 | P4 | narrator attributes speech to a participant | A failed case with an ordinary subject. Pragji Dave asks for samadhi. Told to look at Swaminarayan, he feels the pulse begin to be drawn and shuts his eyes. Told to look within, he feels it again and opens them. No trance follows. 'Keep on praying; samadhi will come.' |
+| C11 | [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 27.6–13; 27.34–44 (scan pp. 357, 361–364, page images) | 1830 by its own closing verses; 1830-1851 by HCS 12.2 | P4 | narrator attributes speech to a participant | The Haridigvijay tells the same teaching of drawing in pulse and breath and of the fixed gaze as SJ 2.8, in part in the same verses. It is not a further witness. |
 
 ### Original wording
 
@@ -96,6 +99,12 @@ By his will, people passed into a state without pulse or breath, that is, withou
 **C9** (Satsangijivan 2.8.36–44): नाडीप्राणाकर्षणं च कांश्चिद्भक्तानशिक्षयत्  
 *And he taught some devotees the drawing-in of pulse and breath.*
 
+**T8** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 43): સાધુની નાડી જોઈ ને શ્વાસ જોયો, તે ન મળે  
+*They looked at the monk's pulse and looked at his breath; they were not found.*
+
+**C10** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) after talk 56): નાડી તણાવા માંડી  
+*The pulse began to be drawn.*
+
 ## How the versions differ
 
 The sign is constant: the wrist, and in C1 every pulse point, yields nothing. Breath is mentioned in T6 and T7 only, once by lay visitors and once 'at the nose'. Nobody listens to the chest, waits a stated time, or reports cooling, stiffness, pupils or colour. Hemraj in C1 names the missing sign himself: once the pulse goes the body should turn cold, yet this man was as warm and alert as anyone.
@@ -122,6 +131,8 @@ Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, 
 
 | From | To | State | Reason |
 |---|---|---|---|
+| T8 | T6 | partly dependent | The same scene. Jetalpur in the memoir, Jetpur in the later book; the same plea and the same answer. T6 is the later. |
+| C9 | C11 | dependent | Shared verses (05_analysis/hd_sj_parallels.md). |
 | C8 | C9 | dependent | The same teachings in the same order. Direction not settled. |
 | C8 | C6 | unknown | Same skill in other words, a generation of writing apart; both authors belonged to the circle at Gadhada. |
 | C6 | C4 | unknown | Two authors who knew the monks concerned both name the drawing-in of the pulse as a skill. |

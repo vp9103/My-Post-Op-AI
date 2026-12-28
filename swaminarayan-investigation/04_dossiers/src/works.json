@@ -30,8 +30,8 @@
   "url": "https://archive.org/details/000-01_202605"
  },
  "HD": {
-  "short": "Haridigvijay",
-  "written": "undated (Nityanand Swami)",
+  "short": "Nityanand, Haridigvijay",
+  "written": "1830 by its own closing verses; 1830-1851 by HCS 12.2",
   "url": "https://archive.org/details/shree-hari-digvijay"
  },
  "HL": {
@@ -45,8 +45,8 @@
   "url": "https://archive.org/details/000-01_202605"
  },
  "KL": {
-  "short": "Kutch Lila",
-  "written": "printed compilation; source layer undated",
+  "short": "Achyutdas, Kutch Lila (another printing of the Purushottam Lila)",
+  "written": "second generation (monk from VS 1890)",
   "url": "https://archive.org/details/02_20260822_20260822_1134"
  },
  "RJ": {
@@ -148,5 +148,10 @@
   "short": "Vivek Chintamani",
   "written": "finished 1826",
   "url": "https://vedic.study/scriptures/muktanand-kavya/gu/vivek-chintamani/vivek-chintamani-ang-1"
+ },
+ "BY": {
+  "short": "Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)",
+  "written": "after June 1830, before 1858",
+  "url": "https://archive.org/details/000-01_202605"
  }
 }

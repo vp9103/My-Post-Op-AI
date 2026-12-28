@@ -2,10 +2,14 @@ digraph G {
 rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
 "A1" [label="A1\nSatsangijivan 2.9.4–5 (Sanskrit)\nby 1829–31"];
 "A2" [label="A2\nSatsangijivan 2.9.4–5 (modern Gujarati rendering)\nmodern translation"];
-"A3" [label="A3\nHaridigvijay 27.52–62\nbetween the last event told, the image of Gopinath at Gadhada (autumn 1828), and June 1830, if 49.63–69 is right"];
+"A3" [label="A3\nNityanand, Haridigvijay 27.52–62\nbetween the last event told, the image of Gopinath at Gadhada (autumn 1828), and June 1830, if 49.63–69 is right; between 1830 and 1851 if HCS 12.2.7–8 is right"];
 "A4" [label="A4\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 3.23.1–52\nVS 1912–15 (1855–58)"];
 "A5" [label="A5\nHarililamrut (verse) 5.13\nc.1884–94"];
 "A6" [label="A6\nHaricharitramrut Sagar 6.75.1–7 and 12.21\nVS 1914–c.1927 (1858–c.1870)"];
+"A13" [label="A13\nHaricharitramrut Sagar 12.2.1–8\nVS 1914–c.1927 (1858–c.1870)"];
+"A14" [label="A14\nNityanand, Haridigvijay 35.26–30; 39.7\n1830 by its own closing verses; 1830-1851 by HCS 12.2"];
+"A15" [label="A15\nNityanand, Haridigvijay 33.14–23\n1830 by its own closing verses; 1830-1851 by HCS 12.2"];
+"A16" [label="A16\nSatsangijivan 2.41.1–13\nby 1829–31"];
 "A7" [label="A7\nBhaktachintamani visits to Akha and Piplana\nVS 1887 (1830)"];
 "A8" [label="A8\nVasudevcharandas, Haricharitra Chintamani kiran 109.45–50\nc.1870"];
 "A9" [label="A9\nPremanand, Harikrishna-Narayan-Charitramrut \nVS 1911 (1854)"];
@@ -17,7 +21,8 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "A10" -> "A12" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "A10" -> "A11" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "BHP" -> "A3" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
-"A1" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"A1" -> "A3" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"A16" -> "A15" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "A3" -> "A4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A1" -> "A2" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "A1" -> "A5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];

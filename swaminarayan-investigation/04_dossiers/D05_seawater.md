@@ -24,7 +24,7 @@ Brine in the Rann of Kutch became sweet drinking water at his word and turned sa
 | B2 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 134.5–24 | VS 1887 (1830) | P1 | author took part | At dusk by the sea both are exhausted. The servant collapses into the water near death, says it is salt, is told it is not, trusts, drinks, and it is like Ganges water. 'As it was seen, so the servant wrote it.' He is named as Lalji Suthar. |
 | B3 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.24.7–15 (vol. 5 p. 137) | VS 1914–c.1927 (1858–c.1870) | P4 | narrator attributes speech to a participant | Swaminarayan is the thirsty one. He tells the servant to bring salt water; where it is drawn it has become sweet; 'all' watched; they fill a vessel; a servant who stays behind finds it very salt. |
 | B4 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) (p. 73) | before c.1883 | P4 | narrator attributes speech to a participant | Swaminarayan is thirsty and says 'taste it and see'; Nishkulanand tastes, finds it sweet, gives it to him; tasted again it is salt. |
-| B5 | [Kutch Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 29 (p. 165) | printed compilation; source layer undated | P4 | narrator attributes speech to a participant | Lalji is thirsty. Swaminarayan shows him a vein of water in the Rann and says that the streams of Ganga and Jamuna join here; tasted, it is sweet; tasted again, salt. |
+| B5 | [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 29 (p. 165) | second generation (monk from VS 1890) | P4 | narrator attributes speech to a participant | Lalji is thirsty. Swaminarayan shows him a vein of water in the Rann and says that the streams of Ganga and Jamuna join here; tasted, it is sweet; tasted again, salt. |
 | B6 | [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 9 (pp. 55–56) | VS 1945 (1888-89) or later; one undated manuscript copy | P4 | narrator attributes speech to a participant | A different companion, the Brahmin Devkrishna of Vadhvan, with monks. He tastes: poison-salt. Told to go on, they walk 20–25 steps to where 'the vein has come'; it is sweet and all drink. He lingers and it is salt. 'That vein does not stay still; it moves on and sea water comes back.' |
 | B7 | [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 90 §18 (p. 700) | second generation (monk from VS 1890) | P4 | narrator attributes speech to a participant | Same story of Devkrishna, shorter: salt first, sweet 10–20 steps on, salt afterwards. |
 | B8 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 432 (p. 384) | VS 1941 (1885) | P6 | repeats another work | Lalji; follows B2 (Ganges water) and adds the re-tasting from B1. |
@@ -53,7 +53,7 @@ Brine in the Rann of Kutch became sweet drinking water at his word and turned sa
 **B4** (Bhumanand, Harililamrut (prose) ): પાણી ચાખી તો જુવો !  
 *Just taste the water and see!*
 
-**B5** (Kutch Lila ch. 29): આ પાણીમાં તો ગંગા-જમુનાની સેર્યુ મળે છે  
+**B5** (Achyutdas, Kutch Lila (another printing of the Purushottam Lila) ch. 29): આ પાણીમાં તો ગંગા-જમુનાની સેર્યુ મળે છે  
 *In this water the veins of Ganga and Jamuna join.*
 
 **B6** (Ramji Sheth, Lilacharitra talks talk 9): એ ગંગા-જમુનાની સેરુ તો સ્થિર રહેતી નથી  
@@ -147,4 +147,4 @@ He never says he tasted that water before drinking it. The one version with a cl
 
 ## Still open
 
-Whether a spring like that of Sathsaida lay on the track; date and authorship layers of the Kutch Lila; whether the Devkrishna event is separate; seasonal hydrology of the crossing.
+Whether a spring like that of Sathsaida lay on the track; how far Achyutdas (B5) rewrote his sources; whether the Devkrishna event is separate; seasonal hydrology of the crossing.

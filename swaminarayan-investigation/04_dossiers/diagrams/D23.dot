@@ -6,6 +6,9 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "L4" [label="L4\nPrasadanand, Vicharan Lilamrut vishram 21\nVS 1936 (1880)"];
 "L5" [label="L5\nBhumanand, Harililamrut (prose) S.1867\nbefore c.1883"];
 "X1" [label="X1\nOutside record R. P. Greg, catalogue of meteorites and fireballs, 1861 (EXT047)\nsee entry"];
+"L6" [label="L6\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 138\nafter June 1830, before 1858"];
+"L1" -> "L6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"L6" -> "L5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "L1" -> "L2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "L1" -> "L5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "L3" -> "L4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

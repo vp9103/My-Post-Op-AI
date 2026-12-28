@@ -1,14 +1,14 @@
 # Claim-by-claim table
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,190 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,239 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 12 |
+| probable event | 13 |
 | unexplained observation | 4 |
 | uncertain report | 14 |
-| contradicted | 2 |
+| contradicted | 3 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -31,19 +31,19 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C08 | Numbers of people around him fell into deep trances in the first years after 1802, some publicly. | **probable event** | D01, D02, D07, D19; SS 24 (1818 or 1819); EXT001, EXT018, EXT020 | The best-supported extraordinary element of the whole record. |
 | C09 | Ladkibai entered a trance and cried out that she was burning. | **probable event** | D03; Vachanamrut Gadhada I-25 | He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed. |
 | C10 | A trance could be induced at his look or word. | **probable event** | D01, D19 | Consistent with suggestion and expectation; also reported of others (EXT018, comparators). |
-| C11 | Some people in trance were examined and no pulse could be felt. | **probable event** | D01, D19; NG pp. 74-75 | At least seven works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner's own statement. |
+| C11 | Some people in trance were examined and no pulse could be felt. | **probable event** | D01, D19; NG pp. 74-75 | At least eight works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner's own statement. |
 | C12 | In those people the circulation had stopped. | **unexplained observation** | D01, D19 | Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described. |
 | C13 | Pulse experts and hostile men at Ahmedabad tested people in trance by touch, fire and blade. | **uncertain report** | D01; SJ 2.44 | No name, no exact date, no statement from any of them. BC 49 does not describe this gathering. |
 | C14 | Sachchidanand was without breath for three days. | **uncertain report** | D07; BC 134 | One line, no observer. He had long trances: that is probable. |
 | C15 | Muktanand opposed the trances and was won over by the trance of Santdas. | **probable event** | D02 | Opposition and change of mind are told by many. His own book, the Dharmakhyan (1828 or 1829), praises the trances and mentions neither. |
-| C16 | Muktanand, the Satsangijivan and Premanand write that he taught followers to withdraw pulse and breath at will. | **established fact** | DH 108-109 (1828 or 1829); SJ 2.8.36-44; HK 37.44-63 (1854), page images read | That they write so is established. The first two texts depend on each other. All credit the trances to his grace. |
+| C16 | Muktanand, the Satsangijivan, the Haridigvijay and Premanand write that he taught followers to withdraw pulse and breath at will. | **established fact** | DH 108-109 (1828 or 1829); SJ 2.8.36-44; HD 27.34-44; HK 37.44-63 (1854), page images read | That they write so is established. The first three texts depend on one another. All credit the trances to his grace. |
 | C17 | Hot coals were laid on people in trance who gave no sign. | **probable event** | D20 | At least one version has the limb burnt (HLK 8.32): insensibility, not immunity. |
 
 ## Public and physical wonders
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | Stated by a monk who says he wrote beside him and by his order (before June 1830). The Satsangijivan, of the same years, has him go to one and then the other on the same day; they are about 2.8 km apart. |
+| C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | Stated by one monk, who says that he wrote beside him. The Satsangijivan shares his verses here and has him go to one and then the other on the same day. One text was changed. The villages are about 2.8 km apart. |
 | C19 | Salt water became sweet for Lalji Suthar. | **unexplained observation** | D05; BC 55, 134 | First-person. The same water was not tasted by another person or at the same spot and time. |
 | C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India. |
 | C21 | The three lights were Brahma, Vishnu and Shiva. | **uncertain report** | D23 | His statement; nobody saw a figure in the dated discourse. |
@@ -55,30 +55,32 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C27 | Objects came back with people from trance. | **uncertain report** | D15; BC 138, 147 | No one describes searching the person beforehand. |
 | C28 | An unlettered man recited the Vedas for days at Umreth. | **uncertain report** | D22 | The earliest account of the visit (BC 56) has no recital. |
 | C29 | Followers died on days they had announced. | **unexplained observation** | D21 | Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it. |
-| C30 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
-| C31 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
+| C30 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
+| C31 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
+| C32 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
+| C33 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
 
 ## Foreknowledge and death
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C32 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
-| C33 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
-| C34 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
-| C35 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
+| C34 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
+| C35 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
+| C36 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
+| C37 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ## Sayings against
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C36 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
-| C37 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
-| C38 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
-| C39 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
+| C38 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
+| C39 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
+| C40 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
+| C41 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
 
 ## The central question
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C40 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
-| C41 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |
+| C42 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
+| C43 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |

@@ -9,6 +9,9 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "C7" [label="C7\nBhaktachintamani 141.2–13\nVS 1887 (1830)"];
 "C8" [label="C8\nBhaktachintamani 151.1–14\nVS 1887 (1830)"];
 "C9" [label="C9\nSatsangijivan 2.4.12–30\nby 1829–31"];
+"C10" [label="C10\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 128 and 139\nafter June 1830, before 1858"];
+"C11" [label="C11\nNityanand, Haridigvijay 26.54–82\n1830 by its own closing verses; 1830-1851 by HCS 12.2"];
+"C9" -> "C11" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "C1" -> "C2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "C4" -> "C5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "C1" -> "C3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

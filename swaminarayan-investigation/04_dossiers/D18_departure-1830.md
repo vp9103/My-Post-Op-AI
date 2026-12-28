@@ -8,7 +8,7 @@
 
 ## In short
 
-That Swaminarayan died at Gadhada on Tuesday 1 June 1830, aged 49, is established. A Bombay missionary monthly reported the death in September 1830, and the poet Nishkulanand finished his book, by its colophon, on a Thursday that fits 30 September 1830, four months after it. The two closest poems describe a composed, chosen departure in meditation. Three things in the movement's own books cut against reading that as control over death. Nishkulanand himself says he fell ill five months earlier. A prose account that places its reported teller, Monji, in the room describes refused food, a painful abscess by the ear, a body gone cold, stimulants and an emergency pill. And Nishkulanand describes the washing and burning of the body, which the Satsangijivan leaves out while saying he vanished in light. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour, and bodily control over dying, are claimed but not shown.
+That Swaminarayan died at Gadhada on Tuesday 1 June 1830, aged 49, is established. A Bombay missionary monthly reported the death in September 1830, and the poet Nishkulanand finished his book, by its colophon, on a Thursday that fits 30 September 1830, four months after it. The two closest poems describe a composed, chosen departure in meditation. Three things in the movement's own books cut against reading that as control over death. Nishkulanand himself says he fell ill five months earlier. A prose account that places its reported teller, Monji, in the room describes refused food, a painful abscess by the ear, a body gone cold, stimulants and an emergency pill. And Nishkulanand describes the washing and burning of the body, which the Satsangijivan leaves out while saying he vanished in light. A fourth line of testimony has now been read, the memoir of the monk Bhayatmanand (E13). He tells in the first person that some days before, at Kamiyala, he saw a light that sky and earth could not hold and thought, 'has Maharaj died?' He had not. The monk hurried to Gadhada, found him alive and lying on his cot with Nityanand beside him, and only the next morning did he die. The memoir has no light at the death and no vanishing: the body was seated in a litter, carried to the garden and given the usual rites by his brother. It also has him give out jaggery two days before and say 'we are well, go home', which a bystander took as a way to send the crowd home. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour, and bodily control over dying, are claimed but not shown.
 
 ## What exactly is claimed
 
@@ -25,13 +25,15 @@ He chose the time of his death, announced it, and left his body by an act of wil
 | E3 | [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) vat 42 (pp. 95–98) | dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.) | P1 | author took part | Ten or fifteen days before, he says his body is not certain and makes all promise not to weep or kill themselves. On the last night, with Gopalanand, Nityanand, Monji and Harji present, he says he will eat no more. In the morning he asks for a tooth-stick for the first time in four or five days, bathes, eats sweet semolina, and all think he will recover. A sore by the ear hurts as he turns; his body goes cold; he takes musk and has it rubbed on. The pulse is felt and is 'in place'. He 'draws in' his pulses and asks again; now it is 'not in place'. 'Then how am I speaking?' A mineral pill is given. |
 | E4 | [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) Dehotsav Lila draft (pp. 95–102) | undated, 19th c. | P7 | source relationship unknown | The same account almost word for word, under Shukanand's name. The dead man's words are then carried back by Sachchidanand, who is found covered in blood and later wakes. The text never says 'I' and does not list Shukanand among those present that night. |
 | E5 | [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 769–784) | second generation (monk from VS 1890) | P6 | repeats another work | Retells E3 and puts it on the ninth. On the tenth adds a second farewell, in which Muktanand feels the pulse and says it still flows well; breath control; then washing, dressing and cremation. Followers name three earlier illnesses and ask why he will not take pity this time. |
-| E6 | [Kutch Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 545–559) | printed compilation; source layer undated | P6 | repeats another work | Shares long runs of wording with E5. |
+| E6 | [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 545–559) | second generation (monk from VS 1890) | P6 | repeats another work | Another printing of the same author's work as E5, not a further account. |
 | E7 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1886 (pp. 483–490) | before c.1883 | P4 | source relationship unknown | In his last winter he sometimes ate and sometimes did not. In late January he says his strength has come back. Farewell and meditation as in E1. No illness, body or funeral is mentioned. The list of those present includes his brother Ichchharam, whose death the same book tells three years earlier. |
 | E8 | [Maharajni Lila (ascribed to Gopalanand)](https://archive.org/details/000-01_202605) lila 99 (p. 262) | undated, 19th c. | P3 | author names a participant as informant | Told by the acharya Raghuvir. His brother Rampratap, pressing for a share of the property, falls ill and clasps his feet. He says 'let go, you will be well', walks off needing at once to relieve himself, and dies. Rampratap lives on. |
 | E9 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 53 (p. 208) | c.1870 | P2 | author took part | The attendant Gumanji, who says he saw what he tells, remembers low spirits and little food in the last period, and gives the death itself half a verse elsewhere. |
 | E10 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 10.44–46 (vol. 4 pp. 309–316) | VS 1912–15 (1855–58) | P4 | narrator attributes speech to a participant | Verse version close to E2: omens, siddhasana, light, no one saw him go. |
 | E11 | [Outside record](../03_database/external_records.jsonl) EXT011 (Oriental Christian Spectator I, Sept 1830, p. 289) | see entry | P7 | independent source on an observable component | Reports the news of his death. Gives no date, cause, prediction or wonder. |
 | E12 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2 (p. 831) | VS 1936 (1880) | P6 | source relationship unknown | On the last morning he announces his going, Muktanand asks to go with him, and he says 'feel our pulse'. Muktanand feels it and says it flows well. The author was away at Junagadh and does not name a source. |
+| E13 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talks 226–227 (scan pp. 300–302; pp. 301–302 checked on the page images) | after June 1830, before 1858 | P1 | author took part | The author takes leave of him as he lies on his side, Dada Khachar weeping before him. Sent to Dholera; next night at Kamiyala the light, and the thought that he has died. At Kariyani Vasta Khachar says: yesterday he gave out jaggery and said 'we are well, all go home', but it seems to me that he did it to scatter the crowd, and perhaps he will not keep the body. In the morning the author sees him at Gadhada, face uncovered for him by Nityanand. The next morning he dies. Litter, procession, rites by his brother Rampratap 'as is proper'. No wonder is told of the death itself. |
+| E14 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) (p. 383) | VS 1941 (1885) | P4 | narrator attributes speech to a participant | The same light, placed at Rojka, told as the sign of his death on the night before it. It does not say that he was still alive when the monk arrived. |
 
 ### Original wording
 
@@ -77,7 +79,7 @@ He chose the time of his death, announced it, and left his body by an act of wil
 **E5** (Achyutdas, Purushottam Lila ch. 99–100): અને એક વખતે આંહીં ગઢડામાં માંદા થયા હતા ત્યારે પણ અમારા ઉપર દયા કરીને દેહ રાખ્યો. અને આ વખતે કેમ દયા નથી લાવતા  
 *And once when you were ill here in Gadhada, then too you took pity on us and kept your body. Why do you not take pity this time?*
 
-**E6** (Kutch Lila ch. 99–100): હે મહારાજ ! નાડી તો હજી સુધી સારી વહે છે.  
+**E6** (Achyutdas, Kutch Lila (another printing of the Purushottam Lila) ch. 99–100): હે મહારાજ ! નાડી તો હજી સુધી સારી વહે છે.  
 *Maharaj, the pulse still flows well even now.*
 
 **E7** (Bhumanand, Harililamrut (prose) S.1886): તેની વિગત રામપ્રતાપજીભાઈ, ઇચ્છારામજીભાઈ, અયોધ્યા પ્રસાદજી, રઘુવીરજી, મુક્તાનંદસ્વામી,  
@@ -94,6 +96,15 @@ He chose the time of his death, announced it, and left his body by an act of wil
 
 **E12** (Prasadanand, Vicharan Lilamrut part 2): નાડી તો સુધી સારી વહે છે.  
 *The pulse is flowing quite well.*
+
+**E13** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 226–227): તેજ આકાશ ને પૃથ્વીમાં સમાય નહીં એવું દેખાણું  
+*A light was seen such as sky and earth could not hold.*
+
+**E13** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 226–227): પછી સવારે મહારાજે દેહઉત્સવ કર્યો  
+*Then in the morning Maharaj left the body.*
+
+**E13** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 226–227): તે જેમ ઘટે તેમ દેહનો સંસ્કાર કરતા હવા  
+*He performed the rites of the body as is proper.*
 
 ## How the versions differ
 
@@ -116,16 +127,18 @@ Dada Khachar's house at Gadhada, Kathiawar. Samvat 1886, Jyeshtha sud 10 = Tuesd
 
 ## Source dependence
 
-At most three lines of testimony reach the sickroom: the poets' circle (E1, E2), Monji or Shukanand (E3, E4), and Raghuvir (E8). They agree on the day and disagree on what was happening to his body.
+At most four lines of testimony reach the sickroom: the poets' circle (E1, E2), Monji or Shukanand (E3, E4), Raghuvir (E8), and Bhayatmanand (E13), who saw him the day before. They agree on the day and disagree on what was happening to his body.
 
 ![Dependence diagram](diagrams/D18.svg)
 
 | From | To | State | Reason |
 |---|---|---|---|
+| E13 | E14 | partly dependent | The same monk, the same light, the same question. The later teller moves the place and drops the visit to the living man. |
+| E13 | E1 | unknown | Agree on lying ill, death in the morning hours and a funeral; differ on nearly everything else. No shared wording. |
 | BHP | E2 | dependent | Same scene in the same order: sky filled with cars, flowers falling, eyes fixed and mind turned inward, departure that even gods cannot follow, birth and death as an actor's show. The lightning comparison shares its words: सौदामन्या ... गतिर्न लक्ष्यते मर्त्यैः (11.31.9) and सौदामन्यास्तिरोधानं ... मर्त्यैर्न लक्ष्यते तद्वद्गतिः (SJ 5.68.67). |
 | E3 | E4 | dependent | Nearly identical wording from beginning to end. One text goes under two names; which came first is not known. Either way it is one testimony, not two. |
 | E3 | E5 | partly dependent | Same events, speech and order; a date moved and a second farewell added. |
-| E5 | E6 | dependent | Long verbatim runs in chapters 99–100. |
+| E5 | E6 | dependent | Two printings of one work. |
 | E1 | E2 | unknown | Two poets of the same circle writing within a year of the death. They share the preparation, posture, omens and sky-cars, and part ways on illness and body. |
 | E2 | E10 | partly dependent | Same scheme of omens, posture, light and vanishing in a later Sanskrit epic of the movement. |
 | E1 | E7 | partly dependent | Farewell speech, omens, date and hour follow E1; the impossible name in the list is in E1 as well (BC 160.28). |
@@ -143,12 +156,13 @@ At most three lines of testimony reach the sickroom: the poets' circle (E1, E2),
 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
+| The light seen at a distance as a sign of the death | The vision falls at the hour of death | The monk's first thought on seeing it | By his own account Swaminarayan was then alive and lived at least one more day. Nirgundas (E14), retelling it, leaves that out, and the light becomes the sign of the death | What was seen; he had left the sickbed against his own wish, uneasy | contradicted by the man who saw it |
 | Death from illness, with a customary good death | Months of decline, poor appetite, a final collapse, and the rites laid down for the dying | BC 161.28; the boil, the cold body and the pill in E3; little food in E7 and E9; dung-washed floor, kusha, sesame, bath and gifts are the usual preparation | BC and SJ do not say that he looked near death that morning | The disease itself; no diagnosis is attempted here | positively supported |
 | Knowledge of approaching death as sick people have it | Warnings that grow firmer as he worsens, no day named early | 'My body is not certain' ten to fifteen days before (E3); the plain announcement only on the last day (E2); studies show that people's own sense of nearness to death does carry information | Followers told of a decision, not a presentiment |  | positively supported |
 | Refusing food and medicine | A statement that he will not eat, then decline | E3: 'I will eat no more and do not mean to keep this body, whatever you try' | He ate the next morning | How far it hastened death | supported by one account |
 | Pulse not felt because the circulation was failing | Cold skin, a wrist pulse found and then lost, speech kept for a time | Exactly this order is told in E3 and E4, and he was given stimulants for it; 1819 cholera reports describe patients whose pulse could not be felt at the wrist | The text says he withdrew it himself | Whether he also held his breath or strained, which can hide a wrist pulse | positively supported |
 | Voluntary control of the moment of death | Good health until the hour; a day fixed in writing beforehand; a watched, sudden end with no other cause | The posture, gaze and calm; the poets' word | Illness, collapse and medicine in the same tradition; no advance record |  | asserted; the predicted evidence is missing or contrary |
-| The body vanished | No body, no funeral | The Sanskrit of SJ 5.68.66–68 | BC 161.36–40 describes the washing, procession and burning; E4 and E5 also speak of the funeral rites for his body. The scene follows Bhagavata Purana 11.31, in part word for word, so it can be explained without any report of a missing body | What the four monks named in E2 would themselves have said | contradicted |
+| The body vanished | No body, no funeral | The Sanskrit of SJ 5.68.66–68 | BC 161.36–40 describes the washing, procession and burning; E4 and E5 also speak of the funeral rites for his body, and so does E13, by a monk who had reached Gadhada the day before. The scene follows Bhagavata Purana 11.31, in part word for word, so it can be explained without any report of a missing body | What the four monks named in E2 would themselves have said | contradicted |
 
 ## Strongest case for an anomaly
 

@@ -1,15 +1,20 @@
 case_id,from,to,state,reason
+D01,A12,A1,unknown,"Same town, scholars, doubt and fire; different subject, tester and scale. One occasion or two cannot be told."
 D01,A9,A3,unknown,Two and a half to three and a half years apart: a senior disciple and an outsider's memorandum. Both speak of trance around him; only the second speaks of wounds.
+D01,A1,A11,partly dependent,"Both written about 1828 to 1830 at Gadhada. Same quarter and festival, the same kinds of scholar listed, 'like images of wood or stone', coals, small knife and pulse experts, the same argument that trained men never reach this state, and the visions told in almost the same order from Brahmapura to the disc of the sun. Which came first is not known."
 D01,A1,A8,partly dependent,"Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds mind-reading."
 D01,A1,A2,unknown,Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering.
 D01,A1,A3,unknown,"Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible."
 D01,A3,A7,unknown,Later outsider; source not given.
+D02,B15,B1,unknown,"Same village and years. An independent memory of the trances there, without the examination."
 D02,B13,B14,unknown,Both give Ramanand's word as what settled the doubt. Neither names a source.
 D02,B7,B9,dependent,"Same subjects in the same order: grace not practice, control of breath, rows of people, five or six postures, wood and stone, lengths up to four months, forced return, lists of worlds seen, ripe and unripe, techniques, entry into other bodies. One follows the other, or both follow a common draft. The direction is not settled."
 D02,B7,B1,unknown,Both tell of Kalvani. Muktanand's book has nothing of the Meghpur test.
 D02,B1,B3,dependent,Modern insertion retells the older scene.
 D02,B1,B13,unknown,Theme only.
 D02,B2,B1,unknown,Same place and quarrel. BH confirms the quarrel and is silent on the test.
+D03,C7,C5,partly dependent,"The same scene, told by the visitor (C7) and then, without a source, by a monk of the next generation (C5)."
+D03,C7,C1,unknown,Same name and same state; the light and the cry of burning are only in C1.
 D03,C1,C4,dependent,Retelling of the recorded discourse.
 D03,C1,C5,unknown,Same name; no shared scene.
 D03,C1,C2,unknown,Same name only.
@@ -17,7 +22,8 @@ D03,C1,C3,unknown,Same name only.
 D04,A10,A12,dependent,The editors' footnote cites the Harililakalpataru.
 D04,A10,A11,unknown,"Different hosts, length and way of discovery."
 D04,BHP,A3,dependent,"Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन. The editors' footnote on 27.55 itself cites Krishna in the houses of Bahulashva and Shrutadeva."
-D04,A1,A3,unknown,"Two monks of one circle, both writing at Gadhada in about 1828–1831. Neither names the other here."
+D04,A1,A3,dependent,"The same verses, word for word or nearly so, stand before and after the lines that differ (table under Variants; measured for the whole book in 05_analysis/hd_sj_parallels.md). Direction not proved: the arrow is drawn from the text that HCS 12.2 calls the earlier."
+D04,A16,A15,dependent,"The same names in the same order and the same two and a half months. Several whole verses are shared: the men's and women's names (2.41.5–8), the list of dishes (2.41.11) and the two and a half months (2.41.13) stand in Haridigvijay 33.16–23 with small changes (scan p. 426)."
 D04,A3,A4,unknown,"Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read."
 D04,A1,A2,dependent,Translation with an addition.
 D04,A1,A5,partly dependent,"HL 1.2–1.3 lists the Satsangijivan, Harililakalpataru and Haridigvijay among its sources."
@@ -55,13 +61,17 @@ D13,E1,E2,partly dependent,"Same family, setting, dialogue and order in a work c
 D14,E1,E2,independent,"Government and biographical notices written for other purposes. They confirm the man and the honours, and correct the chronology. They say nothing of a dream."
 D17,E1,E2,partly dependent,"Same village, festival, order of events and comment on his absence; composed about 25 years later inside the movement. E2 names the place where he then was, which E1 leaves as 'another land'."
 D17,E1,E3,unknown,A different event by a different author; used here only for what it says about who could see such figures.
+D18,E13,E14,partly dependent,"The same monk, the same light, the same question. The later teller moves the place and drops the visit to the living man."
+D18,E13,E1,unknown,"Agree on lying ill, death in the morning hours and a funeral; differ on nearly everything else. No shared wording."
 D18,BHP,E2,dependent,"Same scene in the same order: sky filled with cars, flowers falling, eyes fixed and mind turned inward, departure that even gods cannot follow, birth and death as an actor's show. The lightning comparison shares its words: सौदामन्या ... गतिर्न लक्ष्यते मर्त्यैः (11.31.9) and सौदामन्यास्तिरोधानं ... मर्त्यैर्न लक्ष्यते तद्वद्गतिः (SJ 5.68.67)."
 D18,E3,E4,dependent,"Nearly identical wording from beginning to end. One text goes under two names; which came first is not known. Either way it is one testimony, not two."
 D18,E3,E5,partly dependent,"Same events, speech and order; a date moved and a second farewell added."
-D18,E5,E6,dependent,Long verbatim runs in chapters 99–100.
+D18,E5,E6,dependent,Two printings of one work.
 D18,E1,E2,unknown,"Two poets of the same circle writing within a year of the death. They share the preparation, posture, omens and sky-cars, and part ways on illness and body."
 D18,E2,E10,partly dependent,"Same scheme of omens, posture, light and vanishing in a later Sanskrit epic of the movement."
 D18,E1,E7,partly dependent,"Farewell speech, omens, date and hour follow E1; the impossible name in the list is in E1 as well (BC 160.28)."
+D19,T8,T6,partly dependent,"The same scene. Jetalpur in the memoir, Jetpur in the later book; the same plea and the same answer. T6 is the later."
+D19,C9,C11,dependent,Shared verses (05_analysis/hd_sj_parallels.md).
 D19,C8,C9,dependent,The same teachings in the same order. Direction not settled.
 D19,C8,C6,unknown,"Same skill in other words, a generation of writing apart; both authors belonged to the circle at Gadhada."
 D19,C6,C4,unknown,Two authors who knew the monks concerned both name the drawing-in of the pulse as a skill.
@@ -70,10 +80,13 @@ D19,T2,T3,unknown,Different places; one circle of authors.
 D19,T1,T5,unknown,"No shared wording. Same type of scene, different subject, place and testers."
 D19,T1,T6,unknown,No shared wording. In both the examiner is asked to pronounce him dead or alive.
 D19,C1,T5,unknown,"Both attach the feat to Gopalanand, one awake and one in trance."
+D20,B10,B9,partly dependent,"Same subject, town and question. The foot becomes the hands and one coal several."
+D20,B10,B3,unknown,"Same subject and scholars. In B3 the coal hisses and dies, twice, and the pulse is felt."
 D20,B1,B2,unknown,"Both have a Muslim ruler in Sorath, a mass trance and one coal. The town, the tester, the reason and the injury differ. They may be one event retold or two."
 D20,B1,B3,unknown,"The coal that dies on the skin is common to both; subject, place and testers differ."
 D20,B6,B2,unknown,"The same poet's work (HLK 4.48) also retells B6, so he knew that scene."
 D20,B8,B1,unknown,The same author states the test as a rule and tells a case that follows it.
+D21,C9,C11,dependent,The two books share a tradition and many verses.
 D21,C1,C2,unknown,"Same talk, but the teller was at Memka and not at Limbdi. He may have it from his aunt or the messenger; he does not say."
 D21,C4,C5,partly dependent,"Same man, pact and place. The announced hour stands only in C4; the long fever only in C5."
 D21,C1,C3,unknown,One book and one family; different town and people.
@@ -82,7 +95,13 @@ D22,U1,U2,unknown,The same visit; the later poem supplies the recital that the e
 D22,U2,U7,unknown,"Both name the man Harishankar, but place him in different towns."
 D22,U2,U3,unknown,"Both bring him from Dabhan. No shared wording can be tested, since one is a translation from Braj and the other from Sanskrit."
 D22,U5,U6,unknown,The same challenge and the same reply about the buffalo.
+D23,L1,L6,unknown,"Agree on the light, the number and the answer; differ on place and questioner. No shared wording. The best sign of two memories of one evening, though not proof."
+D23,L6,L5,unknown,In both the light is first seen by the monks in the garden and women ask him in the mansion. Bhumanand may have had it from the same circle.
 D23,L1,L2,unknown,"Same place, one ball becoming three, same question and answer. The later poem supplies chariots, crowns and flowers."
 D23,L1,L5,unknown,"Either one event with a wrong date, or two events at one place explained in the same words."
 D23,L3,L4,unknown,Both put the monks outside in the garden and him upstairs.
 D23,L3,L5,unknown,Both have the light come from the west.
+D25,K5,K6,partly dependent,"Same place, host, request, answer, chant and falling walls. The cot-sized cloud, which K5 lacks, seems to have come over from the story of Kalatalav (K1, K2)."
+D25,K1,K3,dependent,"Runs of up to thirty identical words before and after; 'I' turned into the monk's name. 7,630 of the 14,678 words on pp. 78–137 of the memoir stand in shared runs with Achyutdas's book (05_analysis/copying)."
+D25,K1,K2,partly dependent,"The same rare particulars in the same order: the cot-sized cloud, the monk by name, the ploughing question. Little shared wording, so perhaps by word of mouth."
+D25,K3,K4,dependent,Two printings of one work.

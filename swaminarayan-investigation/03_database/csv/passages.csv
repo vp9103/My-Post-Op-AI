@@ -222,6 +222,22 @@ PS.bh_b.097,BH,p.0427-0446,READ,,"Gadhada monsoon, author's services; Gopinath i
 PS.bh_b.106,BH,p.0447-0467,READ,,Vadtal; Bhavnagar; Gadhada Vasant Panchami and Holi; heat at Barvala; Vadtal Ramnavami; summer feasts and temple work at Gadhada.,0,yes
 PS.bh_b.131,BH,p.0468-0488,READ,,Last Janmashtami to Annakut at Gadhada; last Vadtal visit; mood and food; Mir Sahib; Governor at Rajkot; fasting; farewell speech.,1,no
 PS.bh_b.138,BH,p.0489-0494,READ,,"Last instructions; death on Jeth sud 10, Tuesday, midday; comfort by vision; colophon; modern publisher's pages.",2,no
+PS.by_a.001,BY,p.0001-0025,READ-OCR,,"Front matter: title, 2016 publisher data, editors' preface on how the book was made, editors' biography of Bhayatmanand.",6,no
+PS.by_a.024,BY,p.0026-0050,READ-OCR,,"Editors' death notice and index; then talks 1-11: author's source statement, first meetings, Ladkibai's attempted death, shooting at Meghpur, hatha-yoga, worms.",5,no
+PS.by_a.034,BY,p.0051-0070,READ-OCR,,"Talks 12-35: travels, Dhoraji festival, Junagadh, coal test, caution about trance, Siddhpur journey, cows, Jetalpur teaching, earthquake.",1,no
+PS.by_a.048,BY,p.0071-0090,READ-OCR,,"Talks 35-57: Jetalpur sacrifices and police, ghee, Ahmedabad plot and coal test, Gondal, Jains test trance, sick monk, British Sahib, Kutch.",7,no
+PS.by_a.060,BY,p.0091-0110,READ-OCR,,"Talks 57-70: Tera and Kutch; failed samadhi, disguised Vairagi, rain remark, Ravji's lost trance, mangoes, feasts, Vedanta debate at Mandvi.",5,no
+PS.by_a.073,BY,p.0111-0130,READ-OCR,,"Talks 66-80: Mandvi debates, samadhi after kalma, barred gates, thorn, Vedantins, Kutch journey, food rules, unasked question, obedience.",6,no
+PS.by_a.085,BY,p.0131-0151,READ-OCR,,"Talks 81-92: Bhuj, Anjar, Gangaram's defence, Dabhan sacrifice with troops and thief, Dada Khachar wedding verses, Vasant, Diwali, Fuldol ride.",2,no
+PS.by_a.096,BY,p.0152-0171,READ-OCR,,"Talks 92-112: Holi ride, Karmad rain and sword, plot avoided, Gadhada visit, Kundal, Vadtal Ramnavami, south-India tour, Mahi crossing, Padra.",4,no
+PS.by_b.001,BY,p.0172-0191,READ-OCR,,Vadodara debate and slip past Kanoba; Holi at Vadtal and Botad; Diwan's army; Dharampur visit with queen Kushalkunvarba; Vadtal colour festival.,2,no
+PS.by_b.012,BY,p.0192-0211,READ-OCR,,"Vadtal, Bochasan, Umreth, Karjisan Janmashtami, Langhnoj and Meu: sermons, meals, debates, wrestling games; a bullock scatters a constable's party.",1,no
+PS.by_b.015,BY,p.0212-0231,READ-OCR,,"Kariyani trance-wrestler; Sarangpur Holi; Jetalpur light and exorcism; Sarangpur rain; Gadhali, Vautha, Jetalpur, Dabhan, Vadtal meals; divisions of sadhus.",5,no
+PS.by_b.025,BY,p.0232-0251,READ-OCR,,Gadhali and Gadhada meals and festivals; armed raid on Dada Khachar; Panchala; Ahmedabad brahmin feast and Englishmen; acharya arrangements; Vahelal.,1,no
+PS.by_b.032,BY,p.0252-0271,READ-OCR,,"Englishman's family asks protection; Swaminarayan weeps; meals, visits to sick Bhaga Sheth, Gadhada stone-carrying, Dholera temple and meetings with English officer and Bhavnagar ruler.",0,yes
+PS.by_b.041,BY,p.0272-0291,READ-OCR,,Temple-count divination; woollen-cloth and begging regimes; death of two devotees; Uka Khachar gored and revived; fall from mare; Rajkot meeting with English; diet rules.,2,no
+PS.by_b.051,BY,p.0292-0315,READ-OCR,,"Vigil rule, meals, Jain ascetic's chosen death, Swaminarayan's last illness and death, author's colophon, and a verse summary with further incidents.",6,no
+PS.by_b.070,BY,p.0316-0322,READ-OCR,,"Publisher's lists of books, media and activities; no narrative.",0,yes
 PS.dh.001,DH,1,READ,,Invocation: praise of Krishna's abode; opening statement that countless men and women see it in samadhi while alive,0,yes
 PS.dh.002,DH,2,READ,,Invocation: praise of Krishna's abode; opening statement that countless men and women see it in samadhi while alive,0,yes
 PS.dh.003,DH,3,READ,,Invocation: praise of Krishna's abode; opening statement that countless men and women see it in samadhi while alive,0,yes
@@ -985,6 +1001,59 @@ PS.hcs_12c.001,HCS,p.0458-0475,READ,,Sermon; letter to Sayajirao; provision for 
 PS.hcs_12c.009,HCS,p.0476-0493,READ,,"Shri Hari's talk on Ayodhya and Ramanand; Jhinabhai's death; Junagadh land gift and Nawab; return via Vankiya; Gadhada mangoes, Lakshmibag music, Dada Khachar's son born.",1,no
 PS.hcs_12c.019,HCS,p.0494-0511,READ,,"Devram's fever and death with vision of Jhinabhai; mourning sermons; Pur 28 ends; Pur 29 opens with armed retainers, enemies scheming against Bhaguji, chaturmas vows.",1,no
 PS.hcs_12c.026,HCS,p.0512-0529,READ,,Daily bullock-carriage rides and bathing at Narayan Ghat; advice to Jiva Khachar on spending and bad company. Stopped at tarang 4 end (p.0518-0519); rest is modern editor's.,0,yes
+PS.hd_a.012,HD,intro p.0001-0052,READ-OCR,,"Front matter: modern publishers' preface, translator-editor's life of Nityanand (debates, disciples, works, death), title pages and noise/picture pages (p.0005, 0014, 0040, 0051, 0052).",2,no
+PS.hd_a.016,HD,1,READ-OCR,,"Invocation (author names himself), then Krishna's incarnation and his giving his knowledge to Uddhava before leaving the earth.",1,no
+PS.hd_a.017,HD,2,READ-OCR,,"Uddhava at Badrikashram, kings he taught, rise and decay of the acharya sects, Durvasa's curse causing the births.",0,yes
+PS.hd_a.018,HD,3,READ-OCR,,"Life of Ramanand (Uddhava reborn): Atmanand, vision of Ramanuja and Krishna, persecution, founding the sect, initiating Dharmadev.",0,yes
+PS.hd_a.021,HD,4,READ-OCR,,"Birth of Hari at Chhapaiya with light and marvels; birth date with horoscope (Samvat 1837, Chaitra sud 9).",2,no
+PS.hd_a.028,HD,5,READ-OCR,,"Infancy: Hanuman's service, naming, brother's wedding, Kalidatta's attack, move to Ayodhya, townspeople captivated.",4,no
+PS.hd_a.032,HD,6,READ-OCR,,Signs on the child's body; elders and pandits debate whether he is God; long praise of his qualities; a trance vision.,3,no
+PS.hd_a.034,HD,7,READ-OCR,,"Father initiates disciples, women through his wife; boy's thread ceremony (10th of Magh), study; demons destroy one another.",1,no
+PS.hd_a.040,HD,8,READ-OCR,,"Boy Hari at 11; family travels to Kashi, rites and gifts; crowds entranced; Kashi scholars visit and marvel.",2,no
+PS.hd_a.042,HD,9,READ-OCR,,Long Vedanta debate at Kashi: the boy Hari refutes Advaita and establishes Vishishtadvaita with a formed Brahman; canto closes with prayer and author colophon.,1,no
+PS.hd_a.046,HD,10,READ-OCR,,"part: canto 10 only opens in this block (9.263 end, then summary of canto 9 and first verses on the nature of the jiva).",0,yes
+PS.hd_b.003,HD,10,READ-OCR,,Debate at Kashi: the boy refutes monist scholars on soul and Brahman; scholars submit and praise him.,1,no
+PS.hd_b.008,HD,11,READ-OCR,,Deaths of mother and father; he leaves home; a demon throws him in the Sarayu; family's grief.,3,no
+PS.hd_b.010,HD,12,READ-OCR,,Long lament of the townspeople and family; he consoles them in a dream.,1,no
+PS.hd_b.016,HD,13,READ-OCR,,"Alone in the north: gods, a Bhairava, Hanuman, the Himalaya as guide, austerity at Pulahashram.",5,no
+PS.hd_b.024,HD,14,READ-OCR,,"Pulahashram to Butol, Gopal yogi, Sirpur: tiger, storm, black magic, the darkened brahmin.",7,no
+PS.hd_b.028,HD,15,READ-OCR,,"Near Kamakshi the Shakta Pibek attacks with mantras and spirits, fails and submits.",3,no
+PS.hd_b.031,HD,16,READ-OCR,,"Navalakha siddhas, Vadavakund, Gangasagar, Kapil ashram; at Puri the armed false sadhus destroy each other.",2,no
+PS.hd_b.036,HD,17,READ-OCR,,"South and west India: stoning at Manaspattan, kings kill opponents, Shiva-Parvati give food, arrival in Saurashtra.",2,no
+PS.hd_b.040,HD,18,READ-OCR,,"Arrives at Loj 1856, meets Sukhanand and Muktanand; tells austerities; sadhus' visions; a monsoon passes.",1,no
+PS.hd_b.043,HD,19,READ-OCR,,Letters; meeting with Ramanand at Piplana; initiation on Prabodhini Ekadashi as Sahajanand / Narayan Muni.,0,yes
+PS.hd_b.049,HD,20,READ-OCR,,Installation as acharya with marvels; service of Ramanand at Phaneni; vision; Ramanand's death.,3,no
+PS.hd_b.051,HD,21,READ-OCR,,"Assembly at Phaneni; long sermon on duties of classes, stages of life, women and ascetics.",0,yes
+PS.hd_b.054,HD,22,READ-OCR,,Collective vision of light and Krishna at Phaneni; hymn; gifts given to brahmins; food-house.,1,no
+PS.hd_b.058,HD,23,READ-OCR,,Dhoraji: onlookers enter samadhi; doubters shown hell and heaven; submit; food-house.,2,no
+PS.hd_b.060,HD,24,READ-OCR,,Bhaderpur: hosted by king Vyaghrajit; Kapila Chhath festival; long sermon against animal sacrifice and meat; food-house.,0,yes
+PS.hd_b.065,HD,25,READ-OCR,,"Junagadh: welcome, pilgrimage, long debate with rival sects, failed sorcery and their submission; month's stay.",1,no
+PS.hd_b.074,HD,26,READ-OCR,,"Meghpur, Panchala and Mangrol: visions at vigil and well rite, sects and Muslims shown deities, Meghjit humbled.",5,no
+PS.hd_b.079,HD,27,READ-OCR,,"Part: Kalvani, two months; yoga instruction, mass samadhi and reported visions of other worlds; canto continues beyond block.",2,no
+PS.hd_c.005,HD,27,READ-OCR,,Kalvani yoga and trance arts; simultaneous visit to Akha and Piplana; Vishnuyag on the Ojat; Manavadar; route to Navanagar.,2,no
+PS.hd_c.012,HD,28,READ-OCR,,Navanagar: Muktanand and saints defeat a Vallabha Goswami; claims of trance and escorts; denial that wonders prove God; king converts.,1,no
+PS.hd_c.014,HD,29,READ-OCR,,Dwarka and Bet pilgrimage; long sermon on conduct at holy places; priests reform; to Mandvi.,0,yes
+PS.hd_c.018,HD,30,READ-OCR,,"Mandvi: Hari's long argument that devotion outranks dry knowledge; Vedantin gurus call him a deceiver, then submit.",0,yes
+PS.hd_c.028,HD,31,READ-OCR,,"Kutch tour, Bhadra, Rajkot, Sardhar, Kariyani (lake, sacrifice), arrival at Gadhada; trance visions; opponents' death claimed.",4,no
+PS.hd_c.035,HD,32,READ-OCR,,Gadhada household; promise to stay; persecution of sadhus; prediction of a punishing king; governor's invitation and honours at Rajkot.,2,no
+PS.hd_c.040,HD,33,READ-OCR,,Harisinh of Machhiyav; Siddhpur; Vadnagar and Visnagar (simultaneous in the Sanskrit); feeding of brahmins; procession into Ahmedabad.,1,no
+PS.hd_c.049,HD,34,READ-OCR,,"Ahmedabad: opponents call the trances jugglery, test with coals, knife and pulse, submit; visions described.",2,no
+PS.hd_c.056,HD,35,READ-OCR,,"Jetalpur debate and sacrifice; Dabhan sacrifice, Shatanand arrives; Vartal festival, Ayodhya relatives; southward departure.",0,yes
+PS.hd_c.059,HD,36,READ-OCR,,"Surat (minister Adishvar), Dharampur, Vansda, return to Gadhada; no wonders.",0,yes
+PS.hd_c.065,HD,37,READ-OCR,,"Gadhada: Janmashtami, Ekadashis, Annakut with a very long list of sadhus, Lalita's offering, teachings, Bhakti Devi's appearance to the women.",2,no
+PS.hd_c.069,HD,38,READ-OCR,,"Summary verse on the brinjal; festivals at Vartal, Sarangpur, Kariyani; Loya brinjal feast with divine visitors; tour of Kathiawar; return to Gadhada.",2,no
+PS.hd_c.074,HD,39,READ-OCR,,"Part: block ends at verse 39.68 on p.0482 (colophon on p.0483, next block). Temple plan, Satsangijivan foretold, Ahmedabad installation and brahmin feast, return by Jetalpur, Dholka, Kamiyala and Gamph to Gadhada.",0,yes
+PS.hd_d.001,HD,39,READ-OCR,,Only the closing verse and colophon fall in this block: Ahmedabad installation and one-day feeding of the city's Brahmins.,0,yes
+PS.hd_d.004,HD,40,READ-OCR (pages missing in the scan),,"Bhuj installation of Nara-Narayan, feeding of Brahmins, almshouse, return to Gadhada. Rest of canto missing from the scan.",1,no
+PS.hd_d.007,HD,41,READ-OCR,,"Vadtal installations, brand-marks, almshouse, appointment of two nephews as acharyas, writing of the Shikshapatri.",0,yes
+PS.hd_d.015,HD,42,READ-OCR,,"Muktananda at Vadodara argues for an avatar in Kali age, cites marks, visions and trances; pandits concede.",1,no
+PS.hd_d.018,HD,43,READ-OCR,,"Gaekwad Sayajirao's invitation, journey to Vadodara, elephant procession, palace worship.",0,yes
+PS.hd_d.021,HD,44,READ-OCR,,Vadodara court debate on the sampraday's legitimacy and Ramananda's origin story; p.0516 is a picture plate (scanned sideways).,0,yes
+PS.hd_d.025,HD,45,READ-OCR,,"Long court debate at Vadodara on initiation, thread, dress, gurus and acharya; king and pandits submit.",0,yes
+PS.hd_d.028,HD,46,READ-OCR,,"Departure from Vadodara, journey to Vadtal and Dholera, Madan-Mohan installation, return to Gadhada.",0,yes
+PS.hd_d.033,HD,47,READ-OCR,,Teaching to the two acharyas and others; Junagadh and Gadhada installations; yoga explained to Shatananda.,0,yes
+PS.hd_d.038,HD,48,READ-OCR,,Author's hymn and petitions; statement of seeing and hearing; fruits of reading.,0,yes
+PS.hd_d.051,HD,49,READ-OCR,,"Verse index of all cantos, then colophon: written at Gadhada by his order and presented to him.",4,no
 PS.hk_a.001,HK,p.0001-0028,READ,,"Front matter: 2011 publisher and translator prefaces; modern editor's biography of Premanand (birth, abandonment, Muslim foster father, initiation). Work not yet begun.",1,no
 PS.hk_a.006,HK,p.0029-0050,READ,,"Editor's biography concluded (naming, father reunion, music, post-1830 visions, death) and table of contents of the 68 chapters.",4,no
 PS.hk_a.015,HK,p.0051-0071,READ,,"End of contents; chapter 1 invocation, Akshardham and Golok; chapter 2 praise, Badrikashram and sages. No events.",0,yes

@@ -9,6 +9,9 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "B7" [label="B7\nOutside record Bombay Courier, 24 Aug 1822 (EXT001)\ndated 9 Jan 1822"];
 "B8" [label="B8\nHaricharitramrut Sagar 6.68\nVS 1914–c.1927 (1858–c.1870)"];
 "B9" [label="B9\nNirgundas, talks talk 386\nVS 1941 (1885)"];
+"B10" [label="B10\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 39\nafter June 1830, before 1858"];
+"B10" -> "B9" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B10" -> "B3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "B1" -> "B2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "B1" -> "B3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "B6" -> "B2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

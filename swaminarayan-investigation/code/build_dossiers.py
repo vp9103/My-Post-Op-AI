@@ -66,7 +66,7 @@ def build(f):
     d.append('}'); dot=f"{OUT}/diagrams/{cid}.dot"; open(dot,'w',encoding='utf8').write('\n'.join(d))
     subprocess.run(['dot','-Tsvg',dot,'-o',f"{OUT}/diagrams/{cid}.svg"],check=True)
     return c
-BOOKS={'SJ':['text/sj_sa'],'VA':['text/va_gu'],'HL':['text/hl'],'BC':['text/bc'],'HLK':['ch/hlk_*'],'HCS':['ch/hcs_*'],'BH':['ch/bhumanand'],'KL':['ch/kutch_lila'],
+BOOKS={'SJ':['text/sj_sa'],'HD':['ch/hd'],'BY':['ch/bhayat'],'VA':['text/va_gu'],'HL':['text/hl'],'BC':['text/bc'],'HLK':['ch/hlk_*'],'HCS':['ch/hcs_*'],'BH':['ch/bhumanand'],'KL':['ch/kutch_lila'],
  'RJ':['ch/ramji'],'PL':['ch/purushottam_lila'],'NG':['ch/nirgundas'],'AK':['ch/aksharanand'],'VC':['ch/vichran*'],'AV':['ch/adbhut_kundal'],'HC':['ch/hcc'],'LC':['ch/lakshmiram'],
  'HK':['ch/hknc'],'GP':['ch/gadhpur_lila'],'GL':['ch/gop_lila'],'GV':['ch/gop_vato'],'SK':['ch/shukanand'],'MJ':['ch/moji'],'DH':['ch/dharmakhyan'],'SS':['ch/mukt_ss'],'MV':['ch/mukt_vc']}
 _cache={}

@@ -8,7 +8,7 @@
 
 ## In short
 
-Muktanand was the senior disciple and an open doubter, and he is said to have felt Santdas's hands and feet and found no pulse. That is a real strength. But the subject was picked by Swaminarayan from people already near him and known for trances. In the older telling the test did not settle the matter: Muktanand gave in after his own vision and further events. His own book, the Dharmakhyan, finished in Swaminarayan's lifetime, has now been read in full. It opens with the trances and praises them as a work of grace. It says nothing of his doubt, of Santdas or of any test. It also says that Swaminarayan taught followers to contract and release pulse and breath, and had them practise.
+Muktanand was the senior disciple and an open doubter, and he is said to have felt Santdas's hands and feet and found no pulse. That is a real strength. But the subject was picked by Swaminarayan from people already near him and known for trances. In the older telling the test did not settle the matter: Muktanand gave in after his own vision and further events. His own book, the Dharmakhyan, finished in Swaminarayan's lifetime, has now been read in full. It opens with the trances and praises them as a work of grace. It says nothing of his doubt, of Santdas or of any test. It also says that Swaminarayan taught followers to contract and release pulse and breath, and had them practise. A fellow monk who was himself at Meghpur in those days (B15) remembers children being put into samadhi there. He knows nothing of a test, and says of the trances in general that nobody joined from seeing them (B16).
 
 ## What exactly is claimed
 
@@ -32,6 +32,8 @@ Santdas lay without pulse or breath and was brought back by Swaminarayan.
 | B11 | [Satsang Shiromani](https://vedic.study/scriptures/muktanand-kavya/gu/satsang-shiromani/satsang-shiromani-adhyay-1) adhyay 24 | finished July 1818 or July 1819 | P5 | crowd reported without individual accounts | Muktanand's earliest dated book (July 1818 or July 1819) already ends with a crowd in trance through his grace, and with newcomers who doubted and were convinced. He does not count himself among them. |
 | B13 | [Gopalanand, talks](https://archive.org/details/000-01_202605) talk 44 (p. 70) | recorded by disciples; printed 1904 | P4 | narrator attributes speech to a participant | Muktanand was not convinced; then Ramanand came and told him that Sahajanand is God. No Santdas. |
 | B14 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1 (p. 134) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | Muktanand had a doubt about the trances. He sat in meditation, Ramanand spoke to him, and the doubt was gone. No Santdas and no test. |
+| B15 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 1 (scan p. 44) | after June 1830, before 1858 | P1 | author took part | The author first saw Swaminarayan at Meghpur, in the goldsmiths' quarter: 'at that time he was making the children go into samadhi.' He himself was seated in meditation twice and was taught to look inward and repeat the name; he does not say that he went into trance. |
+| B16 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 228 (scan p. 302, checked on the page image) | after June 1830, before 1858 | P4 | narrator attributes speech to a participant | 'At the sight of Maharaj the breath of countless people was absorbed, but from seeing it nobody became a follower.' He explains why he has written no wonder stories, quoting Swaminarayan: who understands them? A human body made from a drop of water is wonder enough. |
 
 ### Original wording
 
@@ -52,6 +54,15 @@ Santdas lay without pulse or breath and was brought back by Swaminarayan.
 
 **B8** (Dharmakhyan 108–109): નાડી પ્રાણનો સ્વ ઇચ્છાએ, કરે સંકોચ વિકાસ / કોઈકને એમ શીખવે, કરવા તે દૃઢ અભ્યાસ  
 *The contraction and release of nadi and breath at one's own will he teaches to some, to make their practice firm.*
+
+**B15** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 1): સમાધિ કરાવતા હતા  
+*He was making (them) go into samadhi.*
+
+**B16** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 228): પરચાની વાત તો અમે નથી લખી  
+*We have not written of wonders.*
+
+**B16** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 228): પણ તે જોઈને કોઈ સત્સંગી થયા નથી  
+*But seeing it, nobody became a follower.*
 
 ## How the versions differ
 
@@ -77,6 +88,7 @@ The examination rests on one early text. Nishkulanand was not yet a monk in VS 1
 
 | From | To | State | Reason |
 |---|---|---|---|
+| B15 | B1 | unknown | Same village and years. An independent memory of the trances there, without the examination. |
 | B13 | B14 | unknown | Both give Ramanand's word as what settled the doubt. Neither names a source. |
 | B7 | B9 | dependent | Same subjects in the same order: grace not practice, control of breath, rows of people, five or six postures, wood and stone, lengths up to four months, forced return, lists of worlds seen, ripe and unripe, techniques, entry into other bodies. One follows the other, or both follow a common draft. The direction is not settled. |
 | B7 | B1 | unknown | Both tell of Kalvani. Muktanand's book has nothing of the Meghpur test. |
@@ -96,7 +108,7 @@ The examination rests on one early text. Nishkulanand was not yet a monk in VS 1
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | Deep trance in a practised subject, weak pulse missed by a layman | One known trance subject, brief check at wrist and ankle | All stated in B1 | Muktanand was looking for fraud |  | positively supported |
-| Deliberate pulse suppression | Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel | Known demonstration technique (science_review.md); followers were taught to draw in the pulse and practised it, according to Muktanand himself (DH 108), the Satsangijivan (2.8.37) and Premanand (HK 37.44-56; see D19) | No sign of deceit by Santdas in the text |  | plausible |
+| Deliberate pulse suppression | Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel | Known demonstration technique (science_review.md); followers were taught to draw in the pulse and practised it, according to Muktanand himself (DH 108), the Satsangijivan (2.8.37) and Premanand (HK 37.44-56; see D19); the Haridigvijay (27.34–44) agrees | No sign of deceit by Santdas in the text |  | plausible |
 | Real suspension of life | Signs beyond pulse | B1's words | Not looked for |  | asserted |
 
 ## Strongest case for an anomaly

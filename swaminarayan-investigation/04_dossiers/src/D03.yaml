@@ -5,7 +5,7 @@ priority: "§7, Ladkibai's samadhi (Vachanamrut Gadhada I-25)"
 occasion_status: probable event (best-dated trance report in the corpus)
 anomaly_status: private experience; nothing physically anomalous is claimed
 summary: |
-  Swaminarayan himself tells this story, in a discourse dated 23 December 1819, as something that happened "just now". He caused a woman of the Bhat community to enter samadhi; she saw a very great light, screamed and said she was burning. He offers it as a lesson on what is lacking without self-knowledge, not as a wonder. The date is the date of the talk. The trance is undated. No bystander, place, burn or test is mentioned.
+  Swaminarayan himself tells this story, in a discourse dated 23 December 1819, as something that happened "just now". He caused a woman of the Bhat community to enter samadhi; she saw a very great light, screamed and said she was burning. He offers it as a lesson on what is lacking without self-knowledge, not as a wonder. The date is the date of the talk. The trance is undated. No bystander, place, burn or test is mentioned. A monk who says that he was visiting at the time gives a second scene with a Ladkibai (C7): told that she might be married by force, she says that she will leave the body, begins by hatha yoga to draw in pulse and breath, and Swaminarayan holds her back at the throat. He tells it as a contest of wills and as something that a person can attempt.
 claim: "He could bring on samadhi in a named person and direct what she looked for inside it."
 principle: None is challenged. Induced trance and inner light are ordinary human experiences.
 attestations:
@@ -15,7 +15,10 @@ attestations:
 - {ref: C4, work: HCS, loc: "21.20.13–23", page: "vol. 8 p. 600", prox: P6, basis: repeat, says: "The discourse retold by a later compiler, who was one of the scribes of the talks. The first devotee is not named at the start; the scream about burning and the second trance follow. Nothing is said of a mark on the body."}
 - {ref: C5, work: NG, loc: "talk 27", page: "pp. 75–76", prox: P4, basis: unknown, says: "Ladkibai is told of a planned marriage and begins to draw in pulse and breath in order to die; Swaminarayan holds her back. The text treats it as something a person does.", q: ["એણે નાડી-પ્રાણ ખેંચીને દેહ મૂકવા માંડ્યો"], tr: ["She began to leave the body by drawing in pulse and breath."]}
 - {ref: C6, work: MJ, loc: "talk 32", page: "pp. 75–76", prox: P4, basis: attrib, says: "After Swaminarayan's death Ladkiba, in trance, brings the monk Mulji a summons from him. Mulji, who had taken a purge, dies that evening."}
+- {ref: C7, work: BY, loc: "talk 3", page: "scan p. 45, checked on the page image", prox: P1, basis: part, says: "'On my second visit he was making Ladkibai enter samadhi.' She does not want to be married. Asked what she would do if forced, she says that she would give up the body. He answers that it is in his hands, not hers. 'Then, out of rivalry, she began by hatha yoga to draw in pulse and breath.' He holds the breath at the throat; she tries many ways and cannot leave the body. No pulse was felt and no time is given.", q: ["હઠજોગે કરીને નાડી-પ્રાણ તાણવા માંડ્યાં"], tr: ["By hatha yoga she began to draw in pulse and breath."]}
 edges:
+- {from: C7, to: C5, state: PD, why: "The same scene, told by the visitor (C7) and then, without a source, by a monk of the next generation (C5)."}
+- {from: C7, to: C1, state: U, why: "Same name and same state; the light and the cry of burning are only in C1."}
 - {from: C1, to: C4, state: D, why: "Retelling of the recorded discourse."}
 - {from: C1, to: C5, state: U, why: "Same name; no shared scene."}
 - {from: C1, to: C2, state: U, why: "Same name only."}

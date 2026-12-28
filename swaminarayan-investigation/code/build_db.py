@@ -9,7 +9,8 @@ import names as N
 P=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(P)
 rd=lambda p:list(csv.DictReader(open(p,encoding='utf8')))
 WK={r['code']:r for r in rd('03_database/src/work_codes.csv')}
-READ={'full':'READ','READ':'READ','READ-OCR':'READ-OCR'}
+READ={'full':'READ','READ':'READ','READ-OCR':'READ-OCR','partial (pages missing)':'READ-OCR (pages missing in the scan)'}
+OCR_WORKS={'HD','BY'}   # read from our own machine reading of page images, whatever the reader wrote
 def load():
     A,CH,NO,GE=[],[],[],[]
     for f in sorted(glob.glob('03_database/extract/*.jsonl')):
@@ -60,7 +61,7 @@ class UF:
         while s.p[x]!=x: s.p[x]=s.p[s.p[x]]; x=s.p[x]
         return x
     def u(s,a,b): a,b=s.f(a),s.f(b); s.p[max(a,b)]=min(a,b)
-ORDER={c:i for i,c in enumerate('SS MV VA DH SJ BC HS HV AC PP LC HK PM GP GL GV SV HLK HCS HC SK BH AV VC MJ NG PL RJ KL VD AN AK'.split())}
+ORDER={c:i for i,c in enumerate('SS MV VA DH SJ HD BC HS HV AC PP BY LC HK PM GP GL GV SV HLK HCS HC SK BH AV VC MJ NG PL RJ KL VD AN AK'.split())}
 def cluster(A,rule):
     """join attestations by the reviewed pair judgements; S = same under the strict rule, P = same under the permissive rule too"""
     u=UF(); ids={r['id'] for r in A}
@@ -76,7 +77,7 @@ def main():
     cov=collections.defaultdict(lambda:[0,0,0,0,0])
     ps=[]
     ep=collections.Counter(r['block'] for r in A)
-    for r in CH: ps.append(dict(passage_id=r['id'],work=r['work'],locator=r['loc'],read_status=READ[r['read']],verses=r.get('n_verses') or '',summary=r['summary'],episodes_recorded=r['n_episodes'],zero_findings='yes' if not r['n_episodes'] else 'no'))
+    for r in CH: ps.append(dict(passage_id=r['id'],work=r['work'],locator=r['loc'],read_status='READ-OCR' if r['work'] in OCR_WORKS and READ[r['read']]=='READ' else READ[r['read']],verses=r.get('n_verses') or '',summary=r['summary'],episodes_recorded=r['n_episodes'],zero_findings='yes' if not r['n_episodes'] else 'no'))
     T['passages']=ps
     ev_of={}; evs=[]; ep_of={}
     for rule,pre,mp in(('strict','EV',ev_of),('permissive','EP',ep_of)):

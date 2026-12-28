@@ -39,3 +39,11 @@
 - *Haridigvijay*, last chapter read on page images: by its own closing verses it was written at Gadhada beside Swaminarayan, by his order, and presented to him. The order "first the plain account, then the doubling" can no longer be claimed for Akha and Piplana (ERR28). This moves the case towards the affirmative side, though not past the conditions that fail.
 - Vachanamrut printed at Bombay in 1877: Gadhada I-25 agrees with the modern text; the closing note names the four writers and counts 262 discourses, none from Jetalpur.
 - PubMed searches "felt presence solitary exploration OR presence hallucination review" (1 result) and "bereavement hallucinations deceased prevalence sensory experiences" (2 results, one retracted) for section L of the science review.
+
+### 16:31-17:00 UTC
+
+- *Haridigvijay* (577 scanned pages) and the memoir of Bhayatmanand (322 pages) read in full from own machine readings; 130 reports added and compared with the older ones (111 judged pairs). Passages used in the cases were checked on page images (IMG18-IMG27).
+- Verses of the *Haridigvijay* and the *Satsangijivan* compared by machine: whole verses are shared, so the two are not independent at Akha and Piplana, at Vadnagar and Visnagar, or on the teaching of breath and pulse (`05_analysis/hd_sj_parallels.md`, ERR31).
+- The memoir compared with twelve other books. Achyutdas copied it at length and added the god Indra to the rain at Kalatalav (`05_analysis/copying`, new case D25). The *Kutch Lila* turned out to be another printing of his book (ERR32).
+- D01, D02, D03, D04, D18, D19, D20, D21 and D23 extended from the two works. The judgement on no case changed. The sighting at Jetalpur (D23) is better supported than before; simultaneous presence (D04) is worse supported.
+- Two place lookups at nominatim.openstreetmap.org (Vadnagar, Visnagar) for the distance of about 13 km.

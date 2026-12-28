@@ -8,7 +8,7 @@
 
 ## In short
 
-At the close of the discourse numbered Jetalpur 5, dated Chaitra sud 7 of Samvat 1882 (Friday 14 April 1826) at about half past ten at night, the text says that a large ball of light appeared in the sky, became three, was seen over the mansion for a little while and vanished. Everyone asked what it was. He answered that Brahma, Vishnu and Shiva come daily and had this time been made visible. It is dated to the hour, seen by a whole assembly, and told inside the discourse itself. Two limits apply. The Satsangijivan (5.68.79–80) says that the discourses were written down by Muktanand and other monks after recalling them, so this is not a note made on the spot. And it counts 262 of them, which is the number of the common collection; this discourse is one of the twelve outside that collection, and when it was written down is not known. The printed edition of 1877 likewise ends at 262 and counts none from Jetalpur (page image). It is also what a bright meteor that breaks up looks like. What was seen is probably real; that it was three gods rests on his word alone. The later versions show what a story can become in thirty years: three flying chariots with crowned gods who bow and scatter flowers.
+At the close of the discourse numbered Jetalpur 5, dated Chaitra sud 7 of Samvat 1882 (Friday 14 April 1826) at about half past ten at night, the text says that a large ball of light appeared in the sky, became three, was seen over the mansion for a little while and vanished. Everyone asked what it was. He answered that Brahma, Vishnu and Shiva come daily and had this time been made visible. It is dated to the hour, seen by a whole assembly, and told inside the discourse itself. Two limits apply. The Satsangijivan (5.68.79–80) says that the discourses were written down by Muktanand and other monks after recalling them, so this is not a note made on the spot. And it counts 262 of them, which is the number of the common collection; this discourse is one of the twelve outside that collection, and when it was written down is not known. The printed edition of 1877 likewise ends at 262 and counts none from Jetalpur (page image). It is also what a bright meteor that breaks up looks like. A second plain account has now been read, in the memoir of the monk Bhayatmanand (L6). A disc of light came down, became three on the way and vanished into the rayan tree above the monks' lodging; everybody saw it come; the women asked him, and he gave the same answer. It gives no year, has no persons in the lights and says nothing of a discourse. What was seen is probably real; that it was three gods rests on his word alone. The later versions show what a story can become in thirty years: three flying chariots with crowned gods who bow and scatter flowers.
 
 ## What exactly is claimed
 
@@ -26,6 +26,7 @@ Three gods in flying chariots came to see him and were made visible as lights by
 | L4 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 21 (part 1 pp. 261–262) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | He is asleep upstairs. Monks at meditation in the garden see a ball of light go to where he sleeps. An hour and a half later three balls come from him, bow to the monks, stand in the sky and leave. Bhai Ramdas tells him in the morning. |
 | L5 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1867 (pp. 125–126) | before c.1883 | P4 | narrator attributes speech to a participant | Placed fifteen years earlier. Monks are at their studies. Mahanubhavanand sees a mass like a flame in the west and asks Govind Swami, 'Is there a threshing floor there?' A ball rises, passes over a tree, becomes two, enters the mansion as three, lights the trees and the lake, and is gone. 'What can that have been?' He explains next day when his cook Gangama asks. |
 | X1 | [Outside record](../03_database/external_records.jsonl) R. P. Greg, catalogue of meteorites and fireballs, 1861 (EXT047) | see entry | P7 | independent source on an observable component | Lists Indian fireballs of the period: at Calcutta four in November and December of 1825, one with a trail visible for five minutes; at Delhi on 23 June 1832 one 'formed as if by three balls uniting into one'. For 14 April 1826 it has a fireball at Glasgow, which cannot be the same object. Nothing for western India that night. |
+| L6 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 138 (scan pp. 215–216; p. 216 checked on the page image) | after June 1830, before 1858 | P4 | narrator attributes speech to a participant | Some days after the Sarangpur festival, at mango time, at Jetalpur. 'One day a disc of light came down from the sky. As it came down it became three, and coming into the rayan tree under which the monks lodged they dissolved in it; everyone saw it coming.' He was lying down in the mansion; the women there all saw it, and asked. 'They were Brahma, Vishnu and Shiva; they had come to see the monks.' |
 
 ### Original wording
 
@@ -53,9 +54,15 @@ Three gods in flying chariots came to see him and were made visible as lights by
 **L5** (Bhumanand, Harililamrut (prose) S.1867): આ તે શું હશે  
 *What can this be?*
 
+**L6** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 138): આકાશમાંથી તેજનો એક બિંબ હેઠો ઊતર્યો  
+*A disc of light came down from the sky.*
+
+**L6** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 138): તેને આવતા સૌએ ભાળ્યા  
+*Everyone saw it coming.*
+
 ## How the versions differ
 
-Where he was: speaking to the assembly (L1), present (L2), upstairs awake (L3), asleep upstairs (L4), inside the mansion (L5). Who asked: all at once (L1), Adbhutanand (L2), Bhai Ramdas next morning (L4), Gangama the cook next day (L5). What was seen: lights only (L1, L4, L5); flying cars with unrecognisable riders (L3); crowned gods who bow and throw flowers (L2). Year: 1826 (L1); 1810–11 (L5).
+Where he was: speaking to the assembly (L1), present (L2), upstairs awake (L3), asleep upstairs (L4), inside the mansion (L5), lying down in the mansion (L6). Who asked: all at once (L1), Adbhutanand (L2), Bhai Ramdas next morning (L4), Gangama the cook next day (L5), the women of the house (L6). What was seen: lights only (L1, L4, L5, L6); flying cars with unrecognisable riders (L3); crowned gods who bow and throw flowers (L2). Year: 1826 (L1); 1810–11 (L5).
 
 ## Date, place and jurisdiction
 
@@ -70,12 +77,14 @@ Jetalpur, south of Ahmedabad, inner court of the mansion. One and a half watches
 
 ## Source dependence
 
-L1 is the only version in the form of a dated record. The others were written 30 to 60 years later and differ in setting so much that they cannot be independent checks on it.
+L1 is the only version in the form of a dated record. The others were written 30 to 60 years later and differ in setting so much that they cannot be independent checks on it. L6 is by a monk who writes from his own memory and appears in the scenes around this one, though he does not say 'I saw'. It agrees with L1 on one light becoming three and on the answer, and differs on where he was and who asked, so it was not copied from the discourse.
 
 ![Dependence diagram](diagrams/D23.svg)
 
 | From | To | State | Reason |
 |---|---|---|---|
+| L1 | L6 | unknown | Agree on the light, the number and the answer; differ on place and questioner. No shared wording. The best sign of two memories of one evening, though not proof. |
+| L6 | L5 | unknown | In both the light is first seen by the monks in the garden and women ask him in the mansion. Bhumanand may have had it from the same circle. |
 | L1 | L2 | unknown | Same place, one ball becoming three, same question and answer. The later poem supplies chariots, crowns and flowers. |
 | L1 | L5 | unknown | Either one event with a wrong date, or two events at one place explained in the same words. |
 | L3 | L4 | unknown | Both put the monks outside in the garden and him upstairs. |
@@ -93,6 +102,7 @@ L1 is the only version in the form of a dated record. The others were written 30
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | A bright meteor that broke up | Sudden large light, division into pieces, a short time over one spot of the skyline, disappearance, puzzled onlookers, no sound needed | Matches L1 at every point. Dividing fireballs, and trails that lasted minutes, stand in the catalogue for these same years | 'For a little while' is longer than most meteors last; no direction is given | A second observer elsewhere would settle it | positively supported |
+| A fireball seen going down behind trees | Watchers below a tall tree say that it went into the tree | L6: 'coming into the rayan tree, they dissolved in it' |  |  | positively supported |
 | Burning straw, torches or a sky lantern | Flame colour, slow rise, drift with the wind | In L5 the first thought was a threshing floor, and the light rose | L1 has it appear in the sky |  | plausible for L5 |
 | A shared vision in a charged moment | Not all would see it, or not the same thing | He had just been promising protection | All are said to ask the same question; the wording is matter-of-fact |  | possible |
 | Three gods made visible | Something in the sight itself that marks persons | His statement; the later versions | In the dated discourse nobody saw any person |  | asserted |

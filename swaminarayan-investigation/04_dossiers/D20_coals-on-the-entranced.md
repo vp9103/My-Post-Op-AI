@@ -8,7 +8,7 @@
 
 ## In short
 
-Four works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
+Five works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. The simplest version is in the memoir of a contemporary monk (B10): one coal on Gopalanand's foot at Ahmedabad, laid by Swaminarayan to make a point in a debate, with nothing said of the skin. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
 
 ## What exactly is claimed
 
@@ -29,6 +29,7 @@ In the trance he gave, a person could be burned with live coals and feel nothing
 | B7 | [Outside record](../03_database/external_records.jsonl) Bombay Courier, 24 Aug 1822 (EXT001) | dated 9 Jan 1822 | P4 | independent source on an observable component | Local people tell an outsider that during 'Sumadhee' 'no wound or infliction produces the slightest effect, or pain'. No instance is described. |
 | B8 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.68 (vol. 3 p. 310) | VS 1914–c.1927 (1858–c.1870) | P4 | narrator attributes speech to a participant | He offers coals of khair wood as the way to tell true samadhi from sham. |
 | B9 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 386 (pp. 362–363) | VS 1941 (1885) | P4 | source relationship unknown | Ahmedabad scholars ask if trance frees one from bodily feeling. He puts Gopalanand into trance and lays burning coals on his hands. They say that he is not in the body. Nothing on the skin. |
+| B10 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 39 (scan pp. 73–74) | after June 1830, before 1858 | P4 | source relationship unknown | Ahmedabad scholars. He entrances Gopalanand, lays a live coal on his foot and asks which of the six urges is left in him. No hissing, no going out, no burn. |
 
 ### Original wording
 
@@ -56,6 +57,9 @@ In the trance he gave, a person could be burned with live coals and feel nothing
 **B8** (Haricharitramrut Sagar 6.68): ખેરના લાકડાંનાં અંગારાને શરીર ઉપર મૂકવામાં આવે, છતાં થોડીએ પીડા જેને ન જણાય.  
 *Even if coals of khair wood are laid on the body, one who feels not the least pain.*
 
+**B10** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 39): પગ ઉપર દેવતા મૂક્યો  
+*He laid a live coal on the foot.*
+
 ## How the versions differ
 
 The coal goes out by itself (B1, B3) or in blood (B2). Swaminarayan lays the coal himself (B1), has it laid (B3, B4), or lets the doubter do it (B2); in B5 bystanders do. The skin is said to burn only in B2, and there the burning is a reproach to the tester. In a sixth passage he dares an opponent to try a coal, and the man declines (HCS 4.105.20–22).
@@ -77,12 +81,14 @@ Sorath (Manavadar, Junagadh), Gadhada and Bhuj, in his lifetime. None of the pas
 
 ## Source dependence
 
-Four authors and five subjects. The authors belong to one community and wrote decades later; the newspaper is independent of all of them, though not of the community's talk.
+Five authors and five subjects. The authors belong to one community and wrote decades later; the newspaper is independent of all of them, though not of the community's talk.
 
 ![Dependence diagram](diagrams/D20.svg)
 
 | From | To | State | Reason |
 |---|---|---|---|
+| B10 | B9 | partly dependent | Same subject, town and question. The foot becomes the hands and one coal several. |
+| B10 | B3 | unknown | Same subject and scholars. In B3 the coal hisses and dies, twice, and the pulse is felt. |
 | B1 | B2 | unknown | Both have a Muslim ruler in Sorath, a mass trance and one coal. The town, the tester, the reason and the injury differ. They may be one event retold or two. |
 | B1 | B3 | unknown | The coal that dies on the skin is common to both; subject, place and testers differ. |
 | B6 | B2 | unknown | The same poet's work (HLK 4.48) also retells B6, so he knew that scene. |

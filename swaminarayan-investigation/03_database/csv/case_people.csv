@@ -1,6 +1,8 @@
 case_id,name,role,affiliation,sceptical,skill,own_account
 D01,"pulse experts, unnamed",felt for pulse,outsiders,"yes, as a group",traditional pulse reading,none found
-D01,Natthu Bhatt and other Brahmin scholars,"charged trickery, then questioned the subjects","outside, then converted in the story",True,Sanskrit learning,none found
+D01,Natthu Bhatt,put the scholars' questions to him (A1),already a follower: listed among the devotees in A1 (2.44.15) and among the hosts in A11 (34.2),False,Brahmin,none found
+D01,"Brahmin and other scholars, unnamed","charged trickery, tested, then questioned the subjects","outside, then converted in the story",True,Sanskrit learning,none found
+D01,Nityanand Muni,author of A11,"senior monk; the Satsangijivan first names him in canto 3, after these events",not stated,not stated,does not say that he was there
 D01,Shatanand Muni,author,joined later; 2.48.27 says he first saw Swaminarayan afterwards at Dabhan,not stated,not stated,not an eyewitness
 D02,Muktanand Swami,examiner,senior disciple of Ramanand,"yes, of the trances",poet and scholar; no medical training known,The Dharmakhyan (finished in August 1828 or August 1829) speaks for the trances and does not mention a test or his doubt.
 D02,Santdas,subject,monk already near Swaminarayan,not stated,not stated,words quoted only
@@ -77,3 +79,6 @@ D23,Mahanubhavanand and Govind Swami,first observers in L5,monks,not stated,not 
 D24,Lakshmiram Shambhuram,"traveller, author","lay follower of Gadhada, trained in scripture",not stated,a landsman; no knowledge of ships is claimed,"yes: this chapter, in the third person"
 D24,The ship's crew,witnesses of the storm; said to have seen a light,not stated,not stated,seamen,no; none is named
 D24,Muktanand Swami,met him on arrival and heard his message,senior monk,not stated,not stated,nothing found
+D25,Bhai Atmanand (Bhayatmanand),sat beside him; author of K1,monk,False,not stated,"yes, the memoir, written from memory by order of the acharya Raghuvir"
+D25,Pragji Dave,carried the ruler's question,follower,not stated,not stated,none found
+D25,Thakor of Tera,asked the question,"ruler, outsider",not stated,not stated,none found

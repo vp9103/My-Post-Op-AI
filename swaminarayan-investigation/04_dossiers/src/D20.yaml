@@ -5,7 +5,7 @@ priority: "extends §7, Ahmedabad mass samadhi and Sachchidanand's trances"
 occasion_status: probable event
 anomaly_status: uncertain report
 summary: |
-  Four works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
+  Five works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. The simplest version is in the memoir of a contemporary monk (B10): one coal on Gopalanand's foot at Ahmedabad, laid by Swaminarayan to make a point in a debate, with nothing said of the skin. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
 claim: |
   In the trance he gave, a person could be burned with live coals and feel nothing, and in some versions the coal itself went out harmlessly.
 principle: "None, if the claim is lack of pain. If the claim is that skin did not burn under a coal that would burn others: heat injury to living tissue."
@@ -19,7 +19,10 @@ attestations:
 - {ref: B7, work: EXT, loc: "Bombay Courier, 24 Aug 1822 (EXT001)", written: "dated 9 Jan 1822", prox: P4, basis: external, says: "Local people tell an outsider that during 'Sumadhee' 'no wound or infliction produces the slightest effect, or pain'. No instance is described."}
 - {ref: B8, work: HCS, loc: "6.68", page: "vol. 3 p. 310", prox: P4, basis: attrib, says: "He offers coals of khair wood as the way to tell true samadhi from sham.", q: "ખેરના લાકડાંનાં અંગારાને શરીર ઉપર મૂકવામાં આવે, છતાં થોડીએ પીડા જેને ન જણાય.", tr: "Even if coals of khair wood are laid on the body, one who feels not the least pain."}
 - {ref: B9, work: NG, loc: "talk 386", page: "pp. 362–363", prox: P4, basis: unknown, says: "Ahmedabad scholars ask if trance frees one from bodily feeling. He puts Gopalanand into trance and lays burning coals on his hands. They say that he is not in the body. Nothing on the skin."}
+- {ref: B10, work: BY, loc: "talk 39", page: "scan pp. 73–74", prox: P4, basis: unknown, says: "Ahmedabad scholars. He entrances Gopalanand, lays a live coal on his foot and asks which of the six urges is left in him. No hissing, no going out, no burn.", q: ["પગ ઉપર દેવતા મૂક્યો"], tr: ["He laid a live coal on the foot."]}
 edges:
+- {from: B10, to: B9, state: PD, why: "Same subject, town and question. The foot becomes the hands and one coal several."}
+- {from: B10, to: B3, state: U, why: "Same subject and scholars. In B3 the coal hisses and dies, twice, and the pulse is felt."}
 - {from: B1, to: B2, state: U, why: "Both have a Muslim ruler in Sorath, a mass trance and one coal. The town, the tester, the reason and the injury differ. They may be one event retold or two."}
 - {from: B1, to: B3, state: U, why: "The coal that dies on the skin is common to both; subject, place and testers differ."}
 - {from: B6, to: B2, state: U, why: "The same poet's work (HLK 4.48) also retells B6, so he knew that scene."}
@@ -34,7 +37,7 @@ people:
 - {name: "Ali Mohammad", role: "observer in B4", affiliation: "Muslim horse dealer", sceptical: "yes; gave a parallel", own: "none found"}
 - {name: "Sachchidanand, Gopalanand", role: "subjects in B4 and B3", affiliation: "monks known for trance", own: "no"}
 - {name: "Ladhibai", role: "subject in B5", affiliation: "follower at Bhuj, often in trance", own: "no"}
-dependence_note: "Four authors and five subjects. The authors belong to one community and wrote decades later; the newspaper is independent of all of them, though not of the community's talk."
+dependence_note: "Five authors and five subjects. The authors belong to one community and wrote decades later; the newspaper is independent of all of them, though not of the community's talk."
 traces:
 - {expect: "Papers of the Manavadar or Junagadh courts", where: "Junagadh records; Tarikh-i-Sorath (EXT041)", type: searched and absent, found: "The published history does not mention a test. The records themselves are not online."}
 - {expect: "Scars or healing remembered in the village", where: "All works read", type: searched and absent, found: "None."}

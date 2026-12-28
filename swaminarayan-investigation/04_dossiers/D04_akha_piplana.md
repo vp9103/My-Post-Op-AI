@@ -4,11 +4,11 @@
 
 **Priority item:** §7, simultaneous presence in Akha and Piplana  
 **Standing of the occasion:** probable event (a stay of months at the two villages)  
-**Standing of the anomaly:** uncertain report; two Sanskrit books of the same years disagree
+**Standing of the anomaly:** uncertain report; two Sanskrit books share the passage word for word and differ at the wonder
 
 ## In short
 
-Two Sanskrit books by monks who lived with him disagree. Nityanand's Haridigvijay (27.51–62) says that Narsinh of Piplana and Narayan of Akha came together to invite him, that he entered both their houses at the same moment, left both villages at the same moment and then took one form again. Its closing verses (49.63–69) say that it was written at Gadhada beside him, by his order, and that he saw it, heard it and gave the author his garland and sandals. If so, this claim was in writing before June 1830 and he let it stand. Shatanand's Satsangijivan (2.9.4–5), finished within a year of his death, says that he went first to Akha and then "on that very day" to Piplana, and claims no doubling. Which passage was written first is not known. The two villages are about 2.8 km apart in a straight line, an ordinary walk. The scene in the Haridigvijay follows a famous one in the Bhagavata Purana, and the editors of the printed book make the same comparison. The story grows further in the Harililakalpataru, in the Gujarati gloss of the Satsangijivan and in the Harililamrut. No named person says "I was with him at Akha at the hour when X was with him at Piplana".
+Two Sanskrit books by monks who lived with him disagree on this one point, and nearly everything around it is the same text. Shatanand's Satsangijivan (2.9.1–5) and Nityanand's Haridigvijay (27.51–62) bring the hosts Narsinh of Piplana and Narayan of Akha together in the same verse, list the same nine villagers in the same verse, and tell of Narsinh's heap of money in the same verse. Between these shared verses the Satsangijivan says that he went first to Akha and "on that very day" to Piplana. The Haridigvijay says that he entered both houses at the same moment, left both villages at the same moment and then took one form again. So these are not two witnesses. One author had the other's text, or both had a common one, and one of them changed the lines on which the wonder rests. Which way the change went is not proved. The Haridigvijay says of itself (49.63–69) that it was written beside Swaminarayan, by his order, and shown to him, that is, before June 1830. The Haricharitramrut Sagar (12.2.1–8) says that the Satsangijivan was made in his presence and that Nityanand would write the Haridigvijay later, shortly before his own death (1851). The Haridigvijay itself knows of the other author: he comes to Dabhan wishing to write a book of the deeds (35.26–30), and Swaminarayan thinks that 'the monk Shatanand will make' a great one (39.7). That leans towards the Satsangijivan, or its draft, being the older. The Haridigvijay also makes him enter Vadnagar and Visnagar at the same moment (33.14), where the Satsangijivan (2.41) has nothing of the kind. So the doubling at Akha and Piplana is not a stray line: this author does it twice. The two villages are about 2.8 km apart in a straight line, an ordinary walk. The scene follows a famous one in the Bhagavata Purana, and the editors of the printed book make the same comparison. The story grows further in the Harililakalpataru, in the Gujarati gloss of the Satsangijivan and in the Harililamrut. No named person says "I was with him at Akha at the hour when X was with him at Piplana".
 
 ## What exactly is claimed
 
@@ -22,10 +22,14 @@ Two hosts, one in Akha and one in Piplana, each invited him for the same day, an
 |---|---|---|---|---|---|
 | A1 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.9.4–5 (Sanskrit) | by 1829–31 | P4 | narrator attributes speech to a participant | First Akshaya village, then Piplana that very day; stayed six months in the two villages. |
 | A2 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.9.4–5 (modern Gujarati rendering) | modern translation | P6 | repeats another work | Adds a second form; the English heading also says he was at both places simultaneously. |
-| A3 | [Haridigvijay](https://archive.org/details/shree-hari-digvijay) 27.52–62 (scan pp. 365–366, image checked) | between the last event told, the image of Gopinath at Gadhada (autumn 1828), and June 1830, if 49.63–69 is right | P4 | narrator attributes speech to a participant | After two months at Kalvani, the Brahmins Narsinh of Piplana and Narayan of Akha come together to invite him, and he promises both. With thousands of followers he enters both houses at once, separately. Nine men are named as serving and worshipping him there, village by village not stated. He leaves both villages at once and is of one form again before the great offering on the Ojasvati. No informant is named and the author does not say that he was present. |
+| A3 | [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 27.52–62 (scan pp. 365–366, image checked) | between the last event told, the image of Gopinath at Gadhada (autumn 1828), and June 1830, if 49.63–69 is right; between 1830 and 1851 if HCS 12.2.7–8 is right | P4 | narrator attributes speech to a participant | After two months at Kalvani, the Brahmins Narsinh of Piplana and Narayan of Akha come together to invite him, and he promises both. With thousands of followers he enters both houses at once, separately. Nine men are named as serving and worshipping him there, village by village not stated. He leaves both villages at once and is of one form again before the great offering on the Ojasvati. No informant is named and the author does not say that he was present. |
 | A4 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 3.23.1–52 (vol. 2 PDF pp. 94–97) | VS 1912–15 (1855–58) | P7 | source relationship unknown | Becomes two for ten days; unnamed visitors go back and forth twice to check. |
 | A5 | [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 5.13 | c.1884–94 | P6 | repeats another work | Verse retelling for an acharya who names the older works he used. |
 | A6 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.75.1–7 and 12.21 | VS 1914–c.1927 (1858–c.1870) | P4 | mentions the setting but tells no wonder | Visits to the area with no doubling. |
+| A13 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.2.1–8 (vol. 5 pp. 50–51, image checked) | VS 1914–c.1927 (1858–c.1870) | P7 | source relationship unknown | On the dates of the two books only. In a vision after both their deaths he tells Muktanand: we had the Satsangijivan written, it could not have been written without our presence; Nityanand will make a book called Haridigvijay, and soon after that he will come back from the earth to the abode. |
+| A14 | [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 35.26–30; 39.7 (scan pp. 440–441 and 475, image checked) | 1830 by its own closing verses; 1830-1851 by HCS 12.2 | P4 | narrator attributes speech to a participant | On the dates of the two books only. Shatanand comes to the sacrifice at Dabhan wishing to compose a book and is kept near for it. Later Swaminarayan thinks that the monk Shatanand will make a great book of his wonderful deeds. The Sanskrit gives no title; the printed Gujarati adds 'Satsangijivan'. |
+| A15 | [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 33.14–23 (scan p. 426, image checked) | 1830 by its own closing verses; 1830-1851 by HCS 12.2 | P4 | narrator attributes speech to a participant | A second doubling by the same author. He went to Vadnagar and Visnagar at the same moment, was served by the named people of both and fed Brahmins in both for two and a half months. The printed Gujarati translates 'first Vadnagar and after that Visnagar', and a footnote by the editors explains that he went to both at once, as at Akha and Piplana. |
+| A16 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.41.1–13 | by 1829–31 | P4 | narrator attributes speech to a participant | The same visit with the same lists of names. The people of Vadnagar and Visnagar come out together to meet him on the road. He feeds Brahmins there and 'likewise in Vatapuri' for two and a half months. No doubling. |
 | A7 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) visits to Akha and Piplana | VS 1887 (1830) | P4 | mentions the setting but tells no wonder | Visits only. The author collects wonders for forty chapters and does not tell this one. |
 | A8 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 109.45–50 (p. 471) | c.1870 | P4 | mentions the setting but tells no wonder | Six months of feeding Brahmins at Piplana, then Akha: told as ordinary visits by a man who had been his attendant. |
 | A9 | [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) (p. 462) | VS 1911 (1854) | P4 | mentions the setting but tells no wonder | Visit with no doubling. |
@@ -38,25 +42,53 @@ Two hosts, one in Akha and one in Piplana, each invited him for the same day, an
 **A1** (Satsangijivan 2.9.4–5 (Sanskrit)): ततः स पिल्पलग्रामं तस्मिन्नेव दिने ययौ  
 *Then he went to Pippala village on that very day.*
 
-**A3** (Haridigvijay 27.52–62): उभावाजग्मतुः समम्  
+**A1** (Satsangijivan 2.9.4–5 (Sanskrit)): नारायणो रामजिच्च गोविन्दश्च कुमारजित् । / नृसिंहः परमानन्दः कल्याणश्च कलो रघुः  
+*Narayan, Ramji, Govind, Kumarji, Nrisimha, Paramanand, Kalyan, Kalo, Raghu. (2.9.6; the same verse is Haridigvijay 27.57)*
+
+**A3** (Nityanand, Haridigvijay 27.52–62): उभावाजग्मतुः समम्  
 *The two came at the same time.*
 
-**A3** (Haridigvijay 27.52–62): उभयोर्युगपद्गेहे प्रविवेश पृथक्पृथक्  
+**A3** (Nityanand, Haridigvijay 27.52–62): उभयोर्युगपद्गेहे प्रविवेश पृथक्पृथक्  
 *He entered the houses of both at the same moment, separately.*
 
-**A3** (Haridigvijay 27.52–62): निःससारोभयग्रामात्ततो युगपदीश्वरः  
+**A3** (Nityanand, Haridigvijay 27.52–62): निःससारोभयग्रामात्ततो युगपदीश्वरः  
 *Then the Lord went out from both villages at the same moment.*
 
-**A3** (Haridigvijay 27.52–62): तदन्तिके स्थितिं कृत्वा कृतो दुर्गपुरे मया  
+**A3** (Nityanand, Haridigvijay 27.52–62): तदन्तिके स्थितिं कृत्वा कृतो दुर्गपुरे मया  
 *Made by me at Durgapur, staying near him.*
+
+**A13** (Haricharitramrut Sagar 12.2.1–8): તેઓ ‘હરિદિગ્વિજય’ નામે ગ્રંથ કરશે અને તે પછી તેઓ તરત ભૂમિ ઉપરથી પાછા ધામમાં આવશે.  
+*He will make the book named Haridigvijay, and after that he will at once come back from the earth to the abode.*
+
+**A14** (Nityanand, Haridigvijay 35.26–30; 39.7): मच्चित्रचारित्रमयं महान्तं ग्रन्थं शतानन्दमुनिर्विधाता  
+*The monk Shatanand will make a great book full of my wonderful deeds.*
+
+**A15** (Nityanand, Haridigvijay 33.14–23): युगपद्ययौ वटपुरं ननु वीशपुरं तथा  
+*He went at the same moment to Vatapura and also to Vishapura.*
+
+**A16** (Satsangijivan 2.41.1–13): सार्धमासद्वयं हीत्थं भोजयामास वाडवान्  
+*Thus for two and a half months he fed the Brahmins.*
 
 **A10** (Harililakalpataru (Achintyanand, for Acharya Raghuvirji) 3.23.6–13; 33–43): એકરૂપથી હું બે ગામમાં કેવી રીતે જઈ શકું ?  
 *How can I go to two villages with one form?*
 
 ## How the versions differ
 
+**The passage in the two books, side by side** (Satsangijivan from the web text; Haridigvijay from the page image)
+
+| Satsangijivan 2.9 | Haridigvijay 27 | |
+|---|---|---|
+| 2 नारायणोऽक्षयग्रामादुभावाजग्मतुः समम् | 52 नारायणोऽक्षयग्रामादुभावाजग्मतुः समम् | same |
+| 3 ताभ्यां प्रसन्नो वर्णीन्द्रः प्रतिजज्ञे तथैव तत् | 53 ताभ्यां प्रसन्नो वर्णीन्द्रः प्रतिजज्ञे तथैव तौ | same but for one syllable |
+| 4–5 first to Akha, then to Piplana "तस्मिन्नेव दिने" (that same day) | 54–56 enters both houses "युगपत्" (at one moment) | **different** |
+| 6 नारायणो रामजिच्च गोविन्दश्च कुमारजित् … कल्याणश्च कलो रघुः | 57 नारायणो रामजिच्च गोविंदश्च कुमारजित् … कल्याणश्च कलो रघुः | same |
+| 9 उदारो नरसिंहस्तु कृष्णस्याग्रे धनोच्चयम् … प्रापुः सर्वेऽपि विस्मयम् | 59 उदारो नरसिंहस्तु हरेरग्रे धनोच्चयम् … प्रापुः सर्वेऽपि विस्मयम् | same but for the name of God |
+| (nothing) | 60–61 leaves both villages at one moment, takes one form | **only in one** |
+
+* **Which came first:** not proved; the balance leans to the Satsangijivan or its draft. For that: HCS 12.2; the Haridigvijay speaks of Shatanand's book as something planned (A14), while the Satsangijivan never mentions Nityanand's; and the wonder sits in a passage that reads smoothly without it. For the Haridigvijay as the older, or of equal age: its own closing verses, and "will make" in A14, which speaks as if the other book were still to come. That may be only the scene's point of view. In either case somebody close to him had the other version of these lines and did not keep it.
 * **When:** one day (A1), the moment of entry and of leaving (A3), ten days (A4).
 * **Checking:** none (A1, A3); unnamed people walk between the villages twice (A4). The check appears only in the latest strand.
+* **A second pair of towns:** Vadnagar and Visnagar, about 13 km apart, in the same author's next journey (A15), again beside a parallel in the Satsangijivan with the same names and the same two and a half months but no doubling (A16). The wonder belongs to one author's way of telling, twice over.
 * **The same plot is told elsewhere** of other pairs of hosts: Hirji and Gangaram at Bhuj (Vicharan Lilamrut I p. 178), two kitchens at Bhuj (Purushottam Lila p. 174), Umreth and Pansora (Bhumanand pp. 34, 136), and Ladki and Kalyanji at Akha itself (Nirgundas p. 427). That is what a travelling story pattern looks like. It could also be read as many separate wonders; nothing in the texts decides it.
 
 ## Date, place and jurisdiction
@@ -74,7 +106,7 @@ Akha (Vanthali taluka) 21.4176 N, 70.2286 E; Piplana (Manavadar taluka) 21.4395 
 
 ## Source dependence
 
-Every version that contains the doubling can be explained from one literary source, though this is not proved, the Bhagavata scene, passing through Sanskrit poems written inside the movement. Dependence of the Haridigvijay on the Bhagavata is an inference from plot and vocabulary, not from a statement by the author. Independence of any two doubling accounts has not been shown.
+A1 and A3 share their verses, so they count as one line of transmission with two versions. Every version that contains the doubling can be explained from one literary source, the Bhagavata scene, though this is not proved, passing through Sanskrit poems written inside the movement. Dependence of the Haridigvijay on the Bhagavata is an inference from plot and vocabulary, not from a statement by the author. Independence of any two doubling accounts has not been shown.
 
 ![Dependence diagram](diagrams/D04.svg)
 
@@ -83,7 +115,8 @@ Every version that contains the doubling can be explained from one literary sour
 | A10 | A12 | dependent | The editors' footnote cites the Harililakalpataru. |
 | A10 | A11 | unknown | Different hosts, length and way of discovery. |
 | BHP | A3 | dependent | Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन. The editors' footnote on 27.55 itself cites Krishna in the houses of Bahulashva and Shrutadeva. |
-| A1 | A3 | unknown | Two monks of one circle, both writing at Gadhada in about 1828–1831. Neither names the other here. |
+| A1 | A3 | dependent | The same verses, word for word or nearly so, stand before and after the lines that differ (table under Variants; measured for the whole book in 05_analysis/hd_sj_parallels.md). Direction not proved: the arrow is drawn from the text that HCS 12.2 calls the earlier. |
+| A16 | A15 | dependent | The same names in the same order and the same two and a half months. Several whole verses are shared: the men's and women's names (2.41.5–8), the list of dishes (2.41.11) and the two and a half months (2.41.13) stand in Haridigvijay 33.16–23 with small changes (scan p. 426). |
 | A3 | A4 | unknown | Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read. |
 | A1 | A2 | dependent | Translation with an addition. |
 | A1 | A5 | partly dependent | HL 1.2–1.3 lists the Satsangijivan, Harililakalpataru and Haridigvijay among its sources. |
@@ -102,8 +135,9 @@ Every version that contains the doubling can be explained from one literary sour
 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
-| Both villages visited the same day | Honest reports that he ate at both places that day | A1 says exactly this; the distance is 2.8 km | Contradicts A3, which by its own account is no later than A1 | Nothing in A1 | positively supported |
-| Literary modelling on the Bhagavata | Shared plot and words; no one quoted; no hour | A3's vocabulary and its editors' own comparison; the same plot told of other places; nobody quoted, no hour given | A3 names the hosts and seven other men; a real event could also be described in scriptural language | What the named men would have said | positively supported |
+| One author rewrote the other's lines | Shared verses on both sides of a changed centre | Exactly this is found | Does not by itself say which version is true | Direction of the change | positively supported |
+| Both villages visited the same day | Honest reports that he ate at both places that day | A1 says exactly this; the distance is 2.8 km | Contradicts A3, which by its own account was finished in his lifetime | Nothing in A1 | positively supported |
+| Literary modelling on the Bhagavata | Shared plot and words; no one quoted; no hour | A3's vocabulary and its editors' own comparison; the doubling stands in lines that replace, or were replaced by, a plain itinerary; the same plot told of other places; nobody quoted, no hour given | A3 names the hosts and seven other men; a real event could also be described in scriptural language | What the named men would have said | positively supported |
 | Genuine double presence | Some participant at each place fixing the time | A3, A4 assert it | A1, of the same years, says one after the other; four other biographies tell the visits without it |  | asserted without observational detail |
 
 ## Strongest case for an anomaly
@@ -112,7 +146,7 @@ A leading monk who lived with him states it plainly, names the hosts, and says t
 
 ## Strongest case against
 
-An equally close text says "first there, then here, the same day". The villages are neighbours. The attendant and the chief collector of wonders leave the doubling out. The version that has it retells a well-known Krishna story, in a poem written to praise him, names nobody who noticed the two of him, and says nothing of the hour. That he accepted the poem shows what he allowed to be said of him, not what happened.
+The other book, in the same verses, says "first there, then here, the same day". So one of two monks at the same centre knew the wonder and left it out, or knew the plain itinerary and turned it into a wonder. The villages are neighbours. The attendant and the chief collector of wonders leave the doubling out. The version that has it retells a well-known Krishna story, in a poem written to praise him, names nobody who noticed the two of him, and says nothing of the hour. A later monk of the same circle dates that poem after his death. If he did accept it, that shows what he allowed to be said of him, not what happened.
 
 ## The six gates
 
@@ -121,7 +155,7 @@ An equally close text says "first there, then here, the same day". The villages 
 | 1. Occurrence | pass | The stay at the two villages is told by at least five works; probable. |
 | 2. Critical observation | fail | No record of the hour at both places, with or without a clock. |
 | 3. Observer | undetermined | Hosts are named at both places in A3. None is quoted, or said to have known the hour at the other village. |
-| 4. Timing and provenance | undetermined | By its own account A3 was finished before June 1830. No dated manuscript has been seen, and A1, of the same years, says otherwise. |
+| 4. Timing and provenance | undetermined | By its own account A3 was finished before June 1830; HCS 12.2 puts it later. No dated manuscript has been seen, and A1, in the same verses, says otherwise. |
 | 5. Alternatives | fail | A visit to two neighbouring villages on one day, told after the model of the Bhagavata, fits every text. |
 | 6. Principle | pass | One body, one place. |
 

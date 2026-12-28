@@ -6,6 +6,9 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "C4" [label="C4\nHaricharitramrut Sagar 21.20.13–23\nVS 1914–c.1927 (1858–c.1870)"];
 "C5" [label="C5\nNirgundas, talks talk 27\nVS 1941 (1885)"];
 "C6" [label="C6\nMonji Bhagat ni Vato talk 32\ndictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)"];
+"C7" [label="C7\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 3\nafter June 1830, before 1858"];
+"C7" -> "C5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"C7" -> "C1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "C1" -> "C4" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "C1" -> "C5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "C1" -> "C2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

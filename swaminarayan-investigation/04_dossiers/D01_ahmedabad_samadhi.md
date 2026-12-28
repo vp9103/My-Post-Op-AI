@@ -8,7 +8,7 @@
 
 ## In short
 
-The Satsangijivan tells of thousands falling into motionless trance in a large assembly, with pulse experts finding no pulse and hostile men applying fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. But the author was not there, no examiner or subject is named, breath was not tested, and neither the wounds nor how long the trance lasted is described. Bhaktachintamani 49 does not describe this gathering. Its tested case is one man at Meghpur (D02), and its lines on Ahmedabad mention trance and absent pulse but no tests. A newspaper of 1822 shows that insensibility to wounds was already being claimed in his lifetime. That confirms the claim. It does not confirm the tests.
+The Satsangijivan tells of thousands falling into motionless trance in a large assembly, with pulse experts finding no pulse and hostile men applying fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Haridigvijay, written beside him by 1830, tells the same scene. The two books share the order of events, the list of scholars and the comparisons, so they count as one tradition, not two reports. Neither author says that he was there. No examiner or subject is named, how breath was judged is not said, and neither the wounds nor how long the trance lasted is described. Bhaktachintamani 49 does not describe this gathering. Its tested case is one man at Meghpur (D02), and its lines on Ahmedabad mention trance and absent pulse but no tests. A monk's memoir (A12) remembers Ahmedabad more simply: scholars, the question whether trance is possible in this age, one named subject, one live coal, laid by Swaminarayan himself. A newspaper of 1822 shows that insensibility to wounds was already being claimed in his lifetime. That confirms the claim. It does not confirm the tests.
 
 ## What exactly is claimed
 
@@ -21,6 +21,7 @@ People in trance had no palpable pulse and did not react to burning or cutting, 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
 | A1 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.44.20–47 (Sanskrit) | by 1829–31 | P5 | crowd reported without individual accounts | Shravana, Navavasa quarter. Thousands at once still as wood or stone. Learned townsmen call it trickery and feigned stupor. Pulse experts search again and again and find no pulse; some put fire to feet; some cut limbs with a small knife. No response. The scholars cannot rouse them; he looks round and all rise. |
+| A11 | [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 34.1–65 (scan pp. 430–436, vv. 18–58 checked on the page images) | between autumn 1828 and June 1830, by its closing verses | P5 | crowd reported without individual accounts | Navavasa, after Janmashtami, during a stay of a month. Rival scholars call the trances jugglery and demand a test in open assembly: in true trance a man does not feel his body burn, and pulse and breath vanish in every limb. They shout and pull, throw burning coals on the entranced and cut them with a knife. 'Some who knew the movement of the pulse' find pulse and breath gone. He laughs, looks, and all rise. |
 | A2 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 49.77–78 | VS 1887 (1830) | P4 | crowd reported without individual accounts | At Ahmedabad those who came for darshan went into samadhi, no pulse remained, he woke them. No physicians, fire or knives. |
 | A3 | [Outside record](../03_database/external_records.jsonl) Bombay Courier, 24 Aug 1822 (EXT001) | dated 9 Jan 1822 | P4 | independent source on an observable component | An outsider at Dhandhuka reports what natives told him: in 'Sumadhee' the spirit is said to leave the body and 'no wound or infliction produces the slightest effect, or pain'. |
 | A4 | [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 150 (p. 313) | about 1877–83 | P4 | mentions the setting but tells no wonder | First stay at Navavas after a gap: scholars ask questions and go home content. No mass trance. |
@@ -30,6 +31,7 @@ People in trance had no palpable pulse and did not react to burning or cutting, 
 | A8 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 4.48.1–49; 4.49 (vol. 2 pp. 415–419) | VS 1912–15 (1855–58) | P5 | crowd reported without individual accounts | The same scene retold a generation later: the charge of shamming, physicians who feel for pulses again and again, fire on feet and thighs, blades that cut limbs. Still no name, wound or time. The entranced then offer to tell the scholars their secret deeds, and the scholars beg them not to. |
 | A9 | [Satsang Shiromani](https://vedic.study/scriptures/muktanand-kavya/gu/satsang-shiromani/satsang-shiromani-adhyay-1) adhyay 24 | finished July 1818 or July 1819 | P5 | crowd reported without individual accounts | The oldest dated text found (July 1818 or July 1819), by Muktanand. At a week's spring festival below mount Raivat, while monks sing and he claps, 'countless men and women' enter samadhi and see the divine abode, bright as many suns. Some who had come for the first time and were in doubt are convinced; a hostile party that came to fetch its relatives joins him. One couplet: no pulse, no test, no name, and the author does not say that he was there. |
 | A10 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 236 (pp. 256–258) | VS 1941 (1885) | P4 | narrator attributes speech to a participant | An earlier stay at Ahmedabad, soon after Ramanand's death. He puts all comers into trance; townsmen and ascetics attack; he is locked in a room and asks to be carried out hidden in grass, 'someone will kill me'. No physicians, fire or knives. |
+| A12 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 39; verses 1–3 (scan pp. 73–74 and 304; p. 74 checked on the page image) | after June 1830, before 1858 | P4 | source relationship unknown | When he first appeared there was much of samadhi. Then he went to Ahmedabad, where scholars met in assembly and said that there is no samadhi in the Kali age, and that one who had it would not be touched by the six urges. He put Gopalanand into samadhi, laid a live coal on his foot and asked: which urge has he now? They answered that with no soul in the body there is none. No burn, pulse or knife is mentioned. The author does not say that he was there. |
 
 ### Original wording
 
@@ -41,6 +43,9 @@ People in trance had no palpable pulse and did not react to burning or cutting, 
 
 **A1** (Satsangijivan 2.44.20–47 (Sanskrit)): स्वमतख्यापनार्थं हि छद्मजाड्यमिमे श्रिताः  
 *'They have adopted a feigned stupor to advertise their own doctrine.'*
+
+**A11** (Nityanand, Haridigvijay 34.1–65): नाडीगतिज्ञाः केचित्तु तेषां नाडीर्व्यचक्षत । नाडीप्राणलयं दृष्ट्वा तेऽपि प्रापुश्च विस्मयम्  
+*But some who knew the movement of the pulse examined their pulses; seeing pulse and breath gone, they too were amazed.*
 
 **A2** (Bhaktachintamani 49.78): આવે દર્શને કોઈ નરનાર, તેના હૃદયમાં દીસે મોરાર્ય; / થાય સમાધિ ન રહે નાડી, નાથ ઉઠાડે તેને જગાડી.  
 *Whatever man or woman comes for darshan sees Morari in the heart; samadhi comes, the pulse does not remain; the Lord rouses them.*
@@ -57,34 +62,46 @@ People in trance had no palpable pulse and did not react to burning or cutting, 
 **A10** (Nirgundas, talks talk 236): જે જે આવતા હતા, તે સર્વેને સમાધિઓ કરાવતા હતા.  
 *Whoever came, he put all of them into samadhi.*
 
+**A12** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 39; verses 1–3): તે દિવસ સમાધિનું  
+*In those days the matter of samadhi (was very frequent).*
+
+**A12** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 39; verses 1–3): પગ ઉપર દેવતા મૂક્યો  
+*He laid a live coal on the foot.*
+
 ## How the versions differ
 
 * **Are SJ 2.44 and BC 49 the same gathering?** No. BC 49.51–65 is at Meghpur with one subject and one examiner; 49.67–72 is at Kalvani; 49.77–78 is a general remark about Ahmedabad.
-* **Who examined:** unnamed "nāḍījñāḥ" and "cikitsakāḥ" in A1. No name is given in any version found.
+* **The two books of about 1830:** A11 has the opponents set out the test beforehand, in public and by the book. A1 has them suspect trickery and simply try. A11 has pulse and breath gone, A1 only the pulse. In A1 Natthu Bhatt speaks for the scholars; in A11 they speak for themselves. A11 gives no year and does not mention that anyone was hurt.
+* **Who examined:** unnamed "nāḍījñāḥ" and "cikitsakāḥ" in A1, unnamed "nāḍīgatijñāḥ" in A11. No name is given in any version found.
 * **Growth:** little. The repeated search for the pulse and the cutting of limbs stand already in A1 (2.44.30–31, checked on the page image). A8 adds the reading of thoughts and spreads the fire to the thighs. It adds no name and no aftermath. An earlier version of this dossier said wrongly that the repeated search and the cutting were additions (ERR26).
+* **The plain version:** A12 has a sceptical audience of scholars at Ahmedabad and fire on an entranced body, which are the core of A1. It has no crowd in trance, no knife, no search for the pulse and no hostile testers. It may be the same occasion remembered by a sober man, or another. If the same, the crowd and the blades are what the poets added; if another, A1 stays alone.
 * **What was not reported in A1:** breath, eyes, warmth, blood, scars, number tested, minutes elapsed.
 
 ## Date, place and jurisdiction
 
-Eleventh lunar day after Janmashtami, that is Shravana vad 11. The year is not in the Sanskrit; the modern Gujarati heading adds VS 1866 (1809 or 1810 by reckoning). The city was then under divided Peshwa and Gaekwad rule. No city record was available online.
+Eleventh lunar day after Janmashtami, that is Shravana vad 11. The year is not in the Sanskrit; the modern Gujarati heading adds VS 1866 (1809 or 1810 by reckoning). A11 says that the ruler of the city came daily with his ministers and called himself a servant; no ruler is named. The city was then under divided Peshwa and Gaekwad rule. No city record was available online.
 
 ## People
 
 | Person | Part in the event | Affiliation then | Sceptical then? | Relevant skill | Own surviving account? |
 |---|---|---|---|---|---|
 | pulse experts, unnamed | felt for pulse | outsiders | yes, as a group | traditional pulse reading | none found |
-| Natthu Bhatt and other Brahmin scholars | charged trickery, then questioned the subjects | outside, then converted in the story | True | Sanskrit learning | none found |
+| Natthu Bhatt | put the scholars' questions to him (A1) | already a follower: listed among the devotees in A1 (2.44.15) and among the hosts in A11 (34.2) | False | Brahmin | none found |
+| Brahmin and other scholars, unnamed | charged trickery, tested, then questioned the subjects | outside, then converted in the story | True | Sanskrit learning | none found |
+| Nityanand Muni | author of A11 | senior monk; the Satsangijivan first names him in canto 3, after these events | not stated | not stated | does not say that he was there |
 | Shatanand Muni | author | joined later; 2.48.27 says he first saw Swaminarayan afterwards at Dabhan | not stated | not stated | not an eyewitness |
 
 ## Source dependence
 
-The scene of fire and knives rests on one text, whose author arrived later, and on a later poem that follows it (A8). The newspaper is independent evidence that such claims were current.
+The scene of fire and knives stands in two books that share one tradition and many verses (A1, A11), and in a later poem that follows them (A8). The memoir (A12) is a separate line for the coal alone. The author of A1 arrived later; the author of A11 does not say that he was there. The newspaper is independent evidence that such claims were current.
 
 ![Dependence diagram](diagrams/D01.svg)
 
 | From | To | State | Reason |
 |---|---|---|---|
+| A12 | A1 | unknown | Same town, scholars, doubt and fire; different subject, tester and scale. One occasion or two cannot be told. |
 | A9 | A3 | unknown | Two and a half to three and a half years apart: a senior disciple and an outsider's memorandum. Both speak of trance around him; only the second speaks of wounds. |
+| A1 | A11 | partly dependent | Both written about 1828 to 1830 at Gadhada. Same quarter and festival, the same kinds of scholar listed, 'like images of wood or stone', coals, small knife and pulse experts, the same argument that trained men never reach this state, and the visions told in almost the same order from Brahmapura to the disc of the sun. Which came first is not known. |
 | A1 | A8 | partly dependent | Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds mind-reading. |
 | A1 | A2 | unknown | Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering. |
 | A1 | A3 | unknown | Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible. |
@@ -103,7 +120,7 @@ The scene of fire and knives rests on one text, whose author arrived later, and 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | Trance with catalepsy and reduced pain response | Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery | Every item is in A1; in Bengal in 1845 a prisoner under mesmeric passes did not react to pins or fire, before officials who signed a statement, and complained of the burned places the day after the second trial (science_review.md, section K) | The number 'by thousands' | Whether burns or cuts were serious | positively supported |
-| A taught skill | Subjects trained in breath and posture; pulse lost and regained at will; cuts not felt | Three disciples write that Swaminarayan taught followers to contract and release pulse and breath, and that a cut or burn is then not felt: Muktanand, once the leading sceptic (DH 108; see D02), the Satsangijivan (2.8.37-39) and Premanand (HK 37.44-56; see D19). The first two texts depend on each other | In A1 itself (2.44.37-39) the scholars say what amazes them is trance in people with no training, some of low birth; Premanand credits grace, not method | Who the entranced at Ahmedabad were | plausible for the practised among them |
+| A taught skill | Subjects trained in breath and posture; pulse lost and regained at will; cuts not felt | Four texts by disciples say that Swaminarayan taught followers to contract and release pulse and breath, and that a cut or burn is then not felt: Muktanand, once the leading sceptic (DH 108; see D02), the Satsangijivan (2.8.37-39) and Premanand (HK 37.44-56; see D19). The Haridigvijay has it too (27.34–44). The first two and the last share one tradition | In A1 itself (2.44.37-39) the scholars say what amazes them is trance in people with no training, some of low birth; Premanand credits grace, not method | Who the entranced at Ahmedabad were | plausible for the practised among them |
 | Pulse present but not felt | Weak radial pulse missed in a crowd, by touch only | Even trained responders miss pulses often; an instrumented case of 2025 in which a physician felt no pulse and heard no heart sounds, yet the ECG was normal (science_review.md) | Several examiners are said to have tried |  | positively supported |
 | Pretence by some | Accusations at the time; other passages warn against sham trance | The opponents' charge in A1; Swaminarayan himself speaks of sham trances in several works | Fire and blade would expose many |  | plausible for some |
 | Circulation really stopped | No breath, cooling, no bleeding | No palpable pulse | None of these signs was looked for |  | asserted |
@@ -114,7 +131,7 @@ Hostile townsmen, including people whose trade was the pulse, used the harshest 
 
 ## Strongest case against
 
-The author was not present and names none of the examiners. Everything described is known to happen in deep trance, and the one thing that would not be, a stopped circulation, was judged by fingertips.
+Neither early author says that he was present, and none of the examiners is named. Everything described is known to happen in deep trance, and the one thing that would not be, a stopped circulation, was judged by fingertips.
 
 ## The six gates
 
@@ -122,7 +139,7 @@ The author was not present and names none of the examiners. Everything described
 |---|---|---|
 | 1. Occurrence | pass | Public trances are probable: internal sources agree and an outsider reports the reputation in 1822. |
 | 2. Critical observation | fail | Loss of circulation judged by touch only; breath, bleeding, temperature and time not recorded. |
-| 3. Observer | fail | Examiners unnamed; author absent. |
+| 3. Observer | fail | Examiners unnamed; one author absent, the other silent about himself. |
 | 4. Timing and provenance | fail | Year uncertain; written nearly twenty years later. |
 | 5. Alternatives | fail | Trance analgesia and an unfelt pulse account for the description. |
 | 6. Principle | undetermined | Insensibility breaks no principle; only absent circulation would. |
@@ -135,4 +152,4 @@ The author was not present and names none of the examiners. Everything described
 
 ## Still open
 
-Page images of SJ 2.44 in early manuscripts; Ahmedabad papers for 1809–10.
+Whether Nityanand was at Ahmedabad that year; page images of SJ 2.44 in early manuscripts; Ahmedabad papers for 1809–10.

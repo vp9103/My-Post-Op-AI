@@ -8,7 +8,7 @@
 
 ## In short
 
-Swaminarayan himself tells this story, in a discourse dated 23 December 1819, as something that happened "just now". He caused a woman of the Bhat community to enter samadhi; she saw a very great light, screamed and said she was burning. He offers it as a lesson on what is lacking without self-knowledge, not as a wonder. The date is the date of the talk. The trance is undated. No bystander, place, burn or test is mentioned.
+Swaminarayan himself tells this story, in a discourse dated 23 December 1819, as something that happened "just now". He caused a woman of the Bhat community to enter samadhi; she saw a very great light, screamed and said she was burning. He offers it as a lesson on what is lacking without self-knowledge, not as a wonder. The date is the date of the talk. The trance is undated. No bystander, place, burn or test is mentioned. A monk who says that he was visiting at the time gives a second scene with a Ladkibai (C7): told that she might be married by force, she says that she will leave the body, begins by hatha yoga to draw in pulse and breath, and Swaminarayan holds her back at the throat. He tells it as a contest of wills and as something that a person can attempt.
 
 ## What exactly is claimed
 
@@ -26,6 +26,7 @@ He could bring on samadhi in a named person and direct what she looked for insid
 | C4 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 21.20.13–23 (vol. 8 p. 600) | VS 1914–c.1927 (1858–c.1870) | P6 | repeats another work | The discourse retold by a later compiler, who was one of the scribes of the talks. The first devotee is not named at the start; the scream about burning and the second trance follow. Nothing is said of a mark on the body. |
 | C5 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 27 (pp. 75–76) | VS 1941 (1885) | P4 | source relationship unknown | Ladkibai is told of a planned marriage and begins to draw in pulse and breath in order to die; Swaminarayan holds her back. The text treats it as something a person does. |
 | C6 | [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) talk 32 (pp. 75–76) | dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.) | P4 | narrator attributes speech to a participant | After Swaminarayan's death Ladkiba, in trance, brings the monk Mulji a summons from him. Mulji, who had taken a purge, dies that evening. |
+| C7 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 3 (scan p. 45, checked on the page image) | after June 1830, before 1858 | P1 | author took part | 'On my second visit he was making Ladkibai enter samadhi.' She does not want to be married. Asked what she would do if forced, she says that she would give up the body. He answers that it is in his hands, not hers. 'Then, out of rivalry, she began by hatha yoga to draw in pulse and breath.' He holds the breath at the throat; she tries many ways and cannot leave the body. No pulse was felt and no time is given. |
 
 ### Original wording
 
@@ -34,6 +35,9 @@ He could bring on samadhi in a named person and direct what she looked for insid
 
 **C5** (Nirgundas, talks talk 27): એણે નાડી-પ્રાણ ખેંચીને દેહ મૂકવા માંડ્યો  
 *She began to leave the body by drawing in pulse and breath.*
+
+**C7** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 3): હઠજોગે કરીને નાડી-પ્રાણ તાણવા માંડ્યાં  
+*By hatha yoga she began to draw in pulse and breath.*
 
 ## Date, place and jurisdiction
 
@@ -55,6 +59,8 @@ One source, close to the event and dated. This is the nearest thing in the corpu
 
 | From | To | State | Reason |
 |---|---|---|---|
+| C7 | C5 | partly dependent | The same scene, told by the visitor (C7) and then, without a source, by a monk of the next generation (C5). |
+| C7 | C1 | unknown | Same name and same state; the light and the cry of burning are only in C1. |
 | C1 | C4 | dependent | Retelling of the recorded discourse. |
 | C1 | C5 | unknown | Same name; no shared scene. |
 | C1 | C2 | unknown | Same name only. |
