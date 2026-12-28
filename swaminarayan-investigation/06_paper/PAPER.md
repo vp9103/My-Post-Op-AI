@@ -8,13 +8,13 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 24 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1822 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 27 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1822 on were searched. No manuscript was handled, and no archive was visited.
 
 **Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-four cases were examined against six conditions fixed beforehand.
 
-**Results.** The works contain 3,014 reports of 2,187 to 2,296 distinct episodes. About half (1,124) claim something physical or public. In only 36 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. A Bombay newspaper of 1822 confirms that his followers' trances were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+**Results.** The works contain 3,036 reports of 2,190 to 2,318 distinct episodes. About half (1,125) claim something physical or public. In only 36 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
-**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 24 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 23 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
 
 ## 1. The question, and what would answer it
 
@@ -41,7 +41,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 1,923 chapters, discourses or page blocks has an entry, including 1,042 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 9,712 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,182 chapters, discourses or page blocks has an entry, including 1,282 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 9,817 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -57,7 +57,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 The discoverable material has four layers.
 
-1. **Works of people who knew him, finished by about 1848.** The Vachanamrut, dated discourses of 1819–1829 written down by senior monks. The Bhaktachintamani of Nishkulanand, whose colophon falls on a Thursday that fits 30 September 1830. The Satsangijivan of Shatanand, finished within a year of the death by its own account. Shorter poems of Nishkulanand. The Lilachintamani of Lakshmiram Shastri also belongs here in part: its colophon says it was written from 10 January 1826.
+1. **Works of people who knew him, finished by about 1848.** The oldest dated text found is the *Satsang Shiromani* of Muktanand (Samvat 1875, July 1818 or July 1819); his *Dharmakhyan* followed in August 1828 or August 1829. The Vachanamrut, dated discourses of 1819–1829 written down by senior monks. The Bhaktachintamani of Nishkulanand, whose colophon falls on a Thursday that fits 30 September 1830. The Satsangijivan of Shatanand, finished within a year of the death by its own account. Shorter poems of Nishkulanand. The Lilachintamani of Lakshmiram Shastri also belongs here in part: its colophon says it was written from 10 January 1826.
 2. **Works of the next half century, mostly by younger people who had known him or his companions.** Haricharitramrut Sagar, Harililakalpataru, and the talks and recollections of Gopalanand, Adbhutanand, Prasadanand, Nirgundas, Ramji Sheth and others.
 3. **Later retellings,** down to the twentieth century.
 4. **Outside records,** beginning in January 1822.
@@ -68,12 +68,15 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 
 | Work | Author | Written | Units read | Units with no report | Reports |
 |---|---|---|---|---|---|
+| Satsang Shiromani (SS) | Muktanand Swami | VS 1875, Monday, 4th of Ashadh (July 1818 or July 1819) | 24 page blocks | 23 | 3 |
 | Vachanamrut (VA) | talks of Swaminarayan set down by four monks | discourses dated 1819-1829; earliest dated copy reported 1832 | 274 discourses | 258 | 18 |
+| Vivek Chintamani and Panchratna (MV) | Muktanand Swami | Panchratna VS 1878, Shravan sud 2 (1821 or 1822); Vivek Chintamani VS 1882, Thursday, 11th of a dark half (probably 1 Jun 1826) | 70 page blocks | 70 | 0 |
 | Lilachintamani (LC) | Lakshmiram Shambhuram | from VS 1882 on; finish date uncertain | 34 page blocks | 6 | 84 |
 | Avatar Chintamani (AC) | Nishkulanand Swami | undated; within the author's lifetime | 1 poem | 1 | 0 |
 | Hari Smruti (HS) | Nishkulanand Swami | undated; within the author's lifetime | 7 chapters | 6 | 13 |
 | Hari Vicharan (HV) | Nishkulanand Swami | undated; within the author's lifetime | 8 chapters | 6 | 2 |
 | Premanand's minor works (PM) | Premanand Swami | undated; within the author's lifetime | 17 page blocks | 15 | 7 |
+| Dharmakhyan (DH) | Muktanand Swami | VS 1885, Shravan sud 3 (13 Aug 1828 or 2 Aug 1829) | 165 page blocks | 147 | 19 |
 | Satsangijivan (SJ) | Shatanand Muni | by 1829-31 (text says it was finished within a year of the death) | 328 chapters | 260 | 119 |
 | Bhaktachintamani (BC) | Nishkulanand Swami | VS 1887 (1830) | 164 chapters | 87 | 278 |
 | Gopalanand Swami's talks (GV) | talks of Gopalanand set down by Chaitanyanand and others | talks before 1852; first printed 1904 | 17 page blocks | 7 | 47 |
@@ -95,11 +98,11 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 
 Each work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters.
 
-Not read, or searched by keyword only: 24 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+Not read, or searched by keyword only: 23 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
 
 ### 3.3 Limits of the texts
 
-- **Most of what was read comes through one publisher.** 2,122 of 3,014 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,526 of 2,187 episodes are known here only from these editions.
+- **Most of what was read comes through one publisher.** 2,122 of 3,036 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,526 of 2,190 episodes are known here only from these editions.
 - **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts.
 - **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
 - **Some statements thought to be early are not in the earliest text.** See section 4.3 on Akha and Piplana.
@@ -110,15 +113,15 @@ Not read, or searched by keyword only: 24 bodies of material in `02_census/unrea
 
 | | Strict rule (lower bound) | Permissive rule (upper bound) |
 |---|---|---|
-| Distinct episodes | 2,187 | 2,296 |
-| Acts credited to Swaminarayan | 1,680 | 1,776 |
+| Distinct episodes | 2,190 | 2,318 |
+| Acts credited to Swaminarayan | 1,683 | 1,789 |
 | Acts credited to disciples | 231 | 243 |
-| Experiences credited to his influence | 139 | 139 |
-| Other beings or persons | 137 | 138 |
+| Experiences credited to his influence | 137 | 139 |
+| Other beings or persons | 139 | 147 |
 
-These are episodes tied to a person or an occasion. A further 654 general statements ("thousands went into trance") are kept apart. 1,768 episodes (81%) are told by one work only, 419 by two or more, and 152 by three or more.
+These are episodes tied to a person or an occasion. A further 677 general statements ("thousands went into trance") are kept apart. 1,771 episodes (81%) are told by one work only, 419 by two or more, and 154 by three or more.
 
-In the earliest work that tells each episode, 698 are private experiences, 384 claims of knowledge, 500 public events within natural variation, 574 claims that would conflict with known limits, and 31 no wonder at all.
+In the earliest work that tells each episode, 701 are private experiences, 384 claims of knowledge, 500 public events within natural variation, 574 claims that would conflict with known limits, and 31 no wonder at all.
 
 ### 4.2 Who saw it (Q4)
 
@@ -128,15 +131,15 @@ In the earliest work that tells each episode, 698 are private experiences, 384 c
 | Author saw an object or trace | 1 |
 | Author names an informant | 158 |
 | Speech and acts told, source not said | 1,702 |
-| Crowd | 155 |
+| Crowd | 158 |
 | Repeats an older work, or unknown | 91 |
 
-1,598 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+1,599 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
 
 | Demand | Episodes left |
 |---|---|
-| All episodes, strict rule | 2,187 |
-| Something public or physical is claimed (A3 or A4) | 1,124 |
+| All episodes, strict rule | 2,190 |
+| Something public or physical is claimed (A3 or A4) | 1,125 |
 | … by an author who was there or saw a trace | 36 |
 | … and it would conflict with known limits (A4) | 11 |
 | … and the work was finished by about 1848 | 2 |
@@ -162,7 +165,7 @@ The eleven that reach the fourth step were each opened and read again:
 | Case | Occasion | The wonder | Missing observation |
 |---|---|---|---|
 | D01 Mass samadhi at Ahmedabad, tested by pulse, fire and blade | probable event | unexplained observation as described | A named examiner, breathing tested, duration, wounds described |
-| D02 Muktanand's doubt and the trance of Santdas | probable event | uncertain report | Muktanand's own account |
+| D02 Muktanand's doubt and the trance of Santdas | probable event | uncertain report | The test in Muktanand's own words |
 | D03 Ladkibai cries out "I am burning" | probable event | private experience | (no physical wonder claimed) |
 | D04 Simultaneous presence at Akha and Piplana | probable event | uncertain report | The hour at both places by one clock |
 | D05 Salt water in the Rann tastes sweet | probable event | unexplained observation in the first-person account | One sample tasted by two people, or twice at one spot |
@@ -188,9 +191,9 @@ The eleven that reach the fourth step were each opened and read again:
 
 All 24 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
-**Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. That trances of this kind happened in public near him is probable.
+**Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. That trances of this kind happened in public near him is probable.
 
-**Muktanand and Santdas (D02).** Muktanand, the senior disciple, objected openly to the trances and is said to have felt Santdas's hands and feet and found no pulse. Swaminarayan chose the subject, a man already known for trances. In the older telling the test did not settle the matter: Muktanand gave way after a vision of his own. His own account of the examination was not found. His other works remain largely unread, so this search is not finished.
+**Muktanand and Santdas (D02).** Muktanand, the senior disciple, objected openly to the trances and is said to have felt Santdas's hands and feet and found no pulse. Swaminarayan chose the subject, a man already known for trances. In the older telling the test did not settle the matter: Muktanand gave way after a vision of his own. What does Muktanand himself say? His *Dharmakhyan*, finished in Swaminarayan's lifetime and read here in full, is a long testimony for the trances: pulse and breath stop, bodies are still as wood and stone, and this comes "only by the grace of Shri Hari; there is no strength of practice in it" (100). It names no subject and no examiner, and it does not say "I saw". It is silent on his own doubt, on Santdas and on any test. And it reports, as the Satsangijivan (2.8) does in closely parallel words, that Swaminarayan taught some followers to contract and release pulse and breath at will and had them practise it (108). So the best-known sceptic did become a convinced witness. The test that is said to have convinced him rests on others.
 
 **Ladkibai (D03).** Swaminarayan himself tells this in a discourse dated 23 December 1819, as something recent: a woman in trance saw a very great light, screamed and said that she was burning. The date is that of the talk; the trance is undated. He offers it as a lesson, not as a wonder. No burn or test is mentioned.
 
@@ -208,7 +211,7 @@ All 24 cases fail the fifth condition or leave it open, because at least one ord
 
 **Announced deaths (D21).** More than twenty followers are said to have named the day of their death. The best case is Panbai of Memka, told by her son, who heard her say it three days before. In the three cases told most fully, fever or illness is mentioned too. The corpus also keeps misses: one advertised death did not come, and one man named noon and died at dawn. No announcement was found in a paper written before a death.
 
-**Trances examined (D19) and coals (D20).** At least seven works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. In 1854 Premanand wrote that Swaminarayan taught followers to draw in pulse and breath at will (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). He credited this to grace. It is still a statement, from within, that the state could be taught. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
+**Trances examined (D19) and coals (D20).** At least seven works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. Three disciples write that Swaminarayan taught followers to draw in pulse and breath at will: Muktanand (*Dharmakhyan* 108–109), the Satsangijivan (2.8.36–44) and Premanand in 1854 (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). The first two depend on each other. All three credit the trances to grace. These are still statements, from within, that the state could be taught and practised, and that in it a cut or a burn was not felt. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
 
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
@@ -241,17 +244,17 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 39.7% of all reports. 1,826 of 2,187 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 39 of 73 links between accounts are unknown, 33 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 382 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 39.4% of all reports. 1,829 of 2,190 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 46 of 85 links between accounts are unknown, 38 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 382 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 
-For the 152 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
+For the 154 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
 
-This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 342 episodes, 52 move up, 62 move down and 228 stay. Only when the strongest of all later versions is taken do more go up (66) than down (45). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur and Akha and Piplana.
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 342 episodes, 53 move up, 61 move down and 228 stay. Only when the strongest of all later versions is taken do more go up (67) than down (44). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
 ### 5.4 Selection and failures
 
-The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 506 notes of doubt, 397 of accusation, 347 of failure, 417 of illness and 217 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 511 notes of doubt, 403 of accusation, 348 of failure, 419 of illness and 217 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
 
 ### 5.5 Could the whole be stronger than its parts?
 
@@ -267,10 +270,10 @@ A Bayesian figure is not given. The answer would be set by three numbers nobody 
 |---|---|---|
 | T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
 | T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: 71% |
-| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 52 up and 62 down on the coarse scale |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 53 up and 61 down on the coarse scale |
 | T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
 | T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
-| T6 | Fewer than 10% of episodes have a participant's own account | Held: 80 of 2,187 (3.7%) |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: 80 of 2,190 (3.7%) |
 | T7 | No prediction survives in a record written before the outcome | Held in what was read |
 
 T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
@@ -302,9 +305,9 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 ## 8. The two strongest arguments
 
-**For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
+**For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 1,923 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,182 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 
@@ -327,13 +330,13 @@ Any of these would lower it further: an early manuscript of Bhaktachintamani 55 
 
 ## 10. Limitations
 
-1. **Incomplete reading.** The materials listed as unread include works by three contemporaries: Muktanand, Brahmanand and Nityanand.
+1. **Incomplete reading.** The materials listed as unread include works by three contemporaries: Brahmanand, Nityanand and, in part, Muktanand.
 2. **Printed editions, not manuscripts.** Later changes may have gone unnoticed.
 3. **An AI read the texts.** Old Gujarati, Braj and Sanskrit were read without a philologist. Quotations are checked for presence, not for sense, except where a page image or second version is named.
 4. **Coding is a judgment.** The second reader agreed on the kind of claim in 52 of 59 reports, but both readers are models of one family.
 5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
 6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
-7. **Dates.** Only 300 of 2,187 episodes carry a year, and 51 a day that could be computed.
+7. **Dates.** Only 300 of 2,190 episodes carry a year, and 51 a day that could be computed.
 8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
 
 ## 11. Conclusion

@@ -18,7 +18,7 @@ v['b_p67']=n(int(K['events by best proximity P6'])+int(K['events by best proximi
 v['named_w']=n(K['events with at least one named person in a witness role'])
 v['f_a34'],v['f_p1'],v['f_a4'],v['f_early']=[n(F[i]['events left']) for i in range(1,5)]
 v['passages']=n(len(PS));v['zero']=n(sum(p['zero_findings']=='yes' for p in PS));v['quotes']=n(len(A)+len(N)+len(G))
-rd=[w for w in WC if any(p['work']==w for p in PS)];v['works_read']=str(len(rd));v['unread_n']=str(len(UN))
+rd=[w for w in WC if any(p['work']==w for p in PS)];v['works_read']=str(len(rd));v['unread_n']=str(sum(not r['coverage_so_far'].startswith('READ in full') for r in UN))
 v['one_pub']=n(K['attestations read in editions of one modern publisher']);v['one_pub_ev']=n(K["events known only through that publisher's editions"]);v['top3']=K['share of attestations in the three largest works'];v['late_only']=n(K['events first appearing only in later works'])
 top=max(L,key=lambda r:int(r['events lost without it']));v['loo_max']=n(top['events lost without it']);v['loo_w']=WC[top['work']]['short_title']
 d=C(r['versions_disagree'] for r in V);v['t2_yes']=n(d['yes']);v['t2_pc']=pc(d['yes'],d['yes']+d['no'])
@@ -47,7 +47,7 @@ unit={'BC':'chapters','SJ':'chapters','VA':'discourses','PP':'chapters','HS':'ch
 for w in sorted(rd,key=lambda w:(int(WC[w]['ce_from']),w)):
     p=[x for x in PS if x['work']==w];o.append(f"| {WC[w]['short_title']} ({w}) | {WC[w]['author']} | {WC[w]['date_text']} | {len(p)} {unit.get(w,'page blocks')} | {sum(x['zero_findings']=='yes' for x in p)} | {sum(a['work']==w for a in A)} |")
 v['coverage_table']='\n'.join(o)+f"\n\nEach work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters."
-miss={'D01':'A named examiner, breathing tested, duration, wounds described','D02':"Muktanand's own account",'D03':'(no physical wonder claimed)','D04':'The hour at both places by one clock','D05':'One sample tasted by two people, or twice at one spot','D06':'Who felt for pulse and breath, and for how long','D07':'Any observer of the breathing','D08':'A test of death','D09':'Substance, dose and an unaffected witness','D10':'A record of the prediction before the return','D11':'The hands on the next day, the heat and the time of contact','D12':'Dates and numbers of deaths','D13':'A hearer outside the family, and the state of the sky','D14':'A date that fits the appointment','D15':'A full search before the trance, a watch during it','D16':'Someone watching the plate','D17':'An outside witness; the place where he was at that hour','D18':'An examination; a physician\'s notes','D19':'Heart sounds, breath, duration','D20':'The skin afterwards','D21':'A dated note made before a death','D22':'A check of what the man already knew','D23':'A second place of observation','D24':'Another witness on board'}
+miss={'D01':'A named examiner, breathing tested, duration, wounds described','D02':"The test in Muktanand's own words",'D03':'(no physical wonder claimed)','D04':'The hour at both places by one clock','D05':'One sample tasted by two people, or twice at one spot','D06':'Who felt for pulse and breath, and for how long','D07':'Any observer of the breathing','D08':'A test of death','D09':'Substance, dose and an unaffected witness','D10':'A record of the prediction before the return','D11':'The hands on the next day, the heat and the time of contact','D12':'Dates and numbers of deaths','D13':'A hearer outside the family, and the state of the sky','D14':'A date that fits the appointment','D15':'A full search before the trance, a watch during it','D16':'Someone watching the plate','D17':'An outside witness; the place where he was at that hour','D18':'An examination; a physician\'s notes','D19':'Heart sounds, breath, duration','D20':'The skin afterwards','D21':'A dated note made before a death','D22':'A check of what the man already knew','D23':'A second place of observation','D24':'Another witness on board'}
 sh=lambda s:re.split(r' \(|;|, plausible',s)[0].strip()
 o=['| Case | Occasion | The wonder | Missing observation |','|---|---|---|---|']+[f"| {r['case_id']} {r['title']} | {sh(r['occasion_status'])} | {sh(r['anomaly_status'])} | {miss[r['case_id']]} |" for r in AD]
 v['case_table']='\n'.join(o)+'\n\nAll 24 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.'
@@ -58,3 +58,12 @@ t=open('06_paper/PAPER.src.md',encoding='utf8').read();used=set(re.findall(r'{{(
 t=re.sub(r'{{(\w+)}}',lambda m:v[m[1]],t);open('06_paper/PAPER.md','w',encoding='utf8').write(t)
 json.dump(v,open('06_paper/paper_numbers.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 print(len(t.split()),'words; unused',set(v)-used)
+# html and docx
+css='''body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:17px/1.6 Georgia,"Noto Serif Gujarati",serif;color:#1c1c1c;background:#fff}
+h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:2.4rem;border-bottom:1px solid #ddd;padding-bottom:.2rem}
+table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,"Noto Sans Gujarati",sans-serif;margin:1rem 0}td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left;vertical-align:top}th{background:#f4f4f2}
+a{color:#0b57a4}code{font-size:.88em}@media(prefers-color-scheme:dark){body{background:#161616;color:#e6e6e6}th{background:#242424}td,th{border-color:#3a3a3a}h2{border-color:#3a3a3a}a{color:#8bbcf0}}'''
+open('06_paper/paper.css','w').write(css)
+for out,extra in(('PAPER.html',['--standalone','--embed-resources','--css','06_paper/paper.css','--toc','--toc-depth=2','--metadata','pagetitle=Did Swaminarayan perform an act beyond the known limits of nature?']),('PAPER.docx',['--toc','--toc-depth=2'])):
+    subprocess.run(['pandoc','06_paper/PAPER.md','-f','gfm','-o','06_paper/'+out,*extra],check=True)
+os.remove('06_paper/paper.css')

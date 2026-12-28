@@ -10,6 +10,10 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "B8" [label="B8\nNirgundas, talks talk 432\nVS 1941 (1885)"];
 "B9" [label="B9\nPrasadanand, Vicharan Lilamrut part 2, vishram 85\nVS 1936 (1880)"];
 "B10" [label="B10\nVasudevcharandas, Haricharitra Chintamani kiran 109\nc.1870"];
+"B11" [label="B11\nPrasadanand, Vicharan Lilamrut part 1\nVS 1936 (1880)"];
+"B12" [label="B12\nNirgundas, talks \nVS 1941 (1885)"];
+"B6" -> "B12" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"B5" -> "B11" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "B1" -> "B2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "B1" -> "B3" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "B2" -> "B8" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];

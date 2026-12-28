@@ -1,19 +1,29 @@
 case_id,from,to,state,reason
-D01,A1,A8,partly dependent,"Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds repetition, cutting and mind-reading."
+D01,A9,A3,unknown,Two and a half to three and a half years apart: a senior disciple and an outsider's memorandum. Both speak of trance around him; only the second speaks of wounds.
+D01,A1,A8,partly dependent,"Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds mind-reading."
 D01,A1,A2,unknown,Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering.
 D01,A1,A3,unknown,"Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible."
 D01,A3,A7,unknown,Later outsider; source not given.
+D02,B13,B14,unknown,Both give Ramanand's word as what settled the doubt. Neither names a source.
+D02,B7,B9,dependent,"Same subjects in the same order: grace not practice, control of breath, rows of people, five or six postures, wood and stone, lengths up to four months, forced return, lists of worlds seen, ripe and unripe, techniques, entry into other bodies. One follows the other, or both follow a common draft. The direction is not settled."
+D02,B7,B1,unknown,Both tell of Kalvani. Muktanand's book has nothing of the Meghpur test.
 D02,B1,B3,dependent,Modern insertion retells the older scene.
 D02,B1,B5,unknown,Theme only.
 D02,B2,B1,unknown,Same place and quarrel. BH confirms the quarrel and is silent on the test.
+D03,C1,C4,dependent,Retelling of the recorded discourse.
+D03,C1,C5,unknown,Same name; no shared scene.
 D03,C1,C2,unknown,Same name only.
 D03,C1,C3,unknown,Same name only.
+D04,A10,A12,dependent,The editors' footnote cites the Harililakalpataru.
+D04,A10,A11,unknown,"Different hosts, length and way of discovery."
 D04,BHP,A3,dependent,"Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन."
 D04,A3,A4,unknown,"Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read."
 D04,A1,A2,dependent,Translation with an addition.
 D04,A1,A5,partly dependent,"HL 1.2–1.3 lists the Satsangijivan, Harililakalpataru and Haridigvijay among its sources."
 D04,A3,A5,partly dependent,Listed as a source in HL 1.2–1.3.
 D04,A4,A5,partly dependent,Listed as a source in HL 1.2–1.3.
+D05,B6,B12,partly dependent,Same companion and same idea of river streams in the sea.
+D05,B5,B11,unknown,Both speak of a sweet vein or stream in the salt sea; wording differs.
 D05,B1,B2,partly dependent,"Same author, same book; one memory told twice with different details."
 D05,B1,B3,partly dependent,"Same sequence (last water given to a stranger, re-tasting, meeting with Ramanand), but the thirsty person is changed."
 D05,B2,B8,dependent,"Same phrases: like Ganges water, 'how can salt water be drunk?', the salute by a being in the water."
@@ -50,8 +60,10 @@ D18,E5,E6,dependent,Long verbatim runs in chapters 99–100.
 D18,E1,E2,unknown,"Two poets of the same circle writing within a year of the death. They share the preparation, posture, omens and sky-cars, and part ways on illness and body."
 D18,E2,E10,partly dependent,"Same scheme of omens, posture, light and vanishing in a later Sanskrit epic of the movement."
 D18,E1,E7,partly dependent,"Farewell speech, omens, date and hour follow E1; the impossible name in the list is in E1 as well (BC 160.28)."
+D19,C8,C9,dependent,The same teachings in the same order. Direction not settled.
+D19,C8,C6,unknown,"Same skill in other words, a generation of writing apart; both authors belonged to the circle at Gadhada."
 D19,C6,C4,unknown,Two authors who knew the monks concerned both name the drawing-in of the pulse as a skill.
-D19,T3,T4,partly dependent,"The same place, host, order of tests and question. The later poem adds repeated testing and more explicit cutting."
+D19,T3,T4,partly dependent,"The same place, host, order of tests and question. The repeated search and the cutting are in both."
 D19,T2,T3,unknown,Different places; one circle of authors.
 D19,T1,T5,unknown,"No shared wording. Same type of scene, different subject, place and testers."
 D19,T1,T6,unknown,No shared wording. In both the examiner is asked to pronounce him dead or alive.

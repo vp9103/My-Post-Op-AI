@@ -28,6 +28,7 @@ In the trance he gave, a person could be burned with live coals and feel nothing
 | B6 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.44 | by 1829–31 | P5 | crowd reported without individual accounts | Ahmedabad: opponents use fire and small blades (see D01). |
 | B7 | [Outside record](../03_database/external_records.jsonl) Bombay Courier, 24 Aug 1822 (EXT001) | dated 9 Jan 1822 | P4 | independent source on an observable component | Local people tell an outsider that during 'Sumadhee' 'no wound or infliction produces the slightest effect, or pain'. No instance is described. |
 | B8 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.68 (vol. 3 p. 310) | VS 1914–c.1927 (1858–c.1870) | P4 | narrator attributes speech to a participant | He offers coals of khair wood as the way to tell true samadhi from sham. |
+| B9 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 386 (pp. 362–363) | VS 1941 (1885) | P4 | source relationship unknown | Ahmedabad scholars ask if trance frees one from bodily feeling. He puts Gopalanand into trance and lays burning coals on his hands. They say that he is not in the body. Nothing on the skin. |
 
 ### Original wording
 

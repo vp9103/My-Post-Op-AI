@@ -28,15 +28,15 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C08 | Numbers of people around him fell into deep trances in the first years after 1802, some publicly. | **probable event** | D01, D02, D07, D19; EXT001, EXT018, EXT020 | The best-supported extraordinary element of the whole record. |
+| C08 | Numbers of people around him fell into deep trances in the first years after 1802, some publicly. | **probable event** | D01, D02, D07, D19; SS 24 (1818 or 1819); EXT001, EXT018, EXT020 | The best-supported extraordinary element of the whole record. |
 | C09 | Ladkibai entered a trance and cried out that she was burning. | **probable event** | D03; Vachanamrut Gadhada I-25 | He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed. |
 | C10 | A trance could be induced at his look or word. | **probable event** | D01, D19 | Consistent with suggestion and expectation; also reported of others (EXT018, comparators). |
 | C11 | Some people in trance were examined and no pulse could be felt. | **probable event** | D01, D19; NG pp. 74-75 | At least seven works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner's own statement. |
 | C12 | In those people the circulation had stopped. | **unexplained observation** | D01, D19 | Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described. |
 | C13 | Pulse experts and hostile men at Ahmedabad tested people in trance by touch, fire and blade. | **uncertain report** | D01; SJ 2.44 | No name, no exact date, no statement from any of them. BC 49 does not describe this gathering. |
 | C14 | Sachchidanand was without breath for three days. | **uncertain report** | D07; BC 134 | One line, no observer. He had long trances: that is probable. |
-| C15 | Muktanand opposed the trances and was won over by the trance of Santdas. | **probable event** | D02 | Opposition and change of mind are told by many. No account in his own words found. |
-| C16 | Premanand writes that he taught followers to withdraw pulse and breath at will. | **established fact** | HK 37.44-63 (1854), page images read | The statement is established. It describes a skill he taught, and credits it to grace. |
+| C15 | Muktanand opposed the trances and was won over by the trance of Santdas. | **probable event** | D02 | Opposition and change of mind are told by many. His own book, the Dharmakhyan (1828 or 1829), praises the trances and mentions neither. |
+| C16 | Muktanand, the Satsangijivan and Premanand write that he taught followers to withdraw pulse and breath at will. | **established fact** | DH 108-109 (1828 or 1829); SJ 2.8.36-44; HK 37.44-63 (1854), page images read | That they write so is established. The first two texts depend on each other. All credit the trances to his grace. |
 | C17 | Hot coals were laid on people in trance who gave no sign. | **probable event** | D20 | At least one version has the limb burnt (HLK 8.32): insensibility, not immunity. |
 
 ## Public and physical wonders

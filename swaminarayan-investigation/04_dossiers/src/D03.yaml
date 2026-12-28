@@ -12,7 +12,12 @@ attestations:
 - {ref: C1, work: VA, loc: "Gadhada I-25, ¶2", prox: P3, basis: part, says: "First-person report by the man who induced the trance, taken down by the compilers.", q: "અને હમણાં અમે એક હરિભક્તને સમાધિ કરાવી હતી તે તેને તેજ અતિશય દેખાણું; તે તેજને જોઈને ચીસ પાડવા માંડી ને કહ્યું જે, ‘હું બળુ છું.’", tr: "Recently we had caused a devotee to go into samadhi, and very great light appeared to that person, who, seeing the light, began to scream and said: 'I am burning.'"}
 - {ref: C2, work: RJ, loc: "talk 103", page: "p. 184", prox: P4, basis: attrib, says: "A Ladkibai story in a family tradition written down some seventy years later; identity with C1 not established."}
 - {ref: C3, work: HCS, loc: "12.22.12", page: "vol. 5 p. 130", prox: P4, basis: unknown, says: "A Ladkibai who sees attackers in trance and tells nobody. Probably another person."}
+- {ref: C4, work: HCS, loc: "21.20.13–23", page: "vol. 8 p. 600", prox: P6, basis: repeat, says: "The discourse retold by a later compiler, who was one of the scribes of the talks. The first devotee is not named at the start; the scream about burning and the second trance follow. Nothing is said of a mark on the body."}
+- {ref: C5, work: NG, loc: "talk 27", page: "pp. 75–76", prox: P4, basis: unknown, says: "Ladkibai is told of a planned marriage and begins to draw in pulse and breath in order to die; Swaminarayan holds her back. The text treats it as something a person does.", q: ["એણે નાડી-પ્રાણ ખેંચીને દેહ મૂકવા માંડ્યો"], tr: ["She began to leave the body by drawing in pulse and breath."]}
+- {ref: C6, work: MJ, loc: "talk 32", page: "pp. 75–76", prox: P4, basis: attrib, says: "After Swaminarayan's death Ladkiba, in trance, brings the monk Mulji a summons from him. Mulji, who had taken a purge, dies that evening."}
 edges:
+- {from: C1, to: C4, state: D, why: "Retelling of the recorded discourse."}
+- {from: C1, to: C5, state: U, why: "Same name; no shared scene."}
 - {from: C1, to: C2, state: U, why: "Same name only."}
 - {from: C1, to: C3, state: U, why: "Same name only."}
 setting: "Discourse: Posh sud 7, VS 1876 = 23 December 1819, Gadhada, Dada Khachar's court (Kathi chief, Gohilwad). Event: 'recently'; place not stated."

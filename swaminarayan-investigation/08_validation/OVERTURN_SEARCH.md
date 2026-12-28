@@ -18,10 +18,11 @@
 1. **The sweet water.** The man who drank it wrote it down himself. A fresh-water vein explains it, and two later tellings say so, but nobody has shown that one was there on that day.
 2. **The physician at Vadtal.** If a real examiner said "I can bring back a man from a faint, but not from this", something unusual was before him. His own words, if they exist on paper, would matter.
 3. **Panbai's sister.** The son who sat by the deathbed tells that his aunt, in another town, announced the death to a room of women that same night. How that part reached him is not said. If one of those women left an account, the case would become much stronger.
-4. **The unread books.** Three works by contemporaries (Muktanand, Nityanand, Brahmanand) and the letters are mostly unread. A finding there is possible.
+4. **The unread books.** Works by two contemporaries (Nityanand, Brahmanand), part of Muktanand's and the letters are mostly unread. A finding there is possible.
 
 ## What moved during the search
 
+- Muktanand's *Dharmakhyan* and *Satsang Shiromani* were found late, in files already downloaded or on the same site, and read. The *Satsang Shiromani* moves the first dated mention of trances around Swaminarayan back to July 1818 or July 1819. The *Dharmakhyan* is a former doubter's testimony for the trances. It also says that drawing in pulse and breath was taught and practised. Neither tells of a test.
 - Test T1 failed: the main early poem claims mostly outward events, not visions.
 - The view that stories grow with time did not hold on the fairer measure (paper, section 5.3). It had been listed among the reasons against the wonders. It is no longer used as a general reason.
 - One saying had been credited to Swaminarayan that the text gives to the monk Adharanand (ERR17). It was removed from the case against.

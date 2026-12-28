@@ -18,6 +18,7 @@ attestations:
 - {ref: B6, work: SJ, loc: "2.44", prox: P5, basis: crowd, says: "Ahmedabad: opponents use fire and small blades (see D01)."}
 - {ref: B7, work: EXT, loc: "Bombay Courier, 24 Aug 1822 (EXT001)", written: "dated 9 Jan 1822", prox: P4, basis: external, says: "Local people tell an outsider that during 'Sumadhee' 'no wound or infliction produces the slightest effect, or pain'. No instance is described."}
 - {ref: B8, work: HCS, loc: "6.68", page: "vol. 3 p. 310", prox: P4, basis: attrib, says: "He offers coals of khair wood as the way to tell true samadhi from sham.", q: "ખેરના લાકડાંનાં અંગારાને શરીર ઉપર મૂકવામાં આવે, છતાં થોડીએ પીડા જેને ન જણાય.", tr: "Even if coals of khair wood are laid on the body, one who feels not the least pain."}
+- {ref: B9, work: NG, loc: "talk 386", page: "pp. 362–363", prox: P4, basis: unknown, says: "Ahmedabad scholars ask if trance frees one from bodily feeling. He puts Gopalanand into trance and lays burning coals on his hands. They say that he is not in the body. Nothing on the skin."}
 edges:
 - {from: B1, to: B2, state: U, why: "Both have a Muslim ruler in Sorath, a mass trance and one coal. The town, the tester, the reason and the injury differ. They may be one event retold or two."}
 - {from: B1, to: B3, state: U, why: "The coal that dies on the skin is common to both; subject, place and testers differ."}

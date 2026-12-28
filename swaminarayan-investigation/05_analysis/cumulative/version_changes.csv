@@ -8,8 +8,8 @@ n,event_id,versions_disagree,details,direction_of_wonder_later_vs_earliest,reaso
 7,EV.gl.011,yes,means,stronger,"GL has juice missing the vat; HCS has it spouting skyward, AV climbing the bullocks' horns.",,
 8,EV.gv.048,yes,place+means,stronger,"SV sets it at Loj, HLK at Phaneni; HLK adds thought-reading and avatars merging beyond GV.",yes,same
 9,EV.sj_2.021,yes,person+outcome,stronger,"SJ's brother-in-law sees prophets, AV's minister sees hell and heaven; HLK adds group trance and ruler's belief.",,
-10,EV.sj_2.011,yes,means+number+sequence,stronger,"SJ: hot oil, five days stuck; AV: boiling water, three days. HLK adds distant control of Meghjit's breath.",,
-11,EV.sj_2.025,yes,time+outcome,stronger,SJ: flute-playing Krishna for two ghatis; AV: Krishna with eight queens for about four hours.,,
+10,EV.dh.184,yes,means+number+sequence,stronger,"SJ: hot oil, five days stuck; AV: boiling water, three days. HLK adds distant control of Meghjit's breath.",,
+11,EV.dh.183,yes,time+outcome,stronger,SJ: flute-playing Krishna for two ghatis; AV: Krishna with eight queens for about four hours.,,
 12,EV.bc_08.055,yes,place+sequence+means,mixed,"SV has Swaminarayan take Ramanand's form with doubts returning, unlike BC; HLK adds trance and Akshardham.",yes,same
 13,EV.hcs_05b.043,yes,place+sequence,same,HCS: goddess halts at the village border; AV: summoned during confrontation after threats.,,
 14,EV.bc_08.063,yes,person+means+outcome,stronger,"BC: Jivubai offers quietly; LC: Amarbai under sword threat, image stretches hand and throws bowl.",,
@@ -42,40 +42,40 @@ n,event_id,versions_disagree,details,direction_of_wonder_later_vs_earliest,reaso
 41,EV.gl.085,yes,person,same,GL has Ratanji and Miyanji carry water; AVK has Dada Khachar find the monk.,,
 42,EV.bc_10.105,yes,place+person+outcome,stronger,"BC has no damage; HLK places it at Gadhali; GP, RJ, NG add a fallen gateway.",,
 43,EV.lc_b.116,yes,means+time,same,"LC: stands and asks, 1871; GP: toe dip, 1870; RJ: after month-bathing vow.",yes,stronger
-44,EV.sj_1.049,no,,stronger,SJ has a dream; HLK has Hanuman appear and vanish with no dream stated.,,
-45,EV.sj_1.052,no,,same,"SJ, BC, HLK, HCS agree on group vision in light and promised birth.",,
-46,EV.sj_1.058,no,,same,"SJ, BC, HCS agree on Ashvatthama's curse and vanishing.",,
-47,EV.sj_1.059,yes,means,same,SJ: Hanuman comes as Bhakti calls during Rama story; BC: Dharma was invoking Ganesh with beads.,,
+44,EV.dh.166,no,,stronger,SJ has a dream; HLK has Hanuman appear and vanish with no dream stated.,,
+45,EV.dh.167,no,,same,"SJ, BC, HLK, HCS agree on group vision in light and promised birth.",,
+46,EV.dh.168,no,,same,"SJ, BC, HCS agree on Ashvatthama's curse and vanishing.",,
+47,EV.dh.169,yes,means,same,SJ: Hanuman comes as Bhakti calls during Rama story; BC: Dharma was invoking Ganesh with beads.,,
 48,EV.sj_1.063,yes,person,stronger,SJ and HLK: Kalidatta alone dreams; BC: the whole group of worshippers receives the dream.,,
-49,EV.sj_1.066,yes,sequence,mixed,"BC has mother wake to a human son first, unlike SJ; HLK adds healings and broken chains, HK only light.",,
+49,EV.dh.171,yes,sequence,mixed,"BC has mother wake to a human son first, unlike SJ; HLK adds healings and broken chains, HK only light.",,
 50,EV.sj_1.070,no,,stronger,"SJ has earthly signs and drums; BC and PP add gods, flower rain, celestial beings.",,
-51,EV.sj_1.073,yes,time+sequence,stronger,"SJ: sixth night; BC, HCS: Ekadashi night. HLK adds flight into sky and gods serving.",,
-52,EV.sj_1.075,no,,same,"SJ and BC agree on visit, naming and predictions; stay length differs only slightly (SJ next day, BC two days).",,
-53,EV.sj_1.079,yes,time+means,stronger,BC adds giant flying attacker and burning glance to SJ; VC has child carried skyward; HCS dates it at a different age.,,
+51,EV.dh.172,yes,time+sequence,stronger,"SJ: sixth night; BC, HCS: Ekadashi night. HLK adds flight into sky and gods serving.",,
+52,EV.dh.173,no,,same,"SJ and BC agree on visit, naming and predictions; stay length differs only slightly (SJ next day, BC two days).",,
+53,EV.dh.174,yes,time+means,stronger,BC adds giant flying attacker and burning glance to SJ; VC has child carried skyward; HCS dates it at a different age.,,
 54,EV.sj_1.080,no,,same,"SJ, BC, HLK and HCS all give one child in twelve forms nursed by Dharma's wives.",,
-55,EV.sj_1.101,yes,person+sequence,stronger,"BC has the son away bathing, HCS has him instructing her; BC and HCS add divine body or heavenly car beyond SJ.",no,stronger
+55,EV.dh.175,yes,person+sequence,stronger,"BC has the son away bathing, HCS has him instructing her; BC and HCS add divine body or heavenly car beyond SJ.",no,stronger
 56,EV.sj_1.107,yes,number+time,same,"SJ says five or six days remain, HCS says seven; HLK has death follow the vision directly.",yes,stronger
 57,EV.sj_1.119,yes,means+outcome,stronger,SJ has boy swim and enemy leave; HLK has Garuda carry him; HK has the demon perish.,,
 58,EV.sj_1.124,yes,time+means+sequence,stronger,"SJ dates it dark eighth, HCS Aso bright eighth; HLK adds gaze repelling Bhairava, HCS adds watching gods.",yes,same
 59,EV.bc_02.048,yes,person+means,stronger,BC has a speaking mountain-man; HCS a silent spearman and god-lit cave; HLK light from his own body.,,
 60,EV.sj_1.127,no,,stronger,HLK adds body outshining the moon and entranced animals to SJ's and BC's austerity.,,
-61,EV.sj_1.128,no,,same,"SJ, BC, HK, HLK and HCS agree the Sun appears in person after or during the austerity.",no,same
+61,EV.dh.176,no,,same,"SJ, BC, HK, HLK and HCS agree the Sun appears in person after or during the austerity.",no,same
 62,EV.sj_1.133,no,,same,"SJ, BC and HCS agree a conch blast clears predators; BC omits SJ's instruction from Nilkantha.",yes,same
 63,EV.bc_02.059,yes,outcome,stronger,"BC sends the yogi to Golok, PP to Akshardham; VC adds open-eyed vision and foreknown death.",,
 64,EV.sj_1.137,yes,time+number+outcome,stronger,"BC has months of rain, HLK has him stop it after three days; BC's cubit of sand exceeds SJ's exposure.",yes,stronger
 65,EV.sj_1.139,yes,means,stronger,"SJ revives by mantra in the ear, HK and VC by look, HLK by name; HK makes him breathless.",,
 66,EV.sj_1.140,yes,means,same,"SJ revives the caster by a look, BC and HCS by mantra.",,
-67,EV.sj_1.142,yes,means,same,"SJ and BC restore colour by mantra, HK by a glance.",,
+67,EV.dh.177,yes,means,same,"SJ and BC restore colour by mantra, HK by a glance.",,
 68,EV.sj_1.144,no,,same,"SJ, BC, HK and HCS all have the banyan wither instantly at Pibaik's spell.",,
-69,EV.sj_1.153,yes,time+sequence,mixed,"SJ has two months of killing, HCS six hours; BC has a labour quarrel; HCS adds vimanas but shortens the slaughter.",yes,stronger
+69,EV.dh.179,yes,time+sequence,mixed,"SJ has two months of killing, HCS six hours; BC has a labour quarrel; HCS adds vimanas but shortens the slaughter.",yes,stronger
 70,EV.sj_1.155,yes,number+means+outcome,stronger,SJ has hundreds killed by royal troops; BC says thousands; HLK has deluded attackers kill each other.,,
-71,EV.sj_1.158,yes,person,same,SJ has a couple watching the stone drink; HK and VC say he was alone.,,
-72,EV.sj_1.159,yes,number,same,"BC says six days unfed, HC five, VC three; the divine feeding is otherwise alike.",,
+71,EV.dh.180,yes,person,same,SJ has a couple watching the stone drink; HK and VC say he was alone.,,
+72,EV.dh.181,yes,number,same,"BC says six days unfed, HC five, VC three; the divine feeding is otherwise alike.",,
 73,EV.va_04.087,yes,means,stronger,"VA and SJ 1.040 give a dream initiation, SJ 2.152 a waking one; SJ 1.040 and BC add bodily marks.",,
 74,EV.bc_03.032,no,,same,"BC, HK, HCS and VC agree he describes unseen Ramanand through Muktanand's meditation.",,
 75,EV.sj_1.189,no,,same,"SJ, BC and HK agree on collapse, extraordinary speed and crossing the flooded Ozat.",,
 76,EV.sj_1.208,no,,same,"SJ, BC and HLK agree he leaves the body in samadhi; BC adds prior announcement.",,
-77,EV.sj_2.007,yes,time,stronger,"BC places it in spring, BH on Janmashtami; BC widens SJ's Brahmins to a crowd, HLK adds successive forms.",,
+77,EV.dh.182,yes,time,stronger,"BC places it in spring, BH on Janmashtami; BC widens SJ's Brahmins to a crowd, HLK adds successive forms.",,
 78,EV.bc_04.013,no,,stronger,BC has Mulji die after seeing him; HCS and VC have Swaminarayan draw out or take the soul.,,
 79,EV.bc_04.021,no,,same,"BC, BH, HCS, VC and NG agree salt water turned sweet briefly; later side figures do not change the core.",,
 80,EV.sj_4a.062,yes,time+sequence,stronger,SJ has companions move him and trance end next day; BC and HCS have him left for many days.,,

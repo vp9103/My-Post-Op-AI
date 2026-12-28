@@ -1,0 +1,47 @@
+text_set,work,files,files_95pc_shown,probes,probes_found,percent_found,meaning
+achintyanand,AN,1,0,37,1,2.7,NOT read
+adbhut_kundal,AV,19,18,634,612,96.5,read; pages 1-121 were read in an older scanned edition instead
+aksharanand,AK,2,0,56,10,17.9,NOT read; keyword search
+bc,BC,164,164,1122,1122,100.0,read
+bhumanand,BH,24,24,807,806,99.9,read
+gadhpur_lila,GP,26,26,897,897,100.0,read
+gop_lila,GL,15,15,490,490,100.0,read
+gop_vato,GV,17,17,565,564,99.8,read
+hcc,HC,22,22,731,731,100.0,read
+hcs_01,HCS vol. 1,55,55,1876,1869,99.6,read
+hcs_02,HCS vol. 2,45,45,1521,1520,99.9,read
+hcs_03,HCS vol. 3,55,55,1877,1875,99.9,read
+hcs_04,HCS vol. 4,46,46,1571,1568,99.8,read
+hcs_05,HCS vol. 5,53,53,1792,1792,100.0,read
+hcs_06,HCS vol. 6,37,37,1252,1251,99.9,read
+hcs_07,HCS vol. 7,40,40,1342,1339,99.8,read
+hcs_08,HCS vol. 8,46,46,1548,1546,99.9,read
+hcs_09,HCS vol. 9,40,40,1345,1344,99.9,read
+hcs_10,HCS vol. 10,34,34,1147,1146,99.9,read
+hcs_11,HCS vol. 11,38,38,1272,1268,99.7,read
+hcs_12,HCS vol. 12,43,41,1464,1435,98.0,read to 29.4 (p. 519); pp. 520-655 left out as part of the modern completion; pp. 656-918 read and set apart
+hknc,HK,41,41,1401,1401,100.0,read
+hlk_01,HLK vol. 1,34,34,1179,1179,100.0,read
+hlk_02,HLK vol. 2,50,50,1753,1751,99.9,read
+hlk_03,HLK vol. 3,42,42,1459,1458,99.9,read
+hlk_04,HLK vol. 4,38,38,1304,1303,99.9,read
+lakshmiram,LC,34,34,1131,1131,100.0,read
+moji,MJ,9,9,290,290,100.0,read
+nirgundas,NG,27,27,906,905,99.9,read
+premanand,PM,17,17,569,567,99.6,read
+purushottam_lila,PL,6,0,195,13,6.7,NOT read; keyword search
+ramji,RJ,16,16,512,512,100.0,read
+shukanand,SK,15,15,527,526,99.8,read
+sj_en,SJ (English),327,327,3617,3617,100.0,read
+sj_sa,SJ (Sanskrit),328,2,5372,961,17.9,not read through; opened at recorded passages
+svb,SV (Gujarati and English),28,0,2023,1579,78.1,"read; probes that cross a language change do not match. A line-by-line check found all 4,481 Gujarati and 6,000 English lines"
+va_en,VA (English),274,93,1927,1743,90.5,read; the unmatched first probe of each file is a file heading written by the program
+va_gu,VA (Gujarati),274,2,1553,453,29.2,not read through; opened at recorded passages
+vichran1,VC part 1,34,34,1156,1156,100.0,read
+vichran2,VC part 2,43,43,1485,1482,99.8,read
+vidhatranand,VD,2,0,68,3,4.4,NOT read; keyword search
+vs,shorter poems of Nishkulanand and others,71,70,509,507,99.6,read
+dharmakhyan,DH,165,165,,,,read by the lead model on 28 December after this audit; no probe test was made
+mukt_ss,SS,6,,,,,read by a helper after this audit; reader reports all six files
+mukt_vc,MV,5,,,,,read by a helper after this audit; reader reports all five files
+hl,HL,332,0,,,,NOT read; keyword search and priority chapters

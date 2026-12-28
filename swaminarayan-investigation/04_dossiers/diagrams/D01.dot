@@ -8,6 +8,9 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "A6" [label="A6\nAdbhutanand, talks talk 126\nabout 1877–83"];
 "A7" [label="A7\nOutside record Briggs 1849 (EXT018)\n1849"];
 "A8" [label="A8\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.48.1–49; 4.49\nVS 1912–15 (1855–58)"];
+"A9" [label="A9\nSatsang Shiromani adhyay 24\nfinished July 1818 or July 1819"];
+"A10" [label="A10\nNirgundas, talks talk 236\nVS 1941 (1885)"];
+"A9" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A1" -> "A8" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "A1" -> "A2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A1" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

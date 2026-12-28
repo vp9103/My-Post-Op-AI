@@ -34,6 +34,8 @@ By his will, people passed into a state without pulse or breath, that is, withou
 | C5 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 47.32–40 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | The same sign taken as death. When no pulse is found in Ramanand Swami, the followers weep and burn the body. |
 | C6 | [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) 37.44–63 (scan pp. 448–451) | VS 1911 (1854) | P4 | narrator attributes speech to a participant | The skill described as a lesson. He taught followers 'again and again': the practised could contract and release their own pulse and breath at will, like a tortoise its limbs; in that state a cut to the body gives no pain; with eyes held open and unblinking they draw in the pulse and breath. Premanand adds that none of this was due to method, only to his grace. |
 | C7 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 87 (part 2 p. 431) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | Breath training at Gadhada. Monks take turns to hold the breath while counting a rosary. Nityanand holds it for three rounds and is told not to practise too much. |
+| C8 | [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 108–109 | finished Aug 1828 or Aug 1829 | P4 | narrator attributes speech to a participant | Muktanand, the former sceptic: he taught some to contract and release pulse and breath at will, had them practise, and taught gazing with fixed eyes. In that state the body can be cut or burnt without pain. |
+| C9 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.8.36–44 | by 1829–31 | P4 | narrator attributes speech to a participant | The Sanskrit parallel: some trances were judged unripe and practised again; the drawing-in of pulse and breath was taught, with fixed eyes. |
 
 ### Original wording
 
@@ -88,6 +90,12 @@ By his will, people passed into a state without pulse or breath, that is, withou
 **C7** (Prasadanand, Vicharan Lilamrut vishram 87): પછી પ્રાણાયામ કરીને ત્રણ માળા ફેરવીને શ્વાસ રુંધી શ્વાસ બંધ રાખ્યો.  
 *Then, doing breath-control, he stopped the breath and kept it stopped while he turned the rosary three times.*
 
+**C8** (Dharmakhyan 108–109): નાડી પ્રાણનો સ્વ ઇચ્છાએ, કરે સંકોચ વિકાસ / કોઈકને એમ શીખવે, કરવા તે દૃઢ અભ્યાસ  
+*The contraction and release of pulse and breath at one's own will he teaches to some, to make their practice firm.*
+
+**C9** (Satsangijivan 2.8.36–44): नाडीप्राणाकर्षणं च कांश्चिद्भक्तानशिक्षयत्  
+*And he taught some devotees the drawing-in of pulse and breath.*
+
 ## How the versions differ
 
 The sign is constant: the wrist, and in C1 every pulse point, yields nothing. Breath is mentioned in T6 and T7 only, once by lay visitors and once 'at the nose'. Nobody listens to the chest, waits a stated time, or reports cooling, stiffness, pupils or colour. Hemraj in C1 names the missing sign himself: once the pulse goes the body should turn cold, yet this man was as warm and alert as anyone.
@@ -114,8 +122,10 @@ Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, 
 
 | From | To | State | Reason |
 |---|---|---|---|
+| C8 | C9 | dependent | The same teachings in the same order. Direction not settled. |
+| C8 | C6 | unknown | Same skill in other words, a generation of writing apart; both authors belonged to the circle at Gadhada. |
 | C6 | C4 | unknown | Two authors who knew the monks concerned both name the drawing-in of the pulse as a skill. |
-| T3 | T4 | partly dependent | The same place, host, order of tests and question. The later poem adds repeated testing and more explicit cutting. |
+| T3 | T4 | partly dependent | The same place, host, order of tests and question. The repeated search and the cutting are in both. |
 | T2 | T3 | unknown | Different places; one circle of authors. |
 | T1 | T5 | unknown | No shared wording. Same type of scene, different subject, place and testers. |
 | T1 | T6 | unknown | No shared wording. In both the examiner is asked to pronounce him dead or alive. |
@@ -133,7 +143,7 @@ Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, 
 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
-| Pulse present but not felt | Misses by examiners, more often when they are tense, rushed or not physicians | Trained rescuers missed a pulse in 45% of patients whose systolic pressure was 80 or more (science review, topic A) | C1 and T4 speak of repeated searching; Ramchandra was a physician | Several examiners over many years | plausible for single cases |
+| Pulse present but not felt | Misses by examiners, more often when they are tense, rushed or not physicians | Trained rescuers missed a pulse in 45% of patients whose systolic pressure was 80 or more (science review, topic A) | C1, T3 and T4 speak of repeated searching; Ramchandra was a physician | Several examiners over many years | plausible for single cases |
 | Pulse hidden by breath-holding and straining | Trained subjects; works awake; the wrist pulse goes while the heart continues; the subject recovers at once | C1 and C2 show it in people awake and talking; C4 counts it among yogic skills, and C6 says he taught it, with loss of pain as one of its effects. Wenger and colleagues found that yogis who claimed to stop the heart made pulse and heart sounds vanish by pressure in the chest while the recorded heartbeat went on. In a 2025 study a physician felt no pulse and heard no heart sounds during samadhi while the electrocardiogram stayed normal | Those manoeuvres last seconds to minutes; some stories run to hours. C6 credits grace rather than method, and most subjects in the crowd scenes had no training that is mentioned | How long the pulse was missing, which no text says | positively supported |
 | Deep faint or low blood pressure | Limp, pale, cool; found after fasting, crowding or strong feeling; gradual recovery | Trance at first sight of a revered figure; crowds | Waking at a finger sign, and people standing or sitting upright |  | plausible |
 | Agreement between subject and guide | Subjects wake only for him or for someone he sends | Exactly this is told: Muktanand cannot wake them, a boy sent by Swaminarayan can (AV p. 89) | Does not by itself explain a missing pulse |  | positively supported for the waking |

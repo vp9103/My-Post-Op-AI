@@ -11,15 +11,15 @@ R=[
 ('Followers were beaten, robbed and expelled in several towns.',PE,'D09; works read','Many tellers; no outside record of a particular case found.'),
 ('He was seriously ill more than once, and in his last months was treated and weakened.',PE,'D18; VC, NG, HCS, LC','Told against interest by followers.')]),
 ('Trance (samadhi)',[
-('Numbers of people around him fell into deep trances in the first years after 1802, some publicly.',PE,'D01, D02, D07, D19; EXT001, EXT018, EXT020','The best-supported extraordinary element of the whole record.'),
+('Numbers of people around him fell into deep trances in the first years after 1802, some publicly.',PE,'D01, D02, D07, D19; SS 24 (1818 or 1819); EXT001, EXT018, EXT020','The best-supported extraordinary element of the whole record.'),
 ('Ladkibai entered a trance and cried out that she was burning.',PE,'D03; Vachanamrut Gadhada I-25','He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed.'),
 ('A trance could be induced at his look or word.',PE,'D01, D19','Consistent with suggestion and expectation; also reported of others (EXT018, comparators).'),
 ('Some people in trance were examined and no pulse could be felt.',PE,'D01, D19; NG pp. 74-75','At least seven works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner\'s own statement.'),
 ('In those people the circulation had stopped.',UO,'D01, D19','Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described.'),
 ('Pulse experts and hostile men at Ahmedabad tested people in trance by touch, fire and blade.',UR,'D01; SJ 2.44','No name, no exact date, no statement from any of them. BC 49 does not describe this gathering.'),
 ('Sachchidanand was without breath for three days.',UR,'D07; BC 134','One line, no observer. He had long trances: that is probable.'),
-('Muktanand opposed the trances and was won over by the trance of Santdas.',PE,'D02','Opposition and change of mind are told by many. No account in his own words found.'),
-('Premanand writes that he taught followers to withdraw pulse and breath at will.',EF,'HK 37.44-63 (1854), page images read','The statement is established. It describes a skill he taught, and credits it to grace.'),
+('Muktanand opposed the trances and was won over by the trance of Santdas.',PE,'D02','Opposition and change of mind are told by many. His own book, the Dharmakhyan (1828 or 1829), praises the trances and mentions neither.'),
+('Muktanand, the Satsangijivan and Premanand write that he taught followers to withdraw pulse and breath at will.',EF,'DH 108-109 (1828 or 1829); SJ 2.8.36-44; HK 37.44-63 (1854), page images read','That they write so is established. The first two texts depend on each other. All credit the trances to his grace.'),
 ('Hot coals were laid on people in trance who gave no sign.',PE,'D20','At least one version has the limb burnt (HLK 8.32): insensibility, not immunity.')]),
 ('Public and physical wonders',[
 ('He was present at Akha and Piplana at the same time.',UR,'D04; HD 27.52-62; SJ 2.9','The Sanskrit of SJ 2.9 has him go to one and then the other on the same day; they are about 2.8 km apart.'),

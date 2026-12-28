@@ -35,11 +35,11 @@ for r in c.execute("select * from search where search match 'seawater OR salt' l
 PY
 ```
 
-Identifiers are stable. `AT.` is one report in one book, `EV.` one episode under the strict rule, `EP.` under the permissive rule, `D01` to `D24` are cases.
+`AT.` is one report in one book, `EV.` one episode under the strict rule, `EP.` under the permissive rule, `D01` to `D24` are cases. Report and case numbers do not change. An episode takes the number of its earliest telling, so its number can change when an older book is added; every such change is listed in `03_database/src/event_id_changes.csv`.
 
 ## How to resume
 
-1. Read `02_census/unread_material.csv`. UN07 (Haridigvijay), UN08 (Dharmakhyan) and UN09 (Muktanand's works) have the best chance of changing something.
+1. Read `02_census/unread_material.csv`. UN07 (Haridigvijay), UN19 (two manuscripts in Ahmedabad) and UN20 (letters and drafts) have the best chance of changing something.
 2. Twelve reading blocks were prepared and not read by the time of this version: Purushottam Lila (3), Kutch Lila (3), Aksharanand's talks (4), Vidhatranand (1), Achintyanand (1). The links are in `03_database/src/editions.csv`.
 3. Fetch a book with `code/fetch.sh`, turn it into text with `code/sulekh.py` or `code/ocr_pdf.sh`, cut it with `code/chunk_book.py`.
 4. Read it under `00_protocol/EXTRACTION_MANUAL.md`. Save records in `03_database/extract/`. Test them with `code/check_extract.py`, which compares every quotation with the text.

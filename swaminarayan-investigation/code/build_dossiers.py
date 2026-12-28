@@ -68,7 +68,7 @@ def build(f):
     return c
 BOOKS={'SJ':['text/sj_sa'],'VA':['text/va_gu'],'HL':['text/hl'],'BC':['text/bc'],'HLK':['ch/hlk_*'],'HCS':['ch/hcs_*'],'BH':['ch/bhumanand'],'KL':['ch/kutch_lila'],
  'RJ':['ch/ramji'],'PL':['ch/purushottam_lila'],'NG':['ch/nirgundas'],'AK':['ch/aksharanand'],'VC':['ch/vichran*'],'AV':['ch/adbhut_kundal'],'HC':['ch/hcc'],'LC':['ch/lakshmiram'],
- 'HK':['ch/hknc'],'GP':['ch/gadhpur_lila'],'GL':['ch/gop_lila'],'GV':['ch/gop_vato'],'SK':['ch/shukanand'],'MJ':['ch/moji']}
+ 'HK':['ch/hknc'],'GP':['ch/gadhpur_lila'],'GL':['ch/gop_lila'],'GV':['ch/gop_vato'],'SK':['ch/shukanand'],'MJ':['ch/moji'],'DH':['ch/dharmakhyan'],'SS':['ch/mukt_ss'],'MV':['ch/mukt_vc']}
 _cache={}
 def nz(s): return re.sub(r'[\s\u200b-\u200d\ufeff]+',' ',unicodedata.normalize('NFC',s)).strip()
 def booktext(root,w):

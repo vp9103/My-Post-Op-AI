@@ -4,7 +4,7 @@ Each page gives the original wording, the versions, the people, a dependence dia
 
 | Case | Title | Occasion | Anomaly | Gates 1–6 |
 |---|---|---|---|---|
-| [D01](D01_ahmedabad_samadhi.md) | Mass samadhi at Ahmedabad, tested by pulse, fire and blade | probable event (public trances around Swaminarayan, known to outsiders by January 1822) | unexplained observation as described; no named examiner, and the state described is within what trance and analgesia can produce | pass · fail · fail · fail · fail · undetermined |
+| [D01](D01_ahmedabad_samadhi.md) | Mass samadhi at Ahmedabad, tested by pulse, fire and blade | probable event (public trances around Swaminarayan, told by a senior disciple in 1818 or 1819, known to outsiders by January 1822) | unexplained observation as described; no named examiner, and the state described is within what trance and analgesia can produce | pass · fail · fail · fail · fail · undetermined |
 | [D02](D02_santdas_muktanand.md) | Muktanand's doubt and the trance of Santdas | probable event (Muktanand objected to the trances and later accepted Swaminarayan) | uncertain report; unexplained observation at most | pass · fail · undetermined · fail · fail · pass |
 | [D03](D03_ladkibai.md) | Ladkibai cries out "I am burning" | probable event (best-dated trance report in the corpus) | private experience; nothing physically anomalous is claimed | pass · fail · undetermined · pass · fail · fail |
 | [D04](D04_akha_piplana.md) | Simultaneous presence at Akha and Piplana | probable event (a stay of months at the two villages) | uncertain report; the earliest accessible text does not contain it | pass · fail · fail · fail · fail · pass |

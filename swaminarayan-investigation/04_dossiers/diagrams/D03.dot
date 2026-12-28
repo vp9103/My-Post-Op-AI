@@ -3,6 +3,11 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "C1" [label="C1\nVachanamrut Gadhada I-25, ¶2\ndiscourses 1819–29"];
 "C2" [label="C2\nRamji Sheth, Lilacharitra talks talk 103\nVS 1945 (1888-89) or later; one undated manuscript copy"];
 "C3" [label="C3\nHaricharitramrut Sagar 12.22.12\nVS 1914–c.1927 (1858–c.1870)"];
+"C4" [label="C4\nHaricharitramrut Sagar 21.20.13–23\nVS 1914–c.1927 (1858–c.1870)"];
+"C5" [label="C5\nNirgundas, talks talk 27\nVS 1941 (1885)"];
+"C6" [label="C6\nMonji Bhagat ni Vato talk 32\ndictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)"];
+"C1" -> "C4" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"C1" -> "C5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "C1" -> "C2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "C1" -> "C3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 }

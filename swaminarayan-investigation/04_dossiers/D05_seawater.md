@@ -30,6 +30,8 @@ Brine in the Rann of Kutch became sweet drinking water at his word and turned sa
 | B8 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 432 (p. 384) | VS 1941 (1885) | P6 | repeats another work | Lalji; follows B2 (Ganges water) and adds the re-tasting from B1. |
 | B9 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2, vishram 85 (pp. 400–401) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | A separate event at the tidal river Bhadar: the whole party drinks sweet water, later comers find it salt. Muktanand compares it to 'the Rann of Maliya, for one servant'. |
 | B10 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 109 (p. 471) | c.1870 | P4 | mentions the setting but tells no wonder | Stay with Lalji at Shekhpat with no seawater story. |
+| B11 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1 (p. 139) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | He gives his water to a man; Nishkulanand later nearly dies of thirst; 'the sweet stream that is spoken of in the salt sea has come, drink'. Both drink and fill a gourd; afterwards it tastes salt. |
+| B12 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) (pp. 401–402) | VS 1941 (1885) | P4 | narrator attributes speech to a participant | Devkrishna as companion. Told to look for fresh streams that enter the sea, he tastes salt, walks ten or twenty paces, tastes again and finds it sweet. All drink. Later it is salt. |
 
 ### Original wording
 
@@ -56,6 +58,9 @@ Brine in the Rann of Kutch became sweet drinking water at his word and turned sa
 
 **B6** (Ramji Sheth, Lilacharitra talks talk 9): એ ગંગા-જમુનાની સેરુ તો સ્થિર રહેતી નથી  
 *That vein of Ganga and Jamuna does not stay fixed.*
+
+**B11** (Prasadanand, Vicharan Lilamrut part 1): ખારા સમુદ્રમાં જે મીઠી સેર કહી છે તે આવી.  
+*The sweet stream that is spoken of in the salt sea has come.*
 
 ## How the versions differ
 
@@ -87,6 +92,8 @@ Only one route demonstrably leads back to a participant: Nishkulanand's own. The
 
 | From | To | State | Reason |
 |---|---|---|---|
+| B6 | B12 | partly dependent | Same companion and same idea of river streams in the sea. |
+| B5 | B11 | unknown | Both speak of a sweet vein or stream in the salt sea; wording differs. |
 | B1 | B2 | partly dependent | Same author, same book; one memory told twice with different details. |
 | B1 | B3 | partly dependent | Same sequence (last water given to a stranger, re-tasting, meeting with Ramanand), but the thirsty person is changed. |
 | B2 | B8 | dependent | Same phrases: like Ganges water, 'how can salt water be drunk?', the salute by a being in the water. |

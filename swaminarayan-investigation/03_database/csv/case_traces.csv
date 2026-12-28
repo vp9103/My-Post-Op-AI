@@ -2,7 +2,7 @@ case_id,expected_trace,where,outcome_type,finding
 D01,Statement by a named physician of Ahmedabad,39 text sets by keyword; all works in the coverage table,searched and absent,None.
 D01,Mention in the British press or memoirs,"Bombay Courier, Calcutta Journal, Asiatic Journal, Heber, Gazetteers",searched and found,"The claim, not the test."
 D01,Peshwa or Gaekwad city papers of 1809–10,Pune and Baroda archives,inaccessible archive,Not online.
-D02,Muktanand's own words,"Muktanand Kavya (first volume, keyword search only), SJ Mahatmya ascribed to him, letters quoted in later books",searched and absent,None on this test. Only part of his works was searchable.
+D02,Muktanand's own words,"Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita by keyword; SJ Mahatmya ascribed to him; letters quoted in later books",searched and absent,"His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.'"
 D02,Early manuscript of his songs with a date before 1810,"B.J. Institute, Akshar Bhuvan, Trivedi's survey",inaccessible archive,Catalogue lines only.
 D03,The other participants in the assembly mentioning it,Works in the coverage table,searched and absent,None.
 D03,Early manuscript reading,Dharmaj manuscript 1832 (Trivedi),inaccessible archive,"Described, not seen. Swamini Vato 5/48, 5/139 and 5/236 discuss editing of the record."

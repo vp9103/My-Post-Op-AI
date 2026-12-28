@@ -60,7 +60,7 @@ class UF:
         while s.p[x]!=x: s.p[x]=s.p[s.p[x]]; x=s.p[x]
         return x
     def u(s,a,b): a,b=s.f(a),s.f(b); s.p[max(a,b)]=min(a,b)
-ORDER={c:i for i,c in enumerate('VA SJ BC HS HV AC PP LC HK PM GP GL GV SV HLK HCS HC SK BH AV VC MJ NG PL RJ KL VD AN AK'.split())}
+ORDER={c:i for i,c in enumerate('SS MV VA DH SJ BC HS HV AC PP LC HK PM GP GL GV SV HLK HCS HC SK BH AV VC MJ NG PL RJ KL VD AN AK'.split())}
 def cluster(A,rule):
     """join attestations by the reviewed pair judgements; S = same under the strict rule, P = same under the permissive rule too"""
     u=UF(); ids={r['id'] for r in A}

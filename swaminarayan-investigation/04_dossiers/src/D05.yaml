@@ -20,7 +20,11 @@ attestations:
 - {ref: B8, work: NG, loc: "talk 432", page: "p. 384", prox: P6, basis: repeat, says: "Lalji; follows B2 (Ganges water) and adds the re-tasting from B1."}
 - {ref: B9, work: VC, loc: "part 2, vishram 85", page: "pp. 400–401", prox: P4, basis: attrib, says: "A separate event at the tidal river Bhadar: the whole party drinks sweet water, later comers find it salt. Muktanand compares it to 'the Rann of Maliya, for one servant'."}
 - {ref: B10, work: HC, loc: "kiran 109", page: "p. 471", prox: P4, basis: none, says: "Stay with Lalji at Shekhpat with no seawater story."}
+- {ref: B11, work: VC, loc: "part 1", page: "p. 139", prox: P4, basis: attrib, says: "He gives his water to a man; Nishkulanand later nearly dies of thirst; 'the sweet stream that is spoken of in the salt sea has come, drink'. Both drink and fill a gourd; afterwards it tastes salt.", q: ["ખારા સમુદ્રમાં જે મીઠી સેર કહી છે તે આવી."], tr: ["The sweet stream that is spoken of in the salt sea has come."]}
+- {ref: B12, work: NG, loc: "", page: "pp. 401–402", prox: P4, basis: attrib, says: "Devkrishna as companion. Told to look for fresh streams that enter the sea, he tastes salt, walks ten or twenty paces, tastes again and finds it sweet. All drink. Later it is salt."}
 edges:
+- {from: B6, to: B12, state: PD, why: "Same companion and same idea of river streams in the sea."}
+- {from: B5, to: B11, state: U, why: "Both speak of a sweet vein or stream in the salt sea; wording differs."}
 - {from: B1, to: B2, state: PD, why: "Same author, same book; one memory told twice with different details."}
 - {from: B1, to: B3, state: PD, why: "Same sequence (last water given to a stranger, re-tasting, meeting with Ramanand), but the thirsty person is changed."}
 - {from: B2, to: B8, state: D, why: "Same phrases: like Ganges water, 'how can salt water be drunk?', the salute by a being in the water."}

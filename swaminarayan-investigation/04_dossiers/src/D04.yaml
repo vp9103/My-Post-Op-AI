@@ -19,9 +19,14 @@ attestations:
 - {ref: A7, work: BC, loc: "visits to Akha and Piplana", prox: P4, basis: none, says: "Visits only. The author collects wonders for forty chapters and does not tell this one."}
 - {ref: A8, work: HC, loc: "kiran 109.45–50", page: "p. 471", prox: P4, basis: none, says: "Six months of feeding Brahmins at Piplana, then Akha: told as ordinary visits by a man who had been his attendant."}
 - {ref: A9, work: HK, loc: "", page: "p. 462", prox: P4, basis: none, says: "Visit with no doubling."}
+- {ref: A10, work: HLK, loc: "3.23.6–13; 33–43", page: "vol. 2 pp. 94–96", prox: P7, basis: unknown, says: "In the fullest telling he first asks, 'how can I go to two villages with one form?' Companions urge him to take two, citing Krishna's dance. Visitors then wonder if it is some art of his or a dream, and walk back twice to check.", q: ["એકરૂપથી હું બે ગામમાં કેવી રીતે જઈ શકું ?"], tr: ["How can I go to two villages with one form?"]}
+- {ref: A11, work: NG, loc: "", page: "p. 427", prox: P4, basis: unknown, says: "A third version: not two groups of hosts but a brother and a sister. One meal in each village; only the two of them know it was double."}
+- {ref: A12, work: SK, loc: "Lokmangal namavali", page: "p. 264", prox: P6, basis: repeat, says: "One line in a list of names: ten days in both villages in two forms. The editors trace it to the Harililakalpataru."}
 nodes:
 - {ref: BHP, label: "Bhagavata Purana 10.86.25–26\n(Krishna enters two hosts' houses at once)"}
 edges:
+- {from: A10, to: A12, state: D, why: "The editors' footnote cites the Harililakalpataru."}
+- {from: A10, to: A11, state: U, why: "Different hosts, length and way of discovery."}
 - {from: BHP, to: A3, state: D, why: "Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन."}
 - {from: A3, to: A4, state: U, why: "Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read."}
 - {from: A1, to: A2, state: D, why: "Translation with an addition."}

@@ -21,6 +21,7 @@ attestations:
 - {ref: E9, work: HC, loc: "kiran 53", page: "p. 208", prox: P2, basis: part, says: "The attendant Gumanji, who says he saw what he tells, remembers low spirits and little food in the last period, and gives the death itself half a verse elsewhere.", q: "હતું પોતાનું ઉદાસી મન", tr: "His own mind was downcast."}
 - {ref: E10, work: HLK, loc: "10.44–46", page: "vol. 4 pp. 309–316", prox: P4, basis: attrib, says: "Verse version close to E2: omens, siddhasana, light, no one saw him go."}
 - {ref: E11, work: EXT, loc: "EXT011", page: "Oriental Christian Spectator I, Sept 1830, p. 289", prox: P7, basis: external, says: "Reports the news of his death. Gives no date, cause, prediction or wonder.", q: "We have just received the intelligence of the death of this individual.", unchecked: "quotation checked in external_records.jsonl, not in the book texts"}
+- {ref: E12, work: VC, loc: "part 2", page: "p. 831", prox: P6, basis: unknown, says: "On the last morning he announces his going, Muktanand asks to go with him, and he says 'feel our pulse'. Muktanand feels it and says it flows well. The author was away at Junagadh and does not name a source.", q: ["નાડી તો સુધી સારી વહે છે."], tr: ["The pulse is flowing quite well."]}
 edges:
 - {from: E3, to: E4, state: D, why: "Nearly identical wording from beginning to end. One text goes under two names; which came first is not known. Either way it is one testimony, not two."}
 - {from: E3, to: E5, state: PD, why: "Same events, speech and order; a date moved and a second farewell added."}

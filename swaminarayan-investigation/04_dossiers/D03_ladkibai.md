@@ -23,11 +23,17 @@ He could bring on samadhi in a named person and direct what she looked for insid
 | C1 | [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) Gadhada I-25, ¶2 | discourses 1819–29 | P3 | author took part | First-person report by the man who induced the trance, taken down by the compilers. |
 | C2 | [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 103 (p. 184) | VS 1945 (1888-89) or later; one undated manuscript copy | P4 | narrator attributes speech to a participant | A Ladkibai story in a family tradition written down some seventy years later; identity with C1 not established. |
 | C3 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.22.12 (vol. 5 p. 130) | VS 1914–c.1927 (1858–c.1870) | P4 | source relationship unknown | A Ladkibai who sees attackers in trance and tells nobody. Probably another person. |
+| C4 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 21.20.13–23 (vol. 8 p. 600) | VS 1914–c.1927 (1858–c.1870) | P6 | repeats another work | The discourse retold by a later compiler, who was one of the scribes of the talks. The first devotee is not named at the start; the scream about burning and the second trance follow. Nothing is said of a mark on the body. |
+| C5 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 27 (pp. 75–76) | VS 1941 (1885) | P4 | source relationship unknown | Ladkibai is told of a planned marriage and begins to draw in pulse and breath in order to die; Swaminarayan holds her back. The text treats it as something a person does. |
+| C6 | [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) talk 32 (pp. 75–76) | dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.) | P4 | narrator attributes speech to a participant | After Swaminarayan's death Ladkiba, in trance, brings the monk Mulji a summons from him. Mulji, who had taken a purge, dies that evening. |
 
 ### Original wording
 
 **C1** (Vachanamrut Gadhada I-25, ¶2): અને હમણાં અમે એક હરિભક્તને સમાધિ કરાવી હતી તે તેને તેજ અતિશય દેખાણું; તે તેજને જોઈને ચીસ પાડવા માંડી ને કહ્યું જે, ‘હું બળુ છું.’  
 *Recently we had caused a devotee to go into samadhi, and very great light appeared to that person, who, seeing the light, began to scream and said: 'I am burning.'*
+
+**C5** (Nirgundas, talks talk 27): એણે નાડી-પ્રાણ ખેંચીને દેહ મૂકવા માંડ્યો  
+*She began to leave the body by drawing in pulse and breath.*
 
 ## Date, place and jurisdiction
 
@@ -49,6 +55,8 @@ One source, close to the event and dated. This is the nearest thing in the corpu
 
 | From | To | State | Reason |
 |---|---|---|---|
+| C1 | C4 | dependent | Retelling of the recorded discourse. |
+| C1 | C5 | unknown | Same name; no shared scene. |
 | C1 | C2 | unknown | Same name only. |
 | C1 | C3 | unknown | Same name only. |
 

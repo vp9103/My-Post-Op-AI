@@ -29,6 +29,9 @@ Two hosts, one in Akha and one in Piplana, each invited him for the same day, an
 | A7 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) visits to Akha and Piplana | VS 1887 (1830) | P4 | mentions the setting but tells no wonder | Visits only. The author collects wonders for forty chapters and does not tell this one. |
 | A8 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 109.45–50 (p. 471) | c.1870 | P4 | mentions the setting but tells no wonder | Six months of feeding Brahmins at Piplana, then Akha: told as ordinary visits by a man who had been his attendant. |
 | A9 | [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) (p. 462) | VS 1911 (1854) | P4 | mentions the setting but tells no wonder | Visit with no doubling. |
+| A10 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 3.23.6–13; 33–43 (vol. 2 pp. 94–96) | VS 1912–15 (1855–58) | P7 | source relationship unknown | In the fullest telling he first asks, 'how can I go to two villages with one form?' Companions urge him to take two, citing Krishna's dance. Visitors then wonder if it is some art of his or a dream, and walk back twice to check. |
+| A11 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) (p. 427) | VS 1941 (1885) | P4 | source relationship unknown | A third version: not two groups of hosts but a brother and a sister. One meal in each village; only the two of them know it was double. |
+| A12 | [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) Lokmangal namavali (p. 264) | undated, 19th c. | P6 | repeats another work | One line in a list of names: ten days in both villages in two forms. The editors trace it to the Harililakalpataru. |
 
 ### Original wording
 
@@ -40,6 +43,9 @@ Two hosts, one in Akha and one in Piplana, each invited him for the same day, an
 
 **A3** (Haridigvijay 27.52–62): उभयोर्युगपद्गेहे प्रविवेश पृथक्पृथक्  
 *He entered the houses of both at the same moment, separately.*
+
+**A10** (Harililakalpataru (Achintyanand, for Acharya Raghuvirji) 3.23.6–13; 33–43): એકરૂપથી હું બે ગામમાં કેવી રીતે જઈ શકું ?  
+*How can I go to two villages with one form?*
 
 ## How the versions differ
 
@@ -67,6 +73,8 @@ Every version that contains the doubling can be explained from one literary sour
 
 | From | To | State | Reason |
 |---|---|---|---|
+| A10 | A12 | dependent | The editors' footnote cites the Harililakalpataru. |
+| A10 | A11 | unknown | Different hosts, length and way of discovery. |
 | BHP | A3 | dependent | Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन. |
 | A3 | A4 | unknown | Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read. |
 | A1 | A2 | dependent | Translation with an addition. |

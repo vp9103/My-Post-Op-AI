@@ -31,6 +31,7 @@ He chose the time of his death, announced it, and left his body by an act of wil
 | E9 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 53 (p. 208) | c.1870 | P2 | author took part | The attendant Gumanji, who says he saw what he tells, remembers low spirits and little food in the last period, and gives the death itself half a verse elsewhere. |
 | E10 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 10.44–46 (vol. 4 pp. 309–316) | VS 1912–15 (1855–58) | P4 | narrator attributes speech to a participant | Verse version close to E2: omens, siddhasana, light, no one saw him go. |
 | E11 | [Outside record](../03_database/external_records.jsonl) EXT011 (Oriental Christian Spectator I, Sept 1830, p. 289) | see entry | P7 | independent source on an observable component | Reports the news of his death. Gives no date, cause, prediction or wonder. |
+| E12 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2 (p. 831) | VS 1936 (1880) | P6 | source relationship unknown | On the last morning he announces his going, Muktanand asks to go with him, and he says 'feel our pulse'. Muktanand feels it and says it flows well. The author was away at Junagadh and does not name a source. |
 
 ### Original wording
 
@@ -90,6 +91,9 @@ He chose the time of his death, announced it, and left his body by an act of wil
 
 **E11** (Outside record EXT011): We have just received the intelligence of the death of this individual.  
 *We have just received the intelligence of the death of this individual.*
+
+**E12** (Prasadanand, Vicharan Lilamrut part 2): નાડી તો સુધી સારી વહે છે.  
+*The pulse is flowing quite well.*
 
 ## How the versions differ
 

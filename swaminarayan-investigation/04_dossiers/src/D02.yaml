@@ -5,7 +5,7 @@ priority: "§7, Muktanand Swami's initial skepticism and the examination of Sant
 occasion_status: probable event (Muktanand objected to the trances and later accepted Swaminarayan)
 anomaly_status: uncertain report; unexplained observation at most
 summary: |
-  Muktanand was the senior disciple and an open doubter, and he is said to have felt Santdas's hands and feet and found no pulse. That is a real strength. But the subject was picked by Swaminarayan from people already near him and known for trances. In the older telling the test did not settle the matter: Muktanand gave in after his own vision and further events. No account by Muktanand himself of the examination has been found.
+  Muktanand was the senior disciple and an open doubter, and he is said to have felt Santdas's hands and feet and found no pulse. That is a real strength. But the subject was picked by Swaminarayan from people already near him and known for trances. In the older telling the test did not settle the matter: Muktanand gave in after his own vision and further events. His own book, the Dharmakhyan, finished in Swaminarayan's lifetime, has now been read in full. It opens with the trances and praises them as a work of grace. It says nothing of his doubt, of Santdas or of any test. It also says that Swaminarayan taught followers to contract and release pulse and breath, and had them practise.
 claim: "Santdas lay without pulse or breath and was brought back by Swaminarayan."
 principle: Survival without circulation or breathing for more than minutes.
 attestations:
@@ -15,23 +15,34 @@ attestations:
 - {ref: B4, work: HCS, loc: "3.33", prox: P4, basis: attrib, says: "Muktanand's disagreement told without this examination."}
 - {ref: B5, work: GV, loc: "", page: "p. 70", prox: P4, basis: attrib, says: "Muktanand's doubt and later conviction, in a talk ascribed to Gopalanand."}
 - {ref: B6, work: AV, loc: "talk 169", page: "pp. 346–347", prox: P3, basis: attrib, says: "Santdas arrives naked from Badrikashram and talks of divine abodes. No examination."}
+- {ref: B7, work: DH, loc: "1; 99–111", prox: P5, basis: crowd, says: "Muktanand's own book. Countless people see the divine abode in samadhi; at Kalvani thousands are in trance at will, 'by grace alone, no strength of practice in it'; pulse and breath stop; bodies are still as wood and stone; some are roused after hours, some after months. He does not say 'I saw', names no subject and mentions no doubt, no test and no Santdas.", q: ["હજારો નિજ ભક્તને, સ્વાધીન સમાધિ માંઈ / એ કેવળ શ્રીહરિની કૃપા, તેમાં સાધન બળ નહીં કાંઈ"], tr: ["Thousands of his devotees in samadhi at their own command: this is only Shri Hari's grace; there is no strength of practice in it."]}
+- {ref: B8, work: DH, loc: "108–109", prox: P4, basis: attrib, says: "The same book: he taught those whose concentration was ripe to contract and release pulse and breath at will, had them practise it, and taught gazing without blinking as a way to draw in pulse and breath.", q: ["નાડી પ્રાણનો સ્વ ઇચ્છાએ, કરે સંકોચ વિકાસ / કોઈકને એમ શીખવે, કરવા તે દૃઢ અભ્યાસ"], tr: ["The contraction and release of nadi and breath at one's own will he teaches to some, to make their practice firm."]}
+- {ref: B9, work: SJ, loc: "2.8.11–54", prox: P5, basis: crowd, says: "The Sanskrit parallel to B7 and B8, in the same order and often the same words. It places Muktanand among those kept with Swaminarayan just before Kalvani (2.8.2)."}
+- {ref: B10, work: SJ, loc: "1.55.48–49", prox: P4, basis: attrib, says: "Before Ramanand returned, the monks at Loj, whom Muktanand led, learned the whole of eightfold yoga from Nilkanth and mastered it quickly."}
+- {ref: B11, work: SS, loc: "adhyay 24", prox: P5, basis: crowd, says: "Muktanand's earliest dated book (July 1818 or July 1819) already ends with a crowd in trance through his grace, and with newcomers who doubted and were convinced. He does not count himself among them."}
+- {ref: B12, work: BH, loc: "S.1859", page: "p. 56", prox: P4, basis: none, says: "One line: Muktanand came from Kutch to Meghpur and reproached him over the trances. No Santdas and no test.", q: ["મુક્તાનંદસ્વામી કચ્છમાંથી મેઘપુરમાં આવ્યા ને સમાધિ નિમિત્ત મહારાજને ઠબકો દીધો."], tr: ["Muktanand Swami came from Kutch to Meghpur and reproached Maharaj on account of samadhi."]}
+- {ref: B13, work: GV, loc: "talk 44", page: "p. 70", prox: P4, basis: attrib, says: "Muktanand was not convinced; then Ramanand came and told him that Sahajanand is God. No Santdas."}
+- {ref: B14, work: VC, loc: "part 1", page: "p. 134", prox: P4, basis: attrib, says: "Muktanand had a doubt about the trances. He sat in meditation, Ramanand spoke to him, and the doubt was gone. No Santdas and no test."}
 edges:
+- {from: B13, to: B14, state: U, why: "Both give Ramanand's word as what settled the doubt. Neither names a source."}
+- {from: B7, to: B9, state: D, why: "Same subjects in the same order: grace not practice, control of breath, rows of people, five or six postures, wood and stone, lengths up to four months, forced return, lists of worlds seen, ripe and unripe, techniques, entry into other bodies. One follows the other, or both follow a common draft. The direction is not settled."}
+- {from: B7, to: B1, state: U, why: "Both tell of Kalvani. Muktanand's book has nothing of the Meghpur test."}
 - {from: B1, to: B3, state: D, why: "Modern insertion retells the older scene."}
 - {from: B1, to: B5, state: U, why: "Theme only."}
 - {from: B2, to: B1, state: U, why: "Same place and quarrel. BH confirms the quarrel and is silent on the test."}
-variants: "Santdas gains wonders with each work: bodily journeys beyond the Himalaya (BC 62, 129; HS 7), and walking over a river in flood (HCS vol. 5 p. 753). HCS 15 (vol. 6 p. 50) has Swaminarayan say that only Santdas and Sachchidanand became such siddhas. He was therefore an exceptional subject, not a random one."
+variants: "Santdas gains wonders with each work: bodily journeys beyond the Himalaya (BC 62, 129; HS 7), and walking over a river in flood (HCS vol. 5 p. 753). HCS 15 (vol. 6 p. 50) has Swaminarayan say that only Santdas and Sachchidanand became such siddhas. He was therefore an exceptional subject, not a random one. What convinced Muktanand also varies: three short tellings (B12 to B14) leave the pulse test out, and two of them say that Ramanand, his dead teacher, spoke to him."
 setting: "Meghpur in Halar, VS 1859 according to BH (1802–03), soon after Ramanand's death. Jurisdiction of Nawanagar or Junagadh; not checked against a map of the period."
 people:
-- {name: Muktanand Swami, role: examiner, affiliation: "senior disciple of Ramanand", sceptical: "yes, of the trances", skill: "poet and scholar; no medical training known", own: "No account of this test found in the works examined. Early manuscripts of his works were not accessible."}
+- {name: Muktanand Swami, role: examiner, affiliation: "senior disciple of Ramanand", sceptical: "yes, of the trances", skill: "poet and scholar; no medical training known", own: "The Dharmakhyan (finished in August 1828 or August 1829) speaks for the trances and does not mention a test or his doubt."}
 - {name: Santdas, role: subject, affiliation: "monk already near Swaminarayan", own: "words quoted only"}
 - {name: "Jetha and Madhavdas", role: "gave assurances", affiliation: followers, own: "no"}
-dependence_note: "The examination rests on one early text. Nishkulanand was not yet a monk in VS 1859 and does not say who told him."
+dependence_note: "The examination rests on one early text. Nishkulanand was not yet a monk in VS 1859 and does not say who told him. Muktanand's own silence in a book that praises the trances is a mild point against the examination story, though a devotional book would have reason to leave out its author's early opposition."
 traces:
-- {expect: "Muktanand's own words", where: "Muktanand Kavya (first volume, keyword search only), SJ Mahatmya ascribed to him, letters quoted in later books", type: searched and absent, found: "None on this test. Only part of his works was searchable."}
+- {expect: "Muktanand's own words", where: "Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita by keyword; SJ Mahatmya ascribed to him; letters quoted in later books", type: searched and absent, found: "His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.'"}
 - {expect: "Early manuscript of his songs with a date before 1810", where: "B.J. Institute, Akshar Bhuvan, Trivedi's survey", type: inaccessible archive, found: "Catalogue lines only."}
 alternatives:
 - {name: "Deep trance in a practised subject, weak pulse missed by a layman", predicts: "One known trance subject, brief check at wrist and ankle", supports: "All stated in B1", against: "Muktanand was looking for fraud", left: "", standing: positively supported}
-- {name: "Deliberate pulse suppression", predicts: "Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel", supports: "Known demonstration technique (science_review.md); followers were taught to draw in the pulse, according to Premanand (HK 37.44-56; see D19)", against: "No sign of deceit by Santdas in the text", left: "", standing: plausible}
+- {name: "Deliberate pulse suppression", predicts: "Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel", supports: "Known demonstration technique (science_review.md); followers were taught to draw in the pulse and practised it, according to Muktanand himself (DH 108), the Satsangijivan (2.8.37) and Premanand (HK 37.44-56; see D19)", against: "No sign of deceit by Santdas in the text", left: "", standing: plausible}
 - {name: "Real suspension of life", predicts: "Signs beyond pulse", supports: "B1's words", against: "Not looked for", left: "", standing: asserted}
 affirmative: "The examiner was the movement's most respected sceptic and had every motive to find fault."
 sceptical: "Even the text that tells it says the test did not convince him."
@@ -42,6 +53,6 @@ gates:
   4: [fail, "Written some 27 years later, informant not named."]
   5: [fail, "Trance with an unfelt pulse is enough."]
   6: [pass, "Circulatory arrest."]
-raise: "A letter or song by Muktanand, in an early manuscript, describing the examination."
+raise: "A letter or song by Muktanand, in an early manuscript, describing the examination. His book has none."
 lower: "His own statement that he was won by argument or by character."
-open: "Complete works of Muktanand; date of his death."
+open: "Continuous reading of his other works (keyword search only so far); an early manuscript of the Dharmakhyan; date of his death."

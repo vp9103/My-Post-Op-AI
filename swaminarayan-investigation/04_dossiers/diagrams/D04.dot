@@ -9,8 +9,13 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "A7" [label="A7\nBhaktachintamani visits to Akha and Piplana\nVS 1887 (1830)"];
 "A8" [label="A8\nVasudevcharandas, Haricharitra Chintamani kiran 109.45–50\nc.1870"];
 "A9" [label="A9\nPremanand, Harikrishna-Narayan-Charitramrut \nVS 1911 (1854)"];
+"A10" [label="A10\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 3.23.6–13; 33–43\nVS 1912–15 (1855–58)"];
+"A11" [label="A11\nNirgundas, talks \nVS 1941 (1885)"];
+"A12" [label="A12\nShukanand volume Lokmangal namavali\nundated, 19th c."];
 "BHP" [label="Bhagavata Purana 10.86.25–26
 (Krishna enters two hosts' houses at once)",shape=ellipse,fillcolor="#ffffff"];
+"A10" -> "A12" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"A10" -> "A11" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "BHP" -> "A3" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "A3" -> "A4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A1" -> "A2" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];

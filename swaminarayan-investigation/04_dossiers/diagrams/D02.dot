@@ -6,6 +6,17 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "B4" [label="B4\nHaricharitramrut Sagar 3.33\nVS 1914–c.1927 (1858–c.1870)"];
 "B5" [label="B5\nGopalanand, talks \nrecorded by disciples; printed 1904"];
 "B6" [label="B6\nAdbhutanand, talks talk 169\nabout 1877–83"];
+"B7" [label="B7\nDharmakhyan 1; 99–111\nfinished Aug 1828 or Aug 1829"];
+"B8" [label="B8\nDharmakhyan 108–109\nfinished Aug 1828 or Aug 1829"];
+"B9" [label="B9\nSatsangijivan 2.8.11–54\nby 1829–31"];
+"B10" [label="B10\nSatsangijivan 1.55.48–49\nby 1829–31"];
+"B11" [label="B11\nSatsang Shiromani adhyay 24\nfinished July 1818 or July 1819"];
+"B12" [label="B12\nBhumanand, Harililamrut (prose) S.1859\nbefore c.1883"];
+"B13" [label="B13\nGopalanand, talks talk 44\nrecorded by disciples; printed 1904"];
+"B14" [label="B14\nPrasadanand, Vicharan Lilamrut part 1\nVS 1936 (1880)"];
+"B13" -> "B14" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"B7" -> "B9" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"B7" -> "B1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "B1" -> "B3" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "B1" -> "B5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "B2" -> "B1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
