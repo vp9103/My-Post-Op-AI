@@ -116,3 +116,10 @@
 - The Purushottam Lila (802 pages) and the talks of Aksharanand (1,034 pages) are entered: 530 reports, 10 of them from modern lives and not counted. Five smaller-model readers compared every report with the earlier works (860 lines of judgement). The lead model read through all pairs judged the same and a random sample of the doubtful and the rejected ones, and changed five where one record covers two scenes. All places where a new report joined two episodes that had been separate were looked at one by one.
 - New case D35, the helper on the road. It began with two stories in Aksharanand's talks about the monk Bhayatmanand, whose own memoir was then searched. A first draft said that the memoir is silent. That was not all: talk 57 of the memoir has a return from Udaipur in which Swaminarayan asks and is told (IMG65).
 - A first count of the stories (25 in twelve books) was too high. The list under the table in D35 has 22 in ten books.
+
+### 28 December 2026, about 20:05 UTC. Hidden finds (D36), a saying against raising the dead (D32)
+
+- D36 written: seven finds of hidden money, deeds or goods in late collections; three versions of the 900 rupees put the pot on two sides of the tree; one deed story stands in two villages; a ring is added to the Burhanpur robbery of 1830. Six page images read (IMG73 to IMG78).
+- D32 extended by Lalji of Shekhpat (HCS 10.26; page image IMG72). The man himself, as Nishkulanand, tells of the same visit without the accident (BC 54.34).
+- `05_analysis/own_voice/README.md` says why the count of 5 in 62 is not used as evidence.
+- Claims C66 to C68 added. The reading of the Harililamrut (332 vishram, seven blocks) is under way.

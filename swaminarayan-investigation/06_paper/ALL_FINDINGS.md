@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 35 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 36 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -40,7 +40,7 @@
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 32 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 34 works by followers read in full, and British, Indian and Parsi records: 3,602 reports of 2,513 to 2,718 episodes. In 38 of the 1,291 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -51,7 +51,7 @@
 
 **Weaker than usually told.** Akha and Piplana at once (D04): two books by monks near him share whole verses here and part only on this point. One has him in both houses at the same moment, the other has him go to one and then the other on the same day. So one author changed the text. The villages are about 2.8 km apart, and nobody present is quoted. Ardeshar's dream (D14): British records put his appointment three years before the visit after which the dream is placed. The death (D18): prepared for with composure, but followers also describe months of illness, and the washing and burning of a body that one text says vanished in light. A disciple writes that three monks at the bedside saw heavenly cars; none of them is known to say so himself.
 
-**Raising the dead (D32).** The two best-attested people, both cholera patients, were alive by the books nearest to the scene, and he says so himself: "She has not died." In the oldest telling he then has everybody swear not to say that he raised a dead woman. That he went to them when others had given them up, and that they got well, is probable.
+**Raising the dead (D32).** The two best-attested people, both cholera patients, were alive by the books nearest to the scene, and he says so himself: "She has not died." In the oldest telling he then has everybody swear not to say that he raised a dead woman. That he went to them when others had given them up, and that they got well, is probable. In a third story, of a carpenter struck by an axe, the largest chronicle has him say: "We do not know how to bring the dead to life"; if we did, would we not first have revived our own guru? "This Lalji is not dead. A very heavy faint has come over him."
 
 **The foretold famine (D33).** Eight books say that he urged followers to store grain before the famine of 1812–13, and he probably did. The ordinary grounds are in the sources: poor rains in 1811, starving people from Marwar, locusts, and the great comet. One of his monks has him say so himself: a comet towards the south-west means store grain, "it may perhaps not happen as we suppose". No warning on paper from before the famine has been found; two books mention letters.
 
@@ -59,13 +59,15 @@
 
 **"That was I" (D35).** In 22 stories a stranger helps a follower on the road and vanishes, and in many of them he says later that it was he. In the older books the traveller tells the tale first and he then says so. In later books he knows it all unasked. The monk who is the hero of two of the later stories left a memoir. It has neither, and it shows him asking that same monk how a long journey had gone.
 
+**Hidden money (D36).** Seven finds are told, among them a pot of 900 rupees under a tree, named by a man in trance and dug up at once. All stand in late books, and none says that the family was asked first. One lost deed is found by the same five steps in two different villages.
+
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 
 **In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
 
 **Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
 
-**Limits.** Printed and online editions, no manuscripts, no archive visited. 18 bodies of material remain unread or partly read; see Part 9.
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 16 bodies of material remain unread or partly read; see Part 9.
 
 # Part 2. The paper
 
@@ -75,7 +77,7 @@
 
 **Material.** 34 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-five cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-six cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,602 reports of 2,513 to 2,718 distinct episodes. About half (1,291) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -272,12 +274,13 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D29 Santdas dives, vanishes and comes back from Badrikashram | probable event | uncertain report | A witness at the northern end; the hour at both places |
 | D30 The giant jujube fetched from Badrikashram and eaten at Gadhada | uncertain report | uncertain report | The weight, look and stone of the fruit; a second eater |
 | D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
-| D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
+| D32 Called back from the dead: Bhaga Doshi, Bechar's wife, Lalji the carpenter and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
 | D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
 | D34 The death of the Nawab of Junagadh, told a hundred kilometres away | established fact | uncertain report | Words about the death on paper before a messenger came; the hour of death |
 | D35 The helper on the road: 'That was I' | probable event | uncertain report | A traveller who is told the details before he speaks; somebody at his side who notes the day |
+| D36 Dig here: hidden money, lost papers and buried goods | probable event | uncertain report | A question to family and village before the digging: who knew of it? |
 
-All 35 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 36 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -313,13 +316,15 @@ All 35 cases fail the fifth condition or leave it open, because at least one ord
 
 **"I was there" (D31).** The other scenes of this kind were compared with every further account of the same day. At Panchala, on the full moon of 18 March 1821, Lakshmiram danced in the ring and writes that moon, stars and river stood still. Six other books tell that night. Three have no wonder: they sang until midnight, he would not stop, and somebody cried "Thief!" to end it. Two say that people in trance saw gods. In the *Bhagavata Purana* (10.33.18) the moon and the stars wonder at Krishna's dance, and one of the authors makes the comparison himself. At Sundariyana, on 12 February 1826, one book has Spring come in person with garlands, armlets, posies and saffron sandal, "which I saw with my own eyes". Lakshmiram was at the same festival, and in his book the merchants who gave the feast put the same things on him. That evening he was sent with big pots to test a rival's tree that was said to rain milk; it gave none. So the wish and the means to test a wonder were there. In these scenes a second guest confirms the evening and leaves out the impossible part.
 
-**Called back from the dead (D32).** Six stories in which someone taken for dead gets up again are told in two or more books. The two best attested belong to the cholera years. When word came that the merchant Bhaga Doshi of Botad had died, Swaminarayan said it could not be so and rode to him through the rain. Of five books, one has him laid out for burning and back from heaven. Three have him alive: "his last breath was going", "breath in the throat", ill in bed. The wife of Bechar at Gadhada lay under a cloth while others went for a shroud. All three books that tell it have Swaminarayan say beforehand that she was not dead, and in the oldest he then makes everybody swear not to say that he raised a dead woman. "Life does not leave at once" in this disease, he explains in another. An army surgeon in southern India wrote on 1 May 1818 of a cholera patient who came round after having been "perfectly insensible, and without pulse at the wrist for nearly 36 hours". So the visits and recoveries are probable and the raising of these two is contradicted. In the other four stories no sign of death, date or physician is given. This case also shows how the claim is made: a teller or a heading sums up "he brought her to life" under a text in which he says the opposite.
+**Called back from the dead (D32).** Six stories in which someone taken for dead gets up again are told in two or more books. The two best attested belong to the cholera years. When word came that the merchant Bhaga Doshi of Botad had died, Swaminarayan said it could not be so and rode to him through the rain. Of five books, one has him laid out for burning and back from heaven. Three have him alive: "his last breath was going", "breath in the throat", ill in bed. The wife of Bechar at Gadhada lay under a cloth while others went for a shroud. All three books that tell it have Swaminarayan say beforehand that she was not dead, and in the oldest he then makes everybody swear not to say that he raised a dead woman. "Life does not leave at once" in this disease, he explains in another. An army surgeon in southern India wrote on 1 May 1818 of a cholera patient who came round after having been "perfectly insensible, and without pulse at the wrist for nearly 36 hours". So the visits and recoveries are probable and the raising of these two is contradicted. In the other four stories no sign of death, date or physician is given. A seventh stands in one book only. An axe struck the carpenter Lalji of Shekhpat on the head, and the villagers begged Swaminarayan to make him live. "We do not know how to bring the dead to life," he answers in the Haricharitramrut Sagar; if they did, would they not first have revived their own guru? "This Lalji is not dead. A very heavy faint has come over him." Lalji became the monk Nishkulanand, author of the great poem of proofs. He tells of that visit, by the same villages in the same order, and has no word of an axe or a return to life. This case also shows how the claim is made: a teller or a heading sums up "he brought her to life" under a text in which he says the opposite.
 
 **The famine of 1812–13 (D33).** Eight books say that he told followers beforehand to store grain, in different places and to different people. That he gave such advice is therefore probable. The famine itself is well recorded outside. How he knew is told in ways that exclude each other: nobody told him ("the coming year is not certain"), Shiva did, or three gods in a ball of light asked his leave. One of his own monks lets him explain the method. Asked how a great famine can be known in advance, he answers: when a comet rises towards the south-west, store grain for two years; and it may not turn out as we think. The great comet of 1811 had been in the sky since spring. The rains had been poor, starving people had come from Marwar, and locusts had eaten the crop. In the same book the Brahmins of Visnagar read the comet in the same way, and Ranchhodji Amarji, minister of Junagadh and no follower, sets it beside the famine in his history. During the famine jars are said not to have run out. He had them sealed at the top and emptied from a hole below, so that nobody saw the level. Only one is said to have been opened and found full. For the household that fed the most people, two books name the chiefs who were asked for grain and money.
 
 **The death of the Nawab of Junagadh (D34).** Four books tell that he made a sudden sign one night and explained it: the Nawab of Junagadh had died in that hour, some hundred kilometres away, and he had gone to fetch him. No teller gives a date. A British dispatch and the Persian history of a minister of Junagadh do: the nawab died on 26 February 1811. Two books that do not know the story have Swaminarayan at Kariyana in those weeks, and two of the four tellers name Kariyana. A third book has the man who is said to have compared the hour, Mulji Sheth, in his service as book-keeper in January 1811. The story therefore has a sound setting, better than any other of its kind in this corpus. What it lacks is the deciding point. News took two or three days, and nothing shows that he spoke before it came. In the oldest version he says only "it seemed to us that the nawab came to us"; in another he explains himself the next morning; the comparison is in one version alone, told by Mulji Sheth's nephew in old age. A writing by Mulji Sheth himself is said to survive in part. It has not been seen and could move this case either way.
 
 **The helper on the road (D35).** At least 22 stories in ten books have one shape. A traveller in need is fed, guided or carried by a stranger who is then gone, and Swaminarayan, who was elsewhere, says later: that was I. Read side by side they show an order. In the books by men who had known him, the traveller tells his tale first and the claim follows; what he adds, twice, is "signs of the road" that are not listed. In later books he knows the details unasked. One story exists both ways: in the talks of Nirgundas the merchant Mulji Sheth and his companion tell him what happened, and in the book of Mulji's nephew he names the thorn and the water before they do. No traveller recognised him on the way. Two of the later stories have the monk Bhayatmanand as their hero, fed by him at Dhoraji and beyond Mount Abu. That monk's own memoir has neither. It does have a return from Udaipur, where Swaminarayan asks him how it went, and says that he would have given him a letter to a Brahmin he knew there. The queen of Udaipur shows the growth over four books: a name in a list, a leap from the palace and his protection, a Brahmin guide without a leap, and last a fall caught in mid-air, gates that open by themselves and a journey made asleep. The strangers were surely real. That he was any of them rests on his word, or on the traveller's guess.
+
+**Hidden money and lost papers (D36).** These stories have the form of a good test: a place is named, somebody digs, and the thing is there. Seven such finds are told, all in late collections; the poem of 1830 and the big chronicles have none of them. The best is the pot of 900 rupees under a tree at Jhinjhavadar, named by a devotee in trance and dug up at once. A merchant with a tradition of his own, Mulji Sheth, is said to have sat there. Three books agree on the sum, the tree and the nine cubits. They disagree on the side of the tree and on who was in trance. None says that the family was asked first whether an uncle had ever spoken of a pot, and on that everything depends. In another, a lost deed is found behind a plug in a roof beam: the same five steps are told of a Brahmin at Umreth and of a landowner at Palana, and in one version the person in trance is the dead man's own son. A last example shows how a wonder is added. The poem of 1830 tells how robbed pilgrims from Burhanpur were rescued and got everything back. In three later books a ring had been thrown into the bushes and lost, and he brings it out at Gadhada or Vadtal.
 
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
@@ -332,7 +337,7 @@ All 35 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 116 traces that a case should have left, 50 were searched for and not found, 27 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 122 traces that a case should have left, 53 were searched for and not found, 29 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -352,7 +357,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 32.9% of all reports. 2,155 of 2,513 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 91 of 175 links between accounts are unknown, 79 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 359 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 32.9% of all reports. 2,155 of 2,513 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 98 of 188 links between accounts are unknown, 85 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 359 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -366,7 +371,7 @@ The same memoirist says near his end why he tells so few wonders: "we have not w
 
 #### 5.4 Selection and failures
 
-The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 567 notes of doubt, 448 of accusation, 377 of failure, 496 of illness and 241 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. One poet says openly that outsiders were left out: a crash in the sky was seen and heard for two *yojanas* around, he writes, the followers were delighted, and "the thing was not told to unbelievers" (Bhaktachintamani 128.43–45). Followers did record matters that cut the other way, and this speaks for their honesty: 567 notes of doubt, 448 of accusation, 377 of failure, 496 of illness and 241 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). Asked to raise a man thought dead, he answers, "We do not know how to bring the dead to life" (10.26.9; D32). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
 
 #### 5.5 Could the whole be stronger than its parts?
 
@@ -465,7 +470,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 35 cases
+# Part 3. The 36 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -2769,7 +2774,7 @@ Five of the seven (all but Lakshmiram and the *Haricharitramrut Sagar*) put the 
 
 **Still open:** The verse text of the *Haricharitramrut Sagar* at 28.91; the talks of Aksharanand and the *Purushottam Lila* on Mangrol (being read).
 
-## D32. Called back from the dead: Bhaga Doshi, Bechar's wife and four more
+## D32. Called back from the dead: Bhaga Doshi, Bechar's wife, Lalji the carpenter and four more
 
 **The occasion:** probable event. **The wonder:** contradicted.
 
@@ -2778,6 +2783,8 @@ Six stories of this kind are told in two or more books. In the two that are best
 **Bhaga Doshi of Botad** lay ill with cholera. Word came to Gadhada that he had died. Swaminarayan said that this could not be, and rode there through the rain. Three of the five books say that he was alive when Swaminarayan came: "his last breath was going", "breath in the throat", ill in bed. A fourth does not say how he was found. He opened his eyes when called, was fed sweet gruel and got well. One book, by an author of the next generation, has him laid out for burning, back from heaven and speaking of it.
 
 **The wife of Bechar at Gadhada** had the same disease and a shroud was being fetched. "She has died", he was told. "She has not died", he answered; in the other two books, "a human being's body does not go at once" and "there will be life in it". She opened her eyes. In the oldest telling he then made everybody swear not to say that he had raised a dead woman.
+
+**Lalji the carpenter** is a seventh case, told in one book only, and it is the most telling. An axe struck his head; he lay senseless, "his life had gone". The villagers begged Swaminarayan to make him live. By the Haricharitramrut Sagar he answered: "We do not know how to bring the dead to life. If we did, would we not first have brought our own guru to life? … This Lalji is not dead. A very heavy faint has come over him." He bandaged the head and fed him, and the wound closed in fifteen days. Lalji later became the monk Nishkulanand and wrote the great book of proofs. He tells there of this very visit, by the same villages in the same order, and of his own proof by the salt water. Of an axe, a faint or a return to life he says nothing.
 
 So the visits and the recoveries are probable, and the raising from the dead is contradicted for these two. The other four stories are thinner: a goldsmith's strangled boy (he "must have fainted", says Swaminarayan in one version), a nursing mother, a Brahmin's son and a mare revived by the monk Vyapkanand, and a servant who sat up on the unlit pyre.
 
@@ -2834,9 +2841,18 @@ So the visits and the recoveries are probable, and the raising from the dead is 
   * મારે ભગવાનના ધામમાંથી પાછું આવવું પડ્યું. = "I had to come back from God's abode."
 * **J2** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 240 (pp. 215–216); written VS 1941 (1885); P4, crowd only. The same, with the name Jehlo. He sits up, speaks and lies down again.
   * એમ ધૂન કરીને પાછો સૂઈ ગયો = "so, having chanted, he lay down again"
+* **L1** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 10.26.3–18 (vol. 4, scan pp. 383–384); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. Lalji of Shekhpat, struck on the head by an axe at work, unconscious, 'life went'. His mother, whose only son he is, prays; Swaminarayan comes. All ask him to make Lalji live. He says that he does not know how to raise the dead and that this man has only fainted. Bandage, sweet porridge from his hand; the wound, thought to need six months, heals in fifteen days. The writer adds that he 'called back the soul from where it had gone'.
+  * મરેલાને જિવાડવાનું અમને આવડતું નથી. અને તે અમારી ખરી રીત છે. = "We do not know how to bring the dead to life. And that is our true way."
+  * મરેલાને જિવાડવાનું જો અમને આવડતું હોય તો પહેલા અમે અમારા ગુરુને જિવાડીએને ! = "If we knew how to bring the dead to life, would we not first bring our guru to life!"
+  * આ લાલજીભક્ત મર્યા નથી. તેને ઘણી ભારે મૂર્છા આવી ગઈ છે. = "This devotee Lalji is not dead. A very heavy faint has come over him."
+* **L2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 54.34 and 134.5–23; written VS 1887 (1830); P1, author took part. Lalji himself, later Nishkulanand. The same journey: Moda, Alaiya, Shekhpat, Bhadra. 'Hari showed very great kindness and came to the house of the devotee Lalji.' No accident is mentioned. His own proof, told at length in chapter 134, is the sweet water in the salt desert.
+  * પછી મોંડે આવ્યા ભક્ત માટ્યે, ત્યાંથી અલૈયે ને શેખપાટ્યે; / હરિ કરી ઘણી મોટી મહેર, આવ્યા ભક્ત લાલજીને ઘેર. = "Then he came to Moda for his devotees, from there to Alaiya and to Shekhpat; Hari showed very great kindness and came to the house of the devotee Lalji."
+* **L3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 28.99.29–32 (vol. 12, scan p. 401); written VS 1914–c.1927 (1858–c.1870); P1, author took part. Adharanand, the writer of the chronicle, about himself at Vadodara. A mason put out of his caste cries for a saint who could raise the dead. The writer answers that they raise no dead, sends him to devotees who can ask in trance, and then goes to a state officer, who helps.
+  * અમે કોઈ મરેલાને જિવાડતા નથી. = "We bring no dead person to life."
 
 **Who depends on whom:** For Bhaga three books agree that he was thought dead and was not. For Bechar's wife three books agree on the same. No patient, relative or physician left an account.
 
+* L2 and L1: connection unknown. The same visit by the same villages in the same order. The man who was hit wrote L2 and does not mention the blow. Either he left it out or it was told of him later.
 * B2 and B3: connection unknown. Ramji and Nirgundas share five of these stories: Bhaga, Bechar's wife, the goldsmith's boy, the mother at Kariyani and Jesla. The course is the same, the wording is not (few runs of three words in common). Two hearers of common talk, not two copies and not two witnesses.
 * B5 and B1: connection unknown. The same decade. Both have the messenger Mona, the merchant's report and the soaked saddle. They differ on whether he was dead.
 * B4 and B1: connection unknown. Same rain, same saddle, same companion Naja; the chair and the gruel are only in the later one.
@@ -2858,6 +2874,8 @@ The wonder did not simply grow with time. The version with the dead man is among
 
 With Bechar's wife all three books let him say beforehand that she was alive. Two of them nevertheless end, in the teller's own voice or the heading, with "he brought her to life". One can watch the raising of the dead being made out of a sentence that denied it.
 
+With Lalji both stand in one paragraph: he says "not dead, a faint", and the writer adds that he called back the soul.
+
 With the goldsmith's boy the same happens between two books: "he must have fainted" in one, "the boy was dead" in the other.
 
 **Date and place:** Botad lies about 25 km from Gadhada. The *Haricharitramrut Sagar* puts the ride in the rains of 1819, in an epidemic that killed fast; Bhumanand puts Bechar's wife after the spring festival of Samvat 1877 (1821). Cholera had spread over western India since 1818. The words used are *tuntiyu*, the cramp disease, *kogaliyu* and *marki*.
@@ -2869,6 +2887,7 @@ With the goldsmith's boy the same happens between two books: "he must have faint
 * Expected: Cholera in Kathiawar in 1819–21. Looked in: Bombay reports of 1819 (B14), Kennedy 1846 (I03), Scot's Madras report of 1824 (B15), by the names Kattywar, Bhownuggur, Gogo, Cutch, Guzerat. Result (searched and absent): The epidemic is described for Bombay and, for 1819–26, for Baroda and Jambusar. None of these books reports on villages of Kathiawar, where there was no resident surgeon to write.
 * Expected: Patients without a pulse who recovered. Looked in: The same reports. Result (searched and found): Surgeon Colclough, camp near Gadag, 1 May 1818: Sergeant Cooke came through the first attack although 'he had been perfectly insensible, and without pulse at the wrist for nearly 36 hours'; he died on the sixth day. Others were brought through 'whose pulse was not perceptible for some hours' (B15, p. 108, read on the page image).
 * Expected: Bhaga alive after the day of his 'death'. Looked in: All works read, by name. Result (searched and found): He runs through the later books: host at festivals, giver of meals, lender. Only insiders' books; no outside paper found.
+* Expected: The axe and the faint in the poem of the man who was hit. Looked in: BC, all 164 chapters. Result (searched and absent): Chapter 54 has the visit, chapter 134 his own proof. A man who collected proofs, several of them of people called back to life, would be expected to give his own (L2).
 * Expected: A ruler of Hyderabad who joined, or his minister Indrajit. Looked in: The works read. Result (searched and absent): Only in the *Harililakalpataru* and a litany that has the same names. The poet who lived with Vyapkanand puts the event in Bundelkhand and names nobody.
 * Expected: Papers of the Doshi family of Botad. Looked in: Private hands. Result (unindexed series): Not located.
 
@@ -2877,7 +2896,7 @@ With the goldsmith's boy the same happens between two books: "he must have faint
 * **Collapse in cholera taken for death** (positively supported). Predicts: Cold, stiff, speechless patient; no pulse; a false report of death; revival within hours; sugared fluid helps. For: The disease is named; death reports were false by the text's own account; surgeons of 1818 saw patients without a pulse for hours who lived; he gave sugar with curds, gruel or porridge. Against: Nothing for Bhaga and Bechar's wife. Left open: Why he was so sure of Bhaga before he set out.
 * **Choking or fainting with recovery** (possible; supported by one version). Predicts: A strangled child, unconscious and limp, who wakes in hours. For: Swaminarayan says so in one version. Against: The other version calls him dead. Left open: nothing.
 * **A good story made better by its tellers** (positively supported). Predicts: Names, cities and visions appear in some versions and are missing in the plainest. For: Bhaga in heaven; the boy of Bundelkhand turned into a minister's son at Hyderabad; headings against the text. Against: It does not explain the visits themselves. Left open: nothing.
-* **Return of the dead** (asserted; contradicted for the two best attested). Predicts: Signs of death over hours, seen by people able to judge, before the return. For: In each of the six stories at least one teller says so. Against: He denies it himself in two; no sign beyond stillness is ever named; no interval is given except one night. Left open: nothing.
+* **Return of the dead** (asserted; contradicted for the two best attested). Predicts: Signs of death over hours, seen by people able to judge, before the return. For: In each of the six stories at least one teller says so. Against: He denies it himself in the two best attested and in the story of Lalji, where he adds that he does not know how it is done; no sign beyond stillness is ever named; no interval is given except one night. Left open: nothing.
 
 **Strongest case for:** Bystanders of other faiths believed that Bhaga and Bechar's wife were dead. He said beforehand, against a firm report, that Bhaga lived, and was right. He went to the sick in a deadly epidemic and touched them. They opened their eyes when he called.
 
@@ -3235,16 +3254,148 @@ Of the same shape, but with the identification made by the traveller, the hearer
 
 **Still open:** Mulji Sheth's writings (G24). The unread books may hold more stories of this shape.
 
+## D36. Dig here: hidden money, lost papers and buried goods
+
+**The occasion:** probable event (money and papers were hidden in ground and beams, and some were found again); each single find uncertain. **The wonder:** uncertain report.
+
+Somebody is told where a thing lies that nobody present is said to know of: a pot of rupees nine cubits from a tree, a deed plugged into a roof beam, a savings purse in the third beam of a stranger's house. They dig or open the beam, and it is there. A find of this kind would be far better evidence than a vision, because the statement comes first and anybody can check it. Seven such finds stand in the books read, in 14 tellings.
+
+Laid side by side they show five things.
+
+1. **All stand in late books.** The poem of 1830, the Satsangijivan, the Harililakalpataru, the Haricharitramrut Sagar and the chronicles of Bhumanand and Prasadanand have none of these seven finds in connected reading and in a word search. The oldest teller is Adbhutanand (three melons).
+2. **The best one has a teller who was there, at one remove.** Alaiya Khachar's 900 rupees go back to Mulji Sheth, by his nephew's book. Two other books have the same sum, the same nine cubits and the same tree. They disagree on who went into trance and on which side of the tree the pot lay.
+3. **One deed, two villages.** The deed in the beam is told of a Brahmin at Umreth and of a landowner at Palana. Both have the same failed first search, the same question ("whom was he fond of?"), the same name in answer (Amoghanand) and the same plug in the beam.
+4. **The person who finds is often the person who could have known.** In one version the dead man's own son goes into trance and learns where his father put the deed.
+5. **A ring grows into an old story.** The poem of 1830 tells how pilgrims from Burhanpur were robbed and saved. All their goods were returned. In three later books a ring had been thrown into the bushes, was not found, and is produced by Swaminarayan at Gadhada or Vadtal. Its owner is an old woman in two of them and a man called Motiram in the third.
+
+Two texts show the ordinary side of the same thing in the same circle. When he demands the hidden money of his guards he says "we know hearts, so we know it", and in the same speech sends for the account book. And Aksharanand tells with approval how two devout brothers, who had burnt a shepherd clan's memorial boards for warmth, played possession and message from the dead so well that the shepherds kept them for a fortnight.
+
+**Claim:** He, or a person whom he or Gopalanand put into trance, knew where things lay that nobody living had told them of.
+
+**Principle at stake:** No knowledge of a hidden object without a causal route from it (no information without a carrier).
+
+**Sources**
+
+* **T1** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 4 (pp. 45–46); written VS 1945 (1888-89) or later; one undated manuscript copy; P3, narrator says what people said and did. At Jhinjhavadar, under a pipal by the tank, Alaiya Khachar asks whether his violent grandfather can have reached heaven. An unnamed devotee is put into trance and returns: seven generations are there; as a sign, dig nine cubits EAST of the trunk. A crowbar is fetched. A corroded brass pot comes out with exactly 900 rupees. Mulji Sheth, the reported source of the book, is named among those sitting there.
+  * પછી કોશ વડે ખોદવા માંડ્યું, તો કટાઈ ગયેલી એક પિત્તળની વટલોઈ નીકળી. = "Then they began to dig with a crowbar, and a corroded brass pot came out."
+* **T2** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 122 (pp. 165–166); written VS 1941 (1885); P4, tells the setting, no wonder. The same, with the same men listed in nearly the same order. The dead man says: NORTH of the tree at nine cubits.
+  * તેની ઉત્તર દિશાએ નવ હાથ છેટે નવસો રૂપિયાની વટલોઈ = "to its north side, at a distance of nine cubits, a pot with nine hundred rupees"
+* **T3** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 554 (scan p. 466); written second generation (b. VS 1901); P4, tells the setting, no wonder. The same find. Here Alaiya's brother Jethsur asks, and Jethsur himself is sent into trance and hears it from his forebears: nine cubits off, on the EAST side.
+  * તેથી નવ હાથ છેટે ઉગમણી કોર નવસેં રૂપિયાનો ભરેલો એક દેગડો દાટ્યો છે = "from it, nine cubits away on the east side, a pot full of nine hundred rupees is buried"
+* **T4** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 21 (pp. 71–72); written VS 1941 (1885); P4, tells the setting, no wonder. Umreth. A Brahmin has died and the deed of a mortgaged house (2,000 rupees) cannot be found. Gopalanand sends a monk into trance through several heavens; the dead man is not there. He asks to which monk the man was attached: Amoghanand, who recited the Ramayana. So: Vaikunth. There the dead man says that it is plugged into the roof beam. The son opens the plug and takes it.
+  * તે ઘરના પાટડામાં ડગળી મારીને ખત મૂક્યું છે, ત્યાંથી લેજો. = "The deed is put in the beam of that house with a plug knocked in; take it from there."
+* **T5** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 696 (scan pp. 555–556); written second generation (b. VS 1901); P4, tells the setting, no wonder. The same at Umreth. The monk fails; then the dead man's SON is put into trance, asks his father, tells it to the assembly, goes home and has a carpenter open the beam.
+  * પછી સ્વામીએ તે બ્રાહ્મણના છોકરાને સમાધિ કરાવી અને તે વૈકુંઠમાં ગયો. = "Then Swami put that Brahmin's boy into trance and he went to Vaikunth."
+* **T6** [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) talk 8 (pp. 31–32); written dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.); P4, tells the setting, no wonder. The same shape at PALANA: Dajibhai, a landowner, has lost his dead brother Bhaiba's deeds. The entranced monk is named, Vigyandas. Amoghanand and Vaikunth again. The deed is in a copper tube in the west side of the beam where the cattle stand, and a pot of rupees lies three cubits deep in the corner. Dajibhai finds both.
+  * તેમાં કોરીને3 તાંબાની ભૂંગળી નાખી છે, તેમાં લેખ છે. = "it was hollowed out and a copper tube put in, the writing is in that"
+* **T7** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 468 (scan pp. 413–415); written second generation (b. VS 1901); P4, tells the setting, no wonder. Kariyani. He tells Vikramshi Khachar that in his last life he was Naran, son of the carpenter Hiro and of Punji of Khambhat; the house is pledged to a merchant, the mother is blind from weeping. A sign: a purse of 500 rupees in the third beam, behind a plug. Vikramshi travels there, has a carpenter open it, finds 500 rupees and the old woman Punji, who tells the same story, and leaves her the money at interest.
+  * તમારી હવેલીના ઓરડામાં ત્રીજો પાટડો છે. = "In the room of your house there is a third beam."
+* **T8** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 51 (pp. 423–424); written from VS 1882 on (colophon); P3, narrator says what people said and did. Mangrol. Anandji, a turner, is about to sail for Bombay. Swaminarayan has met Anandji's 'karma' on the road. He is to give the ruler a swing-cot and ask in return for the plot beside his house; there he will find money. He does, and finds much. The book says that Swaminarayan told this himself before the assembly.
+  * તેથી તને તે જમીન મધ્યેથી વિત્ત મળશે. = "so that you will get wealth from within that ground"
+* **T9** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talks 605–607 (scan pp. 498–500); written second generation (b. VS 1901); P4, tells the setting, no wonder. The same. A waste plot, chosen by Swaminarayan. He has the foundation dug by night; a big pot of money comes out. A gift to the ruler's little son wins a deed for everything that lies in the ground.
+  * પછી મહારાજ કહે, “ત્યાં રાતેરાતે પાયો ખોદો.” = "Then Maharaj says: dig the foundation there by night."
+* **T10** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 67 (p. 175); written about 1877–83; P3, narrator says what people said and did. Vadtal, after bathing with a large crowd at the Dhana tank. A field watchman: you are said to know hearts, then what is in my field? 'You have buried three melons. Your uncle's has rotted, the jackals ate yours, ours is there; bring it.' He looks, finds it so and brings the melon.
+  * તમે કહો જે, મારા ખેતરમાં શું છે = "you tell me: what is in my field?"
+* **T11** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 51 (pp. 104–105); written VS 1941 (1885); P4, tells the setting, no wonder. The same on the road to Jol. A Koli boy has buried TWO melons to ripen. Nobody asks for a proof; Swaminarayan asks for his melon and says that a jackal has eaten the uncle's. The boys bring the melon. Nobody is said to have looked at the other.
+  * અને તમારા મામા માટે જે ખડબૂચ દાટ્યું છે, તેને તો શિયાળવું ખાઈ ગયું છે. = "and the melon that you buried for your uncle, that a jackal has eaten"
+* **T12** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 68 (pp. 145–146); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, tells the setting, no wonder. Meghpur. A woman offers her jewel box; he lets her keep it in the house. Mulji Luvana, sitting there, sees where, steals it at night and buries it. Days later he meets Mulji, says that he took the box, and shows him the place where it is buried.
+  * ત્યારે જે ઠેકાણે દાટ્યો હતો, તે ઠેકાણું મહારાજે એને બતાવ્યું. = "Then Maharaj showed him the place where he had buried it."
+* **T13** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 234 (pp. 254–255); written VS 1941 (1885); P4, tells the setting, no wonder. The same theft, with no burial. In the same night, ten or fifteen gau away, he appears before the thief in divine form and sends him back.
+  * પછી રાત્રિએ તે મૂળજી ડબ્બાને ચોરીને દશ-પનર ગાઉ ગયો, ત્યાં મહારાજ દિવ્યરૂપે સામા = "Then at night that Mulji stole the box and went ten or fifteen gau; there Maharaj in divine form [came] towards him"
+* **T22** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 838 (scan pp. 665–667); written second generation (b. VS 1901); P4, tells the setting, no wonder. The same thief once more, Mulji of Maliya. The two women have buried the boxes in front of the hearth and tell him so when he asks. He digs them out at night. On the road Swaminarayan comes towards him with Kathi riders, pulls the bag from his shoulder, looks into both boxes, says that there is nothing in them to eat, gives him sweets and is gone.
+  * આ ચૂલાની આગવણમાં(ચૂલાની આગળનો ભાગ) દાટ્યા છે. = "They are buried here in front of the hearth."
+* **T23** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 128.24–46; written VS 1887 (1830); P4, tells the setting, no wonder. The thief Mulji in the poem of 1830: once a leader of thieves, now a master of trance. No box and no hiding place. In trance he fights the god Rudra, and the crash is seen and heard for two yojanas around. The poet adds that the followers were delighted, and that unbelievers were not told.
+  * સુણી સત્સંગી થયા રળિયાત, કુસંગીને કહી નહિ વાત; / એમ પરચા નિરંતર ઘણા, કહીએ કેટલા મૂળજી તણા. = "Hearing it the followers were delighted; the thing was not told to unbelievers. So there are always many proofs; how many of Mulji's shall I tell?"
+* **T14** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 153.8–26; written VS 1887 (1830); P4, tells the setting, no wonder. The pilgrims from Burhanpur: robbed, bound, freed by him with a troop of riders. Each thing was remembered and taken back and nothing was left with the robbers. On arrival they tell him the troubles of the road; he laughs: we came and did this. No ring.
+  * જાય કિયાં લીધા સર્વે ઝાલી, કર્યા મોર્ય ઘૂમરિયે ઘાલી; / સર્વે વસ્તુ તે સંભારી લીધી, એ પાસે એકે રહેવા ન દીધી. = "Where should they go, all were caught and driven on ahead in a circle; every thing was remembered and taken, not one was left with them."
+  * ત્યારે હસીને બોલ્યા મહારાજ, અમે આવી કર્યું એહ કાજ; / ત્યારે જન કહે વન માંય, તમ વિના કરે કોણ સહાય. = "Then Maharaj laughed and said: we came and did this work; then the people say: in the forest who but you would help?"
+* **T15** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.15.17–29 (vol. 4 p. 367); written VS 1912–15 (1855–58); P4, tells the setting, no wonder. The same rescue, 1855–58. The goods are given back to each by count. No ring.
+* **T16** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 37 (pp. 96–97); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, tells the setting, no wonder. The same rescue. An old woman has thrown her gold ring into the thicket for fear of the robbers and could not find it. At Gadhada she weeps; the others tell him why; he takes the ring from under his mattress.
+  * ત્યારે મહારાજે એ ડોસીને બોલાવીને પોતાના ગાદલા હેઠેથી વીંટી કાઢીને એ ડોસીને આપી. = "Then Maharaj called the old woman, took the ring from under his own mattress and gave it to her."
+* **T17** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 621 (scan pp. 509–510); written second generation (b. VS 1901); P4, tells the setting, no wonder. The same rescue. The ring is that of a man, Motiram, who says nothing; Swaminarayan reads his thought and asks: is this your ring or another?
+  * ચોરની બીકે કરીને તે વેઢ જાળામાં નાંખી દીધો. = "For fear of the robbers he threw that ring into the thicket."
+* **T18** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) p. 404 (rescue of the Burhanpur party) (p. 404); written VS 1941 (1885); P4, tells the setting, no wonder. The same rescue. A woman's ring; the place is Vadtal, not Gadhada.
+  * તે વખતે એક બાઈએ જાળામાં વેઢ નાખી દીધો હતો, તે ન જડ્યો. = "At that time a woman had thrown a ring into the thicket; it was not found."
+* **T19** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 147.23–26; written VS 1887 (1830); P4, tells the setting, no wonder. Dayalji's rosary and silver were stolen and hidden. In inward contemplation he is handed them, and on waking gives over the very things, which are recognised.
+  * દેખી દ્યાળને બોલ્યા મહારાજ, તારી ગઈ ચીજ આપું આજ; / પછી એ જ માળા એ જ રૂપું, લઈ દયાળજી કર સોંપ્યું. = "Seeing Dayal, Maharaj said: I give you back today the thing you lost; then he took the same rosary, the same silver, and put them in Dayalji's hand."
+  * જાગી દ્યાળજીએ તેહ દીધું, માળા રૂપું ઓળખીને લીધું; / જોઈ આશ્ચર્ય પામિયા જન, સહુ કહેવા લાગ્યા ધન્ય ધન્ય. = "Waking, Dayalji gave them over; rosary and silver were recognised and taken; seeing it the people were amazed, all began to say: blessed, blessed."
+* **T20** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) charitra 174 (pp. 427–428); written undated, 19th c.; P4, narrator says what people said and did. Gadhada. He orders his guards to hand over their hidden money, 'we are knowers of hearts, so we know it', and tells Ghela Dhadhal to fetch the book from Laduba's house and see how much each has kept. Those who did not hold him for a knower of hearts kept some back.
+  * તમે લાડુબાઈને ત્યાંથી ચોપડો લાવો = "bring the account book from Laduba's"
+* **T21** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 623 (scan pp. 510–512); written second generation (b. VS 1901); P4, narrator says what people said and did. Two brothers of Chandgadh, Lavji and Anandji, have burnt the wooden memorials of a shepherd clan to keep warm. They agree beforehand: you will begin to shake, I will ask who you are, and you will say that you are the goddess and that the ancestors have gone to heaven. The shepherds believe it, look into the hut, and keep the two as guests for fifteen days. The book praises their firm faith.
+  * ભરવાડ સીધું લાવે ત્યારે તું ધૂણવા માંડજે, એટલે હું તને પૂછીશ = "when the shepherds bring the food, you begin to shake, then I shall question you"
+
+**Who depends on whom:** T1–T3 are one find and T4–T6 one story in two places. No find is told by two people who can be shown to have it from different witnesses.
+
+* T1 and T2: probably connected. One find in the two related collections, the same men in nearly the same order. The side of the tree differs.
+* T1 and T3: connection unknown. The same sum, distance and tree. Another man asks, and he goes into trance himself.
+* T4 and T5: probably connected. One case at Umreth with the same steps. The person in trance changes from a monk to the heir.
+* T4 and T6: copied or same author. Failed search, question about attachment, Amoghanand, Vaikunth, plug in the beam: the same five steps in the same order. Village, names and find differ. One is remade from the other or both from a third.
+* T8 and T9: connection unknown. One find. The amount, the digging by night and the ruler's deed are only in the later book.
+* T10 and T11: connection unknown. One scene with a jackal, an uncle and a melon kept for him. The challenge and the check are only in the version of the man whose party was there.
+* T12 and T13: connection unknown. One thief. The burial and the named spot are only in one.
+* T12 and T22: connection unknown. One thief. In T12 the thief buries the box and Swaminarayan knows the place; in T22 the women had buried it and the thief was told the place.
+* T14 and T15: probably connected. One rescue in the poem and in the later Sanskrit work, without a ring.
+* T14 and T16: probably connected. The rescue is the same step by step; the ring is added.
+* T16 and T18: probably connected. Related collections. The woman weeps in both; the town differs.
+* T16 and T17: connection unknown. The ring in the thicket in both. The owner is a woman who weeps, or a man who says nothing.
+
+**How the versions differ**
+
+| Thing | Told in | Who says where it lies | Who could have known | Who checks |
+|---|---|---|---|---|
+| 900 rupees at Jhinjhavadar | RJ, NG, AK | unnamed devotee in trance (RJ, NG); the heir himself (AK) | the family; the village | the party there, Mulji Sheth among them |
+| deed at Umreth | NG, AK | monk (NG); the heir himself (AK) | the family; the carpenter who cut the plug | the son |
+| deeds and pot at Palana | MJ | monk Vigyandas | the same | the brother |
+| purse at Khambhat | AK | Swaminarayan | the mother; anyone from Khambhat | Vikramshi and a companion |
+| pot at Mangrol | LC, AK | Swaminarayan | neighbours; former owners | Anandji, by night |
+| melons near Vadtal | AV, NG | Swaminarayan | the watchman's family and friends | the watchman alone |
+| jewel box at Meghpur | RJ (not in NG and AK) | Swaminarayan | the thief | the thief alone |
+
+Hoards in the ground and papers in beams were common in this country, where there was no bank in a village. The books themselves know many: Somla Patgar's buried rupees (GP p. 198), Haja's 500 rupees (AK talk 507), the Dabhan woman's 13 rupees (AK talk 260).
+
+**Date and place:** Villages of Kathiawar, Charotar and Khambhat, about 1805–1845. No find has a date. The deed cases belong to Gopalanand; no text says that Swaminarayan had a part in them, and they may fall after 1830.
+
+**People:** Alaiya Khachar (receives the 900 rupees; sceptical: not stated; own account: none); Mulji Sheth (sits there at the digging (T1, T2); sceptical: not stated; own account: reported source of T1); Gopalanand (directs the trances for the deeds; sceptical: not stated; own account: talks taken down by others (GV) do not have the deed; not a complete record); Vikramshi Khachar (travels to Khambhat; sceptical: not stated; own account: none); Anandji (turner, finds money; sceptical: not stated; own account: none)
+
+**Outside traces**
+
+* Expected: The find in the older books, which collect proofs of just this kind. Looked in: BC, SJ, HLK, HCS, BH, VC, GP, KL, PL. Result (searched and absent): None of the seven finds, by connected reading and by a search for the sum of 900, the plug, the melon, the thief and the finders. HCS and VC name Anandji of Mangrol several times without the find. Nishkulanand's poem gives chapters 128 to 158 to proofs, one of them on lost silver (T19) and one on the thief Mulji (T23), so there was a place for them.
+* Expected: Vikramshi Khachar of Kariyani in the lists of Kathi followers. Looked in: All decoded books. Result (searched and absent): The name stands only in AK talk 468, in two spellings.
+* Expected: The mortgage at Umreth or the land sale at Palana in land and court records. Looked in: Kaira collectorate, sub-registry and civil court papers. Result (inaccessible archive): No names in T4 and T5, a year in none. T6 names Dajibhai and Bhaiba of Palana.
+* Expected: The grant of the plot to Anandji. Looked in: Mangrol state papers. Result (inaccessible archive): LC calls the ruler Vajruddin, AK only 'the Nawab'.
+* Expected: A failed dig, or a trance that named a wrong place. Looked in: All books read. Result (found): The first search for the deed fails in all three versions, and the books explain it. No failed dig is told. A collection of proofs would not be expected to tell one.
+
+**Competing explanations**
+
+* **Somebody knew: family, neighbour, servant or carpenter** (plausible). Predicts: Finds in the family's own ground or house; hiding places that were usual; the heir himself as the one who 'sees' it. For: T3 and T5 put the heir himself into trance. The plug in the beam and the pot by the tree are the usual places. The deed was the family's own. Against: The texts say that the family had searched, and that nobody knew. Left open: How the unnamed devotee of T1 would have heard of it.
+* **Forgotten knowledge that comes up in a trance** (plausible). Predicts: The entranced person had once seen or heard of the hiding. For: T5: the son lived in the house when the deed was hidden. Against: In T1, T2, T4 and T6 the entranced person is a stranger to the family. Left open: nothing.
+* **The pot was put there** (asserted). Predicts: A round and exact sum; no word on the coins; one who gains in standing. For: The exact 900. That such things could be staged in this circle and be told with a smile is shown by T21. Against: No text accuses anyone. 900 rupees was a large sum, and it went to Alaiya. Left open: nothing.
+* **Good judgement of men and habits** (positively supported). Predicts: Thief and hiding place that a sensible person would guess. For: T12: the thief had watched the box being put away. T20: the account book. In AK talk 250 he had laid the sword out himself while he lay awake. Against: It does not reach a purse in the third beam at Khambhat. Left open: nothing.
+* **The story was made or joined in retelling** (positively supported). Predicts: One plot in several places; new wonders in later versions of an old story; names found nowhere else. For: T4 against T6; the ring that is missing from T14 and T15; three versions of one theft (T12, T13, T22), in which it is now the thief, now the women who bury the box; the lone name in T7. Against: T1 goes back to a man who was there, through his nephew. Left open: nothing.
+* **Knowledge without a carrier** (asserted). Predicts: A place named before witnesses, unknown to the family, checked at once by others. For: T1 and T2 have this form, and T10 with one witness. Against: No version tells who was asked beforehand; the direction differs; nobody outside took part. Left open: nothing.
+
+**Strongest case for:** This is the form that a good test would have. The statement comes first, is exact, and is checked on the spot. At Jhinjhavadar five named men sit under the tree, one of them a merchant whose own tradition carries the story, and the number of coins fits to the rupee. The watchman at Vadtal asked for the proof himself.
+
+**Strongest case against:** The stories stand in late collections, and the great book of proofs, written while he lived, does not have them. One plot serves two villages. The heir himself 'sees' the deed in one version. The only find with a possible witness has the pot on two different sides of the tree and no word on who knew of it. A ring that did not exist in 1830 is found under his mattress two generations later.
+
+**Six conditions:** 1 occurrence: *undetermined* (Finds of this kind did happen in the country. No single one can be confirmed); 2 critical observation: *fail* (Nobody asked, before the digging, who in the family or village knew of a hoard. That is the observation on which all depends); 3 observer: *undetermined* (Mulji Sheth, a merchant used to counting, is named as present at one. No unbeliever is, except the unnamed watchman); 4 timing and provenance: *fail* (T1 was written about 1889 or later from an uncle's telling; T4–T7 and T9 are later or of unknown source); 5 alternatives: *fail* (Knowledge in the family, a prepared pot and a reshaped story all remain open); 6 principle: *undetermined* (Knowledge without a carrier would conflict with what is known. It is not shown).
+
+**Would raise it:** A letter of Alaiya Khachar or an entry by Mulji Sheth about the pot, from the days of the find, with the coins described and with the statement that the family had been asked first.
+
+**Would lower it:** The same find in the family tradition of Jhinjhavadar, with an uncle who had always spoken of a pot by the tank.
+
+**Still open:** Mulji Sheth's writings (G24). The unread books may hold more finds.
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,513 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
-| established fact | 8 |
+| established fact | 9 |
 | probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 26 |
+| uncertain report | 28 |
 | contradicted | 7 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -3326,6 +3477,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C63 | Swaminarayan told several travellers that the stranger who had helped them on the road had been he himself. | **probable event** | D35; BC 132, 137, 142; HLK 11.20; AV talk 113; BH p. 335; NG talk 5; RJ talk 21 | At least six books by different writers. In the books by men who had known him the traveller has told his tale first. |
 | C64 | He knew details of such a journey before the traveller had told them. | **uncertain report** | D35; RJ talk 21; AK talks 993, 996 | Only in books of about 1889 and later. Another version of the first story has the travellers tell him. The memoir of the monk of the other two does not have them; it shows him asking the same monk how another long journey went. |
 | C65 | A traveller recognised him in the helper while he was there. | **contradicted** | D35 | In none of the stories with a later meeting; in several he asks why he was not recognised. |
+| C66 | He, or a person he put into trance, told of hidden money or goods that nobody present was said to know of, and they were found. | **uncertain report** | D36; RJ talk 4, NG talk 122, AK talks 468 and 554, LC ch. 51, AV talk 67 | All in late collections. Nobody is said to have asked the family first. The three books that tell the best one put the pot on two different sides of the tree. |
+| C67 | On the way from Burhanpur a pilgrim threw a ring away, and he produced it at Gadhada or Vadtal. | **uncertain report** | D36; RJ talk 37, NG p. 404, AK talk 621 against BC 153, HLK 11.15 | The two oldest books tell the same robbery and rescue without a ring and say that all goods were returned. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ### Sayings against
@@ -3333,6 +3486,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
 | C39 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
+| C68 | He is quoted as saying that he did not know how to bring the dead to life, and that otherwise he would first have revived his own guru. | **established fact** | D32; HCS 10.26.9-10 (IMG72) | That the largest chronicle by a contemporary disciple says so is established; the words themselves rest on it. In the same scene he says that the man was not dead. |
 | C40 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
 | C41 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
 | C42 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |

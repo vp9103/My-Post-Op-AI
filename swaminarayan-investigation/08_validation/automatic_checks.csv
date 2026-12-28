@@ -15,7 +15,7 @@ notes: every note_id present and used once,ok,6749 rows
 generic_claims: every generic_id present and used once,ok,718 rows
 claims: every claim_id present and used once,ok,3601 rows
 witnesses: every witness_id present and used once,ok,3838 rows
-adjudications: every case_id present and used once,ok,35 rows
+adjudications: every case_id present and used once,ok,36 rows
 attestations.event_id points to an existing row of events,ok,
 claims.attestation_id points to an existing row of attestations,ok,
 claims.event_id points to an existing row of events,ok,
@@ -48,5 +48,5 @@ paper: no placeholder left,ok,
 "paper, claims and dossiers: every D number exists",ok,
 brief and README carry the current numbers,ok,
 no excluded modern report is counted,ok,186 excluded
-no local path and no private e-mail address in text files,ok,398 files; two published temple addresses allowed
-files named in the documents exist,ok,190 mentions
+no local path and no private e-mail address in text files,ok,402 files; two published temple addresses allowed
+files named in the documents exist,ok,193 mentions

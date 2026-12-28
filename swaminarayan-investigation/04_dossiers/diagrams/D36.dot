@@ -1,0 +1,38 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"T1" [label="T1\nRamji Sheth, Lilacharitra talks talk 4\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"T2" [label="T2\nNirgundas, talks talk 122\nVS 1941 (1885)"];
+"T3" [label="T3\nAksharanand, talks talk 554\nsecond generation (b. VS 1901)"];
+"T4" [label="T4\nNirgundas, talks talk 21\nVS 1941 (1885)"];
+"T5" [label="T5\nAksharanand, talks talk 696\nsecond generation (b. VS 1901)"];
+"T6" [label="T6\nMonji Bhagat ni Vato talk 8\ndictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)"];
+"T7" [label="T7\nAksharanand, talks talk 468\nsecond generation (b. VS 1901)"];
+"T8" [label="T8\nLakshmiram, Lilachintamani ch. 51\nfrom VS 1882 on (colophon)"];
+"T9" [label="T9\nAksharanand, talks talks 605–607\nsecond generation (b. VS 1901)"];
+"T10" [label="T10\nAdbhutanand, talks talk 67\nabout 1877–83"];
+"T11" [label="T11\nNirgundas, talks talk 51\nVS 1941 (1885)"];
+"T12" [label="T12\nRamji Sheth, Lilacharitra talks talk 68\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"T13" [label="T13\nNirgundas, talks talk 234\nVS 1941 (1885)"];
+"T22" [label="T22\nAksharanand, talks talk 838\nsecond generation (b. VS 1901)"];
+"T23" [label="T23\nBhaktachintamani 128.24–46\nVS 1887 (1830)"];
+"T14" [label="T14\nBhaktachintamani 153.8–26\nVS 1887 (1830)"];
+"T15" [label="T15\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.15.17–29\nVS 1912–15 (1855–58)"];
+"T16" [label="T16\nRamji Sheth, Lilacharitra talks talk 37\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"T17" [label="T17\nAksharanand, talks talk 621\nsecond generation (b. VS 1901)"];
+"T18" [label="T18\nNirgundas, talks p. 404 (rescue of the Burhanpur party)\nVS 1941 (1885)"];
+"T19" [label="T19\nBhaktachintamani 147.23–26\nVS 1887 (1830)"];
+"T20" [label="T20\nParamchaitanyanand, Gadhpur Lila charitra 174\nundated, 19th c."];
+"T21" [label="T21\nAksharanand, talks talk 623\nsecond generation (b. VS 1901)"];
+"T1" -> "T2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"T1" -> "T3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T4" -> "T5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"T4" -> "T6" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"T8" -> "T9" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T10" -> "T11" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T12" -> "T13" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T12" -> "T22" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T14" -> "T15" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"T14" -> "T16" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"T16" -> "T18" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"T16" -> "T17" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

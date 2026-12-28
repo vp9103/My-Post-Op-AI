@@ -141,6 +141,7 @@ D31,W9,W10,independent,"Two men at one festival; the same gifts, different giver
 D31,W11,W12,unknown,The same festival in two year-books.
 D31,W15,W14,unknown,"The same night. Eight queens and four hours in one, a flute and 48 minutes in the other."
 D31,W16,W17,unknown,"One name, two different scenes."
+D32,L2,L1,unknown,The same visit by the same villages in the same order. The man who was hit wrote L2 and does not mention the blow. Either he left it out or it was told of him later.
 D32,B2,B3,unknown,"Ramji and Nirgundas share five of these stories: Bhaga, Bechar's wife, the goldsmith's boy, the mother at Kariyani and Jesla. The course is the same, the wording is not (few runs of three words in common). Two hearers of common talk, not two copies and not two witnesses."
 D32,B5,B1,unknown,"The same decade. Both have the messenger Mona, the merchant's report and the soaked saddle. They differ on whether he was dead."
 D32,B4,B1,unknown,"Same rain, same saddle, same companion Naja; the chair and the gruel are only in the later one."
@@ -174,3 +175,15 @@ D35,H16,H6,unknown,One queen. The older short version has a leap and no guide; t
 D35,H6,H17,unknown,"One queen and one Brahmin guide. The later version joins leap and guide and adds three wonders; the goal is Kariyani, not Vadtal."
 D35,H18,H12,unknown,"Two returns of one monk from Rajasthan. The offered letter, the question on return and the journey into the unknown are in both. In his own book he has to tell; in the later one Swaminarayan knows."
 D35,H12,H14,unknown,"One journey to the village of Khan. The saying has the refusal and the suffering, and no helper."
+D36,T1,T2,partly dependent,"One find in the two related collections, the same men in nearly the same order. The side of the tree differs."
+D36,T1,T3,unknown,"The same sum, distance and tree. Another man asks, and he goes into trance himself."
+D36,T4,T5,partly dependent,One case at Umreth with the same steps. The person in trance changes from a monk to the heir.
+D36,T4,T6,dependent,"Failed search, question about attachment, Amoghanand, Vaikunth, plug in the beam: the same five steps in the same order. Village, names and find differ. One is remade from the other or both from a third."
+D36,T8,T9,unknown,"One find. The amount, the digging by night and the ruler's deed are only in the later book."
+D36,T10,T11,unknown,"One scene with a jackal, an uncle and a melon kept for him. The challenge and the check are only in the version of the man whose party was there."
+D36,T12,T13,unknown,One thief. The burial and the named spot are only in one.
+D36,T12,T22,unknown,One thief. In T12 the thief buries the box and Swaminarayan knows the place; in T22 the women had buried it and the thief was told the place.
+D36,T14,T15,partly dependent,"One rescue in the poem and in the later Sanskrit work, without a ring."
+D36,T14,T16,partly dependent,The rescue is the same step by step; the ring is added.
+D36,T16,T18,partly dependent,Related collections. The woman weeps in both; the town differs.
+D36,T16,T17,unknown,"The ring in the thicket in both. The owner is a woman who weeps, or a man who says nothing."
