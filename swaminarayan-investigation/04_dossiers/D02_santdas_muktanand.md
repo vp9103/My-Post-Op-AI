@@ -21,17 +21,15 @@ Santdas lay without pulse or breath and was brought back by Swaminarayan.
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
 | B1 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 49.51–72 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Meghpur. Muktanand calls the trances sham. Swaminarayan seats Santdas; pulse and breath go; Muktanand is told to feel hands and feet and wake him if he can. Santdas is then woken and tells of a vision. Muktanand is still troubled, has a vision, remains doubtful, and submits at Kalvani after many fall into trance. |
-| B2 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1859 (p. 56) | before c.1883 | P4 | mentions the setting but tells no wonder | One line: Muktanand came from Kutch to Meghpur and reproached him over samadhi. No test and no Santdas. |
+| B2 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1859 (p. 56) | before c.1883 | P4 | mentions the setting but tells no wonder | One line: Muktanand came from Kutch to Meghpur and reproached him over the trances. No Santdas and no test. |
 | B3 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 19.39 (vol. 8) | modern insertion | P6 | repeats another work | The scene appears in a bracketed modern passage, not in the author's text. |
 | B4 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 3.33 | VS 1914–c.1927 (1858–c.1870) | P4 | narrator attributes speech to a participant | Muktanand's disagreement told without this examination. |
-| B5 | [Gopalanand, talks](https://archive.org/details/000-01_202605) (p. 70) | recorded by disciples; printed 1904 | P4 | narrator attributes speech to a participant | Muktanand's doubt and later conviction, in a talk ascribed to Gopalanand. |
 | B6 | [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 169 (pp. 346–347) | about 1877–83 | P3 | narrator attributes speech to a participant | Santdas arrives naked from Badrikashram and talks of divine abodes. No examination. |
 | B7 | [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 1; 99–111 | finished Aug 1828 or Aug 1829 | P5 | crowd reported without individual accounts | Muktanand's own book. Countless people see the divine abode in samadhi; at Kalvani thousands are in trance at will, 'by grace alone, no strength of practice in it'; pulse and breath stop; bodies are still as wood and stone; some are roused after hours, some after months. He does not say 'I saw', names no subject and mentions no doubt, no test and no Santdas. |
 | B8 | [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 108–109 | finished Aug 1828 or Aug 1829 | P4 | narrator attributes speech to a participant | The same book: he taught those whose concentration was ripe to contract and release pulse and breath at will, had them practise it, and taught gazing without blinking as a way to draw in pulse and breath. |
 | B9 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.8.11–54 | by 1829–31 | P5 | crowd reported without individual accounts | The Sanskrit parallel to B7 and B8, in the same order and often the same words. It places Muktanand among those kept with Swaminarayan just before Kalvani (2.8.2). |
 | B10 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 1.55.48–49 | by 1829–31 | P4 | narrator attributes speech to a participant | Before Ramanand returned, the monks at Loj, whom Muktanand led, learned the whole of eightfold yoga from Nilkanth and mastered it quickly. |
 | B11 | [Satsang Shiromani](https://vedic.study/scriptures/muktanand-kavya/gu/satsang-shiromani/satsang-shiromani-adhyay-1) adhyay 24 | finished July 1818 or July 1819 | P5 | crowd reported without individual accounts | Muktanand's earliest dated book (July 1818 or July 1819) already ends with a crowd in trance through his grace, and with newcomers who doubted and were convinced. He does not count himself among them. |
-| B12 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1859 (p. 56) | before c.1883 | P4 | mentions the setting but tells no wonder | One line: Muktanand came from Kutch to Meghpur and reproached him over the trances. No Santdas and no test. |
 | B13 | [Gopalanand, talks](https://archive.org/details/000-01_202605) talk 44 (p. 70) | recorded by disciples; printed 1904 | P4 | narrator attributes speech to a participant | Muktanand was not convinced; then Ramanand came and told him that Sahajanand is God. No Santdas. |
 | B14 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1 (p. 134) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | Muktanand had a doubt about the trances. He sat in meditation, Ramanand spoke to him, and the doubt was gone. No Santdas and no test. |
 
@@ -46,18 +44,18 @@ Santdas lay without pulse or breath and was brought back by Swaminarayan.
 **B1** (Bhaktachintamani 49.67): માધવદાસે કરી વાત મોટી, માનો મુક્તાનંદ નથી ખોટી; / મુક્તાનંદ સંશયવંત થયા, ત્યાંથી સહુ કાલવાણીએ ગયા.  
 *Madhavdas told a great thing: 'Accept it, Muktanand, it is not false.' Muktanand became doubtful; from there all went to Kalvani.*
 
+**B2** (Bhumanand, Harililamrut (prose) S.1859): મુક્તાનંદસ્વામી કચ્છમાંથી મેઘપુરમાં આવ્યા ને સમાધિ નિમિત્ત મહારાજને ઠબકો દીધો.  
+*Muktanand Swami came from Kutch to Meghpur and reproached Maharaj on account of samadhi.*
+
 **B7** (Dharmakhyan 1; 99–111): હજારો નિજ ભક્તને, સ્વાધીન સમાધિ માંઈ / એ કેવળ શ્રીહરિની કૃપા, તેમાં સાધન બળ નહીં કાંઈ  
 *Thousands of his devotees in samadhi at their own command: this is only Shri Hari's grace; there is no strength of practice in it.*
 
 **B8** (Dharmakhyan 108–109): નાડી પ્રાણનો સ્વ ઇચ્છાએ, કરે સંકોચ વિકાસ / કોઈકને એમ શીખવે, કરવા તે દૃઢ અભ્યાસ  
 *The contraction and release of nadi and breath at one's own will he teaches to some, to make their practice firm.*
 
-**B12** (Bhumanand, Harililamrut (prose) S.1859): મુક્તાનંદસ્વામી કચ્છમાંથી મેઘપુરમાં આવ્યા ને સમાધિ નિમિત્ત મહારાજને ઠબકો દીધો.  
-*Muktanand Swami came from Kutch to Meghpur and reproached Maharaj on account of samadhi.*
-
 ## How the versions differ
 
-Santdas gains wonders with each work: bodily journeys beyond the Himalaya (BC 62, 129; HS 7), and walking over a river in flood (HCS vol. 5 p. 753). HCS 15 (vol. 6 p. 50) has Swaminarayan say that only Santdas and Sachchidanand became such siddhas. He was therefore an exceptional subject, not a random one. What convinced Muktanand also varies: three short tellings (B12 to B14) leave the pulse test out, and two of them say that Ramanand, his dead teacher, spoke to him.
+Other passages tell far more of Santdas: bodily journeys beyond the Himalaya (BC 62, 129; HS 7), and walking over a river in flood (HCS vol. 5 p. 753). HCS 15 (vol. 6 p. 50) has Swaminarayan say that only Santdas and Sachchidanand became such siddhas. He was therefore an exceptional subject, not a random one. What convinced Muktanand also varies: three short tellings (B2, B13, B14) leave the pulse test out, and two of them say that Ramanand, his dead teacher, spoke to him.
 
 ## Date, place and jurisdiction
 
@@ -83,7 +81,7 @@ The examination rests on one early text. Nishkulanand was not yet a monk in VS 1
 | B7 | B9 | dependent | Same subjects in the same order: grace not practice, control of breath, rows of people, five or six postures, wood and stone, lengths up to four months, forced return, lists of worlds seen, ripe and unripe, techniques, entry into other bodies. One follows the other, or both follow a common draft. The direction is not settled. |
 | B7 | B1 | unknown | Both tell of Kalvani. Muktanand's book has nothing of the Meghpur test. |
 | B1 | B3 | dependent | Modern insertion retells the older scene. |
-| B1 | B5 | unknown | Theme only. |
+| B1 | B13 | unknown | Theme only. |
 | B2 | B1 | unknown | Same place and quarrel. BH confirms the quarrel and is silent on the test. |
 
 ## Outside traces

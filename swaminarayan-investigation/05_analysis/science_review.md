@@ -166,3 +166,19 @@ Added 2026-12-28, after the reading showed five separate stories of coals placed
 **Cannot explain:** skin that stays whole under a coal held glowing for a measured time long enough to burn other skin.
 
 **Critical observation:** the same coal, contact time and pressure on an entranced and an ordinary person, with the skin examined the next day by someone who wished to find a burn.
+
+## L. A helper sensed in danger; the dead seen or heard; lights on masts
+
+Added 2026-12-28. Bears on D24 and on the reports of Swaminarayan being seen after June 1830.
+
+**Presence in danger.** A review of accounts by solitary sailors, polar and mountain explorers and survivors of shipwreck and air crashes finds that many report another being who gives help or advice when nobody is there. The authors call this quite common in such settings and not a sign of illness (Suedfeld & Mocellin 1987, [AB], L01). A felt presence can also be produced in healthy people in the laboratory by giving them conflicting signals from their own movement and touch (Bernasconi 2022, [AB] doi:10.1038/s41596-022-00737-z, PubMed 36097181).
+
+**The bereaved.** In a survey of 310 older Danes six to ten months after losing a husband or wife, 42% reported seeing, hearing or otherwise sensing the dead person, often much like their daily contact in life, and most welcomed it (Kamp 2021, [AB] doi:10.1177/00302228211016224, PubMed 34018434). A meta-analysis by the same first author that gave a higher figure (doi:10.1016/j.jad.2018.09.039) **has been retracted** and is not used here.
+
+**Lights on masts.** A glow on masts and other points in strong electric fields, mostly in storms, has long been known to sailors as St Elmo's fire. Only general reference pages were consulted for this (L03).
+
+**Can explain:** one person in mortal danger who senses or sees the one they are calling on; a follower who sees or hears the master after the master's death; a light about a ship at night seen by a whole crew.
+
+**Cannot explain:** work done on the ship that nobody aboard did; several people who, apart from each other, give the same unusual details of one appearance; news learned from the dead that nobody living could have told.
+
+**Critical observation:** separate statements by those present, taken before they had talked together.
