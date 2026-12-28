@@ -1,0 +1,22 @@
+# Brief: what the evidence shows so far
+
+28 December 2026. Written by an AI system; not checked by a human expert. Details and sources: `PAPER.md`, `CLAIM_TABLE.md`, `../04_dossiers/`.
+
+**Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
+
+**Basis.** 27 works by followers read in full, and British, Indian and Parsi records: 3,036 reports of 2,190 to 2,318 episodes. In 36 of the 1,125 episodes with a public or physical claim, a writer was there or saw a trace.
+
+| Strongest cases | Why strong | What is missing |
+|---|---|---|
+| Salt water turned sweet (D05) | Told by the man who drank | The same water tasted by two people. Fresh water was known on that crossing |
+| Trances with no pulse (D19) | At least seven works; in one a physician examines the man | Breath, heartbeat, duration. Three texts say that drawing in pulse and breath was taught |
+| Light over Jetalpur, 14 April 1826 (D23) | Dated to the hour, seen by an assembly | A sighting from another place. A meteor that breaks up looks like this |
+| Followers who named their day of death (D21) | More than twenty reports, three told in detail | A note older than the death. Illness is mentioned in all three; some predictions failed |
+
+**Weaker than usually told.** Akha and Piplana at once (D04): the earliest text reached says one and then the other on the same day; the villages are about 2.8 km apart. Ardeshar's dream (D14): British records put his appointment three years before the visit after which the dream is placed. The death (D18): prepared for with composure, but followers also describe months of illness, and the washing and burning of a body that one text says vanished in light.
+
+**In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
+
+**Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
+
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 23 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.
