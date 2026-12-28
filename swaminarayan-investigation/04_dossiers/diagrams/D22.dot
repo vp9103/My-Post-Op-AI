@@ -1,0 +1,14 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"U1" [label="U1\nBhaktachintamani 56.22–23\nVS 1887 (1830)"];
+"U2" [label="U2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 7.26.11–38\nVS 1912–15 (1855–58)"];
+"U3" [label="U3\nHaricharitramrut Sagar 5.60.30–32\nVS 1914–c.1927 (1858–c.1870)"];
+"U4" [label="U4\nPrasadanand, Vicharan Lilamrut vishram 20\nVS 1936 (1880)"];
+"U5" [label="U5\nBhumanand, Harililamrut (prose) S.1865\nbefore c.1883"];
+"U6" [label="U6\nAdbhutanand, talks vat 109\nabout 1877–83"];
+"U7" [label="U7\nRamji Sheth, Lilacharitra talks vat 71\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"U1" -> "U2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"U2" -> "U7" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"U2" -> "U3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"U5" -> "U6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

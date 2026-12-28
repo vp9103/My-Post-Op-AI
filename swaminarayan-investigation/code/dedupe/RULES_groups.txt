@@ -1,0 +1,14 @@
+TASK: group reports of the same reported episode.
+Each line of the batch file is one report from a 19th-century devotional book: ID | work | agent (S = Swaminarayan) | place | people | title :: summary.
+Many books retell the same story. Find the groups. Lines likely to match stand near one another, but matches can be anywhere in the file, so read the whole file.
+
+Two rules, use both:
+ STRICT group  = two reports tell the same episode if they share the main participant(s) OR the place, plus the same core sequence of events, even when dates, numbers or secondary details differ. (Example: the same named man rescued from drowning by the same means, told at two different villages.)
+ PERMISSIVE group = participant, place and core sequence must ALL agree (a blank place or person in one report does not count as disagreement if everything stated agrees). Every permissive group lies inside one strict group.
+NOT the same: two different days on which the same kind of thing happened (many trances at Gadhada; many showers of flowers; different devotees' deathbed visions); a general statement and one instance; two consecutive scenes of one story if each is a separate event (a sorcerer's attack and, later, his conversion), unless one report covers both and overlaps mainly with the other.
+Same book: a book can tell one episode twice; group these too.
+When in doubt under the strict rule, ask: would a careful historian say these are versions of one story? If yes, group them.
+
+OUTPUT: a CSV file with header  id,strict,permissive  and one line for EVERY ID in the batch, in any order. 'strict' and 'permissive' are group labels you choose (for example s1, p1). A report that matches nothing gets its own labels. Labels must be unique within your batch.
+Do not write a program to decide the matches; decide by reading. You may use a small script only to write the CSV (put the groups you decided into it) and to check that every ID occurs exactly once and that each permissive group lies inside one strict group.
+Do not edit any other file, do not commit, contact nobody. Finish with 5 lines: number of reports, strict groups, permissive groups, the largest strict groups, and any pair you were unsure of.

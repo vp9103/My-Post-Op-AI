@@ -935,3 +935,6 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T14:30:50Z,archive.org full-text,Guzerat pretended prophet miracles 1820 Kattywar disciples trance,en,archive.org p1,717 hits,found,
 2026-12-28T14:31:00Z,archive.org full-text,"Guzerat ""incarnation of Krishna"" 1825 Kattywar followers Swamee",en,archive.org p1,0 hits,no_result,
 2026-12-28T14:31:11Z,archive.org full-text,Kaira fanatic Govindas supernatural powers Thasra,en,archive.org p1,0 hits,no_result,
+2026-12-28T15:22Z,archive.org advancedsearch,title:(british association) AND title:(report) AND year:1861,English,world,1 item: reportofbritisha61brit,found,
+2026-12-28T15:23Z,archive.org text and page images,"reportofbritisha61brit, pp. 53, 71, 72, 73 (n130, n148-n150)",English,"India, April 1826",No Gujarat entry; Glasgow 14 Apr 1826; Calcutta Nov-Dec 1825; Delhi 23 June 1832,searched and absent,"OCR unusable, tables read by eye (EXT047)"
+2026-12-28T15:24Z,archive.org advancedsearch,title:(meteorites fireballs) OR title:(luminous meteors),English,world,"8 items, none for 1826",no use,

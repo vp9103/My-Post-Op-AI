@@ -1,0 +1,13 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"L1" [label="L1\nVachanamrut Jetalpur 5 (serial 274)\ndiscourses 1819–29"];
+"L2" [label="L2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.56.1–15\nVS 1912–15 (1855–58)"];
+"L3" [label="L3\nAdbhutanand, talks vat 40\nabout 1877–83"];
+"L4" [label="L4\nPrasadanand, Vicharan Lilamrut vishram 21\nVS 1936 (1880)"];
+"L5" [label="L5\nBhumanand, Harililamrut (prose) S.1867\nbefore c.1883"];
+"X1" [label="X1\nOutside record R. P. Greg, catalogue of meteorites and fireballs, 1861 (EXT047)\nsee entry"];
+"L1" -> "L2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"L1" -> "L5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"L3" -> "L4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"L3" -> "L5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

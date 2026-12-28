@@ -30,6 +30,28 @@ def ddist(code):
     d=a-1830
     if code in('BC','SJ','VA','HS','HV','AC'): return 'D1-D3'
     return 'D3' if d<=30 else 'D4'
+GD=str.maketrans('૦૧૨૩૪૫૬૭૮૯०१२३४५६७८९','01234567890123456789')
+import datetime as _dt
+MON=[('chaitra|ચૈત્ર|चैत्र',1),('vais?h?akh|વૈશાખ|वैशाख',2),('je(?:th|shtha)|jyesh?tha?|જ્યેષ્ઠ|જેઠ|ज्येष्ठ',3),('as?h?adha?|અષાઢ|આષાઢ|आषाढ',4),('s?h?ra?va[mn]a?n?a?\\b|shravan|શ્રાવણ|श्रावण',5),('bhad(?:ra|ar)(?:pad|v)a?|ભાદરવ|ભાદ્ર|भाद्र',6),('ash?vin|\\baso\\b|આસો|આશ્વિન|आश्विन',7),('k[aā]rtt?[ai]k|કાર્ત[િક]|कार्तिक',8),('m[aā]gs?h?a?r|margashirsh|માગ[શસ]ર|માર્ગ|मार्ग',9),('posh|paush|પોષ|पौष',10),('\\bmaha\\b|\\bmagh|મહા|માઘ|माघ',11),('phagan|fagan|phalgun|ફાગણ|ફાલ્ગુન|फाल्गुन',12)]
+_cache={}
+def convdate(s):
+    """Samvat year (and month, half, day where given) -> CE interval. Karttikadi reckoning first, as used in Gujarat; Chaitradi alternative widens the interval."""
+    s=str(s or '').translate(GD); allys=[int(x) for x in re.findall(r'\b(1[789]\d\d)\b',s)]
+    if not allys: return '','','none stated' if not s.strip() else 'no year stated'
+    ys=[int(x) for x in re.findall(r'(?i)(?:samvat|sam\.?|v\.?\s?s\.?|\bs\.?|સંવત્?|संवत्?)\s*(1[789]\d\d)\b',s)]
+    if not ys:
+        ys=[y for y in allys if y>=1837]   # no era named: 1837 or later can only be Samvat within his lifetime
+        if not ys: return str(min(allys)),str(max(allys)),'year taken as CE (no era named)'
+    y=ys[0]
+    if not 1790<=y<=1960: return '','','year outside range'
+    mon=[k for p,k in MON if re.search(p,s,re.I)]; h=re.search(r'(?i)\b(sud|shukla|bright|vad|krishna|dark)|(શુદ|સુદ|શુક્લ)|(વદ|કૃષ્ણ)',s); d=re.search(r'(?i)(?:sud|vad|શુદિ?|સુદિ?|વદિ?|bright|dark)\s*(\d{1,2})\b',s)
+    if len(set(ys))==1 and len(set(mon))==1 and h and d and 1<=int(d.group(1))<=15:
+        pak='sud' if (h.group(2) or (h.group(1) or '').lower() in('sud','shukla','bright')) else 'vad'; k=(y,mon[0],pak,int(d.group(1)))
+        if k not in _cache:
+            import samvat; r=samvat.convert(*k); _cache[k]=sorted({str(x[0]) for q in('K','C') for x in r.get(q,[])})
+        c=_cache[k]
+        if c: return c[0],c[-1],'day computed (tithi at sunrise); '+('one candidate' if len(c)==1 else f'{len(c)} candidates')
+    return str(min(ys)-57),str(max(ys)-56),'year only: S.year minus 57 to minus 56'
 class UF:
     def __init__(s): s.p={}
     def f(s,x):
@@ -77,25 +99,29 @@ def main():
                 if p.get('prior'): q['prior'][p['prior']]+=1
                 if p.get('expertise'): q['exp'][p['expertise']]+=1
             ap.append(dict(attestation_id=r['id'],person_id=pid,name_original=p.get('name_orig',''),name_english=p.get('name_en',''),role=p.get('role',''),prior_affiliation=p.get('prior',''),expertise=p.get('expertise','')))
-        at.append(dict(attestation_id=r['id'],event_id=ev_of[r['id']],event_id_permissive=ep_of[r['id']],work=r['work'],author=w['author'],locator=r['loc'],page=r.get('page',''),title=r['title'],agent=r['agent'],agent_group=agent(r['agent']),place_original=r['place_orig'],place_english=r['place_en'],date_original=r['date_text'],crowd=r['crowd'],sequence=r['sequence'],asserted_anomaly=r['asserted_anomaly'],anomaly_class=r['class'],types=';'.join(r['types']),proximity=r['proximity'],basis=BASIS[r['proximity']],basis_note=r['proximity_basis'],date_distance=ddist(r['work']),written=w['date_text'],named_people=named,quote_original=r['quote'],quote_translation=r['quote_tr'],ordinary_notes=r['ordinary_notes'],flags='; '.join(map(str,r['flags'])) if isinstance(r['flags'],list) else str(r['flags']),source_url=w['url'],accessed='2026-12-28',coder='smaller language model under written rules; quotations machine-checked against the text'))
+        at.append(dict(attestation_id=r['id'],event_id=ev_of[r['id']],event_id_permissive=ep_of[r['id']],work=r['work'],author=w['author'],locator=r['loc'],page=r.get('page',''),title=r['title'],agent=r['agent'],agent_group=agent(r['agent']),place_original=r['place_orig'],place_english=r['place_en'],date_original=r['date_text'],crowd=r['crowd'],sequence=r['sequence'],asserted_anomaly=r['asserted_anomaly'],anomaly_class=r['class'],types=';'.join(r['types']),proximity=r['proximity'],basis=BASIS[r['proximity']],basis_note=r['proximity_basis'],date_distance=ddist(r['work']),written=w['date_text'],named_people=named,quote_original=r['quote'],quote_translation=r['quote_tr'],ordinary_notes='; '.join(map(str,r['ordinary_notes'])) if isinstance(r['ordinary_notes'],list) else r['ordinary_notes'],flags='; '.join(map(str,r['flags'])) if isinstance(r['flags'],list) else str(r['flags']),source_url=w['url'],accessed='2026-12-28',coder='smaller language model under written rules; quotations machine-checked against the text'))
     T['attestations']=at
     dos=collections.defaultdict(set)
     if os.path.exists('05_analysis/dedupe/dossier_links.csv'):
         for l in rd('05_analysis/dedupe/dossier_links.csv'):
             if l['attestation_id'] in ev_of: dos[ev_of[l['attestation_id']]].add(l['case_id'])
-    ET=[]
+    ET=[]; JU={r['place']:r for r in rd('03_database/src/jurisdictions.csv')}
     CLS='A0 A1 A2 A3 A4'.split()
     for e,g in evs:
         f=g[0]; works=sorted({r['work'] for r in g},key=lambda c:ORDER.get(c,99)); prox=min((r['proximity'] for r in g),key=lambda p:{'P1':0,'P2':1,'P3':2,'P5':4,'P4':3,'P6':6,'P7':5}[p])
         cl=[r['class'] for r in g]
         ET.append(dict(event_id=e,title=f['title'],agent=f['agent'],agent_group=collections.Counter(agent(r['agent']) for r in g).most_common(1)[0][0],place=f['place_en'],place_normalised=(N.place_key(f['place_en']) or '').replace('SK:','?'),date_original=next((r['date_text'] for r in g if r['date_text']),''),
+            ce_from='',ce_to='',date_note='',jurisdiction=JU.get(N.place_key(f['place_en']) or '',{}).get('authority_about_1800_1830','not assigned'),
             earliest_work=f['work'],earliest_written=WK[f['work']]['date_text'],n_attestations=len(g),n_works=len(works),works=' '.join(works),best_proximity=prox,class_earliest=f['class'],class_min=min(cl),class_max=max(cl),class_disagrees='yes' if len(set(cl))>1 else 'no',types=';'.join(sorted({t for r in g for t in r['types']})),
             dossiers=' '.join(sorted(dos.get(e,()))),default_status='see dossier' if dos.get(e) else 'uncertain report',status_reason='' if dos.get(e) else 'Rule: devotional source(s) only, no external record of the event found, not individually examined'))
-    T['events']=ET
+    for x in ET: x['ce_from'],x['ce_to'],x['date_note']=convdate(x['date_original'])
+    T['events']=ET; T['jurisdictions']=list(JU.values()); T['editions']=rd('03_database/src/editions.csv'); T['unread_material']=rd('02_census/unread_material.csv'); T['duplicate_judgements']=rd('05_analysis/dedupe/pair_judgements.csv')
     T['claims']=[dict(claim_id='CL'+a['attestation_id'][2:],attestation_id=a['attestation_id'],event_id=a['event_id'],claim=a['asserted_anomaly'],anomaly_class=a['anomaly_class'],proximity=a['proximity']) for a in at if a['asserted_anomaly']]
     top=lambda c,n=6:' | '.join(k for k,_ in c.most_common(n) if k)
     T['people']=[dict(person_id=q['person_id'],normalised=q['normalised'] or top(q['spellings'],1),spellings=top(q['spellings'],12),original_script=top(q['original'],8),prior_affiliation_reported=top(q['prior'],5),expertise_reported=top(q['exp'],4),mentions=q['n'],match_basis=q['match']) for q in sorted(people.values(),key=lambda q:-q['n'])]
     T['attestation_people']=ap
+    WR=re.compile(r'(?i)witness|observ|saw|beneficiar|subject|particip|informant|recipient|examin|tester|sceptic|skeptic|percipient|patient')
+    T['witnesses']=[dict(witness_id=f"WT{i:05d}",event_id=ev_of[x['attestation_id']],**x) for i,x in enumerate((x for x in ap if WR.search(x['role'])),1)]
     T['places']=[dict(place_id=q['place_id'],normalised=q['normalised'] or top(q['spellings'],1),spellings=top(q['spellings'],10),original_script=top(q['original'],6),mentions=q['n'],match_basis='reviewed alias list' if q['normalised'] else 'first word only') for q in sorted(places.values(),key=lambda q:-q['n'])]
     T['notes']=[dict(note_id=r['id'],work=r['work'],locator=r['loc'],title=r['title'],text=r['text'],quote_original=r['quote'],quote_translation=r['quote_tr'],tags=';'.join(r['tags'])) for r in NO]
     T['generic_claims']=[dict(generic_id=r['id'],work=r['work'],locator=r['loc'],title=r['title'],text=r['text'],quote_original=r['quote'],quote_translation=r['quote_tr'],tags=';'.join(r['tags'])) for r in GE]
@@ -111,11 +137,14 @@ def main():
     dbp='03_database/evidence.sqlite'
     if os.path.exists(dbp): os.remove(dbp)
     db=sqlite3.connect(dbp)
-    PK={'works':'work_id','work_codes':'code','repositories':'repo_id','manuscripts':'ms_id','passages':'passage_id','attestations':'attestation_id','events':'event_id','claims':'claim_id','people':'person_id','places':'place_id','notes':'note_id','generic_claims':'generic_id','external_records':'id','comparators':'id'}
+    PK={'works':'work_id','work_codes':'code','repositories':'repo_id','manuscripts':'ms_id','passages':'passage_id','attestations':'attestation_id','events':'event_id','claims':'claim_id','people':'person_id','places':'place_id','notes':'note_id','generic_claims':'generic_id','external_records':'id','comparators':'id','editions':'edition_id','unread_material':'id','witnesses':'witness_id','jurisdictions':'place'}
     tot={}
     for t,R in T.items():
+        for r in R:
+            for k,v in r.items():
+                if isinstance(v,(list,dict,tuple)): r[k]='; '.join(map(str,v)) if not isinstance(v,dict) else json.dumps(v,ensure_ascii=False)
         F=list(R[0].keys()); tot[t]=len(R)
-        if t not in keep and t not in('repositories','manuscripts','works','library_catalogue_records','science_sources'):
+        if t not in keep and t not in('repositories','manuscripts','works','library_catalogue_records','science_sources','work_codes','jurisdictions','editions','unread_material','duplicate_judgements'):
             w=csv.DictWriter(open(f'03_database/csv/{t}.csv','w',encoding='utf8',newline=''),F,lineterminator='\n'); w.writeheader(); w.writerows(R)
         pk=PK.get(t); assert not pk or len({r[pk] for r in R})==len(R),(t,'duplicate key')
         db.execute(f'create table "{t}" ('+','.join(f'"{c}"'+(' primary key' if c==pk else '') for c in F)+')'); db.executemany(f'insert into "{t}" values ('+','.join('?'*len(F))+')',[tuple(r[c] for c in F) for r in R])
@@ -128,7 +157,7 @@ def main():
     try:
         from openpyxl import Workbook
         wb=Workbook(write_only=True); ILL=re.compile('[\x00-\x08\x0b\x0c\x0e-\x1f]')
-        for t in('events','attestations','works','work_codes','repositories','manuscripts','external_records','case_attestations','source_dependencies','case_alternatives','case_traces','case_people','adjudications','people','places','comparators','passages'):
+        for t in('events','attestations','works','work_codes','repositories','manuscripts','external_records','case_attestations','source_dependencies','case_alternatives','case_traces','case_people','adjudications','people','witnesses','places','jurisdictions','editions','unread_material','comparators','passages'):
             ws=wb.create_sheet(t[:31]); F=list(T[t][0].keys()); ws.append(F)
             for r in T[t]: ws.append([ILL.sub('',str(r[c]))[:32000] if not isinstance(r[c],(int,float)) else r[c] for c in F])
         wb.save('03_database/evidence.xlsx')

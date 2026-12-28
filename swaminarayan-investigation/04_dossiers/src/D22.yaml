@@ -1,0 +1,53 @@
+id: D22
+slug: umreth-veda-recital
+title: "The unlettered Brahmin of Umreth recites the Vedas"
+priority: "Expansion beyond §7: the most widely told test set by doubters (six works)"
+occasion_status: probable event
+anomaly_status: uncertain report
+summary: |
+  Six works tell how the Brahmins of Umreth asked Swaminarayan to make a buffalo recite the Veda, as Shankaracharya was said to have done, and accepted a dull, unlettered Brahmin instead, who then recited. On its face this is one of the best tests in the corpus, because the doubters chose the man. The earliest poem to describe the visit, finished in 1830, tells of the stay but not of the recital: he stayed seven days at Rupram's house and many people went into meditation. The later books disagree on who the man was, where he came from, who chose him, and whether he recited at once, for three days and nights, or for seven days, which is the length of the stay itself. None says how his ignorance was checked. A Brahmin who cannot read may still know Vedic chant by ear, since it is taught by ear.
+claim: |
+  A man with no Vedic training recited the Vedas correctly, and answered questions on them, at Swaminarayan's word.
+principle: Long, exact verbal knowledge cannot appear in a mind that has never been exposed to it.
+attestations:
+- {ref: U1, work: BC, loc: "56.22–23", prox: P4, basis: none, says: "The earliest account of the visit. He stays seven days, 'shows much power', meditation and concentration without end are seen, and people are convinced. Nothing about the Veda.", q: "@BC 56.23", tr: "He stayed there seven days and made much power known; boundless meditation and concentration took place, and men and women who saw it were convinced."}
+- {ref: U2, work: HLK, loc: "7.26.11–38", page: "vol. 3 pp. 185–186", prox: P4, basis: attrib, says: "He first objects that wonders are not the way to faith. The Brahmins bring forward the wholly unlettered Harishankar of Dabhan, who is already sitting in the assembly. Looked at and touched, he sings the Sama Veda with its word-divisions and answers whatever the pandits ask on three Vedas, for three nights and three days.", q: ["સભામાં બેઠેલા તદ્દન નિરક્ષર હરિશંકર બ્રાહ્મણને", "આવી રીતે ત્રણ રાત્રિ ને ત્રણ દિવસ સુધી તે બ્રાહ્મણમાં તે સમયે વેદ ધ્વનિનો સતત સંચાર રહ્યો."], tr: ["the wholly unlettered Brahmin Harishankar, seated in the assembly", "In this way, for three nights and three days, the sound of the Veda ran on in that Brahmin without a break."]}
+- {ref: U3, work: HCS, loc: "5.60.30–32", page: "vol. 2", prox: P4, basis: attrib, says: "Asked for the wonder, he answers that nothing is gained by it and that power shows itself unasked. Then a Brahmin of Dabhan arrives, called Haribhakta, whom all Umreth knew as unlettered; the Veda is made to come from his mouth and the Brahmins bow.", q: "ત્યારે ત્યાં ડભાણનો એક વિપ્ર આવ્યો. તેને એક અક્ષર પણ આવડતો ન હતો. શ્રીહરિએ તેના મુખે વેદ બોલાવ્યા.", tr: "Then a Brahmin of Dabhan came there. He did not know even one letter. Shri Hari made the Vedas be spoken by his mouth."}
+- {ref: U4, work: VC, loc: "vishram 20", page: "part 1 p. 254", prox: P4, basis: attrib, says: "He asks what 'this Brahmin' is like, snaps his fingers, and the man speaks verses of all four Vedas. The Brahmins say it seems astonishing, sit about an hour and a half more, and leave. Nobody converts.", q: "ત્યારે તે જે બોલવા માંડ્યો, તે ચારે વેદની શ્રુતિઓ બોલ્યો.", tr: "Then, once he began to speak, he spoke verses of all four Vedas."}
+- {ref: U5, work: BH, loc: "S.1865", page: "pp. 83–84", prox: P4, basis: attrib, says: "The Brahmins point to an illiterate man. He answers: 'He is a Brahmin; he will certainly speak the Veda.' The man begins at once. Some think him as great as Shankaracharya, some think him God. The seven days belong here to the bathing at the tank.", q: ["એ તો બ્રાહ્મણ છે, તે વેદ બોલશે જ.", "ઉગમણા આરાને વિષે પોતે સાત દિવસ સુધી નાતા હવા."], tr: ["He is a Brahmin; he will certainly speak the Veda.", "At the eastern bathing-place he himself bathed for seven days."]}
+- {ref: U6, work: AV, loc: "vat 109", page: "pp. 238–239", prox: P4, basis: attrib, says: "The Brahmins fetch a Dabhan Brahmin who is begging in the village. He recites whichever Veda they name, for seven days; on the eighth it ends. Asked afterwards, he says he cannot read a letter.", q: ["એવી રીતે સામવેદ આદિક ચારેય વેદ સાત દિવસ સુધી મહારાજે તે બ્રાહ્મણને બોલાવ્યા.", "મને તો કાળો અક્ષર આવડતો નથી."], tr: ["In this way Maharaj had that Brahmin recite all four Vedas, the Sama Veda and the rest, for seven days.", "I do not know one black letter."]}
+- {ref: U7, work: RJ, loc: "vat 71", page: "p. 149", prox: P4, basis: attrib, says: "The man is Harishankar, dull and unlettered, of Umreth itself. He recites all four Vedas and every Brahmin joins.", q: "ત્યારે તે અભણ બ્રાહ્મણ શુદ્ધ ભાષણે કરીને ચારેય વેદ બોલ્યો.", tr: "Then that unlettered Brahmin recited all four Vedas in pure speech."}
+edges:
+- {from: U1, to: U2, state: U, why: "The same visit; the later poem supplies the recital that the earlier one does not have."}
+- {from: U2, to: U7, state: U, why: "Both name the man Harishankar, but place him in different towns."}
+- {from: U2, to: U3, state: U, why: "Both bring him from Dabhan. No shared wording can be tested, since one is a translation from Braj and the other from Sanskrit."}
+- {from: U5, to: U6, state: U, why: "The same challenge and the same reply about the buffalo."}
+variants: |
+  Who: Harishankar (U2, U7), 'Haribhakta' (U3) or unnamed (U4 to U6). Home: Dabhan (U2, U3, U6) or Umreth (U7). Choice: the doubters pick him (U2, U5, U6, U7), he simply arrives (U3), or Swaminarayan points to him (U4). Length: not stated (U3, U4, U5, U7), three days and nights (U2), seven days (U6). Outcome: general conversion (U2, U7), many converts (U6), some (U5), none (U4). The seven days are the stay in 1830 (U1), the bathing in U5 and the recital in U6.
+setting: "Umreth, east of the Vatrak in central Gujarat, a town of Khedaval Brahmins. U5 puts the visit in VS 1865 (1808–09); U1 gives it no year."
+people:
+- {name: "Harishankar, or an unnamed Brahmin", role: "reciter", affiliation: "unknown; seated in the assembly in U2, a beggar in U6", skill: "said to be unlettered", own: "one reported sentence in U6"}
+- {name: "Brahmins of Umreth", role: "challengers and judges", affiliation: "outsiders", sceptical: "yes", skill: "would know the Veda", own: "no; none is named"}
+- {name: "Prasadanand", role: "author of U4", affiliation: "monk from youth", own: "does not say he was present"}
+dependence_note: "All six accounts of the recital come from inside the fellowship and were written at least twenty-five years after the visit. The model, Shankaracharya's buffalo, is named in the story itself."
+traces:
+- {expect: "Local Brahmin memory or caste papers of a famous public recital of three to seven days", where: "Umreth family and caste records", type: inaccessible archive, found: "Not searched; no catalogue found."}
+- {expect: "Mention in the earliest poem, which describes the very visit", where: "BC 56", type: informative absence, found: "Seven days and many trances; no recital."}
+- {expect: "Mention in the Satsangijivan", where: "SJ, read in full", type: searched and absent, found: "No recital at Umreth."}
+alternatives:
+- {name: "He knew some chant by ear", predicts: "A Brahmin male; unlettered but fluent in some verses; surprise among people who took him for a fool", supports: "Vedic recitation is learned by ear, not from books; every version proves his ignorance only by his not knowing letters; in U5 Swaminarayan's own answer is 'he is a Brahmin, he will certainly speak'. Learned recitals took place at large sacrifices such as the one at Dabhan, his reported home", against: "All four Vedas, or answers to questions, go beyond what a village Brahmin would pick up", left: "What he actually recited", standing: plausible}
+- {name: "Growth of a story about trances", predicts: "The earliest account has trances only; later ones add a test, a name and a length", supports: "Exactly this order is found (U1 against U2 to U7); the length grows from none to three days to seven", against: "Six works agree on the challenge and the reply about the buffalo", left: "Whether some small recital started it", standing: positively supported}
+- {name: "Speech in trance", predicts: "Chant-like speech, judged by the excited", supports: "Trances are attested for this visit", against: "The judges are said to be learned", left: "No verse is preserved", standing: plausible}
+- {name: "Arranged with the man beforehand", predicts: "He is already present or known to the party", supports: "In U2 he sits in the assembly; in U4 Swaminarayan points him out", against: "In four versions the doubters choose him", left: "", standing: no positive evidence}
+- {name: "Knowledge given on the spot", predicts: "Correct long recital by someone shown to have had no exposure", supports: "The words of U2 to U7", against: "No check of exposure; no verse, length or judge agreed", left: "", standing: asserted}
+affirmative: "Hostile experts framed the test, picked a subject they thought hopeless, and heard their own scriptures from him. Six writers tell it, three of them name the man, and one of the plainest (U4) admits that nobody converted, which a pure invention would hardly do."
+sceptical: "The one author who wrote within the generation describes this very week and leaves it out. The rest cannot agree on the man, his town or the number of days, and 'unlettered' is not the same as 'has never heard the Veda'."
+gates:
+  1: [undetermined, "The visit is probable. The recital is absent from the earliest account of it."]
+  2: [fail, "No verses, length or check of correctness that the versions agree on."]
+  3: [undetermined, "Learned judges are mentioned, but none is named and none left a word."]
+  4: [fail, "First written about 45 years or more after the visit."]
+  5: [fail, "Learning by ear was never excluded."]
+  6: [undetermined, "Exact unlearned knowledge would be a real anomaly if shown."]
+raise: "A dated note by one of the Umreth Brahmins saying what was recited, for how long, and how the man's ignorance had been tested."
+lower: "Evidence that Harishankar or his father had been a reciter, or an early version with trances alone."

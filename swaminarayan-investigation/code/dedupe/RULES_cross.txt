@@ -1,0 +1,8 @@
+TASK: check pairs of reports that were left in different groups.
+Each line of cross.txt that begins with @ is a pair of reports (A and B) from 19th-century devotional books: @number score idA~idB [placeA/placeB] works A: title :: summary ## B: title :: summary.
+For each pair decide:
+ P = the same episode: participant(s), place and core sequence of events all agree (blank or differently spelled names and places do not count as disagreement).
+ S = versions of one episode by a looser test: main participant(s) OR place shared, and the same core sequence, though dates, numbers or secondary details differ.
+ N = not the same episode: a different occasion of the same kind of thing, a consecutive scene of one longer story, or a general statement against one instance.
+Most pairs are expected to be N, because an earlier pass separated them. Be strict: say S or P only if a careful historian would call the two reports versions of one story.
+Read all lines; decide by reading, not by a program. Write batches/cross.csv with header n,judgement and one line for every @number. Do not edit anything else, do not commit, contact nobody. Finish with the count of P, S and N and the pairs you were unsure of.

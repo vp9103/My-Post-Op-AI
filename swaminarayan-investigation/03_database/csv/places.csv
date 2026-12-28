@@ -1,0 +1,340 @@
+place_id,normalised,spellings,original_script,mentions,match_basis
+PL.Gadhada,Gadhada,"Gadhada | Gadhpur | Gadhada (Gadhpur), Dada Khachar's court | Gadhada, court | Gopinathji temple, Gadhada | Dada Khachar's court, Gadhada | Ghela Dhadhal's yard, Gadhada | Jiva Khachar's court, Gadhada | Durgapur (Gadhada) | Gadhada, Ghela river","ગઢપુર | ગઢડા | ગોપીનાથજીનું મંદિર | ઘેલા ધાધલનું ફળિયું, ગઢપુર | દુર્ગપુર",645,reviewed alias list
+PL.Vadtal,Vadtal,"Vadtal | Vartal | Gomti tank, Vadtal | Vadtal and Vaso | Gomti lake, Vadtal | Vrittalaya (Vadtal) | Udaipur-Jodhpur; Vadtal | mango grove by the Gomti, Vadtal | road to Vartal | near Vadtal","વડતાલ | વરતાલ | વૃત્તાલય | वृत्तालय | ગોમતી તળાવ, વડતાલ",151,reviewed alias list
+PL.Vadodara,Vadodara,Vadodara | Vadodara city | Vadodara (from chapter setting) | Vadodara (Baroda) | Baroda | Vadodara (fulfilment); Dhoraji (utterance) | the city (Vadodara implied) | Vadodara; other place not named | not stated (Jetalpur or Vadodara) | not stated (apparently Vadodara),વડોદરા શહેર | વડોદરા | વડોદરા (અધ્યાય સંદર્ભ) | વડોદરા; ધોરાજી | શહેર,133,reviewed alias list
+PL.Ahmedabad,Ahmedabad,"Ahmedabad | Kankariya lake, Ahmedabad | Bhadra, Ahmedabad | Kankaria, Ahmedabad | Navavas, Ahmedabad (Shrinagar) | Navavas, Ahmedabad | Bhadra citadel, Ahmedabad | Ahmedabad region | Ahmedabad, Navavas | Kankaria lake, Ahmedabad","અમદાવાદ | શ્રીનગર | કાંકરિયા | નવાવાસ, શ્રીનગર | ભદ્ર, અમદાવાદ",111,reviewed alias list
+PL.Jetalpur,Jetalpur,"Jetalpur | road to Jetalpur | after leaving Jetalpur | Panchal district, before going to Jetalpur | Jetalpur, then Charoda | Jetalpur (arrival; place of the dreams only 'Gujarat') | Todla to Jetalpur | the Mahol, Jetalpur | Torda; Jetalpur | Jetalpur (told)",જેતલપુર | પંચાળ | જેતલપુર / ચરોડા | ટોડલા થી જેતલપુર | જેતલપુર મહોલ,75,reviewed alias list
+PL.Kariyani,Kariyani,"Kariyani | Kariyana | Kariyani, Panchal | Kariyani; Mathura | Kariyana (place where he reports) | Kariyani tank | Kariyani, lake bank | hill passes near Kariyana | Kariyana, Kalubhar river","કારિયાણી | કરિયાણા | કારીયાણી, પાંચાળ | કારિયાણી; મથુરા | કરિયાણું",56,reviewed alias list
+PL.Bhuj,Bhuj,"Bhuj | wrestling ring, Bhuj | Nandasan to Bhuj | Bhuj, Kutch | Bhuj / Mandvi | the Rann, on the way to Bhuj | Kutch-Bhuj","ભુજ | ભૂજ | भुजङ्गपुरम् | ભુજનગર | ભુજ, અખાડો",54,reviewed alias list
+PL.Mangrol,Mangrol,"Mangrol | Mangrol, stepwell by the banyan outside the city | Mangrol, Kanam region | Mangrol (told at Bhader) | flower garden, Mangrol","માંગરોળ | मकरालयपत्तनम् | માંગરોળ, કાનમ | માંગરોળ, ફૂલવાડી",54,reviewed alias list
+PL.Dabhan,Dabhan,Dabhan | Khambhat; Dabhan | road from Ghodasar toward Dabhan | Dabhan (seen from home villages) | Dabhan yagna | Dabhan; Kherva; Methan,ડભાણ | ખંભાત; ડભાણ | ઘોડાસર - ડભાણ માર્ગ | ડભાણ; ખેરવા; મેથાણ,47,reviewed alias list
+PL.Junagadh,Junagadh,"Junagadh | Kalvo river, Junagadh | Damodar kund, Junagadh | Damodar temple, Junagadh | Damodar Kund, Junagadh | Kariyani; Junagadh | Junagadh temple | Junagadh; Vagad | here (Junagadh implied) | temple (Junagadh implied)","જૂનાગઢ | જીર્ણ દુર્ગપત્તન | કાળવા નદી, જૂનાગઢ | દામોદર કુંડ, જૂનાગઢ | દામોદર મંદિર, જૂનાગઢ",47,reviewed alias list
+PL.Ayodhya,Ayodhya,"Ayodhya | bank of the Sarayu, Ayodhya | Sarayu river, near Ayodhya | Ayodhya, Hanuman temple | Sarayu at Ayodhya | Ayodhya royal court | Chhapaiya, Sarvar country, Kosala, Ayodhya province","અયોધ્યા | अयोध्या | સરયૂ કિનારે, અયોધ્યા | સરજૂ | છપૈયા, સરવાર દેશ",44,reviewed alias list
+PL.Chhapaiya,Chhapaiya,"Chhapaiya | mango garden near Chhapaiya | home village (Chhapaiya area) | Narayan lake, Chhapaiya | Mango grove east of Chhapaiya | Mango grove, Chhapaiya",છપૈયા | છપૈયાપુર | छुप्पया | उद्यानम् | નારાયણ સરોવર,36,reviewed alias list
+PL.Surat,Surat,Surat | Udhna near Surat | Surat city | forest between Surat and Chikhli | ship from Surat | sea on the way to Surat | near Surat (Udhna) | Tapi river near Surat,"સુરત | ઉધના | સુરત શહેર | સુરત અને ચીખલી વચ્ચેનું વન | વહાણ, સુરતથી",31,reviewed alias list
+PL.Sirpur,Sirpur,"Sirpur | Sirpur, Bengal | Sirpur, Bengal country | Sirpur (Bengal)","સીરપુર | સીરપુર, વંગદેશ | સિરપુર",24,reviewed alias list
+PL.Meghpur,Meghpur,"Meghpur | Pipalana, then Meghpur | Meghvati river, Meghpur | Meghpur region","મેઘપુર | મેઘપર | પિપલાણા / મેઘપુર | મેઘવતી નદી, મેઘપુર",24,reviewed alias list
+PL.Botad,Botad,"Botad | Rangali tank, Botad | Botad (gloss only) | leaving Botad","બોટાદ | રાંગળી તળાવ, બોટાદ | બોટાદથી જતાં",24,reviewed alias list
+PL.Loya,Loya,"Loya | Loya (Sangha Patel's yard) | Loya, river bank | Loya, Sura Khachar's house | Bhadra river near Loya","લોયા | લોયા, નદીને કાંઠે | લોયા, સુરા ખાચરનું ઘર | ભદ્રા નદી, લોયા",24,reviewed alias list
+PL.Panchala,Panchala,"Panchala | Jaliya; Manavadar; Panchala; Piplana | Panchala, river Sambli | Huts in the palasha wood west of Hemanta's village (Panchala)","પંચાળા | જાળિયા; માણાવદર; પંચાળા; પીપલાણા | પંચાળા, સાંબળી નદી",23,reviewed alias list
+PL.Loj,Loj,"Loj | Ozat river, on the way from Loj to Piplana | Diu; Loj | road Loj to Piplana | Loj, Sorath | Loj implied","લોજ | लोजपुरम् | ઓઝત | દીવ; લોજ | લોજ, સોરઠ",22,reviewed alias list
+PL.Umreth,Umreth,Umreth | Umreth; Samarkha | Umreth; Maharaj had gone on to Pansora | Umreth and Pansora,"ઉમરેઠ | ઉમરેઠ; સામરખા | ઉમરેઠ; પણસોરા | ઉમરેઠ, પણસોરા",18,reviewed alias list
+PL.Muli,Muli,"Muli | road from Janada to Muli | Muli, Alark step-well | Muli temple | near Muli | Muli; Khatdi | Jasapar; Muli","મૂળી | મૂળી, અલર્કવાવ | મૂળી મંદિર | મૂળી પાસે | મૂળી; ખાટડી",18,reviewed alias list
+PL.Piplana,Piplana,"Piplana | Akha and Piplana | Piplana (Mehta Narsinh's house) | Ozat river near Piplana | Akha; Piplana | Ojasvati river, south of Piplana",પીપલાણા | પિપલાણા | આખા અને પીપલાણા | આખા; પીપલાણા | ओजस्वती नदी,17,reviewed alias list
+PL.SKdv,"Dhuva, Hindustan (north India)","Dhuva, Hindustan (north India) | Dhuva | Dhuva (Bundelkhand) | Dhuva (eastern country) | Dhuva (east)","ધુવા, હિન્દુસ્તાન",15,first word only
+PL.Visnagar,Visnagar,"Visnagar | Visnagar, Dandhavya region | road from Visnagar to Vasai | Devala; Visnagar","વિસનગર | વીસનગર | વિશનગર, ડંડાવ્ય | વિસનગર-વસાઈ માર્ગ | દેવળા; વિસનગર",15,reviewed alias list
+PL.Memka,Memka,Memka | near Memka/Tavi route | Memka; Vadhvan | between Kothariya and Memka | from Memka towards Vadhvan,મેમકા | મેમકા; વઢવાણ | કોઠારિયા-મેમકા વચ્ચે | મેમકાથી વઢવાણ,15,reviewed alias list
+PL.JagannathPuri,Jagannath Puri,"Jagannath Puri | Purushottampuri (Jagannath Puri) | Puri (Jagannath), Indradyumna lake | Puri | Puri, Indradyumna lake | a village between the forest country and Jagannath Puri | on the road to Jagannath Puri | Jagannath Puri in the Gujarati and in the frame; the Sanskrit here says only 'this purifying place' | Purushottampuri (Jagannath Puri), seen from a distance; his own place not stated","જગન્નાથપુરી | શ્રીપુરુષોત્તમપુરી | પુરુષોત્તમપુરી, ઇન્દ્રદ્યુમ્ન સર | પુરુષોત્તમપૂરી | पुरुषोत्तमपत्तनम्",14,reviewed alias list
+PL.Dwarka,Dwarka,"Dwarka | Gomati, Dwarka | Bet Dwarka | Gomti bank, Dwarka | Gomati, Aravana and Shankhoddhara (Bet Dwarka) | Shankhoddhara (Bet Dwarka), market in front of the temple gate",गोमती | शङ्खोद्धार | દ્વારકા | ગોમતીને તીર | બેટ,14,reviewed alias list
+PL.Sarangpur,Sarangpur,Sarangpur | near Alav; Sarangpur,સારંગપુર | અળવ પાસે; સારંગપુર,14,reviewed alias list
+PL.SKpn,Faneni,Faneni | Phaneni | Pune,ફણેણી,13,first word only
+PL.SKrn,Rann of Kutch,"Rann of Kutch | middle of the Rann, after Maliya | just outside the Rann | a pool in the wilderness between the Rann and Adhoi | near the sea, on the Rann route from Halar to Kutch | near the sea, Rann route to Kutch | Ranu, Kanam region | Rann of Kutch beyond Maliya | Ron | Rann of Kutch; Kalatalav","કચ્છનું રણ | રણ મધ્યે (માળિયાથી આગળ) | રણબાર્ય | અરણ્યમાં એક તાલ | સમુદ્ર સમીપે; રણની વાટે, હાલારથી કચ્છ | સમુદ્ર સમીપે",13,first word only
+PL.Nagadka,Nagadka,Nagadka | near Nagadka,નાગડકા,13,reviewed alias list
+PL.Dholera,Dholera,"Dholera | Gudel and Dholera | Dholera, Muli","ધોલેરા | ગુડેલ; ધોલેરા | ધોલેરે | ધોલેરા, મૂળી",12,reviewed alias list
+PL.SKbrhnpr,"Burhanpur, Khandesh","Burhanpur, Khandesh | Burhanpur | near Burhanpur | Burhanpur city; river Tapi | Burhanpur, Tapi","બુરાનપુર, ખાનદેશ | બુરાનપુર | તાપી નદી, બુરાનપુર પાસે | શહેર બુરાનપુર; તાપી",11,first word only
+PL.Akha,Akha,Navlakha mountain | Akha | Agatrai | Navalakha hill | Agatrai (his village) | Aakha,નવલખા પર્વત | આખા | અગત્રાઈ | नवलक्षाभिधो गिरिः,11,reviewed alias list
+PL.Mandvi,Mandvi,"Mandvi | Mandvi, Kutch | Mandvi (Kutch) | Kutch, Mandvi","માંડવી | કચ્છ, માંડવી (editor's bracket)",11,reviewed alias list
+PL.Bhadra,Bhadra,"Bhadra | Faneni, on the Bhadra river | bank of the Bhadra, near Phanigrama (Faneni/Fareni) | Bhadra (field)","ભાદરા | ફણેણી | भद्रा नदी, फणिग्रामः",11,reviewed alias list
+PL.Manavadar,Manavadar,Manavadar | near Manavadar | boundary of Manavadar,માણાવદર,11,reviewed alias list
+PL.SKmtn,Methan,Methan | Methan; Dhrangadhra road,મેથાણ | મેથાણ; ધ્રાંગધ્રા માર્ગ,11,first word only
+PL.Sardhar,Sardhar,Sardhar | Sardhar (?) | Kotda–Sardhar route,સરધાર | શરધાર | શ્રધરગામ / શરધાર (?) | સરધારપુર,10,reviewed alias list
+PL.Dharampur,Dharampur,Dharampur | Dharampur palace | Dharampur treasury,ધર્મપુર | ધરમપુર,10,reviewed alias list
+PL.Jhinjhavadar,Jhinjhavadar,Jhinjhavadar | Zinzavadar,ઝીંઝાવદર,10,reviewed alias list
+PL.Bhavnagar,Bhavnagar,Bhavnagar,ભાવનગર,10,reviewed alias list
+PL.Limbdi,Limbdi,"Limbdi | Jain hall, Limbdi | near Limbdi","લીંબડી | અપાસરો, લીમડી | લિંબડી",10,reviewed alias list
+PL.SKvdvn,Vadhvan,Vadhvan | Vadhvan; Bhoyra | not fixed in line; pandit from Vadhvan | Wadhwan,વઢવાણ | વઢવાણ; ભોંયરા | વર્ધમાનપુરી (વઢવાણ),10,first word only
+PL.SKplhsrm,Pulhashram,"Pulhashram | gorge with a stream-cave on the way to Pulhashram | Pulhashram / Muktinath on the Gandaki | Pulhashram / Muktinath | Pulahashram (Muktinath, Gandaki) | Pulahashram | Pulahashram, Himalaya","પુલ્હાશ્રમ | પુલહાશ્રમ, મુક્તનાથ | પુલહાશ્રમ",9,first word only
+PL.SKkmks,Kamakshi,Kamakshi | near Kamakshi | orchard near the Kamakshi goddess forest; Pibaik's village unnamed | orchard near the Kamakshi goddess forest | orchard near the Kamakshi goddess forest and Pibaik's house,કામાક્ષિ દેવીની ઝાડી,9,first word only
+PL.SKtdl,Todla,"Todla | Todla (implied) | Todla, Marwar | Todla, Idar region | Todla area (implied)","ટોડલા | ટોડલા, ઈડર દેશ | ટોડલા પંથક",9,first word only
+PL.SKkr,Khokhra Mahemdavad,"Khokhra Mahemdavad | Khokhra | Khokhra, Kutch | Kera | Khokhra Mehmedabad | Khokhra-Mehmadavad","ખોખરા, કચ્છ | કેરા | ખોખરા મહેમદાવાદ",9,first word only
+PL.SKjtpr,Jetpur,Jetpur,જેતપુર,8,first word only
+PL.SKhlvd,Halvad,Halvad,હળવદ,8,first word only
+PL.Bochasan,Bochasan,"Bochasan | Bochasan, Charotar","બોચાસણ | બોચાસણ, ચડોતર",7,reviewed alias list
+PL.SKmndvdr,Mandavdhar,"Mandavdhar | west of Mandavdhar, Salemal hills","માંડવધાર | માંડવધાર, સાલેમાળ",7,first word only
+PL.SKvrndvn,Vrindavan,Vrindavan | Vrindavan (Govardhan) | Vrindavan (Govindji),વૃંદાવન | वृन्दावनम्,7,first word only
+PL.Kalvani,Kalvani,Kalvani,કાલવાણી,7,reviewed alias list
+PL.SKkndl,Kundal,Kundal | Kundal village | Kundal (Kadi) | near Kundal,કુંડળ | કુંડાલ્ય | કુંડાલ | કુંડળ (editor's bracket),7,first word only
+PL.SKgdl,"Gudel, Bara region","Gudel, Bara region | Gudel, coming via Vadgam | Gudel | near the road to Gudel | Gadhali | Gudel (Bhal); Galiyana","ગુડેલ, બારા | ગુડેલ (via વડગામ) | ગુડેલ | ગુડેલ જવાના માર્ગ પાસે",7,first word only
+PL.SKtr,Tera,"Tera | Tera, Kutch | Tera and Kalatalav, Kutch","તેરા | તેરા / કાળાતળાવ | તેરા, કાળાતલાવ",6,first word only
+PL.SKkrl,Kherali,"Kherali | Karela, Jhalawad | Karali, Kanam region | Kharol | Karali","ખેરાલી | કારેલા | કરાલી, કાનમ | ખારોલ | કરાલી",6,first word only
+PL.SKmns,Mansa,Mansa | Manasa town near Adikurma (Srikurmam) shrine | near Mansa,"માણસા | માનસા શહેર, આદિકુરમ તીરથ",6,first word only
+PL.SKgld,Golida,Golida | Golidu / Golida village | Golida (west Panchal),ગોલિડા | ગોલીડું,6,first word only
+PL.SKbdrksrm,Badrikashram,Badrikashram | Badrikashram (beyond the Himalaya) | Badarikashram | Badrikashrama,બદરિકાશ્રમ | બદ્રિકાશ્રમ | बदरिकाश्रमः,6,first word only
+PL.SKkd,Kadi,Kadi | a field near Kheda | Kukad | Kheda; Vatrak river | Kheda,ખેડા પાસે ખેતર | કૂકડ | ખેડા; વાત્રક નદી | કડી | ખેડા,6,first word only
+PL.SKsyn,Shiyani,Shiyani,શિયાણી,6,first word only
+PL.Dholka,Dholka,Dholka | Ganesh Dholka | Forest of Ganesh Dholka near Koth,"ધોળકા | ગણેશ ધોળકા | ગણેશ ધોળકાની રાણ્યો, કોઠ્ય પાસે",6,reviewed alias list
+PL.Rajkot,Rajkot,Rajkot,રાજકોટ | राजकूटम्,6,reviewed alias list
+PL.SKdrp,Dhrafa,"Dhrafa | Dhrufi, Kutch | Dhrufi and Kalatalav, Kutch",ધ્રાફા | ધ્રુફી | ધ્રુફી; કાળાતળાવ,5,first word only
+PL.SKbdj,Budhej,Budhej,બુધેજ | બુધેજ (editor's bracket),5,first word only
+PL.SKjsdn,Jasdan,Jasdan | Jasdan and Bhoyra | Jasdan-Bhonyra | Jasdan area,જસદણ ભોંયરા | જસદણ,5,first word only
+PL.SKprntj,Prantij,Prantij,પ્રાંતિજ,5,first word only
+PL.SKnd,Nadiad,Nadiad,નડિયાદ,5,first word only
+PL.SKvhl,Vahelal,Vahelal | Vehlal,વહેલાલ | વેલાલ,5,first word only
+PL.SKvdngr,Vadnagar,Vadnagar,વડનગર,5,first word only
+PL.SKsndryn,Sundariyana,Sundariyana,સુંદરિયાણા,5,first word only
+PL.SKunj,Unjha,Unjha | between Unjha and Siddhpur,ઊંઝા | ઊંઝા–સિદ્ધપુર | ઉંઝા,5,first word only
+PL.SKkldyd,Kholadiyad,Kholadiyad | Kholdiyad | Kholadiyad; Limbli fields | between Kholadiyad and Halvad,ખોલડિયાદ | ખોલડિયાદ; લીંબલીની સીમ | ખોલડિયાદથી હળવદ જતાં,5,first word only
+PL.SKgrnr,Girnar,Girnar,ગિરનાર | રૈવત પર્વત,4,first word only
+PL.SKgdsr,Ghodasar,Ghodasar,ઘોડાસર,4,first word only
+PL.SKsnd,at sea returning from Sindh; home Vankaner,at sea returning from Sindh; home Vankaner | sea voyage from Sindh | Sindh | Sindh (footnote),સિંધથી વળતાં સમુદ્રમાં; ગામ વાંકાનેર | સિંધ,4,first word only
+PL.Vaso,Vaso,"Vaso | Vaso, Charotar","વસો | વસો, ચડોતર",4,reviewed alias list
+PL.SKcng,"Changa, Charotar","Changa, Charotar | Changa","ચાંગા, ચડોતર",4,first word only
+PL.Dhoraji,Dhoraji,"Dhoraji | Lalvad tree, Dhoraji","ધોરાજી | ધોરાજી, લાલવડ",4,reviewed alias list
+PL.SKmh,Mahi river,"Mahi river | Mahi river, Bamangam ford | Mahi river near Bamangam","મહી નદી | મહી નદી, બામણગામનો આરો",4,first word only
+PL.SKbyr,Bhoyra,Bhoyra | Bhoyra area | Bhoyra (Hingolgadh),ભોંયરા,4,first word only
+PL.SKbgd,Bagad,Bagad | near Bagad,બગડ,4,first word only
+PL.SKtrd,Torda,Torda,ટોરડા,4,first word only
+PL.SKsry,Saryu river,Saryu river | Sarayu river | north of the Sarayu | bank of the Sarayu,સરજુ | સરયૂ નદી | सरयूतीरम्,4,first word only
+PL.SKgndl,Gondal,Gondal,ગોંડળ | ગોંડલ,4,first word only
+PL.SKdrngdr,Dhrangadhra,Dhrangadhra | near Dhrangadhra,ધ્રાંગધ્રા,4,first word only
+PL.SKadrj,Adaraj,Adaraj,આદરજ,4,first word only
+PL.SKlngnj,Langhnaj,Langhnaj | Langhnoj,લાંઘણોજ | લાંઘણોજ (editor's bracket) | લાંઘણજ,4,first word only
+PL.SKdngrv,Dangarva,Dangarva,ડાંગરવા | ડાંગરવા (editor's bracket),4,first word only
+PL.SKlmbl,Limbli,Limbli | near Limbli,લીંબલી | લીંબલી પાસે,4,first word only
+PL.SKlnvd,Lunawada,Lunawada,લુણાવાડા,4,first word only
+PL.SKknjbr,Kunjbari (Khandesh),Kunjbari (Khandesh) | Kanjbari (Deccan) (?) | Kanjbari; Sanghva (?),કુંજબારી | કંજબારી | કંજબારી; સંઘવા,3,first word only
+PL.SKasdr,Asudar (?),Asudar (?) | Asodar (place name added in brackets); Kundal | Asodar,આસુદર (?) | આસોદર; કુંડળ | આસોદર,3,first word only
+PL.SKdr,Dhadhar river,Dhadhar river | Dedadara,ઢાઢર નદી | દેદાદરા,3,first word only
+PL.Bharuch,Bharuch,Narmada at Bharuch | Bharuch | Narmada bank at Bharuch,"નર્મદા, ભરૂચ | ભરુચ",3,reviewed alias list
+PL.SKgmp,Gamph,Gamph | near Gamph,ગાંફ,3,first word only
+PL.SKjly,Jaliya,Jaliya,જાળિયા,3,first word only
+PL.SKslml,Salemal hills beyond Mandavdhar,Salemal hills beyond Mandavdhar | Salemal mountain near Vavdi | Salemal hills,"સાલેમાળ, માંડવધાર | સાલેમાળ | સાલેમાળ પર્વત",3,first word only
+PL.SKbmngm,Bamangam,Bamangam,બામણગામ,3,first word only
+PL.SKrjpr,"Rajpur, Dandhavya region","Rajpur, Dandhavya region | Rajpur, near Kadi | Rajpur (Gujarat)","રાજપુર, ડંઢાવ્ય દેશ | રાજપર",3,first word only
+PL.SKgn,Gana village,Gana village | Gana | Gana (Anand district),ગાના,3,first word only
+PL.SKmcyv,Machhiyav,Machhiyav,મછિયાવ,3,first word only
+PL.SKldv,Lodhva,Lodhva,લોઢવા,3,first word only
+PL.SKidr,Idar,Idar | Idar country; Chikhlod,ઇડર | ઈડર દેશ; ચિખલોડ,3,first word only
+PL.SKjdy,Jodiya,Jodiya | Jodiya (editor's bracket),જોડિયા | જોડિયા (સંપાદકનું કૌંસ),3,first word only
+PL.SKmnspr,Manaspur,Manaspur | Manasapura,मानसपत्तनम्,3,first word only
+PL.SKlknk,Lakhanka,Lakhanka,લાખણકા,3,first word only
+PL.SKjnjvdr,Jinjhavadar,Jinjhavadar | Jinjhavadar; Modhuka,ઝિંઝાવદર | ઝિંઝાવદર; મોઢુકા,3,first word only
+PL.SKmd,Moda,"Moda | Moda village, Ruparekha river | Moda village",મોડા,3,first word only
+PL.SKkltlv,Kalatalav,Kalatalav,કાળાતળાવ,3,first word only
+PL.SKmnkv,Mankuva,"Mankuva | a pond, Mankuva per editor's title","માનકૂવા | તળાવ (માનકૂવા, editor's title)",3,first word only
+PL.SKsdpr,Siddhpur,Siddhpur,સિદ્ધપુર,3,first word only
+PL.SKbmnt,Bhimnath,Bhimnath,ભીમનાથ,3,first word only
+PL.SKks,Kashi,Kashi,કાશી,3,first word only
+PL.SKdb,"beyond Dabhoi, forest country","beyond Dabhoi, forest country | beyond Dabhoi | Dabhoi",ડભોઈ,3,first word only
+PL.SKsyl,Shiyal,Shiyal | Shiyal village,શિયાળ,3,first word only
+PL.SKkrmd,Karmad,Karmad | Karamad,કરમડ,3,first word only
+PL.SKvndy,Vandhiya,Vandhiya | Vindhya goddess temple,વાંઢિયા,3,first word only
+PL.SKsbrmt,Sabarmati river,Sabarmati river | Sabarmati,સાબરગંગા,3,first word only
+PL.SKhydrbd,Hyderabad,Hyderabad,હૈદ્રાબાદ,3,first word only
+PL.SKsmntjs,"Samantji's town (Sapar, Kutch, by the editor)","Samantji's town (Sapar, Kutch, by the editor) | Samantji's town, Kutch | Samantji's town; road to Adhoi","સામંતજીનું પુર (સાપર, કચ્છ - editor) | સામંતજીનું પુર | સામંતજીનું પુર; આધોઈનો માર્ગ",3,first word only
+PL.SKkntkt,Kanthkot,Kanthkot | Kanthkot; Sindh,કંથકોટ; સિંધ | કંથકોટ,3,first word only
+PL.SKvyr,Vyar,Vyar,વ્યાર,3,first word only
+PL.Karjisan,Karjisan,Karjisan | Karjisan; Kadi,કરજીસણ | કરજીસણ; કડી,3,reviewed alias list
+PL.SKslk,Salki,Salki | near Salki,સલકી | સલકી પાસે,3,first word only
+PL.SKaly,Alaiya,Alaiya | Alaiya Mod,અલૈયા | અલૈયા મોડ,3,first word only
+PL.SKbdm,"Bhadam, Nandod State","Bhadam, Nandod State | Bhadam and Nandod","ભદામ, નાંદોદ",2,first word only
+PL.SKvrn,"Varna, Bhal","Varna, Bhal",વારણા,2,first word only
+PL.SKgrd,Gorad,Gorad,ગોરાડ,2,first word only
+PL.SKbl,Bala; Gondal,"Bala; Gondal | boundary of Bilia, near Siddhpur",બાલા; ગોંડળ | બીલિયા સીમાડો,2,first word only
+PL.Jamnagar,Jamnagar,"Lakhota tank, Jamnagar | Jamnagar","જામનગર, લખોટા તળાવ | જામનગર",2,reviewed alias list
+PL.SKbmrl,Bamroli,Bamroli,બામરોલી,2,first word only
+PL.SKsmrk,Samarkha,Samarkha | Samarkha; Anand,સામરખા | સામરખા; આણંદ,2,first word only
+PL.SKdvly,Devaliya,Devaliya,દેવળિયા,2,first word only
+PL.SKvjpr,Vijapur,Vijapur,વિજાપુર,2,first word only
+PL.SKpdr,Padra,Padra,પાદરા,2,first word only
+PL.SKpryg,Prayag,Prayag,પ્રયાગ | प्रयागः,2,first word only
+PL.SKnmsrny,Naimisharanya forest,Naimisharanya forest | Naimisharanya forest (same night),નૈમિષારણ્ય,2,first word only
+PL.SKgpl,"banyan hermitage of Gopal Yogi, forest north of Butol","banyan hermitage of Gopal Yogi, forest north of Butol | Gopal Yogi's forest hermitage",વડ,2,first word only
+PL.SKrvtcl,Raivatachal (Girnar area),Raivatachal (Girnar area),રૈવતાચળ,2,first word only
+PL.SKmslm,a city in an 'uncouth' country ruled by a Muslim (unnamed),"a city in an 'uncouth' country ruled by a Muslim (unnamed) | a Muslim village, Kutch side",દેશ અનાડી | જવનપુરી (કચ્છ),2,first word only
+PL.SKgr,the Gir (?) (thieves' country),the Gir (?) (thieves' country) | Gir,ગર્ય | ગિર,2,first word only
+PL.SKjlsn,Jalsen (village),Jalsen (village) | Jalsen village,જલસેણ,2,first word only
+PL.SKvnknr,Vankaner,Vankaner | Wankaner,વાંકાનેર,2,first word only
+PL.SKktsvr,Koteshwar village,Koteshwar village | Koteshwar,કોટેશર ગામ | કોટેશ્વર,2,first word only
+PL.SKrjl,of Rajula; at sea,of Rajula; at sea | apparently Rajula (not restated),ગામ રાજુલું; સમુદ્ર,2,first word only
+PL.SKnrdpr,"Nardipur, Dandhavya region","Nardipur, Dandhavya region | Nardipur (Gujarat)","નાર્દિપુર, ડંઢાવ્ય દેશ",2,first word only
+PL.SKmrj,Moraj village,Moraj village | near Moraj,મોરજ,2,first word only
+PL.SKutrd,"Utrad, Kanam region","Utrad, Kanam region | Utrad, Kanam region (niece's house)","ઉતરાદ, કાનમ",2,first word only
+PL.SKkld,"Kelod, Kanam region","Kelod, Kanam region | Kelod (Kanam)","કેલોદ, કાનમ",2,first word only
+PL.SKgl,"river at Gala, near Methan","river at Gala, near Methan | house of Ghela Dhadhal",ગાળા પાસે નદી | ઘેલાધાધલના ઘરે,2,first word only
+PL.SKmly,the salt waste (Rann) of Maliya,the salt waste (Rann) of Maliya | Maliya,માળીયાનું રણ | માળિયા,2,first word only
+PL.Khambhat,Khambhat,Khambhat (Cambay) | Khambhat,ખંભાત,2,reviewed alias list
+PL.SKndr,Nadri,Nadri,નાદરી,2,first word only
+PL.SKvntvl,Vanthvali,Vanthvali,વાંઠવાળી,2,first word only
+PL.SKmndv,Mandva,"Mandva | Mandva, Nagher",માંડવા,2,first word only
+PL.SKugmd,field near Ugamedi,field near Ugamedi | near Ugamedi,ઉગામેડી પાસેનું ખેતર | ઉગામેડી,2,first word only
+PL.SKcpr,Chhapri,Chhapri | Chhapri; Bhatvadar,છાપરી | છાપરી; ભટવદર,2,first word only
+PL.SKgngjly,"Gangajaliyo well, five cubits from Aksharordi","Gangajaliyo well, five cubits from Aksharordi | Gangajaliyo well",ગંગાજળિયો કૂવો,2,first word only
+PL.SKrmsvr,dense forest beyond Rameshwar and Sundarraj,dense forest beyond Rameshwar and Sundarraj | Rameshwar,ઘોર વન | રામેશ્વર,2,first word only
+PL.SKhrdvr,Haridwar,Haridwar,હરદ્વાર,2,first word only
+PL.SKbtl,Butol,Butol | Butol (Buttolpattan),,2,first word only
+PL.SKmlbr,Malabar,Malabar,,2,first word only
+PL.SKbndy,Bandhiya,Bandhiya,બંધિયા,2,first word only
+PL.SKktd,Kotda,Kotda,કોટડા | કોટડે,2,first word only
+PL.SKgrl,Gorala,Gorala,ગોરાળા,2,first word only
+PL.SKbnsjl,Bhensjal,Bhensjal | Bhenshjal,ભેંસજાળ | ભેંશજાળ,2,first word only
+PL.SKbldn,Baldana,Baldana,બલદાણા,2,first word only
+PL.SKcrtr,Charotar festival (in dream),Charotar festival (in dream) | Charotar,ચરોતર,2,first word only
+PL.SKnryn,Narayan Sarovar,Narayan Sarovar,નારાયણ સર,2,first word only
+PL.SKbdr,"Bhadar river, Jetpur","Bhadar river, Jetpur | Bhadar river near Kharad",,2,first word only
+PL.SKsv,"Suvai, Rapar, Kutch","Suvai, Rapar, Kutch | near a Shiva temple on the way to Halvad",સુવઈ | હળવદ પાસે શિવમંદિર,2,first word only
+PL.SKmtr,Motera,Motera,મોટેરા,2,first word only
+PL.SKprn,Phareni,Phareni,ફરેણી,2,first word only
+PL.SKad,near Adhoi,"near Adhoi | Adhoi, Vagad",આધોઈ પાસે | આધોઈ (વાગડ),2,first word only
+PL.SKtvr,Tavra,Tavra,તવરા,2,first word only
+PL.SKmnpr,"Minpur (now Gadkhol, Ankleshwar)","Minpur (now Gadkhol, Ankleshwar) | Manipar",મીણપુર | મણીપર,2,first word only
+PL.SKvdtl,Vadthal,Vadthal,વડથલ,2,first word only
+PL.SKply,Pipaliya,Pipaliya,પીપળિયા,2,first word only
+PL.SKanyl,Aniyali,Aniyali,અણિયાળી,2,first word only
+PL.SKmnsptn,Manaspattan,Manaspattan | Manaspattan garden,,2,first word only
+PL.SKkmprs,Kimpurusha country,Kimpurusha country,,2,first word only
+PL.SKmtsyv,Matsyav,Matsyav,મત્સ્યાવપુર,2,first word only
+PL.SKmhmdvd,Mahemdavad,Mahemdavad,,2,first word only
+PL.SKbpl,Bhopal,Bhopal,ભોપાળ,2,first word only
+PL.SKknb,Kanbha (Gujarat),Kanbha (Gujarat) | Kanbha,,2,first word only
+PL.SKgmd,Gamdi (Gujarat),Gamdi (Gujarat) | Gamdi,,2,first word only
+PL.SKand,Anand,Anand,આણંદ,2,first word only
+PL.SKpln,Palana,Palana,,2,first word only
+PL.SKrjd,Rojid to Bhimnath,Rojid to Bhimnath | between Rojid and Bhimnath,"રોજીદ, ભીમનાથ | રોજીદ અને ભીમનાથ વચ્ચે",2,first word only
+PL.SKtyd,Toyada,Toyada,ટોયડા,2,first word only
+PL.SKvntl,Vanthali,Vanthali,વણથળી,2,first word only
+PL.SKdnvd,Dinavada,Dinavada | Danavada to Diksar,દીનાવાડા | દાણાવાડા-દિકસર,2,first word only
+PL.SKbvl,Bavli,Bavli,બાવલી | બાવળી,2,first word only
+PL.SKsrngm,Shrirangam,Shrirangam,श्रीरङ्गक्षेत्रम्,2,first word only
+PL.SKnms,Naimisha forest,Naimisha forest,नैमिषं वनम्,2,first word only
+PL.SKplhs,"Pulaha's hermitage, Muktinath","Pulaha's hermitage, Muktinath | Pulaha's hermitage",पुलहाश्रमः / मुक्तनाथः | पुलहाश्रमः,2,first word only
+PL.SKbtpr,well in a forest on the way to Bhutapuri,well in a forest on the way to Bhutapuri,कूपमेकं वनान्तरे,2,first word only
+PL.SKmhv,Mahuva; Pipavav,Mahuva; Pipavav,મહુવા; પિપાવાવ,1,first word only
+PL.SKgpt,Gupta Prayag near Una,Gupta Prayag near Una,ગુપ્તપ્રયાગ,1,first word only
+PL.SKpltn,Palitana,Palitana,પાલીતાણા,1,first word only
+PL.SKpndrpr,Pandharpur,Pandharpur,પંઢરપુર,1,first word only
+PL.SKktv,Kothavi,Kothavi,કોઠાવી,1,first word only
+PL.SKdsr,Dadusar,Dadusar,ડડુસર,1,first word only
+PL.SKsnjvd,Sinjivada,Sinjivada,સીંજીવાડા,1,first word only
+PL.SKsndvl,Sandhvala,Sandhvala,સાંઢવાળા,1,first word only
+PL.SKsrd,Sherdi,Sherdi,શેરડી,1,first word only
+PL.SKrkht,"Raikahat, Sarvar region","Raikahat, Sarvar region",રૈકહટ,1,first word only
+PL.SKgvrdn,"Govardhan, Vrindavan","Govardhan, Vrindavan",ગોવર્ધન,1,first word only
+PL.SKsrn,Shrine of Vindhyavasini Devi,Shrine of Vindhyavasini Devi,વિંધવાસિની દેવી દ્વાર,1,first word only
+PL.SKdrmdvs,Dharmadev's home (village not named in this chapter),Dharmadev's home (village not named in this chapter),,1,first word only
+PL.SKkl,banyan by a river in the Kalo Parvat forest,banyan by a river in the Kalo Parvat forest,વડ,1,first word only
+PL.SKvsn,Vishnu Kanchi (Srirangam also named),Vishnu Kanchi (Srirangam also named),વિષ્ણુકાંચી,1,first word only
+PL.SKktry,Kothariya,Kothariya,કોઠારિયા,1,first word only
+PL.SKkls,country of Kailas,country of Kailas,દેશ કૈલાસ,1,first word only
+PL.SKbndlknd,a town in Bundelkhand (unnamed),a town in Bundelkhand (unnamed),બુદેલખંડ,1,first word only
+PL.SKsbr,Sabar (Sabarmati) river near its mouth,Sabar (Sabarmati) river near its mouth,સાભર,1,first word only
+PL.SKscdnds,Sachchidanand's home (place not named),Sachchidanand's home (place not named),,1,first word only
+PL.SKcmr,"Chamara, on the bank of the Mahi","Chamara, on the bank of the Mahi","ગામ ચમારા, મહી તીરે",1,first word only
+PL.SKdbs,Dabhasi / Dabhas (night halt),Dabhasi / Dabhas (night halt),ડભાસ,1,first word only
+PL.SKpnv,Panvi village; a tidal Mahadev shrine in the sea,Panvi village; a tidal Mahadev shrine in the sea,પાણવી; સમુદ્રમાં મહાદેવ,1,first word only
+PL.SKplv,Piplav village,Piplav village,પિપલાવ્ય,1,first word only
+PL.SKprgm,Puragam,Puragam,પુરગામ,1,first word only
+PL.SKpj,Paij village (Pij ?),Paij village (Pij ?),પૈજ,1,first word only
+PL.SKitl,"Itola, Kanam region","Itola, Kanam region","ઈટોલું, કાનમ",1,first word only
+PL.SKdns,Dense forest on the road from Burhanpur to Maharaj,Dense forest on the road from Burhanpur to Maharaj,ઝાડી,1,first word only
+PL.SKsrsd,"Sarsod, Nimad region","Sarsod, Nimad region","સરસોદ, નિમાડ્ય",1,first word only
+PL.SKamd,"Amod, Kanam region","Amod, Kanam region","આમોદ, કાનમ (relief before the Lord; place not stated)",1,first word only
+PL.SKdmrl,"Dumral gate, Nadiad","Dumral gate, Nadiad","ડુમરાલની ભાગોળ, નડિયાદ",1,first word only
+PL.SKlkrd,"Lakroda, on the river","Lakroda, on the river",લાકરોડા,1,first word only
+PL.SKvnsd,Vansda,Vansda,વાંસદા,1,first word only
+PL.SKgkl,Gokul-Mathura,Gokul-Mathura,ગોકુળ-મથુરા,1,first word only
+PL.SKdtrvd,"Dhatarvadi river, Rampar","Dhatarvadi river, Rampar","ધાતરવડી નદી, રામપર",1,first word only
+PL.SKvjlk,Vejalka,Vejalka,વેજળકા,1,first word only
+PL.SKgpnt,Gopnath,Gopnath,ગોપનાથ,1,first word only
+PL.SKpcm,"Pachchham, by the tank","Pachchham, by the tank",પચ્છમ,1,first word only
+PL.SKkmbnt,Kumbhnath Mahadev near Damnagar,Kumbhnath Mahadev near Damnagar,કુંભનાથ મહાદેવ,1,first word only
+PL.SKbtvdr,Bhatvadar,Bhatvadar,ભટવદર,1,first word only
+PL.SKvd,stepwell between Vavdi and Kidi,stepwell between Vavdi and Kidi,વાવડી-કીડી વચ્ચેની વાવ,1,first word only
+PL.SKmhdv,temple of Mahadev near his village,temple of Mahadev near his village,,1,first word only
+PL.SKbgv,"bank of the Bhogavo, Vadhvan","bank of the Bhogavo, Vadhvan","ભોગાવાનો કાંઠો, વઢવાણ",1,first word only
+PL.SKbrl,Baroli,Baroli,બરોલી,1,first word only
+PL.SKbyvdr,Bhayavadar,Bhayavadar,ભાયાવદર,1,first word only
+PL.SKjd,Jhadi country,Jhadi country,ઝાડી દેશ,1,first word only
+PL.SKptpr,Pethapur,Pethapur,પેથાપુર,1,first word only
+PL.SKambrl,"Ambareli(a), near Kauka","Ambareli(a), near Kauka",આંબારેલીઆ,1,first word only
+PL.SKnrnryn,beside Narnarayan (coder's check: Badrikashram),beside Narnarayan (coder's check: Badrikashram),,1,first word only
+PL.SKgng,Ganga bank,Ganga bank,ગંગા કિનારો,1,first word only
+PL.SKbns,Bansi,Bansi,બાંસી,1,first word only
+PL.SKpt,Pati,Pati,પાટી,1,first word only
+PL.SKkrv,Kharva,Kharva,ખારવા,1,first word only
+PL.SKrvpr,Ravapar,Ravapar,રવાપર,1,first word only
+PL.SKtkr,Tikar,Tikar,ટીકર,1,first word only
+PL.SKjtsr,Jethsur Charan's village,Jethsur Charan's village,રાબાનું સમઢિયાળા,1,first word only
+PL.SKrmpr,"Rampara, seashore","Rampara, seashore",,1,first word only
+PL.SKstrnjy,Shatrunjay,Shatrunjay,,1,first word only
+PL.SKtn,Than temple,Than temple,,1,first word only
+PL.Dhamadka,Dhamadka,Dhamadka (probable),ધમડકા,1,reviewed alias list
+PL.SKadlj,Adalaj,Adalaj,અડાલજ,1,first word only
+PL.SKcsr,Chosar,Chosar,ચોસર,1,first word only
+PL.Shekhpat,Shekhpat,Shekhpat,શેખપાટ,1,reviewed alias list
+PL.SKbc,Bhachau,Bhachau,ભચાઉ,1,first word only
+PL.SKvt,Vautha,Vautha,વૌઠા,1,first word only
+PL.SKmntn,Menthan,Menthan,મેંથાણ,1,first word only
+PL.SKgndyl,Gundiyala / Kholdiyad,Gundiyala / Kholdiyad,ગુંદિયાળા,1,first word only
+PL.SKckd,near Chokdi,near Chokdi,ચોકડી,1,first word only
+PL.SKclct,Calcutta,Calcutta,કલકત્તા,1,first word only
+PL.SKgvlr,Gwalior,Gwalior,ગ્વાલિયર,1,first word only
+PL.SKudn,sugarcane field between Udhna and Chikhli,sugarcane field between Udhna and Chikhli,,1,first word only
+PL.SKmnsrvr,Manasarovar,Manasarovar,માનસરોવર,1,first word only
+PL.SKbdrnt,Badrinath; Torda,Badrinath; Torda,,1,first word only
+PL.SKrmnd,with Ramanand Swami (place not stated),with Ramanand Swami (place not stated),,1,first word only
+PL.SKvn,near Vani village,near Vani village,વણી ગામ પાસે,1,first word only
+PL.SKdkr,Dakor,Dakor,ડાકોર,1,first word only
+PL.SKkmyl,Kamiyala,Kamiyala,કમિયાળા,1,first word only
+PL.SKvgd,Vagad / Bagad,Vagad / Bagad,"વાગડ, બગડ",1,first word only
+PL.SKhlr,"Halar, Kutch, Kathiawar","Halar, Kutch, Kathiawar",,1,first word only
+PL.SKdvrts,"Devavrat's ashram, Antarved","Devavrat's ashram, Antarved",,1,first word only
+PL.SKmngn,Mengani,Mengani,મેંગણી,1,first word only
+PL.SKdvn,Devan (Devanpur),Devan (Devanpur),દેવાણપુર,1,first word only
+PL.SKsrjvd,Shrijivada,Shrijivada,શ્રીજીવાડા,1,first word only
+PL.SKnrsnd,Narsanda,Narsanda,નરસંડા,1,first word only
+PL.SKdrsr,Dharasar,Dharasar,ધારાસર,1,first word only
+PL.SKnlknt,Nilkanth Mahadev sea islet,Nilkanth Mahadev sea islet,,1,first word only
+PL.SKvtrk,"Vatrak river, Kheda","Vatrak river, Kheda",,1,first word only
+PL.SKkndly,"Kundalya village, Gujarat","Kundalya village, Gujarat",,1,first word only
+PL.SKdlvd,"Dilvadu, Kanam","Dilvadu, Kanam",,1,first word only
+PL.SKvl,Vala (west Panchal),Vala (west Panchal),,1,first word only
+PL.SKjr,Jira (west Panchal),Jira (west Panchal),,1,first word only
+PL.SKmlyn,Meliyana (west Panchal),Meliyana (west Panchal),,1,first word only
+PL.SKdnl,Dhanla (west Panchal),Dhanla (west Panchal),,1,first word only
+PL.SKckl,Chikhli (editors' insertion),Chikhli (editors' insertion),ચીખલી (સંપાદકનું ઉમેરણ),1,first word only
+PL.SKardrsvpr,'Ardreshvapuri' (place not identified),'Ardreshvapuri' (place not identified),અર્દ્રેશ્વપુરી,1,first word only
+PL.SKkrd,Kharad,Kharad,ખરડ,1,first word only
+PL.SKutvd,Utavada,Utavada,ઊંટવાડા,1,first word only
+PL.SKvrtj,Vartej,Vartej,,1,first word only
+PL.SKghlvd,Gohilwad,Gohilwad,ગોલવાડ,1,first word only
+PL.SKcnpr,Chanpar boundary,Chanpar boundary,ચાણપર,1,first word only
+PL.SKtsr,Thasra,Thasra,ઠાસરા,1,first word only
+PL.SKbntr,Bhantharia,Bhantharia,ભાંથરિયા,1,first word only
+PL.SKunv,Unava,Unava,ઉનાવા,1,first word only
+PL.SKmvs,Mevasa,Mevasa,મેવાસા,1,first word only
+PL.SKkml,Kamli,Kamli,કામળી,1,first word only
+PL.SKmdsr,Modasar,Modasar,મોડાસર,1,first word only
+PL.SKmdvs,Madhvas,Madhvas,મધવાસ,1,first word only
+PL.SKdl,Dholi,Dholi,ધોળી,1,first word only
+PL.SKasl,Aslali,Aslali,અસલાલી,1,first word only
+PL.SKrjk,Rojka,Rojka,રોજકા,1,first word only
+PL.SKkntr,Kanotar,Kanotar,કાણોતર,1,first word only
+PL.SKsdr,Sadra,Sadra,સાદરા,1,first word only
+PL.SKsj,Soja,Soja,સોજા,1,first word only
+PL.SKmhsn,Mehsana,Mehsana,મહેસાણા,1,first word only
+PL.SKbr,"Barai, Hindustan","Barai, Hindustan",બરાઈ,1,first word only
+PL.SKhmrsr,Hamirsar lake (gloss only),Hamirsar lake (gloss only),,1,first word only
+PL.SKnvlk,Navlakho mountain,Navlakho mountain,નવલખા પર્વત,1,first word only
+PL.SKmlk,Malka pond between Gamph and Pachchham,Malka pond between Gamph and Pachchham,"મલકા તલાવડી, ગાંફ-પચ્છમ વચ્ચે",1,first word only
+PL.SKsmbs,Sumabai's stream,Sumabai's stream,સુમાબાઈની વોકળી (editor's bracket),1,first word only
+PL.SKbrvl,Barvala,Barvala,બરવાળા,1,first word only
+PL.SKvndyvsn,Vindhyavasini temple,Vindhyavasini temple,विन्ध्यवासिनी,1,first word only
+PL.SKhmly,banyan by a river at the foot of the Himalaya,banyan by a river at the foot of the Himalaya,तत्तीरस्थवटाधस्तात्,1,first word only
+PL.SKkpls,"Kapila's hermitage, Ganga-Sagar","Kapila's hermitage, Ganga-Sagar",कपिलाश्रमः,1,first word only
+PL.SKjynt,Jayanta (Jetpur),Jayanta (Jetpur),जयन्ताख्यं पुरम्,1,first word only
+PL.SKshrs,the city Suharsha; bank of the Gomati,the city Suharsha; bank of the Gomati,सुहर्षनगरम्; गोमतीतटम्,1,first word only
+PL.SKud,Od,Od,ઓડ,1,first word only
+PL.SKsrngkstr,Shrirangakshetra (Srirangam),Shrirangakshetra (Srirangam),શ્રીરંગક્ષેત્ર,1,first word only
+PL.SKstrj,Sutrej,Sutrej,,1,first word only
+PL.SKcrdv,Charadva,Charadva,,1,first word only
+PL.SKmvd,Muvada,Muvada,,1,first word only
+PL.SKspr,Sapar,Sapar,,1,first word only
+PL.SKklvd,Kolavda,Kolavda,કોલવડા,1,first word only
+PL.SKudpr,Udaipur,Udaipur,ઉદેપુર,1,first word only
+PL.SKglyn,Galiyana,Galiyana,ગલિયાણા,1,first word only
+PL.SKsbrgng,"Sabarganga river, near Varsada","Sabarganga river, near Varsada",,1,first word only
+PL.SKdpr,near Dudapar,near Dudapar,,1,first word only
+PL.SKsd,Sodhi marsh,Sodhi marsh,સોઢીનું રણ,1,first word only
+PL.SKrdv,Radhavav,Radhavav,રાધાવાવ,1,first word only
+PL.SKvlk,Valak region,Valak region,વાળાક દેશ,1,first word only

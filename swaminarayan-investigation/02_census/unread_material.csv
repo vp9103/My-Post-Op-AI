@@ -1,0 +1,25 @@
+id,material,work_id,access_from_here,extent,coverage_so_far,why_it_matters,chance_of_changing_findings
+UN01,Purushottam Lila (Achyutdas),W062,"downloaded, decoded",802 pp.,KW,second generation; shares about a quarter of its text with Kutch Lila,medium
+UN02,Kutch Lila,W063,downloaded; damaged text layer,619 pp.,KW,undated compilation,low
+UN03,Aksharanand Swamini Vato,W044,"downloaded, decoded","1,034 pp.",KW,speaker born 1844; second generation,medium
+UN04,Vidhatranand Swamina Grantho,W051,"downloaded, decoded",190 pp.,KW,contemporary monk; tracts,medium
+UN05,Achintyanand Swami: life and works,W057,"downloaded, decoded",159 pp.,KW,second generation,low
+UN06,"Harililamrut (verse, Viharilalji)",W035,downloaded web text,332 vishram,KW and priority chapters,1884-94; late but influential,low
+UN07,Haridigvijay (Nityanand),W026,page images and poor OCR,49 ullas,KW and one passage read from page images,contemporary monk; date unknown,high
+UN08,Dharmakhyan (Muktanand),W023,not found online under its own title,unknown,NONE,contemporary sceptic turned disciple,high
+UN09,"Muktanand Kavya, other works",W024,one volume online (archive.org 20260221_20260221_0902),21-34 works,KW on part,own statement about his conversion could stand here,high
+UN10,Brahmanand works,W025,some volumes online,6 or more works,NONE,"contemporary court poet, trained outsider before joining",medium
+UN11,Satsangibhushan (Vasudevanand),W030,part 1 online,unknown,NONE,contemporary; undated,medium
+UN12,Bhayatmanand Swamini Vato,,downloaded,322 pp.,KW,contemporary monk,medium
+UN13,Brahmanishth Santoni Vato,,downloaded,381 pp.,KW,mixed late speakers,low
+UN14,Tadrupanand and Balmukund talks,W048,downloaded scan,320 pp.,NONE,later talks,low
+UN15,"Bhakt Akhyan, Sant Akhyan, Bhakta Charitam",,downloaded,"2,013 pp.",KW,modern compilations,low
+UN16,"Durgpur Mahatmya, parts 1-2",,downloaded,653 pp.,KW,place-glorification,low
+UN17,Uttar Gujaratni Lila,,downloaded,680 pp.,KW,undated compilation,low
+UN18,Brahmasamhita,,downloaded OCR,unknown,KW,devotional poem,low
+UN19,"Haricharitramrita (Krishnananda), B.J. acc. 908; Sahajananda Svami Katha, B.J. acc. 1080",W027; W028,catalogue entries only,2 manuscripts,CAT,"unedited, unprinted as far as found; not mentioned by any printed work read",high
+UN20,"Letters, drafts (khardas) and autograph notes at Dholera, Gadhada, Vadtal, Ahmedabad",W010,physical access only,unknown,CAT,could hold dated notes made before an outcome,high
+UN21,"Kirtans of Premanand, Muktanand, Brahmanand, Nishkulanand and others",W019,several collections online,several thousand poems,PM volume read; rest NONE,devotional verse; few events expected,low
+UN22,"Sanskrit of the Satsangijivan, continuous reading",W011,text online; full open data set,328 adhyay,read at recorded passages only,the English could soften or strengthen a claim,medium
+UN23,"Printed Harililakalpataru, Sanskrit verse",W034,page images; Sanskrit not decoded,"2,182 pp.",NONE for the Sanskrit,the Gujarati rendering could differ,low
+UN24,Braj original of the Haricharitramrut Sagar,W033,manuscripts at Vadtal and Ahmedabad; 1908 print,29 pur,NONE,the edition read is a modern prose translation with insertions,medium
