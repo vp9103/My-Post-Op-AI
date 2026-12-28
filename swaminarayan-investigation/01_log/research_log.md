@@ -88,3 +88,10 @@
 - The paper's row on the jujube was too short. Adbhutanand adds that he saw countless other wonders with his own eyes. That sentence is in the edition of 2013 and not in the older one; both have the sentence that he ate. The row now says so.
 - The older edition of the talks was read for talks 23, 38 and 139 in its damaged machine text and agrees in substance with the edition of 2013.
 - Sundariyana: that the flower gifts in the *Haricharitramrut Sagar* (from Spring) and in the *Lilachintamani* (from the merchants) are the same list was seen by reading both pages on the image (IMG36, IMG37).
+
+### 17:50-18:00 UTC
+
+- New case D32, people called back from the dead. All stories of this kind told in two or more books were read side by side, apart from D06-D08. For Bhaga Doshi and Bechar's wife the books nearest to the scene say that they were alive, and Swaminarayan says so himself.
+- A first idea, that the wonder in Bhaga's story grew with time, was dropped: the version in which he is dead (HLK, 1855-58) is among the earliest on paper.
+- A Madras report of 1824 gives a named patient without a pulse at the wrist for nearly 36 hours who came round (B15). Nine cholera books were searched for Kathiawar; none reports on its villages.
+- Two lines about Vyapkanand in the talks of Adbhutanand were thought to be missing from the database. They are there, entered as a general statement (av_a, talk 21).

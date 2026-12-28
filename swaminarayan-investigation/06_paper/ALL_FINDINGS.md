@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 31 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 32 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -67,7 +67,7 @@
 
 **Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-one cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-two cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -261,8 +261,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D29 Santdas dives, vanishes and comes back from Badrikashram | probable event | uncertain report | A witness at the northern end; the hour at both places |
 | D30 The giant jujube fetched from Badrikashram and eaten at Gadhada | uncertain report | uncertain report | The weight, look and stone of the fruit; a second eater |
 | D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
+| D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
 
-All 31 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 32 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -298,6 +299,8 @@ All 31 cases fail the fifth condition or leave it open, because at least one ord
 
 **"I was there" (D31).** The other scenes of this kind were compared with every further account of the same day. At Panchala, on the full moon of 18 March 1821, Lakshmiram danced in the ring and writes that moon, stars and river stood still. Six other books tell that night. Three have no wonder: they sang until midnight, he would not stop, and somebody cried "Thief!" to end it. Two say that people in trance saw gods. In the *Bhagavata Purana* (10.33.18) the moon and the stars wonder at Krishna's dance, and one of the authors makes the comparison himself. At Sundariyana, on 12 February 1826, one book has Spring come in person with garlands, armlets, posies and saffron sandal, "which I saw with my own eyes". Lakshmiram was at the same festival, and in his book the merchants who gave the feast put the same things on him. That evening he was sent with big pots to test a rival's tree that was said to rain milk; it gave none. So the wish and the means to test a wonder were there. In these scenes a second guest confirms the evening and leaves out the impossible part.
 
+**Called back from the dead (D32).** Six stories in which someone taken for dead gets up again are told in two or more books. The two best attested belong to the cholera years. When word came that the merchant Bhaga Doshi of Botad had died, Swaminarayan said it could not be so and rode to him through the rain. Of five books, one has him laid out for burning and back from heaven. Three have him alive: "his last breath was going", "breath in the throat", ill in bed. The wife of Bechar at Gadhada lay under a cloth while others went for a shroud. All three books that tell it have Swaminarayan say beforehand that she was not dead, and in the oldest he then makes everybody swear not to say that he raised a dead woman. "Life does not leave at once" in this disease, he explains in another. An army surgeon in southern India wrote on 1 May 1818 of a cholera patient who came round after having been "perfectly insensible, and without pulse at the wrist for nearly 36 hours". So the visits and recoveries are probable and the raising of these two is contradicted. In the other four stories no sign of death, date or physician is given. This case also shows how the claim is made: a teller or a heading sums up "he brought her to life" under a text in which he says the opposite.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
@@ -309,7 +312,7 @@ All 31 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 93 traces that a case should have left, 40 were searched for and not found, 24 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 98 traces that a case should have left, 42 were searched for and not found, 24 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -329,7 +332,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 72 of 142 links between accounts are unknown, 66 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 77 of 149 links between accounts are unknown, 68 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -442,7 +445,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 31 cases
+# Part 3. The 32 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -2746,6 +2749,128 @@ Five of the seven (all but Lakshmiram and the *Haricharitramrut Sagar*) put the 
 
 **Still open:** The verse text of the *Haricharitramrut Sagar* at 28.91; the talks of Aksharanand and the *Purushottam Lila* on Mangrol (being read).
 
+## D32. Called back from the dead: Bhaga Doshi, Bechar's wife and four more
+
+**The occasion:** probable event. **The wonder:** contradicted.
+
+Six stories of this kind are told in two or more books. In the two that are best attested, the books nearest to the scene say that the person was not dead, and in both it is Swaminarayan himself who says so.
+
+**Bhaga Doshi of Botad** lay ill with cholera. Word came to Gadhada that he had died. Swaminarayan said that this could not be, and rode there through the rain. Three of the five books say that he was alive when Swaminarayan came: "his last breath was going", "breath in the throat", ill in bed. A fourth does not say how he was found. He opened his eyes when called, was fed sweet gruel and got well. One book, by an author of the next generation, has him laid out for burning, back from heaven and speaking of it.
+
+**The wife of Bechar at Gadhada** had the same disease and a shroud was being fetched. "She has died", he was told. "She has not died", he answered; in the other two books, "a human being's body does not go at once" and "there will be life in it". She opened her eyes. In the oldest telling he then made everybody swear not to say that he had raised a dead woman.
+
+So the visits and the recoveries are probable, and the raising from the dead is contradicted for these two. The other four stories are thinner: a goldsmith's strangled boy (he "must have fainted", says Swaminarayan in one version), a nursing mother, a Brahmin's son and a mare revived by the monk Vyapkanand, and a servant who sat up on the unlit pyre.
+
+**Claim:** People who had died were brought back to life by a word, a touch or a look.
+
+**Principle at stake:** Irreversibility of death: once the brain has been without blood for long enough, neither a call nor a touch restores it. The principle is only touched if death had really happened.
+
+**Sources**
+
+* **B1** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 19.24.20–40 and 19.25.22–19.26.1 (vol. 8, scan pp. 135–141); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. Bhaga. The merchant Visho reports: 'Bhaga Sheth is no more, this I know for certain.' Swaminarayan: 'Our Bhaga Sheth will never die before we have gone to him.' On arrival the last breath was going. Called, he comes to his senses. Next day he is visited again. Later in the same epidemic he frees the animals brought for sacrifice.
+  * ત્યારે ભગા શેઠનો છેલ્લો શ્વાસ ચાલતો હતો. = "At that time Bhaga Sheth's last breath was going."
+  * ભગા શેઠ ભાનમાં આવ્યા = "Bhaga Sheth came to his senses"
+* **B2** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 113 (pp. 155–156); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. Bhaga. Two Jain nuns at the door mock: 'Now their Swaminarayan has come, now he will put life in, will he not?' Eyes fixed, no movement, no awareness, breath in the throat. A hand on the chest and loud calls; he turns his eyes and greets. Thin sweet porridge.
+  * નેત્ર થીજી ગયેલ, ને કંઠે શ્વાસ ને અંગ હાલેચાલે નહીં, સ્મૃતિ પણ નહીં = "the eyes had frozen, breath was in the throat, no limb moved, nor was there awareness"
+* **B3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 34 (pp. 33–34); written VS 1941 (1885); P4, crowd only. Bhaga. The news of death comes from Visho. 'Would we not know it?' He rides, sets his foot on the chest and makes him well. The text does not say in what state he was found.
+  * છાતીમાં ચરણારવિંદ દીધાં ને સાજા કર્યા = "he set his foot on the chest and made him well"
+* **B4** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 191 (p. 117); written second generation (b. VS 1901); P6, crowd only. Bhaga is ill in his bed. Swaminarayan is soaked on the way, changes into dry clothes, sits on a chair by the bed and calls three times. Bhaga opens his eyes. Sugared gruel. 'After a few days Bhaga Sheth was well.'
+  * પછી થોડા દિવસ થયા એટલે ભગા શેઠ સાજા થયા. = "Then, when a few days had passed, Bhaga Sheth became well."
+* **B5** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.44 (vol. 4, scan pp. 456–459); written VS 1912–15 (1855–58); P4, crowd only. Bhaga is laid on the plastered floor and things for the burning ground are being gathered. Foot on the chest, hand in hand, his name called. He rises at once and says that he had been taken to the highest abode and asks why he was brought back. Merchants give up their atheist teachers.
+  * દિવ્ય વિમાનમાં બેઠેલા એવા દિવ્યપાર્ષદોની સાથે અંતકાળે મને લેવા માટે = "at my end, with divine attendants seated in a divine car, to take me"
+* **W1** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1877 (p. 209); written before c.1883; P4, crowd only. Bechar Bhatt's wife. A 'mad' oil-presser woman on the road: 'Cure your Brahmin follower and you are God, otherwise not.' Lakhiram: 'She has died.' He: 'She has not died.' He calls her, gives curds and sugar. All are to swear not to say that he raised the dead. Lakhiram: 'We shall not say it, but if the mad oil woman does, what fault is it of ours?'
+  * એ તો નથી મરી ગઈ. = "She has not died."
+  * મરી ગઈ હતી તેને જીવતી કરી એમ કહેવું નહીં = "do not say that one who had died was made alive"
+* **W2** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 85 (pp. 126–127); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. She lies on the floor covered; they have gone to the market for the shroud. The oil-presser's wife next door: 'You are called God; if she is to be brought to life, go.' Five to seven Brahmin women: 'She has died, stay away.' He uncovers her, presses a finger on her forehead: 'Sit up.'
+  * જેને ટૂંટિયું થાય કે જેને સર્પ કરડે તેનો તરત જીવ જાય નહીં. = "When someone gets the cramp disease or is bitten by a snake, life does not leave at once."
+  * તરત જીવ જાય નહીં, એમાં જીવ હશે. = "Life does not leave at once; there will be life in it."
+* **W3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 298 (p. 259); written VS 1941 (1885); P4, crowd only. 'She has left the body', says a woman. He asks for butter and puts it into her mouth. She opens her eyes, sits up and bows.
+  * મનુષ્યના દેહ તરત પડે નહીં. = "Human bodies do not fall at once."
+  * આ તો દાંત બંધ થઈ ગયા હતા. = "It was only that the teeth had locked."
+* **G1** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 1 (pp. 1–2); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. Goldsmith's boy, Ahmedabad, a crowded festival. Thieves choke him for his ornaments and leave him in a dry cistern. Bhaguji finds him by torchlight and says he is dead. To be covered with clothes; 'he will speak in the morning'. In the morning he sat up.
+  * એ તો એને મૂર્છા આવી હશે, માટે એને આંહીં લાવો. = "He must have fainted; so bring him here."
+* **G2** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 22 (pp. 24–25); written VS 1941 (1885); P4, crowd only. The same. The boy who was brought was dead. Swaminarayan looked at him and he was well.
+  * તે છોકરો મરેલો હતો. તે મહારાજે દૃષ્ટિ કરી એટલે સાજો થયો. = "The boy was dead. Maharaj cast his glance and he became well."
+* **N1** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 457 (pp. 355–356); written VS 1941 (1885); P4, crowd only. Kariyani. A farmer's wife has died; her infant goes on sucking and cries when taken away. 'If she lived it would be very good.' She opens her eyes.
+  * ત્યારે એ સ્ત્રી નેત્ર ઉઘાડીને બેઠી થઈ અને જીવી. = "Then the woman opened her eyes, sat up and lived."
+* **N2** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 17 (p. 28); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. The same, with more talk. He does not go to the house. 'If God were to revive her it would be very good.'
+  * ત્યાં તો એ મરી ગયેલી બાઈ આંખ ફેરવીને બેઠી થઈ = "thereupon the woman who had died turned her eyes and sat up"
+* **V1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 130.30–41 (130.30–41); written VS 1887 (1830); P4, repeats another work. Vyapkanand in a town of Bundelkhand. The son of their host dies as the meal is served. The monk: 'A person does not give up life at once; go, there will be life in the body.' The father has looked again and again and is sure. Told to go in with the name of Swaminarayan, he finds the son alive.
+  * આ સમે પામ્યો પુત્ર તે મરણ, કેમ કરું હું અશરણશરણ; / પછી બોલિયા સંત સુજાણ, તર્ત મનુષ્ય તજે નહિ પ્રાણ. = "At this moment the son has met death … then the wise saint said: a person does not give up life at once."
+  * જાઓ જીવ હશે દેહ માંઇ, જોઈ કહેજ્યો પછી આવી આંઈ; / કહે વિપ્ર જોયું વળી વળી, જીવ નિશ્ચે ગયો છે નીકળી. = "Go, there will be life in the body … The Brahmin says: I looked over and over, life has surely gone out."
+* **V2** [Nishkulanand, Hari Smruti](https://archive.org/details/000-01_202605) 7.20; written c.1828–32; P4, repeats another work. Two lines: a dead mare brought to life, 'no small matter'; a Brahmin's son brought to life.
+  * વાડવસુત જીવાડ્યો = "he brought the Brahmin's son to life"
+* **V3** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) 89.17–18 (scan p. 358); written c.1870; P4, repeats another work. The same two lines.
+  * એહ વાત નહિ કાંય થોડી = "that is no small matter"
+* **V4** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 21 (scan p. 83); written about 1877–83; P4, repeats another work. One sentence: he revived a Brahmin's boy in Bundelkhand and Hamir Khachar's mare at Botad.
+  * બુંદેલખંડમાં બ્રાહ્મણનો છોકરો જીવતો કર્યો = "in Bundelkhand he brought a Brahmin's boy to life"
+* **V5** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.26.6–44 (vol. 4, scan pp. 402–405); written VS 1912–15 (1855–58); P4, crowd only. The city is now Hyderabad, the father Indrajit, a minister of its ruler, the son Hardatt, wasted by a long illness. The monk goes in trance to Yama, brings the soul back and puts it in. The youth tells of hell. The ruler becomes a follower.
+  * હૈદરાબાદના રાજાના કારભારી ઈન્દ્રજીત બ્રાહ્મણ = "the Brahmin Indrajit, minister of the king of Hyderabad"
+* **V6** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) scan pp. 839–840 (scan pp. 839–840); written VS 1936 (1880); P4, crowd only. The mare only. 'My one mare for riding has died.' He touches her with his big toe and she gets up.
+  * તે ઘોડી બેઠી થઈ. = "the mare sat up."
+* **V7** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talks 563–564 (pp. 367–368); written second generation (b. VS 1901); P6, narrator says what people said and did. The mare only. Three handfuls of water and the name. Afterwards Swaminarayan twice orders a meal for 'our God, who brings the dead to life'. Vyapkanand is ashamed: 'I forgot myself.'
+  * આ તો મૂવાને જીવતાં કરે છે. = "This one here makes the dead alive."
+* **J1** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 40 (pp. 59–60); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. Jinjhavadar. Jesla, servant of Alaiya Khachar, died without a word. Alaiya's uncle scoffs. They go to the burning ground; the wood is stacked and not lit. Called four or five times, he sits up, says he had to come back from God's abode, chants with them and dies.
+  * મારે ભગવાનના ધામમાંથી પાછું આવવું પડ્યું. = "I had to come back from God's abode."
+* **J2** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 240 (pp. 215–216); written VS 1941 (1885); P4, crowd only. The same, with the name Jehlo. He sits up, speaks and lies down again.
+  * એમ ધૂન કરીને પાછો સૂઈ ગયો = "so, having chanted, he lay down again"
+
+**Who depends on whom:** For Bhaga three books agree that he was thought dead and was not. For Bechar's wife three books agree on the same. No patient, relative or physician left an account.
+
+* B2 and B3: connection unknown. Ramji and Nirgundas share five of these stories: Bhaga, Bechar's wife, the goldsmith's boy, the mother at Kariyani and Jesla. The course is the same, the wording is not (few runs of three words in common). Two hearers of common talk, not two copies and not two witnesses.
+* B5 and B1: connection unknown. The same decade. Both have the messenger Mona, the merchant's report and the soaked saddle. They differ on whether he was dead.
+* B4 and B1: connection unknown. Same rain, same saddle, same companion Naja; the chair and the gruel are only in the later one.
+* W2 and W1: connection unknown. The oil-presser's wife with her challenge is in both. Food, words and helpers differ.
+* V2 and V3: copied or same author. The two lines are the same almost word for word.
+* V1 and V2: copied or same author. One author.
+* V5 and V1: connection unknown. Same monk and same exchange about looking again. City, names, illness and the journey to hell are new.
+
+**How the versions differ**
+
+| Bhaga Doshi | HLK (1855–58) | HCS (1857–71) | Ramji | Nirgundas (1885) | Aksharanand |
+|---|---|---|---|---|---|
+| News of death | merchants tell Jiva Khachar | Visho, "for certain" | Visho | Visho | Jiva Khachar only thinks so |
+| State on arrival | laid out, called dead | last breath | breath in the throat, no awareness | not said | ill in bed |
+| What was done | foot on chest, hand held, name | he is called | hand on chest, loud calls | foot on chest | three calls |
+| Afterwards | speaks of heaven, feasts the guests | comes to; seen again next day | sweet porridge | well | gruel; well after a few days |
+
+The wonder did not simply grow with time. The version with the dead man is among the earliest on paper. What sets it apart is its author, a man of the next generation who wrote to show divine power. The contemporary monk's book and two later collections of tales have a man who still breathed.
+
+With Bechar's wife all three books let him say beforehand that she was alive. Two of them nevertheless end, in the teller's own voice or the heading, with "he brought her to life". One can watch the raising of the dead being made out of a sentence that denied it.
+
+With the goldsmith's boy the same happens between two books: "he must have fainted" in one, "the boy was dead" in the other.
+
+**Date and place:** Botad lies about 25 km from Gadhada. The *Haricharitramrut Sagar* puts the ride in the rains of 1819, in an epidemic that killed fast; Bhumanand puts Bechar's wife after the spring festival of Samvat 1877 (1821). Cholera had spread over western India since 1818. The words used are *tuntiyu*, the cramp disease, *kogaliyu* and *marki*.
+
+**People:** Bhaga Doshi (Bhaga Sheth), son of Bhaichand (sick man; sceptical: not stated; own account: none found; his words are quoted only by others); Visho (brought the news of death; sceptical: not stated; own account: none); Two Jain nuns (at the door, mocking; sceptical: yes; own account: none; unnamed); Jiva Khachar (believed the news and stayed behind; sceptical: on this day; own account: none); Lakhiram (told him that she was dead; sceptical: not stated; own account: quoted only); The oil-presser's wife (made the test: cure her or you are not God; sceptical: yes; own account: none; unnamed); Vyapkanand (revived a boy and a mare; sceptical: not stated; own account: none found)
+
+**Outside traces**
+
+* Expected: Cholera in Kathiawar in 1819–21. Looked in: Bombay reports of 1819 (B14), Kennedy 1846 (I03), Scot's Madras report of 1824 (B15), by the names Kattywar, Bhownuggur, Gogo, Cutch, Guzerat. Result (searched and absent): The epidemic is described for Bombay and, for 1819–26, for Baroda and Jambusar. None of these books reports on villages of Kathiawar, where there was no resident surgeon to write.
+* Expected: Patients without a pulse who recovered. Looked in: The same reports. Result (searched and found): Surgeon Colclough, camp near Gadag, 1 May 1818: Sergeant Cooke came through the first attack although 'he had been perfectly insensible, and without pulse at the wrist for nearly 36 hours'; he died on the sixth day. Others were brought through 'whose pulse was not perceptible for some hours' (B15, p. 108, read on the page image).
+* Expected: Bhaga alive after the day of his 'death'. Looked in: All works read, by name. Result (searched and found): He runs through the later books: host at festivals, giver of meals, lender. Only insiders' books; no outside paper found.
+* Expected: A ruler of Hyderabad who joined, or his minister Indrajit. Looked in: The works read. Result (searched and absent): Only in the *Harililakalpataru* and a litany that has the same names. The poet who lived with Vyapkanand puts the event in Bundelkhand and names nobody.
+* Expected: Papers of the Doshi family of Botad. Looked in: Private hands. Result (unindexed series): Not located.
+
+**Competing explanations**
+
+* **Collapse in cholera taken for death** (positively supported). Predicts: Cold, stiff, speechless patient; no pulse; a false report of death; revival within hours; sugared fluid helps. For: The disease is named; death reports were false by the text's own account; surgeons of 1818 saw patients without a pulse for hours who lived; he gave sugar with curds, gruel or porridge. Against: Nothing for Bhaga and Bechar's wife. Left open: Why he was so sure of Bhaga before he set out.
+* **Choking or fainting with recovery** (possible; supported by one version). Predicts: A strangled child, unconscious and limp, who wakes in hours. For: Swaminarayan says so in one version. Against: The other version calls him dead. Left open: nothing.
+* **A good story made better by its tellers** (positively supported). Predicts: Names, cities and visions appear in some versions and are missing in the plainest. For: Bhaga in heaven; the boy of Bundelkhand turned into a minister's son at Hyderabad; headings against the text. Against: It does not explain the visits themselves. Left open: nothing.
+* **Return of the dead** (asserted; contradicted for the two best attested). Predicts: Signs of death over hours, seen by people able to judge, before the return. For: In each of the six stories at least one teller says so. Against: He denies it himself in two; no sign beyond stillness is ever named; no interval is given except one night. Left open: nothing.
+
+**Strongest case for:** Bystanders of other faiths believed that Bhaga and Bechar's wife were dead. He said beforehand, against a firm report, that Bhaga lived, and was right. He went to the sick in a deadly epidemic and touched them. They opened their eyes when he called.
+
+**Strongest case against:** He was right because they were alive. He says how it is: life does not leave at once in this disease. That is good bedside knowledge and brave conduct, and it is the reverse of raising the dead. The rest are stories without a date, a sign or a name.
+
+**Six conditions:** 1 occurrence: *pass* (That he visited two cholera patients who had been given up, and that they recovered, is probable); 2 critical observation: *fail* (Death was never established; for the two best cases the books nearest to the scene deny it); 3 observer: *fail* (Bystanders and neighbours. No physician, no test of breath or pulse is described); 4 timing and provenance: *fail* (Written down a generation or more later; interval between 'death' and rising not given); 5 alternatives: *fail* (Collapse in cholera explains both the error and the recovery); 6 principle: *pass* (Return after established death would break a principle; it was not established).
+
+**Would raise it:** A dated account by someone who had tested breath and pulse over hours, or signs of death such as stiffness, before the return.
+
+**Would lower it:** Nothing more is needed for the two best cases. For the boy of Bundelkhand, a word of Vyapkanand's own.
+
+**Still open:** Papers of the Doshi family of Botad; the talks of Aksharanand as a whole; whether his word before leaving was a guess, a hope or knowledge (compare D21).
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
@@ -2753,10 +2878,10 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 14 |
+| probable event | 15 |
 | unexplained observation | 4 |
-| uncertain report | 21 |
-| contradicted | 5 |
+| uncertain report | 22 |
+| contradicted | 6 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -2814,6 +2939,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C51 | A jujube of about a maund was fetched from Badrikashram in under four days and eaten at Gadhada. | **uncertain report** | D30; AV talk 139, two editions | The teller ate of it. Size and origin rest on the monk who brought it; no one else tells of it. |
 | C52 | The moon, the stars and the river stood still at Panchala on 18 March 1821. | **contradicted** | D31; LC ch. 59 against AV 162, NG 185, BH, VC, HLK, HCS | One guest says so. Others tell the same night without it or as a figure of speech; the record of the Earth's rotation has no such stop. |
 | C53 | Spring came in bodily form at Sundariyana on 12 February 1826. | **uncertain report** | D31; HCS 28.91 against LC ch. 53, BH, VC | "I saw it with my own eyes" in one book; in another guest's book the merchants give the same gifts. |
+| C54 | He visited Bhaga Doshi of Botad and the wife of Bechar at Gadhada in the cholera, against word that they had died, and both got well. | **probable event** | D32; HCS 19.24, RJ talks 85 and 113, NG talks 34 and 298, BH p. 209, AK talk 191 | Several tellings of the same course; none by a patient or physician. |
+| C55 | Bhaga Doshi and the wife of Bechar had died and were brought back to life. | **contradicted** | D32; HLK 11.44 against HCS 19.24.31, RJ talk 113, AK talk 191; BH p. 209 | For Bhaga three of five books have him alive on arrival. For the woman all three books have him say that she was alive. |
+| C56 | A goldsmith's boy at Ahmedabad, a mother at Kariyani, a Brahmin's son and the servant Jesla were raised from the dead. | **uncertain report** | D32 | No date, sign of death or interval. In one version of the first he says that the boy had fainted. |
 | C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
 | C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
 | C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
