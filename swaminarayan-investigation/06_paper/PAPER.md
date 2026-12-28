@@ -10,7 +10,7 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-nine cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-one cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -157,15 +157,15 @@ The eleven that reach the fourth step were each opened and read again:
 |---|---|---|
 | Salt water sweet to drink (D05), Nishkulanand | He drank and it was sweet; later it was salt | The strongest case. No common sample and no second taster |
 | Ship lifted from the sea (D24), Lakshmiram | He saw figures lift and empty it | One frightened man praying to the person he then saw; for the crew he claims only a light |
-| Rosary given at night to a dying woman (BC 138) | He has seen the rosary | An object proves that it exists, not how it came |
-| Moon and stars stood still at the Panchala dance (LC p. 471) | "I was in that dance circle" | Three other versions leave this out or place it in trance |
-| Spring came in bodily form (HCS 28.91) | "I saw with my own eyes" | It stands in a song scene; the "I" may be the author's or the singer's |
-| Krishna seen with eight queens at Mangrol (AV p. 120) | "I too had come" | The words are an insertion in brackets; two other versions have a vision |
+| Rosary given at night to a dying woman (D15; BC 138) | He has seen the rosary | An object proves that it exists, not how it came |
+| Moon and stars stood still at the Panchala dance (D31; LC p. 472) | "I was in that dance circle" | Six other books tell the night: three without any wonder, two with visions in trance; one turns the moon into a compliment |
+| Spring came in bodily form with a tray of gifts (D31; HCS 28.91) | "I saw with my own eyes" | Another guest has the hosts give the same gifts; the "I" may be the author's or the singer's |
+| Krishna seen with eight queens at Mangrol (D31; AV talk 23) | "I too had gone there" | Three other versions have a vision after fasting, singing and fixed gazing |
 | His passing in a celestial car (HLK 10.46) | "I was near" | The speaker is Shukanand, but the book was written in 1855–58 under another man's name; it adds that nobody saw him go |
-| Fire and spells of Gajakarna failed (LC pp. 647–656) | He tells it as one who was there | A rival's failure needs no wonder |
-| A rival's tree that rained milk (LC pp. 430–432) | He was sent to test it | He reports that the rival could not produce it |
-| Ghosts weeping in Darya Khan's tomb (AV p. 157) | He was one of 150 monks who lodged there | He does not say what he himself saw; two other versions tell a different scene |
-| A jujube fruit of a maund (AV p. 292) | He ate a share of it | He does not say that he saw it whole or weighed it |
+| Fire and spells of Gajakarna failed (D31; LC pp. 647–656) | He tells it as one who was there | A rival's failure needs no wonder |
+| A rival's tree that rained milk (D31; LC pp. 430–432) | He was sent to test it | He reports that the rival could not produce it |
+| Ghosts weeping in Darya Khan's tomb (D31; AV talk 38) | He was one of 150 monks who lodged there | He does not say what he himself saw; two other versions tell a different scene |
+| A jujube fruit of a maund (D30; AV talk 139) | "I too ate of it"; he adds that he has seen countless other wonders with his own eyes | Something was cut up and eaten. Size and origin rest on the monk who brought it; he describes neither, and nobody else tells of it |
 
 Below that step stand 27 events of a public or physical kind that would break no known limit if they happened just as told, and 23 claims of knowledge, each reported by someone who was there. All are listed in `05_analysis/cumulative/first_person_reports.csv` and were read again. Some are good testimony. Prasadanand was at work in the well when the frames fell just after he and the others had come out (*Vicharan Lilamrut* 2, pp. 286–288), and he was soaked by the rain that came as they rode. Lakshmiram was in the room when he said that the forger Gebi "will flee this very night", and Gebi did; the same page gives the reason, that Gebi's friends had warned him of arrest (p. 302). The assembly at Jetalpur saw a light divide into three (D23). None of them records a warning, count or test that would separate a wonder from good judgement, recovery or chance.
 
@@ -187,7 +187,7 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D12 The epidemic at Mandavdhar | uncertain report | uncertain report | Dates and numbers of deaths |
 | D13 Umaiyabai's promise of rain at Vadodara | uncertain report | uncertain report | A hearer outside the family, and the state of the sky |
 | D14 Ardeshar's dream and appointment at Surat | probable event | uncertain report | A date that fits the appointment |
-| D15 Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries | uncertain report | uncertain report | A full search before the trance, a watch during it |
+| D15 Objects from afar: Dayaram's garland, Bechar's sweets, Dayalji's rosaries, Kushalbai's beads | uncertain report | uncertain report | A full search before the trance, a watch during it |
 | D16 Jamunabai's food offering | uncertain report | uncertain report | Someone watching the plate |
 | D17 The Holi at Dhuva and other public appearances | uncertain report | uncertain report | An outside witness; the place where he was at that hour |
 | D18 His death at Gadhada on 1 June 1830 | established fact | contradicted | An examination; a physician's notes |
@@ -202,8 +202,10 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D27 The earthquake of 16 June 1819: felt, foretold, stilled or caused? | established fact | uncertain report | The warning, on paper older than the shock |
 | D28 Six months in trance under the fodder at Tera, and the chest offered at Gondal | probable event | contradicted as told: older source and calendar are against it | Anyone who saw him go in; his state on waking; a possible date |
 | D29 Santdas dives, vanishes and comes back from Badrikashram | probable event | uncertain report | A witness at the northern end; the hour at both places |
+| D30 The giant jujube fetched from Badrikashram and eaten at Gadhada | uncertain report | uncertain report | The weight, look and stone of the fruit; a second eater |
+| D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
 
-All 29 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 31 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -235,6 +237,10 @@ All 29 cases fail the fifth condition or leave it open, because at least one ord
 
 **Santdas and the Himalaya (D29).** Several books say that this monk went to Badrikashram in his own body and came back, in some by diving into a lake. That he was away for months, returned naked to Jetalpur and visited Kariyana is told by several lines. The longest account, of 1830, has him bathe in a freezing lake and be beaten as a spy on the way home, which describes a pilgrim's walk. The dive is placed at Bhuj, at Kadi and nowhere in particular; nobody saw him come up in the north. In one version the monks notice that he has not surfaced and are told not to search. His last departure is told in two ways that exclude each other.
 
+**The giant jujube (D30).** The monk Adbhutanand told his pupils that he had eaten of a jujube weighing a maund, fetched from Badrikashram by another monk in under four days. It was cut up before the assembly at Gadhada, "and I too took of it and ate". Both printed editions of his talks have the sentence. This is as near to a thing in the hand as the corpus comes. What it shows is that a fruit was shared out. Its weight and its origin come from the man who carried it, the journey is told as legend, and none of the books that follow life at Gadhada from day to day mentions the meal.
+
+**"I was there" (D31).** The other scenes of this kind were compared with every further account of the same day. At Panchala, on the full moon of 18 March 1821, Lakshmiram danced in the ring and writes that moon, stars and river stood still. Six other books tell that night. Three have no wonder: they sang until midnight, he would not stop, and somebody cried "Thief!" to end it. Two say that people in trance saw gods. In the *Bhagavata Purana* (10.33.18) the moon and the stars wonder at Krishna's dance, and one of the authors makes the comparison himself. At Sundariyana, on 12 February 1826, one book has Spring come in person with garlands, armlets, posies and saffron sandal, "which I saw with my own eyes". Lakshmiram was at the same festival, and in his book the merchants who gave the feast put the same things on him. That evening he was sent with big pots to test a rival's tree that was said to rain milk; it gave none. So the wish and the means to test a wonder were there. In these scenes a second guest confirms the evening and leaves out the impossible part.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 ### 4.4 What outside records confirm (Q5)
@@ -246,7 +252,7 @@ All 29 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 82 traces that a case should have left, 34 were searched for and not found, 22 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 93 traces that a case should have left, 40 were searched for and not found, 24 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -266,7 +272,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 66 of 133 links between accounts are unknown, 64 are partly or wholly dependent, and 3 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 72 of 142 links between accounts are unknown, 66 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 

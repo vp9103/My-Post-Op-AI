@@ -3,4 +3,5 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "E1" [label="E1\nBhaktachintamani 138.8–17\nVS 1887 (1830)"];
 "E2" [label="E2\nBhaktachintamani 146.44–49\nVS 1887 (1830)"];
 "E3" [label="E3\nBhaktachintamani 147.8–17\nVS 1887 (1830)"];
+"E4" [label="E4\nBhaktachintamani 138.42–51\nVS 1887 (1830)"];
 }

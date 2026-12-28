@@ -1,11 +1,13 @@
 id: D15
 slug: objects-from-trance
-title: "Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries"
+title: "Objects from afar: Dayaram's garland, Bechar's sweets, Dayalji's rosaries, Kushalbai's beads"
 priority: "§7, material objects in chapters 138 and 147"
 occasion_status: uncertain report
 anomaly_status: uncertain report
 summary: |
-  Three accounts in which a physical thing is said to come from Swaminarayan at a distance. The strongest is one the brief did not name: sceptics strip a child, Bechar, before he goes into trance, and he wakes with three sweets (BC 146.44–49). It is the only object story in this book in which opponents set a control. The control as told covers clothing alone. Nobody is said to have checked his mouth, hands, seat, the floor or the people beside him, or to have watched the sweets appear.
+  Four accounts in which a physical thing is said to come from Swaminarayan at a distance. The strongest is one the brief did not name: sceptics strip a child, Bechar, before he goes into trance, and he wakes with three sweets (BC 146.44–49). It is the only object story in this book in which opponents set a control. The control as told covers clothing alone. Nobody is said to have checked his mouth, hands, seat, the floor or the people beside him, or to have watched the sweets appear.
+
+  The fourth account is the only one whose author saw the object. Kushalbai, a farmer's wife on her way to him, lay without a pulse one night at Dabhasa. He stood before her, smiled, gave her a sandalwood rosary and a fine-beaded neck string, and left. "She still tells her beads on it; Nishkulanand has seen it" (BC 138.51). So there was a rosary, and she said that it came from him in that way. Whether anyone in her party saw him, or the beads, that night, the text does not say.
 claim: |
   Solid objects arrived in a closed setting without being carried there.
 principle: |
@@ -14,28 +16,34 @@ attestations:
 - {ref: E1, work: BC, loc: "138.8–17", prox: P4, basis: attrib, says: "Dayaram is visited, given a garland, and leaves to fetch his sister. On return no one is there. Villagers say Swaminarayan is at Tera in Kutch. He shows the garland.", q: ["@BC 138.13", "@BC 138.15", "@BC 138.16"], tr: ["'So come close, let me give you a garland; if you go, do not be long.' He gave the garland; Dayaram went; the beautiful Shyam vanished.", "They asked everyone, one another, but found the dear one nowhere. The satsangis say, 'Go sit at home; the Lord is staying at Tera in Kutch.'", "Dayaram then says, 'Look at this garland, given just now.' The satsangis say, 'Blessed, blessed, you had a more-than-worldly sight.'"]}
 - {ref: E2, work: BC, loc: "146.44–49", prox: P5, basis: crowd, says: "Non-followers call the child Bechar, take off his clothes and tell him to go into trance. He wakes and shows three pedas.", q: ["@BC 146.46", "@BC 146.47", "@BC 146.49"], tr: ["The non-followers say, 'Let us have a test, then we shall call the Swami true.' So saying they called him: 'Sit here, Bechariya.'", "'Let us take off your clothes; bring prasad, and then we call it true.' Then they took off his garments and said, 'Now go into samadhi.'", "He gave three pedas at that time; waking, he then showed them to all; seeing it all were amazed and bowed, saying 'Blessed is the Swami.'"]}
 - {ref: E3, work: BC, loc: "147.8–17", prox: P4, basis: attrib, says: "Six named men and Dayalji's father order items: six rosaries, one bracelet, one bead-bag. He sits in trance and returns with each as ordered.", q: ["@BC 147.13", "@BC 147.15", "@BC 147.16"], tr: ["Having heard all these messages, Dayalji then sat in meditation; he went in trance to the Lord; with great love the imperishable one spoke.", "'One bracelet, one bead-bag; give me these besides.' Then the Lord gave them all; waking, Dayalji brought them with him.", "To each he gave rosaries of the kind he had ordered: thick, thin, of sandalwood, of tulsi; and one new bead-bag."]}
+- {ref: E4, work: BC, loc: "138.42–51", prox: P2, basis: aftermath, says: "Kushalbai, a Kanbi woman, travels with a group to see him and halts at Dabhasa. At night her longing takes her pulse and her awareness. He stands before her, laughs, tells her to mind her body; she revives. He came in haste because she would have died. He takes a sandalwood rosary from his neck, adds a fine-beaded neck string, and goes. The author has seen the gift, which is still in use.", q: ["@BC 138.44", "@BC 138.49", "@BC 138.51"], tr: ["Body and mind in torment, she grew desperate and faint; her life in the power of love, no pulse was left and no awareness.", "So saying he took from his neck and gave a fine rosary of sandalwood; and one neck string, handsome, of small beads, the dear one gave as well.", "The rosary that the form gave, that good soul still turns it; this gift from beyond the world Nishkulanand has seen."]}
 edges: []
 variants: |
-  None of the three has a second telling in the works read. The Harililakalpataru retells many cases of these chapters but, in the part read so far, not these. Objects from trance are a repeated motif: towels (BC 140.22–28, 143.13–19), garlands, fruit, sweets, coconuts (BC 143, 147.18–21).
+  None of the four has a second telling in the works read. The Harililakalpataru retells many cases of these chapters but, in the part read so far, not these. Objects from trance are a repeated motif: towels (BC 140.22–28, 143.13–19), garlands, fruit, sweets, coconuts (BC 143, 147.18–21).
 setting: |
-  E1: a village in the author's list of cases, with a claim that Swaminarayan was then in Kutch; the winged or 'feathered' mare suggests a visionary scene. E2 and E3: Vadodara. None is dated.
+  E1: a village in the author's list of cases, with a claim that Swaminarayan was then in Kutch; the winged or 'feathered' mare suggests a visionary scene. E2 and E3: Vadodara. E4: Dabhasa, a village on the road from Vadodara, where other books have him stop on his journeys. None is dated.
 people:
 - {name: Dayaram, role: only person who saw visitor and mare, affiliation: "Brahmin follower", own: "no"}
 - {name: Bechar, role: "small child in trance", affiliation: "family of followers", own: "no"}
 - {name: "non-followers, unnamed", role: "set the test and removed his clothes", affiliation: "outside the fellowship", sceptical: "yes, by the text", own: "no"}
 - {name: "Trikamji, Ichchharam, Ranchhod, Laldas, Ragnath, Bhagvandas, Vanarshi", role: "placed the orders", affiliation: followers, own: "no"}
-dependence_note: "Single text throughout. The sceptics' words reach us only through a believing author who does not say he was present."
+- {name: Kushalbai, role: "without pulse at night; received rosary and neck string", affiliation: "follower, of the Kanbi farmers", own: "no; the author knew her or met her, since he saw the rosary"}
+- {name: "her travelling companions, unnamed", role: "were with her at Dabhasa", affiliation: followers, own: "no; the text does not say that they saw him"}
+dependence_note: "Single text throughout. The sceptics' words reach us only through a believing author who does not say he was present. For E4 he adds that he saw the rosary."
 traces:
 - {expect: "One of the objects, with its history", where: "Collections of relics listed in the census", type: searched and absent, found: "Relic lists name garlands and rosaries given in person. None was found described as brought from trance."}
 - {expect: "A complaint or pamphlet by one of the sceptics", where: "Outside notices of the movement, 1822–1849 (external_records.csv)", type: searched and absent, found: "None describes such a test."}
 - {expect: "Swaminarayan's whereabouts for E1", where: "Dated itineraries in the works read", type: "undated, cannot be searched", found: "The account has no date."}
+- {expect: "Kushalbai's rosary", where: "Relic lists; all works read, by her name and by Dabhasa", type: searched and absent, found: "No other mention of her or of the beads."}
+- {expect: "What her companions saw", where: BC 138.42–51, type: "informative silence", found: "The group is mentioned at the start and in his parting words, 'come there all of you together'. Nobody in it is said to have seen him."}
 alternatives:
 - {name: "The object was near by or passed to him", predicts: "Common small objects; no search of place or people; attention on the trance", supports: "Pedas, rosaries and garlands were ordinary items; only clothes were checked", against: "Followers are described as astonished", left: "How a small child would do it unaided", standing: "plausible; no positive trace of trickery"}
 - {name: "Bought to order", predicts: "Orders known in advance; time to obtain them; goods available in the city", supports: "In E3 every item was ordered beforehand and was sold in Vadodara", against: "The text puts order and trance together", left: "", standing: plausible}
 - {name: "A test story shaped by retelling", predicts: "Doubters set terms and are defeated; no names", supports: "The same pattern recurs in BC 148.39–46 (D16)", against: "The detail of the naked child is unusual", left: "", standing: plausible}
+- {name: "E4: a faint, a dream of him, and a rosary she had or was given", predicts: "Collapse from longing and travel; a vision on waking; an object of a kind that all followers carried and that he often gave away", supports: "He is told elsewhere in the book to have taken a garland from his neck as a gift (149.23); neck strings were worn by all followers; the text gives the vision to her alone", against: "She would have to be mistaken about, or silent on, where the beads came from", left: "Whether she had the rosary the day before", standing: plausible}
 - {name: "Objects crossed the distance", predicts: "The item missing at the far end at that hour", supports: "The text's assertion", against: "No check with the far end is ever reported", left: "", standing: asserted}
-affirmative: "In E2 opponents chose the control and carried it out themselves, the performer was a small child, and the object was seen by all. Within this literature that is close to a designed test."
-sceptical: "A test is only as good as what it closes off. Clothes were removed; hands, mouth, seat, floor and neighbours were not mentioned. The author names no opponent and does not say who told him."
+affirmative: "In E2 opponents chose the control and carried it out themselves, the performer was a small child, and the object was seen by all. Within this literature that is close to a designed test. In E4 the author has handled or seen the thing itself, and the woman was alive to be asked."
+sceptical: "A test is only as good as what it closes off. Clothes were removed; hands, mouth, seat, floor and neighbours were not mentioned. The author names no opponent and does not say who told him. In E4 the object proves that a rosary existed. Rosaries were common, and no one is said to have seen her without it the evening before."
 gates:
   1: [undetermined, "Family and place are plausible; no second account."]
   2: [fail, "Nobody is said to have seen an object appear; the first sight is on waking."]
@@ -43,5 +51,5 @@ gates:
   4: [fail, "Undated; source not stated."]
   5: [fail, "Hidden, handed over or bought items are not excluded."]
   6: [pass, "Appearance of matter without transport would be anomalous."]
-raise: "A named opponent's own dated account of the Bechar test with search of the place and continuous watch."
+raise: "For E4, a companion who saw him at Dabhasa or who knew that she had no such rosary on the way. A named opponent's own dated account of the Bechar test with search of the place and continuous watch."
 lower: "A confession, or a sceptic's account naming how the sweets reached the child."

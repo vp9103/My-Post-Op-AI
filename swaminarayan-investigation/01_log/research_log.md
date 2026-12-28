@@ -81,3 +81,10 @@
 - New case D28 (six months under the fodder at Tera; the chest offered at Gondal) and D29 (Santdas's dives and journeys). Originals read side by side in PL, KL, BH, BY, BC, HS, HC, NG, VC, AV, HCS and DH.
 - The copying note now covers a second source of Achyutdas, Bhumanand's year-book. The program first reported the aerial cars at Machhiyav as an addition. Reading both pages showed that Bhumanand has them. The line was corrected before it entered any file, and every row of the new table was read by eye.
 - The name and years of the ruler of Gondal come from modern lists found by a web search. The Kathiawar Gazetteer has not been opened for this.
+
+### 17:42-17:50 UTC
+
+- The table of reports of something impossible told by an author who was there or saw a trace was checked against the cases. Seven had none. New: D30 (the giant jujube), D31 (Panchala, Sundariyana, Mangrol, Darya Khan's tomb, Gajakarna, the milk tree); D15 now has Kushalbai's rosary.
+- The paper's row on the jujube was too short. Adbhutanand adds that he saw countless other wonders with his own eyes. That sentence is in the edition of 2013 and not in the older one; both have the sentence that he ate. The row now says so.
+- The older edition of the talks was read for talks 23, 38 and 139 in its damaged machine text and agrees in substance with the edition of 2013.
+- Sundariyana: that the flower gifts in the *Haricharitramrut Sagar* (from Spring) and in the *Lilachintamani* (from the merchants) are the same list was seen by reading both pages on the image (IMG36, IMG37).

@@ -1,0 +1,29 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"W1" [label="W1\nLakshmiram, Lilachintamani ch. 59\nfrom VS 1882 on (colophon)"];
+"W2" [label="W2\nAdbhutanand, talks talk 162\nabout 1877–83"];
+"W3" [label="W3\nNirgundas, talks talk 185\nVS 1941 (1885)"];
+"W4" [label="W4\nBhumanand, Harililamrut (prose) S. 1877\nbefore c.1883"];
+"W5" [label="W5\nPrasadanand, Vicharan Lilamrut part 1, vishram 53\nVS 1936 (1880)"];
+"W6" [label="W6\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 8.53.28–35\nVS 1912–15 (1855–58)"];
+"W7" [label="W7\nHaricharitramrut Sagar 25.33.31–36\nVS 1914–c.1927 (1858–c.1870)"];
+"W8" [label="W8\nSatsangijivan 4.22.1–47\nby 1829–31"];
+"W9" [label="W9\nHaricharitramrut Sagar 28.91.8–12\nVS 1914–c.1927 (1858–c.1870)"];
+"W10" [label="W10\nLakshmiram, Lilachintamani ch. 53\nfrom VS 1882 on (colophon)"];
+"W11" [label="W11\nBhumanand, Harililamrut (prose) S. 1882\nbefore c.1883"];
+"W12" [label="W12\nPrasadanand, Vicharan Lilamrut part 2, vishram 95\nVS 1936 (1880)"];
+"W13" [label="W13\nLakshmiram, Lilachintamani ch. 53\nfrom VS 1882 on (colophon)"];
+"W14" [label="W14\nAdbhutanand, talks talk 23\nabout 1877–83"];
+"W15" [label="W15\nSatsangijivan 2.6.14–26\nby 1829–31"];
+"W16" [label="W16\nAdbhutanand, talks talk 38\nabout 1877–83"];
+"W17" [label="W17\nPrasadanand, Vicharan Lilamrut part 1, vishram 22\nVS 1936 (1880)"];
+"W18" [label="W18\nLakshmiram, Lilachintamani ch. 83–85\nfrom VS 1882 on (colophon)"];
+"W5" -> "W6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"W2" -> "W3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"W8" -> "W6" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"W1" -> "W6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"W9" -> "W10" [color="#2b7a3d",fontcolor="#2b7a3d",style=solid,label="independent"];
+"W11" -> "W12" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"W15" -> "W14" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"W16" -> "W17" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

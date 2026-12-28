@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 29 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 31 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -67,7 +67,7 @@
 
 **Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-nine cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-one cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -214,15 +214,15 @@ The eleven that reach the fourth step were each opened and read again:
 |---|---|---|
 | Salt water sweet to drink (D05), Nishkulanand | He drank and it was sweet; later it was salt | The strongest case. No common sample and no second taster |
 | Ship lifted from the sea (D24), Lakshmiram | He saw figures lift and empty it | One frightened man praying to the person he then saw; for the crew he claims only a light |
-| Rosary given at night to a dying woman (BC 138) | He has seen the rosary | An object proves that it exists, not how it came |
-| Moon and stars stood still at the Panchala dance (LC p. 471) | "I was in that dance circle" | Three other versions leave this out or place it in trance |
-| Spring came in bodily form (HCS 28.91) | "I saw with my own eyes" | It stands in a song scene; the "I" may be the author's or the singer's |
-| Krishna seen with eight queens at Mangrol (AV p. 120) | "I too had come" | The words are an insertion in brackets; two other versions have a vision |
+| Rosary given at night to a dying woman (D15; BC 138) | He has seen the rosary | An object proves that it exists, not how it came |
+| Moon and stars stood still at the Panchala dance (D31; LC p. 472) | "I was in that dance circle" | Six other books tell the night: three without any wonder, two with visions in trance; one turns the moon into a compliment |
+| Spring came in bodily form with a tray of gifts (D31; HCS 28.91) | "I saw with my own eyes" | Another guest has the hosts give the same gifts; the "I" may be the author's or the singer's |
+| Krishna seen with eight queens at Mangrol (D31; AV talk 23) | "I too had gone there" | Three other versions have a vision after fasting, singing and fixed gazing |
 | His passing in a celestial car (HLK 10.46) | "I was near" | The speaker is Shukanand, but the book was written in 1855–58 under another man's name; it adds that nobody saw him go |
-| Fire and spells of Gajakarna failed (LC pp. 647–656) | He tells it as one who was there | A rival's failure needs no wonder |
-| A rival's tree that rained milk (LC pp. 430–432) | He was sent to test it | He reports that the rival could not produce it |
-| Ghosts weeping in Darya Khan's tomb (AV p. 157) | He was one of 150 monks who lodged there | He does not say what he himself saw; two other versions tell a different scene |
-| A jujube fruit of a maund (AV p. 292) | He ate a share of it | He does not say that he saw it whole or weighed it |
+| Fire and spells of Gajakarna failed (D31; LC pp. 647–656) | He tells it as one who was there | A rival's failure needs no wonder |
+| A rival's tree that rained milk (D31; LC pp. 430–432) | He was sent to test it | He reports that the rival could not produce it |
+| Ghosts weeping in Darya Khan's tomb (D31; AV talk 38) | He was one of 150 monks who lodged there | He does not say what he himself saw; two other versions tell a different scene |
+| A jujube fruit of a maund (D30; AV talk 139) | "I too ate of it"; he adds that he has seen countless other wonders with his own eyes | Something was cut up and eaten. Size and origin rest on the monk who brought it; he describes neither, and nobody else tells of it |
 
 Below that step stand 27 events of a public or physical kind that would break no known limit if they happened just as told, and 23 claims of knowledge, each reported by someone who was there. All are listed in `05_analysis/cumulative/first_person_reports.csv` and were read again. Some are good testimony. Prasadanand was at work in the well when the frames fell just after he and the others had come out (*Vicharan Lilamrut* 2, pp. 286–288), and he was soaked by the rain that came as they rode. Lakshmiram was in the room when he said that the forger Gebi "will flee this very night", and Gebi did; the same page gives the reason, that Gebi's friends had warned him of arrest (p. 302). The assembly at Jetalpur saw a light divide into three (D23). None of them records a warning, count or test that would separate a wonder from good judgement, recovery or chance.
 
@@ -244,7 +244,7 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D12 The epidemic at Mandavdhar | uncertain report | uncertain report | Dates and numbers of deaths |
 | D13 Umaiyabai's promise of rain at Vadodara | uncertain report | uncertain report | A hearer outside the family, and the state of the sky |
 | D14 Ardeshar's dream and appointment at Surat | probable event | uncertain report | A date that fits the appointment |
-| D15 Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries | uncertain report | uncertain report | A full search before the trance, a watch during it |
+| D15 Objects from afar: Dayaram's garland, Bechar's sweets, Dayalji's rosaries, Kushalbai's beads | uncertain report | uncertain report | A full search before the trance, a watch during it |
 | D16 Jamunabai's food offering | uncertain report | uncertain report | Someone watching the plate |
 | D17 The Holi at Dhuva and other public appearances | uncertain report | uncertain report | An outside witness; the place where he was at that hour |
 | D18 His death at Gadhada on 1 June 1830 | established fact | contradicted | An examination; a physician's notes |
@@ -259,8 +259,10 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D27 The earthquake of 16 June 1819: felt, foretold, stilled or caused? | established fact | uncertain report | The warning, on paper older than the shock |
 | D28 Six months in trance under the fodder at Tera, and the chest offered at Gondal | probable event | contradicted as told: older source and calendar are against it | Anyone who saw him go in; his state on waking; a possible date |
 | D29 Santdas dives, vanishes and comes back from Badrikashram | probable event | uncertain report | A witness at the northern end; the hour at both places |
+| D30 The giant jujube fetched from Badrikashram and eaten at Gadhada | uncertain report | uncertain report | The weight, look and stone of the fruit; a second eater |
+| D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
 
-All 29 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 31 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -292,6 +294,10 @@ All 29 cases fail the fifth condition or leave it open, because at least one ord
 
 **Santdas and the Himalaya (D29).** Several books say that this monk went to Badrikashram in his own body and came back, in some by diving into a lake. That he was away for months, returned naked to Jetalpur and visited Kariyana is told by several lines. The longest account, of 1830, has him bathe in a freezing lake and be beaten as a spy on the way home, which describes a pilgrim's walk. The dive is placed at Bhuj, at Kadi and nowhere in particular; nobody saw him come up in the north. In one version the monks notice that he has not surfaced and are told not to search. His last departure is told in two ways that exclude each other.
 
+**The giant jujube (D30).** The monk Adbhutanand told his pupils that he had eaten of a jujube weighing a maund, fetched from Badrikashram by another monk in under four days. It was cut up before the assembly at Gadhada, "and I too took of it and ate". Both printed editions of his talks have the sentence. This is as near to a thing in the hand as the corpus comes. What it shows is that a fruit was shared out. Its weight and its origin come from the man who carried it, the journey is told as legend, and none of the books that follow life at Gadhada from day to day mentions the meal.
+
+**"I was there" (D31).** The other scenes of this kind were compared with every further account of the same day. At Panchala, on the full moon of 18 March 1821, Lakshmiram danced in the ring and writes that moon, stars and river stood still. Six other books tell that night. Three have no wonder: they sang until midnight, he would not stop, and somebody cried "Thief!" to end it. Two say that people in trance saw gods. In the *Bhagavata Purana* (10.33.18) the moon and the stars wonder at Krishna's dance, and one of the authors makes the comparison himself. At Sundariyana, on 12 February 1826, one book has Spring come in person with garlands, armlets, posies and saffron sandal, "which I saw with my own eyes". Lakshmiram was at the same festival, and in his book the merchants who gave the feast put the same things on him. That evening he was sent with big pots to test a rival's tree that was said to rain milk; it gave none. So the wish and the means to test a wonder were there. In these scenes a second guest confirms the evening and leaves out the impossible part.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
@@ -303,7 +309,7 @@ All 29 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 82 traces that a case should have left, 34 were searched for and not found, 22 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 93 traces that a case should have left, 40 were searched for and not found, 24 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -323,7 +329,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 66 of 133 links between accounts are unknown, 64 are partly or wholly dependent, and 3 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 72 of 142 links between accounts are unknown, 66 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -436,7 +442,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 29 cases
+# Part 3. The 31 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -1360,11 +1366,13 @@ AV p. 320 says only that he received 'a proof'. BH pp. 302–307 and HC pp. 131,
 
 **Would lower it:** A dated letter showing he expected the honour, or a family account in which the dream is different.
 
-## D15. Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries
+## D15. Objects from afar: Dayaram's garland, Bechar's sweets, Dayalji's rosaries, Kushalbai's beads
 
 **The occasion:** uncertain report. **The wonder:** uncertain report.
 
-Three accounts in which a physical thing is said to come from Swaminarayan at a distance. The strongest is one the brief did not name: sceptics strip a child, Bechar, before he goes into trance, and he wakes with three sweets (BC 146.44–49). It is the only object story in this book in which opponents set a control. The control as told covers clothing alone. Nobody is said to have checked his mouth, hands, seat, the floor or the people beside him, or to have watched the sweets appear.
+Four accounts in which a physical thing is said to come from Swaminarayan at a distance. The strongest is one the brief did not name: sceptics strip a child, Bechar, before he goes into trance, and he wakes with three sweets (BC 146.44–49). It is the only object story in this book in which opponents set a control. The control as told covers clothing alone. Nobody is said to have checked his mouth, hands, seat, the floor or the people beside him, or to have watched the sweets appear.
+
+The fourth account is the only one whose author saw the object. Kushalbai, a farmer's wife on her way to him, lay without a pulse one night at Dabhasa. He stood before her, smiled, gave her a sandalwood rosary and a fine-beaded neck string, and left. "She still tells her beads on it; Nishkulanand has seen it" (BC 138.51). So there was a rosary, and she said that it came from him in that way. Whether anyone in her party saw him, or the beads, that night, the text does not say.
 
 **Claim:** Solid objects arrived in a closed setting without being carried there.
 
@@ -1384,37 +1392,44 @@ Three accounts in which a physical thing is said to come from Swaminarayan at a 
   * સુણી સંદેશા એટલા કાને, પછી દયાળજી બેઠો ધ્યાને; / ગયો ધારણામાં પ્રભુ પાસ, અતિ હેતે બોલ્યા અવિનાશ. = "Having heard all these messages, Dayalji then sat in meditation; he went in trance to the Lord; with great love the imperishable one spoke."
   * એક બેરખો ગઉમુખી એક, આપો મને તો વળી વિશેક; / પછી આપ્યાં સઘળાં એ નાથે, જાગી દયાળજી લાવ્યો સાથે. = "'One bracelet, one bead-bag; give me these besides.' Then the Lord gave them all; waking, Dayalji brought them with him."
   * જેણે જેણે મગાવીતી જેવી, દીધી સહુને માળાઓ તેવી; / જાડી ઝીણી સુખડ્ય તુલસીની, આપી ગૌમુખી એક નવિની. = "To each he gave rosaries of the kind he had ordered: thick, thin, of sandalwood, of tulsi; and one new bead-bag."
+* **E4** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 138.42–51; written VS 1887 (1830); P2, author saw an aftermath. Kushalbai, a Kanbi woman, travels with a group to see him and halts at Dabhasa. At night her longing takes her pulse and her awareness. He stands before her, laughs, tells her to mind her body; she revives. He came in haste because she would have died. He takes a sandalwood rosary from his neck, adds a fine-beaded neck string, and goes. The author has seen the gift, which is still in use.
+  * અતિ તલફે તન મન માંઇ, થઈ આતુર ગઈ અકળાઈ; / અતિ પ્રેમ વશ થયા પ્રાણ, નાડી ન રહી નહિ ઓળખાણ્ય. = "Body and mind in torment, she grew desperate and faint; her life in the power of love, no pulse was left and no awareness."
+  * એમ કહી કંઠથી ઉતારી, આપી માળા સુખડ્યની સારી; / એક કંઠી કાજુ ઝીણે પારે, દીધી વાલે તે પણ તે વારે. = "So saying he took from his neck and gave a fine rosary of sandalwood; and one neck string, handsome, of small beads, the dear one gave as well."
+  * જેહ આપી મૂરતિએ માળ, તે ફેરવે છે હજી મરાળ; / આપી અલૌકિક દાન એહ, દીઠી છે નિષ્કુલાનંદે તેહ. = "The rosary that the form gave, that good soul still turns it; this gift from beyond the world Nishkulanand has seen."
 
-**Who depends on whom:** Single text throughout. The sceptics' words reach us only through a believing author who does not say he was present.
+**Who depends on whom:** Single text throughout. The sceptics' words reach us only through a believing author who does not say he was present. For E4 he adds that he saw the rosary.
 
 **How the versions differ**
 
-None of the three has a second telling in the works read. The Harililakalpataru retells many cases of these chapters but, in the part read so far, not these. Objects from trance are a repeated motif: towels (BC 140.22–28, 143.13–19), garlands, fruit, sweets, coconuts (BC 143, 147.18–21).
+None of the four has a second telling in the works read. The Harililakalpataru retells many cases of these chapters but, in the part read so far, not these. Objects from trance are a repeated motif: towels (BC 140.22–28, 143.13–19), garlands, fruit, sweets, coconuts (BC 143, 147.18–21).
 
-**Date and place:** E1: a village in the author's list of cases, with a claim that Swaminarayan was then in Kutch; the winged or 'feathered' mare suggests a visionary scene. E2 and E3: Vadodara. None is dated.
+**Date and place:** E1: a village in the author's list of cases, with a claim that Swaminarayan was then in Kutch; the winged or 'feathered' mare suggests a visionary scene. E2 and E3: Vadodara. E4: Dabhasa, a village on the road from Vadodara, where other books have him stop on his journeys. None is dated.
 
-**People:** Dayaram (only person who saw visitor and mare; sceptical: not stated; own account: no); Bechar (small child in trance; sceptical: not stated; own account: no); non-followers, unnamed (set the test and removed his clothes; sceptical: yes, by the text; own account: no); Trikamji, Ichchharam, Ranchhod, Laldas, Ragnath, Bhagvandas, Vanarshi (placed the orders; sceptical: not stated; own account: no)
+**People:** Dayaram (only person who saw visitor and mare; sceptical: not stated; own account: no); Bechar (small child in trance; sceptical: not stated; own account: no); non-followers, unnamed (set the test and removed his clothes; sceptical: yes, by the text; own account: no); Trikamji, Ichchharam, Ranchhod, Laldas, Ragnath, Bhagvandas, Vanarshi (placed the orders; sceptical: not stated; own account: no); Kushalbai (without pulse at night; received rosary and neck string; sceptical: not stated; own account: no; the author knew her or met her, since he saw the rosary); her travelling companions, unnamed (were with her at Dabhasa; sceptical: not stated; own account: no; the text does not say that they saw him)
 
 **Outside traces**
 
 * Expected: One of the objects, with its history. Looked in: Collections of relics listed in the census. Result (searched and absent): Relic lists name garlands and rosaries given in person. None was found described as brought from trance.
 * Expected: A complaint or pamphlet by one of the sceptics. Looked in: Outside notices of the movement, 1822–1849 (external_records.csv). Result (searched and absent): None describes such a test.
 * Expected: Swaminarayan's whereabouts for E1. Looked in: Dated itineraries in the works read. Result (undated, cannot be searched): The account has no date.
+* Expected: Kushalbai's rosary. Looked in: Relic lists; all works read, by her name and by Dabhasa. Result (searched and absent): No other mention of her or of the beads.
+* Expected: What her companions saw. Looked in: BC 138.42–51. Result (informative silence): The group is mentioned at the start and in his parting words, 'come there all of you together'. Nobody in it is said to have seen him.
 
 **Competing explanations**
 
 * **The object was near by or passed to him** (plausible; no positive trace of trickery). Predicts: Common small objects; no search of place or people; attention on the trance. For: Pedas, rosaries and garlands were ordinary items; only clothes were checked. Against: Followers are described as astonished. Left open: How a small child would do it unaided.
 * **Bought to order** (plausible). Predicts: Orders known in advance; time to obtain them; goods available in the city. For: In E3 every item was ordered beforehand and was sold in Vadodara. Against: The text puts order and trance together. Left open: nothing.
 * **A test story shaped by retelling** (plausible). Predicts: Doubters set terms and are defeated; no names. For: The same pattern recurs in BC 148.39–46 (D16). Against: The detail of the naked child is unusual. Left open: nothing.
+* **E4: a faint, a dream of him, and a rosary she had or was given** (plausible). Predicts: Collapse from longing and travel; a vision on waking; an object of a kind that all followers carried and that he often gave away. For: He is told elsewhere in the book to have taken a garland from his neck as a gift (149.23); neck strings were worn by all followers; the text gives the vision to her alone. Against: She would have to be mistaken about, or silent on, where the beads came from. Left open: Whether she had the rosary the day before.
 * **Objects crossed the distance** (asserted). Predicts: The item missing at the far end at that hour. For: The text's assertion. Against: No check with the far end is ever reported. Left open: nothing.
 
-**Strongest case for:** In E2 opponents chose the control and carried it out themselves, the performer was a small child, and the object was seen by all. Within this literature that is close to a designed test.
+**Strongest case for:** In E2 opponents chose the control and carried it out themselves, the performer was a small child, and the object was seen by all. Within this literature that is close to a designed test. In E4 the author has handled or seen the thing itself, and the woman was alive to be asked.
 
-**Strongest case against:** A test is only as good as what it closes off. Clothes were removed; hands, mouth, seat, floor and neighbours were not mentioned. The author names no opponent and does not say who told him.
+**Strongest case against:** A test is only as good as what it closes off. Clothes were removed; hands, mouth, seat, floor and neighbours were not mentioned. The author names no opponent and does not say who told him. In E4 the object proves that a rosary existed. Rosaries were common, and no one is said to have seen her without it the evening before.
 
 **Six conditions:** 1 occurrence: *undetermined* (Family and place are plausible; no second account); 2 critical observation: *fail* (Nobody is said to have seen an object appear; the first sight is on waking); 3 observer: *fail* (Sceptics are unnamed); 4 timing and provenance: *fail* (Undated; source not stated); 5 alternatives: *fail* (Hidden, handed over or bought items are not excluded); 6 principle: *pass* (Appearance of matter without transport would be anomalous).
 
-**Would raise it:** A named opponent's own dated account of the Bechar test with search of the place and continuous watch.
+**Would raise it:** For E4, a companion who saw him at Dabhasa or who knew that she had no such rosary on the way. A named opponent's own dated account of the Bechar test with search of the place and continuous watch.
 
 **Would lower it:** A confession, or a sceptic's account naming how the sweets reached the child.
 
@@ -2544,6 +2559,193 @@ So one author has both kinds of journey, and the last departure is told in two w
 
 **Still open:** When and where Santdas died; the talks of Aksharanand and the songs of Muktanand (being read); Shatanand's own account of him.
 
+## D30. The giant jujube fetched from Badrikashram and eaten at Gadhada
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+Adbhutanand told his pupils that he once ate of a wonder. Swaminarayan had spoken of the big jujubes that the liberated eat at Badrikashram. A Kathi chief asked to see some. The monk Vishnudas was sent, with five ser of sweets for the road, and was back on the fourth day with one and a half fruits, each said to weigh a maund. They were cut up and shared out, "and I too took of the jujube prasad and ate it".
+
+This is one of the few claims in the whole corpus in which the teller says that he touched the thing himself. Both printed editions of his talks have the sentence. So the core, that a large fruit was cut up in the assembly and that he had a piece, deserves to be taken seriously. The journey, the gods, the tigers and the vanishing town rest on Vishnudas alone.
+
+Nothing else holds it up. The weight is given for the tree and for the gift, on Vishnudas's word; no one is said to have weighed the fruit at Gadhada, described its stone or kept it. No other book read has the story, though several of their authors lived at Gadhada and the event was public. The talk was told about fifty years later or more and written down by a pupil.
+
+**Claim:** A jujube of roughly a maund, hundreds of times the weight of any known one, was brought in under four days from a place about 1,100 km away as the crow flies, and eaten by an assembly.
+
+**Principle at stake:** Two: the growth limits of a known plant, whose fruit weighs some grams to some tens of grams; and the speed of a man on foot, who would have to cover more than 600 km a day for the double journey.
+
+**Sources**
+
+* **U1** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 139 (Kundal edition, scan pp. 289–292); written about 1877–83; P1, author took part. Gadhada, under the neem. Sura Khachar asks for the fruit; 'four of your generations would pass and you would not get there'. Vishnudas goes and returns on the fourth day. The one and a half fruits are cut up and all eat. The teller ate too, and adds that this is only one of countless wonders he saw with his own eyes.
+  * બોર સુધારીને સર્વેને પ્રસાદ આપ્યો = "The jujube was cut up and given to all as prasad."
+  * હું પણ બોરનો પ્રસાદ લઈને જમી ગયો = "I too took of the jujube prasad and ate it."
+  * તે મેં મારી નજરે જોયા છે = "those I have seen with my own eyes"
+* **U2** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 139, older edition (pp. 238–242); written about 1877–83; P1, author took part. The same talk rewritten by an earlier editor. The same course of events. Of the tree: in some parts fruits of a maund were to be seen, in some parts small ones. At the end: 'I (Adbhutanand) also ate of that prasad; that is in memory.' The sentence about countless other wonders is not there.
+  * પણ એ પ્રસાદ લઈને જમી ગયેલો = "had also taken of that prasad and eaten it"
+
+**Who depends on whom:** One line of telling: Adbhutanand to his pupil. The journey reaches Adbhutanand through Vishnudas.
+
+* U1 and U2: copied or same author. Two editions of one collection of talks. They do not count as two witnesses.
+
+**How the versions differ**
+
+The two editions agree on every step and differ in polish. The sentence "I have seen them with my own eyes", which speaks of other wonders, stands only in the edition of 2013, which calls itself the original talks. Whether the older editor cut it or it was added can only be decided on the manuscript.
+
+A second monk of the same name does not help: the *Haricharitra Chintamani* names a Vishnudas given to meditation as a teller of stories (pp. 397, 403), and the *Vicharan Lilamrut* has the name in a list. Neither mentions a jujube.
+
+**Date and place:** Gadhada, no year. Badrinath, the place on earth that bears the name, lies some 1,100 km from Gadhada in a straight line and far more by road. In the religious sense Badrikashram is a realm of the liberated; the talk moves from the one to the other when a town and an inn are gone in the morning. Jujubes grow wild all over Kathiawar. The scriptures speak of the great jujube tree of Badrikashram, so the hearers knew the image before the story began.
+
+**People:** Adbhutanand (ate of the fruit; sceptical: no; own account: his words as written down by a pupil about 1877–83 and printed from edited copies); Vishnudas (fetched it; the only witness of the journey; sceptical: not stated; own account: quoted only); Sura Khachar (asked for the fruit and ate; sceptical: not stated; own account: none); Shankarswami (an ascetic who came back with Vishnudas and was made a monk; the talk takes him for the god Shiva; sceptical: not stated; own account: none)
+
+**Outside traces**
+
+* Expected: The same scene in a book by someone else who lived at Gadhada. Looked in: All works read, by the names Vishnudas and Sura Khachar and by words for jujube. Result (searched and absent): Nothing. The *Haricharitramrut Sagar* and the year-books of Bhumanand and Prasadanand, which follow life at Gadhada from day to day, do not have it.
+* Expected: A stone or a piece kept as a relic. Looked in: Relic lists in the census. Result (searched and absent): None. A stone of such a fruit would have been a treasure, and the religion kept far humbler things.
+* Expected: Talk in Gadhada or among outsiders of a fruit the size of a pumpkin. Looked in: Outside notices of 1822–1849. Result (searched and absent): None; those writers had little occasion to know.
+* Expected: The wording of the first written copy. Looked in: Manuscript of Ghanshyamcharandas. Result (inaccessible archive): Not online.
+
+**Competing explanations**
+
+* **Another large fruit under a playful name** (possible; no positive support). Predicts: A fruit that has to be cut up; a jest with a chief who likes jests; nobody keeps a stone. For: It was cut up like a melon or pumpkin; Sura Khachar's teasing talks with Swaminarayan are told in many books. Against: No text hints at it. A Kathi farmer knows a pumpkin when he sees one. Left open: Why Adbhutanand thought it a jujube.
+* **Ordinary jujubes brought as prasad, grown in the telling** (plausible). Predicts: A small core that everyone can agree on; size told by the traveller; a late single source. For: Told about half a century later; the size is Vishnudas's; the rest of the talk is a journey of legend. Against: He says that he ate, and that it was cut up. Left open: nothing.
+* **A vision story of Vishnudas with a real meal at its end** (plausible). Predicts: Dreamlike stages: a stick dissolves, a town is gone at dawn. For: All these are in the talk. Against: The teller presents it as waking travel. Left open: What was eaten.
+* **A fruit from another world** (asserted). Predicts: An object unlike any known; everyone who ate would tell of it for life. For: The plain sense of the talk. Against: Of the whole assembly one man's word has come down, and he describes neither taste, colour nor stone. Left open: nothing.
+
+**Strongest case for:** He was there, he ate, he says so, and both editions keep it. It was no private vision: an assembly shared the thing. He offers it as one example out of many.
+
+**Strongest case against:** A meal proves that something was eaten. Size, origin and speed come from the man who carried it. The one thing the teller could judge himself, what lay on the plate, he does not describe. An event that fed a whole assembly left no trace in the books that record who cooked lunch.
+
+**Six conditions:** 1 occurrence: *undetermined* (One line of telling, late; no second account); 2 critical observation: *fail* (Nobody weighed, measured or described the fruit; the journey was unobserved); 3 observer: *fail* (The witness of the origin is the traveller alone; the witness of the meal does not say how large it was when he saw it); 4 timing and provenance: *fail* (Undated; told some fifty years later and written down by a pupil); 5 alternatives: *fail* (A different fruit, or a story grown from a smaller one, cannot be excluded); 6 principle: *pass* (A jujube of a maund fetched in four days would break known limits).
+
+**Would raise it:** A second eater's account from before 1850, a measurement, or a stone with a history of keeping that could be examined.
+
+**Would lower it:** A telling in which the fruit is named as something else, or the manuscript of the talks without the last sentence.
+
+**Still open:** The manuscript of the talks; the talks of Aksharanand (being read).
+
+## D31. "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna
+
+**The occasion:** established fact for the festivals at Panchala (March 1821) and Sundariyana (February 1826), as gatherings told by many hands; probable for the others. **The wonder:** uncertain report; for the standing moon, contradicted if meant literally.
+
+A man who was there is the best kind of source. After all books had been read, this case took up every remaining report in which an author says so and what he tells would break a known limit. In each scene another book tells the same event, or the author's own words say more than they seem to.
+
+**The moon and stars stood still (Panchala, full moon of Fagan 1877, 18 March 1821).** Lakshmiram danced in the ring himself: "the moon, the hosts of stars and the waters of the river all stood still". Seven other books tell the festival. In the talks of Adbhutanand, in Nirgundas and in Bhumanand they sing until midnight, he will not stop, and somebody shouts "Thief!" to end it. No wonder at all. The *Haricharitramrut Sagar* fills the sky with 330 million gods. Two others say that the gods were seen by people in trance. The *Harililakalpataru* turns the moon into a compliment: it wondered so much that it could not move. That is an old image. In the [*Bhagavata Purana* 10.33.18](https://vedabase.io/en/library/sb/10/33/18/) the moon and the stars wonder at Krishna's circle dance, and Prasadanand says outright that this night was like Krishna's.
+
+**Spring came in person (Sundariyana, Vasant Panchami, 12 February 1826).** As Muktanand sings the song of Spring, the season comes in bodily form with a tray of garlands, armlets, posies and saffron sandal; "I saw it with my own eyes". Lakshmiram was at the same festival. In his book the merchants who gave the feast put just such things on him: garlands, toras, gajras, armlets and posies of flowers, with saffron sandal. Bhumanand and Prasadanand have a play with coloured water that went on from dawn, and no visitor.
+
+**Krishna with eight queens (Mangrol, birth night of Krishna).** "I too had gone there," says Adbhutanand. Three other books tell of a fast, a night of singing, fixed gazing at one face, and an assembly that then sees him as Krishna, some of them in trance.
+
+**The ghosts in Darya Khan's tomb (Ahmedabad).** Adbhutanand was one of 150 monks who lodged there. He tells of thousands who weep that their house has been taken. What he says of himself is something else: a big snake fell from a tamarind and crawled over his crossed legs. Two other books have a different scene with one ghost.
+
+**Gajakarna's fire (Gadhada).** Lakshmiram saw the feared sorcerer throw his charmed pulse and raise tall flames that would not come near Swaminarayan. The monks ate the pulse. This is a rival who failed.
+
+On the evening of the same Sundariyana festival, rivals claimed a tree that rained milk. Swaminarayan sent Lakshmiram and a party of students to ask for enough to fill their biggest pots. There was none. He and his people knew how to test a wonder. No one tells of such a test applied to his own.
+
+**Claim:** Heavenly bodies and a river stopped; a season appeared as a person and handed over real garlands; a man changed shape for hours; crowds of the dead spoke; fire would not approach him.
+
+**Principle at stake:** Among others the steady turning of the Earth, and the rule that solid gifts come from somebody's hands.
+
+**Sources**
+
+* **W1** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 59 (pp. 471–472); written from VS 1882 on (colophon); P1, author took part. Panchala. 'In that circle was I, Shastri Lakshmiram.' Many lovers of God are drawn into trance; moon, stars and river stand still; Indra and the gods watch from their cars; then the monks count verses, and Brahmanand ends the night with a false alarm.
+  * રાસમંડળ ભેગો હું શાસ્ત્રી લક્ષ્મીરામ હતો = "In the circle of the dance was I, Shastri Lakshmiram."
+  * તે સમે વિધુ, તારાના ગણ ને સરિતાનાં નીર તે સર્વે સ્થંભી રહ્યાં = "At that time the moon, the hosts of stars and the waters of the river all stood still."
+* **W2** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 162 (scan pp. 334–336); written about 1877–83; P4, narrator says what people said and did. Panchala. He sits in the middle, then gets up and claps and sings with them; a follower ties small bells on his feet. Twelve o'clock passes. A monk shouts 'Thief!' at Brahmanand's request. 'My legs hurt from going round, and my hands, and my mouth, and you would not say stop.' No wonder but that he guesses who did it.
+  * રાસમંડળ કરીને કીર્તન ગાતાં ગાતાં રાત્રીના બાર વાગ્યા = "Singing in the ring dance, it came to be twelve at night."
+* **W3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 185 (p. 217); written VS 1941 (1885); P4, narrator says what people said and did. Five hundred paramhansas dance until half the night is gone. The alarm is raised by Jignasanand at Brahmanand's request. No wonder.
+  * તે હુતાસણીની રાત્રિએ પાંચસો પરમહંસ રાસ રમવા માંડ્યા = "On that Holi night five hundred paramhansas began the ring dance."
+* **W4** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S. 1877 (scan p. 284); written before c.1883; P4, crowd only. He sang going round with the monks until half the night was gone and did not tire; the monks raised a false cry of 'Thief!'. No wonder.
+  * ગાતે ગાતે અર્ધ રાત્રી વીતી ગઈ તોય પણ ન થાક્યા = "Singing and singing, half the night went by and still he did not tire."
+* **W5** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1, vishram 53 (pp. 632–633); written VS 1936 (1880); P4, narrator says what people said and did. Indra showers flowers, heavenly women dance, the avatars join in. Sachchidanand and others in trance saw it. As Krishna made a night of six months, so it was shown here to his devotees. At midnight the monks are tired and say that they know no more songs.
+  * સચ્ચિદાનંદસ્વામી આદિક જે સમાધિવાળા તે દેખતા હવા = "Sachchidanand Swami and the others in trance saw it."
+  * જેમ શ્રીકૃષ્ણ ભગવાને છ મહિનાની રાત્રી કરી હતી = "As the blessed Krishna had made a night of six months …"
+* **W6** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 8.53.28–35 (vol. 3 p. 526); written VS 1912–15 (1855–58); P4, crowd only. Musicians of heaven play in the sky. The moon, gazing in wonder, could not go on its way. Some fell into trance, saw the rows of cars and called out to the others.
+  * ચંદ્ર પણ આશ્ચર્યપૂર્વક શ્રીહરિની રમણીય મૂર્તિનાં દર્શન કરતો, આકાશમાં પોતાની ગતિ કરવા માટે શક્તિમાન થયો નહિ = "The moon too, beholding with wonder the lovely form of Shri Hari, was not able to go its way in the sky."
+* **W7** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 25.33.31–36 (vol. 10 p. 452); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. Hearing that he is going round in the ring, 330 million gods come in cars that fill the sky; pearls, songs, sandal and flowers for three hours.
+  * તેત્રીશ કરોડ દેવતાઓ વિમાનમાં બેસીને ત્યાં આવ્યા = "Thirty-three crore gods came there sitting in their cars."
+* **W8** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 4.22.1–47; written by 1829–31; P5, crowd only. Panchala, but eleven nights later, on the fast day of the dark half. They dance in rings round his seat gazing at his face, and past midnight sit still before him, tired. Suddenly they see a white light and in it him with Radha, Lakshmi, Dharma and Bhakti.
+  * अथ तत्रेच्छया तस्य ददृशुः सहसैव ते = "Then there, by his will, they all at once saw …"
+* **W9** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 28.91.8–12 (vol. 12 p. 374); written VS 1914–c.1927 (1858–c.1870); P1, author took part. Sundariyana. As Muktanand sings, Spring appears in bodily form with garlands, armlets, toras, rose posies, wristlets and gajras in a big tray, 'which I saw with my own eyes', anoints him with saffron sandal and hangs them on him. The chapter opens as Muktanand's talk to Dada Khachar, which the author writes down 'as it is'.
+  * વસંત મૂર્તિમાન પ્રગટ થઈને શ્રીહરિનાં દર્શન કરવા માટે ત્યાં આવ્યા = "Spring appeared in bodily form and came there to behold Shri Hari."
+  * જે મેં નજરે દેખ્યું હતું = "which I had seen with my own eyes"
+* **W10** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 53 (pp. 428–430); written from VS 1882 on (colophon); P1, author took part. The same festival. After the meal the merchants Vana, Puja, Bhaga and Jetha and their whole family worship him with costly clothes, gold, pearls and many flower ornaments: garlands, toras, gajras, armlets and posies, with saffron sandal. No heavenly visitor.
+  * ઘણાં પુષ્પનાં આભરણ, હારતોરા ને ગજરા ને બાજુ ને ગુચ્છાદિક ઘણાંક પહેરાવ્યાં = "They put on him many ornaments of flowers: garlands and toras, gajras, armlets, posies and the like."
+  * કેશર-ચંદન ને કુંકુમના ચાંદલા કર્યા = "They made marks of saffron sandal and of kumkum."
+* **W11** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S. 1882 (scan p. 336); written before c.1883; P4, crowd only. The same festival. The merchant has colour and gulal made ready and asks him outside the village, where there is room. Nityanand throws the first colour. The ground was wet four fingers deep.
+  * વનાશાએ ઝાઝો રંગ કઢાવ્યો ને ગુલાલ પણ ઘણો મંગાવ્યો = "Vanasha had much colour made and had much gulal brought."
+* **W12** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2, vishram 95 (scan pp. 536–537); written VS 1936 (1880); P4, crowd only. The same festival. White clothes as in W9; monks and followers throw colour from dawn until the first watch. Nothing else.
+  * તે સવારથી પહોર દિવસ ચડ્યા લગી રમ્યા = "They played from dawn until a watch of the day had passed."
+* **W13** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 53 (pp. 430–432); written from VS 1882 on (colophon); P1, author took part. The evening of the same festival. Followers of one Visaman tell of a pipal from which milk runs in streams. Swaminarayan sends the author and the students with big pots to ask for enough to make milk-rice for the feast. They get none.
+  * એક પીપળના વૃક્ષ મધ્યેથી ઘણીક દૂધની ધારાઓ થાય છે = "From a pipal tree many streams of milk come forth."
+* **W14** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 23 (scan p. 86); written about 1877–83; P1, author took part. Mangrol. 'I too had gone there.' All fast and watch; he lets men and women see him in the form of Krishna with the eight queens from the hour of the birth until four; then he is as before, and they bathe in the sea.
+  * હું પણ ત્યાં જાતો હતો = "I too had gone there."
+* **W15** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.6.14–26; written by 1829–31; P5, crowd only. Mangrol. After the fast and a night of music, in the third watch, all gaze at his face and see him as the young Krishna; some stare without blinking, some are in trance, for two ghatis, about 48 minutes.
+  * समाधिमन्तरे केचित् = "some in trance within"
+* **W16** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 38 (scan pp. 114–116); written about 1877–83; P1, author took part. Ahmedabad. 150 monks lodge in the ruined tomb. Thousands of ghosts come at night and weep; Anandanand sprinkles water and sends them to Badrikashram. Later a big snake falls from a tamarind and crawls over the teller's crossed legs.
+  * મારી પલાંઠી ઉપર થઈને = "over my crossed legs"
+* **W17** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1, vishram 22 (pp. 274–275); written VS 1936 (1880); P4, narrator says what people said and did. Darya Khan's ghost in the dress of a fakir asks for a token at the Dariyapur gate, takes half a pomegranate and is gone.
+* **W18** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 83–85 (pp. 645–664); written from VS 1882 on (colophon); P1, author took part. Gajakarna, feared for his spells, comes to Gadhada to burn it. He throws charmed pulse; the monks pick it up and eat it. He raises tall flames; they do not come near Swaminarayan. By evening he has done nothing.
+
+**Who depends on whom:** For the gatherings there are several lines of telling. For each impossible element there is one author, or several who place it in trance.
+
+* W5 and W6: connection unknown. Both give the gods to people in trance.
+* W2 and W3: connection unknown. The same alarm; different men raise it.
+* W8 and W6: probably connected. The Harililakalpataru continues with the vision of the Satsangijivan (8.54), but puts it on the full-moon night.
+* W1 and W6: connection unknown. Both have the moon at rest: one as an event, one as a figure of speech.
+* W9 and W10: independent. Two men at one festival; the same gifts, different givers.
+* W11 and W12: connection unknown. The same festival in two year-books.
+* W15 and W14: connection unknown. The same night. Eight queens and four hours in one, a flute and 48 minutes in the other.
+* W16 and W17: connection unknown. One name, two different scenes.
+
+**How the versions differ**
+
+**Panchala, one night in seven books**
+
+| Work | Moon | Gods | Who sees them |
+|---|---|---|---|
+| Lakshmiram (present) | stands still, with stars and river | watch from cars | not said |
+| Adbhutanand | – | – | – |
+| Nirgundas | – | – | – |
+| Bhumanand | – | – | – |
+| Prasadanand | a long night "like Krishna's", shown to devotees | join in | people in trance |
+| *Harililakalpataru* | could not go on, for wonder | in cars | people in trance |
+| *Haricharitramrut Sagar* | – | 330 million | not said |
+
+Five of the seven (all but Lakshmiram and the *Haricharitramrut Sagar*) put the end of the singing at about midnight, with the monks worn out or about to be. Four, Lakshmiram among them, know the false alarm that ended it. In his account Swaminarayan climbs the platform to look for the thieves and sees through the trick.
+
+**Sundariyana, one festival in four books.** The gifts of Spring in W9 and the gifts of the merchants in W10 are the same list: garland, tora, gajra, armlet, posy, saffron sandal. W9 also speaks of pots of colour that Spring sets before him; in W11 the merchant has them made.
+
+**Date and place:** Panchala: estate of Jhinabhai (Hemantsinh) in Sorath, under Junagadh. Fagan sud 15 of Samvat 1877 = Sunday, 18 March 1821. Sundariyana: in Jhalawad; Maha sud 5 of Samvat 1882 = Sunday, 12 February 1826; four books agree on the festival, and it was the death feast of the merchant Hemraj. Mangrol: a port of Sorath, before 1810. Darya Khan's tomb: north of the walls of Ahmedabad, still standing. Dates computed with `code/samvat.py`.
+
+**People:** Lakshmiram (in the ring at Panchala; at Sundariyana; at Gadhada with Gajakarna; sceptical: not stated; own account: yes, *Lilachintamani*, from 1826 on); Adharanand or Muktanand (the 'I' at Sundariyana; sceptical: not stated; own account: the sentence is in Adharanand's book; the chapter gives Muktanand's talk); Adbhutanand (at Mangrol and in the tomb; sceptical: not stated; own account: through a pupil, about 1877–83); Vanasha, Punjasha and Hirasha (gave the feast at Sundariyana; sceptical: not stated; own account: none); Gajakarna (rival; sceptical: yes; own account: none)
+
+**Outside traces**
+
+* Expected: A pause in the turning of the sky. Looked in: Modern study of the Earth's rotation from eclipses and star occultations, 720 BC to AD 2015 (Stephenson and others 2016, doi:10.1098/rspa.2016.0404; abstract read). Result (contradicting record): From 1600 on the rotation is followed by timed occultations of stars. The day changes by thousandths of a second in a century. A stop of any length in 1821 has no place there.
+* Expected: The same in other places on 18 March 1821. Looked in: Not searched one by one. Result (not searched): The study above covers the point.
+* Expected: Other guests at Sundariyana who tell of a stranger with a tray. Looked in: LC, BH, VC. Result (searched and absent): Three accounts, none has him. One has the merchants with the same gifts.
+* Expected: Gajakarna in other books. Looked in: All works read. Result (searched and absent): Only in Lakshmiram.
+* Expected: The wording of Adharanand's Braj verse at 28.91.10. Looked in: Manuscript or verse edition. Result (inaccessible archive): Read in the modern Gujarati prose with some of the verse; the line itself is given in prose only.
+
+**Competing explanations**
+
+* **Praise in the language of scripture** (positively supported for Panchala). Predicts: Standing images; other guests tell the night without them. For: Bhagavata Purana 10.33.18 has the moon and stars in wonder at the dance; Prasadanand draws the comparison himself; Adbhutanand, Nirgundas and Bhumanand have none of it. Against: Lakshmiram writes it as one event among others and says that he was there. Left open: nothing.
+* **Gifts from the hosts, told as gifts of Spring** (positively supported for Sundariyana). Predicts: The same objects in other hands in another guest's account; a scene that begins with a song. For: W10 has them; the vision enters with the song of Spring. Against: 'I saw with my own eyes'. Left open: Whose 'I' it is.
+* **Someone dressed as Spring** (possible; no positive support). Predicts: A figure with a tray at the right moment of the song. For: Nothing found. Against: No text says so. Left open: nothing.
+* **Shared vision after fasting, singing and gazing** (positively supported for Mangrol and Panchala). Predicts: Night, fast, music, fixed gaze; some see, some fall into trance; differing contents and lengths. For: W8 and W15 describe just that course. Against: Does not touch the sweeping claims of W7. Left open: Why many see the same figure; they knew it from every temple.
+* **The things happened as told** (asserted). Predicts: Agreement among those present on the most striking point of the night. For: Two authors who say that they were there. Against: The others who tell these nights leave out just that point. Left open: nothing.
+
+**Strongest case for:** Lakshmiram and Adbhutanand stood in the middle of what they tell. They give clothes, songs, hours and names that others confirm. If any witness of the corpus could have seen the sky stand still, he was in that ring.
+
+**Strongest case against:** Where a second guest speaks, the ordinary part is confirmed and the impossible part is not. 'I was there' vouches for the evening. It does not vouch for every sentence. One of these authors, the same evening, went out with empty pots to test a neighbour's miracle.
+
+**Six conditions:** 1 occurrence: *pass* (The festivals at Panchala and Sundariyana are told by several lines; the other scenes are uncertain); 2 critical observation: *fail* (None of the authors says how he knew: no bell, watch, star setting or river mark; no word on who Spring was or where he went); 3 observer: *undetermined* (Two real eyewitnesses; what each saw himself is not separated from what was sung); 4 timing and provenance: *fail* (Written years to decades later; W14 and W16 by a pupil); 5 alternatives: *fail* (Praise, hosts' gifts and vision fit what the other guests tell); 6 principle: *pass* (Taken literally, the standing moon and the bodily visitor would break known order).
+
+**Would raise it:** A letter from Panchala of March 1821 or from Sundariyana of February 1826 that mentions the wonder as news.
+
+**Would lower it:** The Braj verse of 28.91.10 with the 'I' in Muktanand's song.
+
+**Still open:** The verse text of the *Haricharitramrut Sagar* at 28.91; the talks of Aksharanand and the *Purushottam Lila* on Mangrol (being read).
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
@@ -2553,8 +2755,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | established fact | 7 |
 | probable event | 14 |
 | unexplained observation | 4 |
-| uncertain report | 18 |
-| contradicted | 4 |
+| uncertain report | 21 |
+| contradicted | 5 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -2608,6 +2810,10 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C46 | He foretold the earthquake of 1819, stopped it by a word, or set earthquakes off by striking the ground. | **uncertain report** | D27; GP story 5; HCS 19.26; RJ talk 11; AV talk 41 | Each version is in one line of telling and they exclude each other. The two plainest accounts have none of it. An outsider wrote in January 1820 that men of all sects were claiming to have foretold it. |
 | C48 | Santdas lived for six months in trance under stacked fodder at Tera. | **contradicted** | D28; PL ch. 56 against BH pp. 98-101 | Inserted into a passage that follows an older account without it; six months do not fit before the rite at Dabhan. |
 | C49 | Santdas dived into a lake and came up at Badrikashram. | **uncertain report** | D29; HS 7.12, HC 89, NG 380, PL ch. 10, VC part 1 | No one saw both ends. The place of the dive differs between the books; the fullest account describes a journey on foot. |
+| C50 | He gave Kushalbai a rosary at Dabhasa while he was elsewhere. | **uncertain report** | D15; BC 138.42-51 | The author has seen the rosary. Nobody else is said to have seen the giver, or to have known that she had no rosary before. The text does not say where he was that night. |
+| C51 | A jujube of about a maund was fetched from Badrikashram in under four days and eaten at Gadhada. | **uncertain report** | D30; AV talk 139, two editions | The teller ate of it. Size and origin rest on the monk who brought it; no one else tells of it. |
+| C52 | The moon, the stars and the river stood still at Panchala on 18 March 1821. | **contradicted** | D31; LC ch. 59 against AV 162, NG 185, BH, VC, HLK, HCS | One guest says so. Others tell the same night without it or as a figure of speech; the record of the Earth's rotation has no such stop. |
+| C53 | Spring came in bodily form at Sundariyana on 12 February 1826. | **uncertain report** | D31; HCS 28.91 against LC ch. 53, BH, VC | "I saw it with my own eyes" in one book; in another guest's book the merchants give the same gifts. |
 | C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
 | C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
 | C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |

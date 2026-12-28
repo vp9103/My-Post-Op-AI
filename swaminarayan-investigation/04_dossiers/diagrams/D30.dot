@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"U1" [label="U1\nAdbhutanand, talks talk 139\nabout 1877–83"];
+"U2" [label="U2\nAdbhutanand, talks talk 139, older edition\nabout 1877–83"];
+"U1" -> "U2" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+}

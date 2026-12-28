@@ -1859,3 +1859,8 @@ utc,strand,tool,query_or_url,language,location,result,status,note
 2026-12-28T17:36Z,textual,code/shared_wording.py,Bhumanand against Purushottam Lila in runs of six words,Gujarati,corpus,2416 shared runs; control 0,found,05_analysis/copying
 2026-12-28T17:38Z,textual,code/copy_additions.py and reading,additions of the Purushottam Lila to Bhumanand,Gujarati,corpus,3 added wonders confirmed by reading; 1 false alarm (Machhiyav),found,05_analysis/copying
 2026-12-28T17:30Z,textual,own machine text,six or four months with trance; fodder; Tera; Santdas; Hamirsar; Badrikashram,Gujarati,corpus,12 passages for D29 and 9 for D28,found,D28 D29
+2026-12-28T17:42Z,textual,own machine text,Vishnudas; one and a half jujubes; jujube tree; big jujubes,Gujarati,corpus,"only Adbhutanand talk 139, in two editions",found,D30
+2026-12-28T17:43Z,textual,own machine text,Kushalbai; Dabhasa,Gujarati,corpus,no second telling; Dabhasa occurs as a halt in four works,found,D15
+2026-12-28T17:44Z,textual,own machine text,"Panchala with ring dance, thief, moon; Sundariyana with Vasant; Mangrol with Janmashtami; Darya Khan; Gajakarna",Gujarati and Sanskrit,corpus,"8 works for Panchala, 4 for Sundariyana, 4 for Mangrol, 3 for Darya Khan, 1 for Gajakarna",found,D31
+2026-12-28T17:44Z,external,api.crossref.org,10.1098/rspa.2016.0404,English,world,abstract read,found,D31; science source M01
+2026-12-28T17:45Z,external,https://vedabase.io/en/library/sb/10/33/18/,Bhagavata Purana 10.33.18,Sanskrit and English,world,verse and translation read,found,D31

@@ -1,0 +1,52 @@
+id: D30
+slug: jujube-from-badrikashram
+title: "The giant jujube fetched from Badrikashram and eaten at Gadhada"
+priority: "Expansion beyond §7: a thing said to come from a more-than-worldly place, cut up and eaten by a whole assembly, the teller among them"
+occasion_status: uncertain report
+anomaly_status: uncertain report
+summary: |
+  Adbhutanand told his pupils that he once ate of a wonder. Swaminarayan had spoken of the big jujubes that the liberated eat at Badrikashram. A Kathi chief asked to see some. The monk Vishnudas was sent, with five ser of sweets for the road, and was back on the fourth day with one and a half fruits, each said to weigh a maund. They were cut up and shared out, "and I too took of the jujube prasad and ate it".
+
+  This is one of the few claims in the whole corpus in which the teller says that he touched the thing himself. Both printed editions of his talks have the sentence. So the core, that a large fruit was cut up in the assembly and that he had a piece, deserves to be taken seriously. The journey, the gods, the tigers and the vanishing town rest on Vishnudas alone.
+
+  Nothing else holds it up. The weight is given for the tree and for the gift, on Vishnudas's word; no one is said to have weighed the fruit at Gadhada, described its stone or kept it. No other book read has the story, though several of their authors lived at Gadhada and the event was public. The talk was told about fifty years later or more and written down by a pupil.
+claim: "A jujube of roughly a maund, hundreds of times the weight of any known one, was brought in under four days from a place about 1,100 km away as the crow flies, and eaten by an assembly."
+principle: "Two: the growth limits of a known plant, whose fruit weighs some grams to some tens of grams; and the speed of a man on foot, who would have to cover more than 600 km a day for the double journey."
+attestations:
+- {ref: U1, work: AV, loc: "talk 139", page: "Kundal edition, scan pp. 289–292", prox: P1, basis: part, says: "Gadhada, under the neem. Sura Khachar asks for the fruit; 'four of your generations would pass and you would not get there'. Vishnudas goes and returns on the fourth day. The one and a half fruits are cut up and all eat. The teller ate too, and adds that this is only one of countless wonders he saw with his own eyes.", q: ["બોર સુધારીને સર્વેને પ્રસાદ આપ્યો", "હું પણ બોરનો પ્રસાદ લઈને જમી ગયો", "તે મેં મારી નજરે જોયા છે"], tr: ["The jujube was cut up and given to all as prasad.", "I too took of the jujube prasad and ate it.", "those I have seen with my own eyes"]}
+- {ref: U2, work: AV, loc: "talk 139, older edition", page: "pp. 238–242", unchecked: "machine reading of the scan, read by the coder; the letters are damaged", prox: P1, basis: part, says: "The same talk rewritten by an earlier editor. The same course of events. Of the tree: in some parts fruits of a maund were to be seen, in some parts small ones. At the end: 'I (Adbhutanand) also ate of that prasad; that is in memory.' The sentence about countless other wonders is not there.", q: "પણ એ પ્રસાદ લઈને જમી ગયેલો", tr: "had also taken of that prasad and eaten it"}
+edges:
+- {from: U1, to: U2, state: D, why: "Two editions of one collection of talks. They do not count as two witnesses."}
+variants: |
+  The two editions agree on every step and differ in polish. The sentence "I have seen them with my own eyes", which speaks of other wonders, stands only in the edition of 2013, which calls itself the original talks. Whether the older editor cut it or it was added can only be decided on the manuscript.
+
+  A second monk of the same name does not help: the *Haricharitra Chintamani* names a Vishnudas given to meditation as a teller of stories (pp. 397, 403), and the *Vicharan Lilamrut* has the name in a list. Neither mentions a jujube.
+setting: "Gadhada, no year. Badrinath, the place on earth that bears the name, lies some 1,100 km from Gadhada in a straight line and far more by road. In the religious sense Badrikashram is a realm of the liberated; the talk moves from the one to the other when a town and an inn are gone in the morning. Jujubes grow wild all over Kathiawar. The scriptures speak of the great jujube tree of Badrikashram, so the hearers knew the image before the story began."
+people:
+- {name: Adbhutanand, role: "ate of the fruit", affiliation: "monk, close to Swaminarayan for many years", sceptical: "no", own: "his words as written down by a pupil about 1877–83 and printed from edited copies"}
+- {name: Vishnudas, role: "fetched it; the only witness of the journey", affiliation: monk, own: "quoted only"}
+- {name: "Sura Khachar", role: "asked for the fruit and ate", affiliation: "Kathi chief, known for his jokes", own: "none"}
+- {name: "Shankarswami", role: "an ascetic who came back with Vishnudas and was made a monk; the talk takes him for the god Shiva", affiliation: "new monk", own: "none"}
+dependence_note: "One line of telling: Adbhutanand to his pupil. The journey reaches Adbhutanand through Vishnudas."
+traces:
+- {expect: "The same scene in a book by someone else who lived at Gadhada", where: "All works read, by the names Vishnudas and Sura Khachar and by words for jujube", type: searched and absent, found: "Nothing. The *Haricharitramrut Sagar* and the year-books of Bhumanand and Prasadanand, which follow life at Gadhada from day to day, do not have it."}
+- {expect: "A stone or a piece kept as a relic", where: "Relic lists in the census", type: searched and absent, found: "None. A stone of such a fruit would have been a treasure, and the religion kept far humbler things."}
+- {expect: "Talk in Gadhada or among outsiders of a fruit the size of a pumpkin", where: "Outside notices of 1822–1849", type: searched and absent, found: "None; those writers had little occasion to know."}
+- {expect: "The wording of the first written copy", where: "Manuscript of Ghanshyamcharandas", type: inaccessible archive, found: "Not online."}
+alternatives:
+- {name: "Another large fruit under a playful name", predicts: "A fruit that has to be cut up; a jest with a chief who likes jests; nobody keeps a stone", supports: "It was cut up like a melon or pumpkin; Sura Khachar's teasing talks with Swaminarayan are told in many books", against: "No text hints at it. A Kathi farmer knows a pumpkin when he sees one", left: "Why Adbhutanand thought it a jujube", standing: "possible; no positive support"}
+- {name: "Ordinary jujubes brought as prasad, grown in the telling", predicts: "A small core that everyone can agree on; size told by the traveller; a late single source", supports: "Told about half a century later; the size is Vishnudas's; the rest of the talk is a journey of legend", against: "He says that he ate, and that it was cut up", left: "", standing: plausible}
+- {name: "A vision story of Vishnudas with a real meal at its end", predicts: "Dreamlike stages: a stick dissolves, a town is gone at dawn", supports: "All these are in the talk", against: "The teller presents it as waking travel", left: "What was eaten", standing: plausible}
+- {name: "A fruit from another world", predicts: "An object unlike any known; everyone who ate would tell of it for life", supports: "The plain sense of the talk", against: "Of the whole assembly one man's word has come down, and he describes neither taste, colour nor stone", left: "", standing: asserted}
+affirmative: "He was there, he ate, he says so, and both editions keep it. It was no private vision: an assembly shared the thing. He offers it as one example out of many."
+sceptical: "A meal proves that something was eaten. Size, origin and speed come from the man who carried it. The one thing the teller could judge himself, what lay on the plate, he does not describe. An event that fed a whole assembly left no trace in the books that record who cooked lunch."
+gates:
+  1: [undetermined, "One line of telling, late; no second account."]
+  2: [fail, "Nobody weighed, measured or described the fruit; the journey was unobserved."]
+  3: [fail, "The witness of the origin is the traveller alone; the witness of the meal does not say how large it was when he saw it."]
+  4: [fail, "Undated; told some fifty years later and written down by a pupil."]
+  5: [fail, "A different fruit, or a story grown from a smaller one, cannot be excluded."]
+  6: [pass, "A jujube of a maund fetched in four days would break known limits."]
+raise: "A second eater's account from before 1850, a measurement, or a stone with a history of keeping that could be examined."
+lower: "A telling in which the fruit is named as something else, or the manuscript of the talks without the last sentence."
+open: "The manuscript of the talks; the talks of Aksharanand (being read)."
