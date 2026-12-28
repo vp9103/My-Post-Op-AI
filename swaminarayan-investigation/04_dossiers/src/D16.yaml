@@ -1,0 +1,39 @@
+id: D16
+slug: jamunabai-food
+title: Jamunabai's food offering
+priority: "§7, Jamunabai's food offering (BC 148)"
+occasion_status: uncertain report
+anomaly_status: uncertain report
+summary: |
+  Doubters tell Jamunabai, a betel-seller, that they will believe her only if they see the food on the plate grow less. She prepares a plate; afterwards half of it is gone and a flower garland lies there. The doubters framed exactly the right question. The answer, as told, does not say they watched the plate. It says what was seen afterwards.
+claim: |
+  Food was eaten by someone not physically present, and a garland was left.
+principle: Food does not disappear and garlands do not arrive without a physical agent.
+attestations:
+- {ref: E1, work: BC, loc: "148.39–46", prox: P5, basis: crowd, says: "Doubters call it false and set a test. She cooks at home. He eats and leaves a garland. The plate is half empty and the garland is seen by all.", q: ["@BC 148.42", "@BC 148.43", "@BC 148.44", "@BC 148.45"], tr: ["'Make the meal at your own house; let the Lord sit at the plate and eat; whatever food we set in the dish, let it become less at that very time.'", "'If we see that with our own eyes, we shall count the whole matter true.' Hearing this the devotee woman made the dish in her own house.", "A beautiful dish was made ready; the support of life ate with love; when the dear one had eaten and left, he gave a flower garland then.", "The dish that had been filled with foods: the merciful one ate and half was left. The flower garland was plainly seen; men and women were astonished."]}
+edges: []
+variants: |
+  No second telling was found. HC p. 105 names a Jamunabai of Kheda and tells an ordinary meal in his presence with no wonder; whether she is the same woman is unknown.
+setting: |
+  Probably Vadodara, from the author's grouping of cases; undated.
+people:
+- {name: Jamunabai, role: "cooked, served and was in charge of the plate", affiliation: "follower; of the Tamboli (betel-seller) caste", own: "no"}
+- {name: "doubters, unnamed", role: set the test and saw the result, affiliation: "outside the fellowship", sceptical: "yes, by the text", own: "no"}
+dependence_note: "Single text, no informant named."
+traces:
+- {expect: "A second account by neighbours or doubters", where: "Works and outside notices read", type: searched and absent, found: "None."}
+alternatives:
+- {name: "The food was taken by a person", predicts: "No continuous watch; the cook alone with the plate at some point", supports: "The text moves from cooking to 'half gone' without saying anyone watched", against: "The doubters had asked to watch", left: "", standing: "plausible; no positive trace"}
+- {name: "Test story", predicts: "Unnamed doubters who end by believing", supports: "Same shape as the Bechar test (D15); neither names a doubter", against: "", left: "", standing: plausible}
+- {name: "The food was eaten by an unseen or visiting agent", predicts: "Watchers see it diminish", supports: "The author's word", against: "No watcher says so", left: "", standing: asserted}
+affirmative: "The doubters named in advance what would convince them, and are said to have been convinced."
+sceptical: "The one thing they asked for, to see the food grow less at that very time, is the one thing the author does not say they saw."
+gates:
+  1: [undetermined, "No second account."]
+  2: [fail, "The decrease is reported after the event, not observed."]
+  3: [fail, "Observers unnamed."]
+  4: [fail, "Undated; source not stated."]
+  5: [fail, "Ordinary removal of food is not excluded."]
+  6: [pass, "Unaided disappearance of food would be anomalous."]
+raise: "A doubter's own account of an unbroken watch at the plate."
+lower: "An account in which she served the plate behind a closed door or curtain, as is usual when food is offered to a deity."

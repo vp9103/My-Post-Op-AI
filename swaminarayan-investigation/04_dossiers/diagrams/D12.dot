@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nBhaktachintamani 136.42–47\nVS 1887 (1830)"];
+"E2" [label="E2\nParamchaitanyanand, Gadhpur Lila no. 400\nundated, 19th c."];
+"E1" -> "E2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

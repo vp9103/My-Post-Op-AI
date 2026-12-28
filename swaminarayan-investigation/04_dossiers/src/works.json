@@ -128,5 +128,10 @@
   "short": "Outside record",
   "written": "see entry",
   "url": "../03_database/external_records.jsonl"
+ },
+ "MJ": {
+  "short": "Monji Bhagat ni Vato",
+  "written": "dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)",
+  "url": "https://archive.org/details/02_20260822_20260822_1134"
  }
 }

@@ -1,0 +1,8 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nBhaktachintamani 155.24–39\nVS 1887 (1830)"];
+"E2" [label="E2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.39.1–21\nVS 1912–15 (1855–58)"];
+"E3" [label="E3\nHaricharitramrut Sagar vol. 9, Diwali dance\nVS 1914–c.1927 (1858–c.1870)"];
+"E1" -> "E2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"E1" -> "E3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

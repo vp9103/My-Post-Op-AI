@@ -1,0 +1,45 @@
+id: D12
+slug: mandavdhar-epidemic
+title: The epidemic at Mandavdhar
+priority: "§7, epidemic at Mandavdhar (BC 136)"
+occasion_status: uncertain report
+anomaly_status: uncertain report
+summary: |
+  People were dying so fast at Mandavdhar, a village close to Gadhada, that a second death followed while the first body burned. Followers asked Swaminarayan to come; he came with monks and the epidemic left. The text gives no date, no number of dead and no interval, so it cannot show that the deaths stopped sooner than they would have. A later work tells the same visit as driving a disease-spirit out of the village and mentions no patients at all.
+claim: |
+  His arrival ended a running epidemic.
+principle: |
+  None that the record can test. Epidemics end; a claim needs a count of deaths by day, before and after. Seeing the epidemic "in bodily form" is a vision by monks.
+attestations:
+- {ref: E1, work: BC, loc: "136.42–47", prox: P4, basis: attrib, says: "Deaths day and night. Followers ask him to come. He sends them ahead, comes with monks, and the epidemic leaves the village. Monks saw it embodied, teeth full of blood.", q: ["@BC 136.43", "@BC 136.44", "@BC 136.46", "@BC 136.47"], tr: ["Then, dying, she became the epidemic and killed many in Mandavdhar; they burn one and come home, and by then another is ready.", "They carry that one off and set the fire, and by then a third gives up the body; so day and night people die; the epidemic feeds on people.", "Then the Lord said, 'You go; the saints and we shall come.' Then the saints and Shyam arrived, and the epidemic left the village.", "The saints saw it in bodily form, its teeth full of blood. Such proofs are others without limit; telling and writing does not reach the end."]}
+- {ref: E2, work: GP, loc: "no. 400", page: "p. 618", prox: P5, basis: crowd, says: "A 'Maghri' lived at Mandavdhar by the river Ghela. He went, drove it out and bathed; thousands saw it flee. No sick or dead are mentioned.", q: ["માંડવધારમાં ઘેલાને કાંઠે એક મઘરી રહેતી હતી."], tr: ["At Mandavdhar, on the bank of the Ghela, there lived a 'maghri'."]}
+edges:
+- {from: E1, to: E2, state: U, why: "Same village and same act, but E2 has a spirit and thousands of watchers, and E1 has a run of deaths. Whether 'maghri' is a miswriting of 'marghi', the plague goddess named elsewhere in the same book, is the coder's reading and not certain."}
+variants: |
+  Who saw the disease leave: monks only (E1), thousands (E2). E1 blames the epidemic on the ghost of a nun of a rival, 'godless' order (apparently Jain), which is polemic. Other works name Mandavdhar often, for a night raid, a land dispute, a bathing place, and tell no epidemic there (HCS vol. 6 pp. 190–191; HC p. 485).
+setting: |
+  Mandavdhar lies near Gadhada in Kathiawar, in Dada Khachar's holding. No date. Two well-reported waves fall in his ministry: the Kutch and Kathiawar plague of 1815–20 (science source I01) and the cholera that spread through the Bombay Presidency in 1818 (I04). The text does not say which disease it means. BH p. 260 dates a cholera (marki) at Gadhada itself to S.1877 (1820–21) and tells of curds and sugar given to the sick, with no claim that he ended it.
+people:
+- {name: "followers from the village, unnamed", role: asked him to come, affiliation: followers, own: "no"}
+- {name: "monks, unnamed", role: "saw the disease in bodily form", affiliation: monks, own: "no"}
+dependence_note: "Two texts, neither with a named informant. Their relation is unknown."
+traces:
+- {expect: "A death or cremation count for the village by week", where: "Village and district records of Kathiawar", type: missing series, found: "No village death registration existed in Kathiawar in these years so far as this search found."}
+- {expect: "Medical reports of cholera or plague in the Gadhada district", where: "Bombay Medical Board cholera reports, 1819; reports on the Kathiawar plague of 1815–20 (science_sources.csv)", type: searched and absent, found: "The epidemics are recorded for the province. Mandavdhar is not named in what was read."}
+- {expect: "The visit told by those who travelled with him", where: "BH, HC, HCS, GP", type: searched and absent, found: "They name the village for other events. Only GP p. 618 has a related act."}
+alternatives:
+- {name: "The epidemic had burned through the village", predicts: "A sharp peak, then an end within weeks; relief credited to whatever was done last", supports: "Small villages lose susceptible people quickly; help is sought at the peak, so almost any act is followed by decline (science_review.md)", against: "The text implies the end was immediate", left: "Nothing that the text measures", standing: positively supported}
+- {name: "Fewer exposures after a mass visit", predicts: "New water, cleaning or people leaving", supports: "None in the text", against: "No such measure is mentioned", left: "", standing: speculative}
+- {name: "He ended it", predicts: "Deaths stop on the day of arrival in a village where they were still rising", supports: "The word of the author", against: "No count, day or interval", left: "", standing: asserted}
+affirmative: "Deaths were continuous, the village asked for help, and the epidemic is said to have left when he came. If deaths truly stopped that day after rising steadily, that would be striking."
+sceptical: "The author does not say how many died, for how long, or how soon after his coming the last one died. Every epidemic in a village ends, and people seek holy help when it is at its worst."
+gates:
+  1: [undetermined, "An epidemic there is plausible; no date or outside notice."]
+  2: [fail, "No count of deaths before and after."]
+  3: [fail, "No named observer; the visible disease-form was seen by monks only."]
+  4: [fail, "Undated."]
+  5: [fail, "Natural decline explains the only stated outcome."]
+  6: [fail, "No physical or biological rule is broken by an epidemic ending."]
+raise: "A dated letter giving the dead day by day and the day he arrived."
+lower: "A dated notice showing the deaths had already fallen, or went on after the visit."
+open: "Whether 'maghri' in GP p. 618 is the plague goddess needs a reader with the manuscript."

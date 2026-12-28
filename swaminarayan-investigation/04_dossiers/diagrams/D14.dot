@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nBhaktachintamani 151.33–44\nVS 1887 (1830)"];
+"E2" [label="E2\nOutside record EXT030, EXT033, EXT034, EXT038\nsee entry"];
+"E1" -> "E2" [color="#2b7a3d",fontcolor="#2b7a3d",style=solid,label="independent"];
+}

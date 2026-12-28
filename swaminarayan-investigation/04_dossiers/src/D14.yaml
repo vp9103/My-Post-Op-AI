@@ -1,0 +1,44 @@
+id: D14
+slug: ardeshar-surat
+title: Ardeshar's dream and appointment at Surat
+priority: "§7, Ardeshar's reported dream and appointment in Surat (BC 151)"
+occasion_status: probable event
+anomaly_status: uncertain report
+summary: |
+  A Parsi follower in Surat dreams that Swaminarayan marks his forehead and tells him the ruler will raise him in the morning. He wakes with the mark on his face, and that morning he is given the city office. The man is real and well recorded: Ardeshir Dhanjisha Bahadur, Kotwal of Surat. British sources, however, put his appointment as city Kotwal in 1821, three years before the visit after which the text places the dream. The later honours of 1825 and 1829–30 could fit loosely. No other work read here tells the dream.
+claim: |
+  A dream correctly foretold an honour the next morning, and a mark given in the dream was physically on his forehead.
+principle: |
+  Two separate claims: knowledge of a future decision, and a material mark produced by a dream.
+attestations:
+- {ref: E1, work: BC, loc: "151.33–44", prox: P4, basis: attrib, says: "Ardeshar, a Parsi, hosts him in Surat for nine days with 500 monks. Many days later he dreams; is marked and promised honour; sees the mark in a mirror; is given the city office that morning.", q: ["@BC 151.39", "@BC 151.41", "@BC 151.42", "@BC 151.43"], tr: ["Having done many people's work, Maharaj returned from there; many days passed for him, and Ardeshar had a dream.", "Then the Lord took red kumkum and made a moon on Ardeshar's forehead; he said, 'In the morning the king will give you greatness; believe it in your mind.'", "So saying the merciful one left. Ardeshar woke at once; he took a mirror and looked at his face; he saw the mark and held it a wonder.", "What Maharaj had said happened: the ruler gave the city office ('subagari'). What was told in the dream came true in the morning."]}
+- {ref: E2, work: EXT, loc: "EXT030, EXT033, EXT034, EXT038", prox: P7, basis: external, says: "Ardeshir's public career from English-language sources: Kotwal of the suburbs 1820, city Kotwal 1821, robe of honour November 1825, title Bahadur 22 December 1829, gold medal 1 January 1830. No dream and no Swaminarayan in the notices of his honours."}
+edges:
+- {from: E1, to: E2, state: I, why: "Government and biographical notices written for other purposes. They confirm the man and the honours, and correct the chronology. They say nothing of a dream."}
+variants: |
+  AV p. 320 says only that he received 'a proof'. BH pp. 302–307 and HC pp. 131, 253, 442 describe the Surat visit and Ardeshar's welcome without the dream. HCS vol. 8 pp. 452–453 has him join after questioning; HCS vol. 10 pp. 371–372 has him and his brother persuaded by the ascetic Munibawa. HCS 27.13 tells of him without the dream.
+setting: |
+  Surat, British territory since 1800. The visit is dated in the movement's works to Magsar S.1881, late 1824. 'Subagari' looks like a word for the office of head of the city; the texts do not define it.
+people:
+- {name: "Ardeshir Dhanjisha", role: "dreamer and only source for dream and mark", affiliation: "Parsi; admirer, host", skill: police administrator, own: "none found"}
+dependence_note: "One text for the dream. The public career is independently recorded."
+traces:
+- {expect: "The appointment or honour, with its date", where: "Biographical notices and Surat histories (EXT030, EXT033, EXT034, EXT038)", type: searched and found, found: "City Kotwal in 1821, before the late-1824 visit. Robe in November 1825, Bahadur in December 1829."}
+- {expect: "Ardeshir's own diary or letters", where: "Family papers, Surat", type: inaccessible archive, found: "Not located online."}
+- {expect: "The government order", where: "Bombay Judicial Consultations, British Library", type: inaccessible archive, found: "Not digitised so far as found."}
+alternatives:
+- {name: "The later honour was meant", predicts: "Dream before November 1825 or December 1829; 'city office' used loosely", supports: "Both dates follow the visit by 'many days'", against: "The text says the city was given, which happened in 1821", left: "", standing: plausible}
+- {name: "Honour expected beforehand", predicts: "A public officer hears of a coming durbar, robe or title", supports: "Robes and titles were awarded at announced ceremonies", against: "No statement that he knew", left: "", standing: plausible}
+- {name: "The story grew after the honour", predicts: "Dream first told later; other visitors to his house know nothing of it", supports: "Four other accounts of the same visit omit it; the office is misdated", against: "BC was written by 1830, in his lifetime", left: "", standing: positively supported}
+- {name: "The mark was already there", predicts: "A follower wears or received a forehead mark", supports: "He was an admirer of a movement that marks the forehead", against: "He is said to have been surprised", left: "", standing: speculative}
+affirmative: "The man, his high office and his welcome of Swaminarayan are all real, and the account was in circulation while he was alive and could have denied it."
+sceptical: "The one checkable detail, that the city was given after the visit, does not match the date of his appointment. The dream is known only through him, at best, and works by people who stayed at his house do not mention it."
+gates:
+  1: [undetermined, "The person, visit and honours are established; the dream is not."]
+  2: [fail, "No time of the dream, no record of what he already knew."]
+  3: [fail, "Dreamer alone; nobody else is said to have seen the mark."]
+  4: [fail, "Office misplaced in time; nothing written beforehand."]
+  5: [fail, "Expected honour, or a later story, is not excluded."]
+  6: [pass, "Foreknowledge or a mark from a dream would be anomalous."]
+raise: "Ardeshir's own dated note of the dream before a dated honour."
+lower: "A dated letter showing he expected the honour, or a family account in which the dream is different."

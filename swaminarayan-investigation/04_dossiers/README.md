@@ -15,3 +15,11 @@ Each page gives the original wording, the versions, the people, a dependence dia
 | [D09](D09_poisonings.md) | Poisoned monks and followers who recovered | probable event for hostility and tainted alms; each poisoning an uncertain report | uncertain report | undetermined · fail · fail · fail · fail · pass |
 | [D10](D10_jivram.md) | Jivram's rescue at sea and foretold return | uncertain report, plausible in every ordinary detail | uncertain report (rescue); retrospectively narrated prediction (return) | undetermined · fail · fail · fail · fail · pass |
 | [D11](D11_hot_iron.md) | Kala's red-hot iron ordeal over his land | uncertain report; the procedure is historically ordinary | uncertain report; injury outcome barely described | undetermined · fail · fail · fail · undetermined · pass |
+| [D12](D12_mandavdhar-epidemic.md) | The epidemic at Mandavdhar | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · fail |
+| [D13](D13_umaiyabai-rain.md) | Umaiyabai's promise of rain at Vadodara | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · pass |
+| [D14](D14_ardeshar-surat.md) | Ardeshar's dream and appointment at Surat | probable event | uncertain report | undetermined · fail · fail · fail · fail · pass |
+| [D15](D15_objects-from-trance.md) | Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · pass |
+| [D16](D16_jamunabai-food.md) | Jamunabai's food offering | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · pass |
+| [D17](D17_holi-at-dhuva.md) | The Holi at Dhuva and other public appearances | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · pass |
+| [D18](D18_departure-1830.md) | His death at Gadhada on 1 June 1830 | established fact | contradicted | pass · fail · undetermined · fail · fail · undetermined |
+| [D19](D19_pulse-tests-in-trance.md) | 'This man has no pulse': the examined trances | probable event | unexplained observation | pass · fail · undetermined · undetermined · fail · fail |

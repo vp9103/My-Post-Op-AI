@@ -1,0 +1,43 @@
+id: D13
+slug: umaiyabai-rain
+title: Umaiyabai's promise of rain at Vadodara
+priority: "§7, Umayabai's rainfall prediction (BC 143)"
+occasion_status: uncertain report
+anomaly_status: uncertain report
+summary: |
+  In a failing monsoon a Brahmin father sent his daughter into trance to ask when it would rain. She came back and said within four ghadis (about an hour and a half), and it did. This is the clearest prediction among the priority cases, because the text puts the statement before the event. It has no date, no named hearer outside the family, no account of the sky, and no written trace earlier than the outcome. An hour-and-a-half forecast that comes true by luck is unlikely on a random dry day, but not when clouds have gathered, and the record does not say which it was.
+claim: |
+  A girl learned in trance, from Swaminarayan, when rain would come.
+principle: Knowledge of a future event without any ordinary means of forecasting it.
+attestations:
+- {ref: E1, work: BC, loc: "143.32–41", prox: P4, basis: attrib, says: "Rain long overdue; all give up hope. Sadashiv asks through Umaiya. She is told rain will come within four ghadis, reports it, and it comes.", q: ["@BC 143.32", "@BC 143.38", "@BC 143.39"], tr: ["Again, the matter of one day: the rain had held off very long; all the people were downcast, having given up hope of the cloud's coming.", "Umaiya says, 'I am not asking; I have asked on behalf of the people.' Then the Lord says, 'Go there; there will be rain within four ghadis.'", "'Go there and tell it: rain is here, there is no delay.' She came and said just that; within four ghadis it came true."]}
+- {ref: E2, work: HLK, loc: "11.33.4–16", page: "vol. 4 p. 424", prox: P4, basis: attrib, says: "The same girl, father and question. The answer is 'at once after one muhurta' (48 minutes). The father announces it to people; heavy rain falls.", q: ["એક મુહૂર્ત પછી તત્કાળ વરસાદ થશે."], tr: ["After one muhurta there will at once be rain."]}
+edges:
+- {from: E1, to: E2, state: PD, why: "Same family, setting, dialogue and order in a work composed 1855–58 inside the movement. E2 shortens the interval from four ghadis (96 minutes) to one muhurta (48 minutes) and adds a public announcement."}
+variants: |
+  Interval: four ghadis against one muhurta (two ghadis), so the later version is twice as sharp. Public: E1 has her tell 'it' with no hearers named; E2 has the father tell the people beforehand.
+setting: |
+  Vadodara (Baroda), capital of the Gaekwad. Season: overdue monsoon, so June to September. No year. E2's preceding story of drought rain at Vadodara after Gopalanand's prayer (BC 142.46–48; HLK 11.23) may be the same season; the texts do not say so.
+people:
+- {name: Umaiya, role: "entered trance and gave the answer", affiliation: "follower, daughter of the Brahmin Sadashiv", own: "no"}
+- {name: Sadashiv, role: "asked the question; possible hearer", affiliation: follower, own: "no"}
+dependence_note: "One line of transmission from one family, two texts."
+traces:
+- {expect: "Daily weather for Vadodara", where: "No daily rain record for Vadodara before 1830 was found", type: missing series, found: "None. A year would be needed as well."}
+- {expect: "A letter or diary with the statement before the rain", where: "Letters and works read; Trivedi's survey", type: searched and absent, found: "None."}
+alternatives:
+- {name: "Rain already building", predicts: "Clouds, wind or thunder nearby; the question asked because the sky was changing", supports: "The question is about the hour, not the week", against: "People are said to have lost hope", left: "The narrator's silence about the sky", standing: plausible}
+- {name: "Chance, with hits remembered", predicts: "Many such questions over a long dry spell; the one followed by rain is told", supports: "The girl went into trance daily and was asked things often. Rain within seven days of a monsoon dry spell comes in about half of cases in a modern Kathiawar series, and on the same day in 6–10% (rain analysis, 05_analysis/rain)", against: "Those figures are for a day, not for ninety minutes, and come from Kathiawar in the twentieth century, not Vadodara", left: "An interval of ninety minutes", standing: "plausible; the number of failed questions is unknown"}
+- {name: "The interval sharpened in retelling", predicts: "A looser first promise, a tighter later one", supports: "E2 halves E1's interval", against: "No earlier, looser version survives", left: "", standing: positively supported in the later step}
+- {name: "Foreknowledge", predicts: "A record written before the rain, repeated successes under count", supports: "The text's order of events", against: "No such record", left: "", standing: asserted}
+affirmative: "The answer was sharp, given to a father who had asked for other people's sake, and the outcome was one nobody could arrange. BC was finished in 1830, within the lifetime of all concerned."
+sceptical: "It is told by an author who does not claim to have been there, with no year, no sky and no tally of other questions. In the next version the interval has shrunk by half."
+gates:
+  1: [undetermined, "A named family in a named city; no date."]
+  2: [fail, "The state of the sky and the time of asking are not given."]
+  3: [fail, "No named hearer outside the household."]
+  4: [fail, "Nothing shows the promise was fixed before the rain."]
+  5: [fail, "Gathering rain and selective memory are not excluded."]
+  6: [pass, "Knowing the hour of rain with no ordinary means would be anomalous."]
+raise: "A dated note, made before the rain, giving the promise and the state of the sky, and the full list of such answers."
+lower: "Evidence of failed answers from the same girl, or of clouds before the question."

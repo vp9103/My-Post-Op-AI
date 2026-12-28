@@ -1,0 +1,4 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nBhaktachintamani 148.39–46\nVS 1887 (1830)"];
+}

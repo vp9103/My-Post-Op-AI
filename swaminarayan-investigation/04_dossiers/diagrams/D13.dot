@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nBhaktachintamani 143.32–41\nVS 1887 (1830)"];
+"E2" [label="E2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.33.4–16\nVS 1912–15 (1855–58)"];
+"E1" -> "E2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+}

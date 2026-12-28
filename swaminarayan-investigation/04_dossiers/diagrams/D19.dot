@@ -1,0 +1,20 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"T1" [label="T1\nBhumanand, Harililamrut (prose) S.1883, Vadtal\nbefore c.1883"];
+"T2" [label="T2\nBhaktachintamani 49.57–72\nVS 1887 (1830)"];
+"T3" [label="T3\nSatsangijivan 2.44\nby 1829–31"];
+"T4" [label="T4\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.48.19–21\nVS 1912–15 (1855–58)"];
+"T5" [label="T5\nAdbhutanand, talks vat 25\nabout 1877–83"];
+"T6" [label="T6\nNirgundas, talks vat 26\nVS 1941 (1885)"];
+"T7" [label="T7\nHaricharitramrut Sagar 3.33.39–42\nVS 1914–c.1927 (1858–c.1870)"];
+"C1" [label="C1\nAksharanand, talks vat 761–762\nsecond generation (b. VS 1901)"];
+"C2" [label="C2\nMonji Bhagat ni Vato vat 42\ndictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)"];
+"C3" [label="C3\nAdbhutanand, talks vat 22\nabout 1877–83"];
+"C4" [label="C4\nVasudevcharandas, Haricharitra Chintamani kiran 66\nc.1870"];
+"C5" [label="C5\nBhaktachintamani 47.32–40\nVS 1887 (1830)"];
+"T3" -> "T4" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"T2" -> "T3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T1" -> "T5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T1" -> "T6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"C1" -> "T5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

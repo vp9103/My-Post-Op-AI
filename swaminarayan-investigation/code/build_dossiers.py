@@ -35,10 +35,10 @@ def build(f):
     if qs:
         L+=['','### Original wording','']
         for a in qs:
-            qq=a['q'] if isinstance(a['q'],list) else [a['q']]; tt=a['tr'] if isinstance(a['tr'],list) else [a['tr']]
+            qq=a['q'] if isinstance(a['q'],list) else [a['q']]; tt=a.get('tr') if isinstance(a.get('tr'),list) else [a.get('tr')]
             for x,t in zip(qq,tt):
                 tag=x[4:] if isinstance(x,str) and x.startswith('@BC ') else a['loc']
-                L+=[f"**{a['ref']}** ({esc(W[a['work']]['short'])} {esc(tag)}): {q(x)}  ",f"*{t.strip()}*",'']
+                L+=[f"**{a['ref']}** ({esc(W[a['work']]['short'])} {esc(tag)}): {q(x)}  ",f"*{(t or q(x)).strip()}*",'']
     if c.get('variants'): L+=['## How the versions differ','',c['variants'].strip(),'']
     if c.get('setting'): L+=['## Date, place and jurisdiction','',c['setting'].strip(),'']
     L+=['## People','','| Person | Part in the event | Affiliation then | Sceptical then? | Relevant skill | Own surviving account? |','|---|---|---|---|---|---|']
@@ -68,7 +68,7 @@ def build(f):
     return c
 BOOKS={'SJ':['text/sj_sa'],'VA':['text/va_gu'],'HL':['text/hl'],'BC':['text/bc'],'HLK':['ch/hlk_*'],'HCS':['ch/hcs_*'],'BH':['ch/bhumanand'],'KL':['ch/kutch_lila'],
  'RJ':['ch/ramji'],'PL':['ch/purushottam_lila'],'NG':['ch/nirgundas'],'AK':['ch/aksharanand'],'VC':['ch/vichran*'],'AV':['ch/adbhut_kundal'],'HC':['ch/hcc'],'LC':['ch/lakshmiram'],
- 'HK':['ch/hknc'],'GP':['ch/gadhpur_lila'],'GL':['ch/gop_lila'],'GV':['ch/gop_vato'],'SK':['ch/shukanand']}
+ 'HK':['ch/hknc'],'GP':['ch/gadhpur_lila'],'GL':['ch/gop_lila'],'GV':['ch/gop_vato'],'SK':['ch/shukanand'],'MJ':['ch/moji']}
 _cache={}
 def nz(s): return re.sub(r'[\s\u200b-\u200d\ufeff]+',' ',unicodedata.normalize('NFC',s)).strip()
 def booktext(root,w):
@@ -100,7 +100,7 @@ def main():
         with open(f'{DB}/{name}.csv','w',newline='',encoding='utf8') as h: x=csv.writer(h); x.writerow(head); x.writerows(rows)
     w('case_attestations',['case_id','attestation_ref','work','loc','page','written','proximity','basis','says','quote_original','quote_translation'],
       [[c['id'],a['ref'],a['work'],a['loc'],a.get('page',''),a.get('written') or W[a['work']]['written'],a['prox'],BASIS[a['basis']],a['says'],
-        ' / '.join(q(x) for x in (a['q'] if isinstance(a.get('q'),list) else [a.get('q')]) if x),' / '.join((a['tr'] if isinstance(a.get('tr'),list) else [a.get('tr') or '']))] for c in C for a in c['attestations']])
+        ' / '.join(q(x) for x in (a['q'] if isinstance(a.get('q'),list) else [a.get('q')]) if x),' / '.join((a.get('tr') if isinstance(a.get('tr'),list) else [a.get('tr') or '']))] for c in C for a in c['attestations']])
     w('source_dependencies',['case_id','from','to','state','reason'],[[c['id'],e['from'],e['to'],STATE[e['state']][0],e['why']] for c in C for e in c['edges']])
     w('case_people',['case_id','name','role','affiliation','sceptical','skill','own_account'],[[c['id']]+[p.get(k,'not stated') for k in('name','role','affiliation','sceptical','skill','own')] for c in C for p in c['people']])
     w('case_traces',['case_id','expected_trace','where','outcome_type','finding'],[[c['id'],t['expect'],t['where'],t['type'],t['found']] for c in C for t in c['traces']])
