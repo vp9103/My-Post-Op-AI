@@ -489,3 +489,5 @@ utc,url,http_status,bytes,sha256,local_file,note
 2026-12-28T16:18Z,https://vedabase.io/en/library/sb/11/31/9/,200,83102,a0e7926b3a0f6996e2f9517589adbdcb370b4387821c2b2361182b71237364b6,raw/bhp/,"Bhagavata Purana 11.31, compared with SJ 5.68"
 2026-12-28T16:18Z,https://vedabase.io/en/library/sb/11/31/11/,200,105079,6eba8caf2604bb8ebc1dc2961615c0564de7d85e7d7bcee66731aa14dc44d565,raw/bhp/,"Bhagavata Purana 11.31, compared with SJ 5.68"
 2026-12-28T16:26Z,https://archive.org/download/SahajanandSwamiVachanamrutPrarambha/99999990809228%20-%20Sahajanand%20Swami%20Vachanamrut%20Prarambha.pdf,200,91346878,cf50ab77390807891372f816e8a9d601fc9c89b8b827712d0426b15b52bfcc99,raw/vach1877/,"Vachanamrut, Bombay 1877 (scan)"
+2026-12-28T16:57Z,https://archive.org/details/dli.ernet.106192,200,973442,dd1645c7538cdbf436d02f5af13877455a63cfcb02d261c7f02c50ea01210705,raw/dharampur/,machine text; history of Dharampur
+2026-12-28T16:57Z,https://archive.org/details/in.ernet.dli.2015.127296,200,182436,c324a4f1c668e67aa9a63d172b29f69b15a6e3cba8a284f1d6311df081fb7f66,raw/dharampur/,machine text; history of Dharampur

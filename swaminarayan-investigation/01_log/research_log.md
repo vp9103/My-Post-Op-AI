@@ -47,3 +47,9 @@
 - The memoir compared with twelve other books. Achyutdas copied it at length and added the god Indra to the rain at Kalatalav (`05_analysis/copying`, new case D25). The *Kutch Lila* turned out to be another printing of his book (ERR32).
 - D01, D02, D03, D04, D18, D19, D20, D21 and D23 extended from the two works. The judgement on no case changed. The sighting at Jetalpur (D23) is better supported than before; simultaneous presence (D04) is worse supported.
 - Two place lookups at nominatim.openstreetmap.org (Vadnagar, Visnagar) for the distance of about 13 km.
+
+### 17:00-17:10 UTC
+
+- Outside check on a foretold death (D21, C10). The modern editors of the *Haricharitramrut Sagar* cite family registers and a memorial at Dharampur: queen Kushalkunvarba died on 10 March 1816 (EXT049, secondhand). The succession agrees with the Bombay Gazetteer, vol. VI (EXT048). Against the memoir's "fifteen days" the interval is about five weeks. The day given for her first meeting, "Posh vad 11, Monday" (HCS, LC), does not fit: that lunar day was a Thursday, 25 January 1816.
+- Web search: "Dharampur state Gujarat Raja Vijayadev II mother regent Kushalkunvarba rani death ..." (dynasty lists name Kushal Kunverba as regent and disagree on dates; not used as evidence).
+- *Dharampur, a brief sketch of its history and administration*: searched for the queen's name and for 1807-1831; she is not named.

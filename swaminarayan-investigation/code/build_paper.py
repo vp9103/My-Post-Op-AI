@@ -66,6 +66,29 @@ h1,h2,h3{font-family:system-ui,sans-serif;line-height:1.25}h2{margin-top:2.4rem;
 table{border-collapse:collapse;width:100%;font:14px/1.45 system-ui,"Noto Sans Gujarati",sans-serif;margin:1rem 0}td,th{border:1px solid #ddd;padding:.35rem .5rem;text-align:left;vertical-align:top}th{background:#f4f4f2}
 a{color:#0b57a4}code{font-size:.88em}@media(prefers-color-scheme:dark){body{background:#161616;color:#e6e6e6}th{background:#242424}td,th{border-color:#3a3a3a}h2{border-color:#3a3a3a}a{color:#8bbcf0}}'''
 open('06_paper/paper.css','w').write(css)
-for out,extra in(('PAPER.html',['--standalone','--embed-resources','--css','06_paper/paper.css','--toc','--toc-depth=2','--metadata','pagetitle=Did Swaminarayan perform an act beyond the known limits of nature?']),('PAPER.docx',['--toc','--toc-depth=2'])):
+for out,extra in(('PAPER.html',['--standalone','--embed-resources','--css','06_paper/paper.css','--toc','--toc-depth=2','--metadata','pagetitle=Did Swaminarayan perform an act beyond the known limits of nature?']),('PAPER.docx',[])):
     subprocess.run(['pandoc','06_paper/PAPER.md','-f','gfm','-o','06_paper/'+out,*extra],check=True)
 os.remove('06_paper/paper.css')
+def docx_tables(path):
+    """Give every table the full text width, columns wide enough for their longest word, the rest shared by amount of text."""
+    import docx
+    from docx.shared import Emu,Mm,Pt
+    from docx.oxml.ns import qn
+    from docx.oxml import OxmlElement
+    d=docx.Document(path);sec=d.sections[0];sec.page_width,sec.page_height=Mm(210),Mm(297);sec.left_margin=sec.right_margin=sec.top_margin=sec.bottom_margin=Mm(22);full=sec.page_width-sec.left_margin-sec.right_margin
+    for t in d.tables:
+        n=len(t.columns);cells=[[c.text for c in r.cells] for r in t.rows]
+        word=[max(max((len(w) for w in re.split(r'[\s\-/]+',r[i])),default=1) for r in cells)+1.5 for i in range(n)]
+        text=[(sum(len(r[i]) for r in cells)/len(cells))**.5 for i in range(n)]
+        room=max(0,92-sum(word));w=[word[i]+room*text[i]/sum(text) for i in range(n)];w=[int(full*x/sum(w)) for x in w]
+        t.autofit=False;pr=t._tbl.tblPr
+        for e in pr.findall(qn('w:tblW')): pr.remove(e)
+        e=OxmlElement('w:tblW');e.set(qn('w:type'),'dxa');e.set(qn('w:w'),str(int(full/635)));pr.append(e)
+        for i,g in enumerate(t._tbl.tblGrid.findall(qn('w:gridCol'))): g.set(qn('w:w'),str(int(w[i]/635)))
+        for r in t.rows:
+            for i,c in enumerate(r.cells):
+                c.width=Emu(w[i])
+                for p in c.paragraphs:
+                    for u in p.runs: u.font.size=Pt(9)
+    d.save(path)
+docx_tables('06_paper/PAPER.docx')

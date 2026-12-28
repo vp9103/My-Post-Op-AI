@@ -7,7 +7,7 @@ events: every event_id present and used once,ok,2239 rows
 passages: every passage_id present and used once,ok,2251 rows
 people: every person_id present and used once,ok,1044 rows
 places: every place_id present and used once,ok,346 rows
-external_records: every id present and used once,ok,72 rows
+external_records: every id present and used once,ok,74 rows
 repositories: every repo_id present and used once,ok,57 rows
 manuscripts: every ms_id present and used once,ok,90 rows
 editions: every edition_id present and used once,ok,52 rows

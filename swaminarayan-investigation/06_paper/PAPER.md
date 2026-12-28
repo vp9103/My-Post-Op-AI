@@ -77,10 +77,10 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Hari Vicharan (HV) | Nishkulanand Swami | undated; within the author's lifetime | 8 chapters | 6 | 2 |
 | Premanand's minor works (PM) | Premanand Swami | undated; within the author's lifetime | 17 page blocks | 15 | 7 |
 | Dharmakhyan (DH) | Muktanand Swami | VS 1885, Shravan sud 3 (13 Aug 1828 or 2 Aug 1829) | 165 page blocks | 147 | 19 |
-| Haridigvijay (HD) | Nityanand Swami | between autumn 1828 and June 1830 by its own closing verses; between 1830 and 1851 by HCS 12.2.7-8 | 53 page blocks | 19 | 77 |
 | Satsangijivan (SJ) | Shatanand Muni | by 1829-31 (text says it was finished within a year of the death) | 328 chapters | 260 | 119 |
 | Bhaktachintamani (BC) | Nishkulanand Swami | VS 1887 (1830) | 164 chapters | 87 | 278 |
 | Bhayatmanand Swami-ni Vato (BY) | Bhayatmanand (Bhai Atmanand) Swami | undated; after June 1830 (tells the death) and, by the editors, before the author died in Samvat 1914 (1857-58) | 16 page blocks | 2 | 53 |
+| Haridigvijay (HD) | Nityanand Swami | between February and June 1830 by its own account; between 1830 and 1851 by HCS 12.2.7-8 | 53 page blocks | 19 | 77 |
 | Gopalanand Swami's talks (GV) | talks of Gopalanand set down by Chaitanyanand and others | talks before 1852; first printed 1904 | 17 page blocks | 7 | 47 |
 | Purushottam Prakash (PP) | Nishkulanand Swami | 1831-46 | 55 chapters | 51 | 6 |
 | Shukanand volume (SK) | Shukanand Swami and later hands | undated; one work VS 1912 (1855) | 16 page blocks | 7 | 45 |
@@ -224,14 +224,14 @@ All 25 cases fail the fifth condition or leave it open, because at least one ord
 
 ### 4.4 What outside records confirm (Q5)
 
-47 outside records were entered, and 25 searches that found nothing are listed with their kind.
+49 outside records were entered, and 25 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 63 traces that a case should have left, 27 were searched for and not found, 19 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 64 traces that a case should have left, 27 were searched for and not found, 19 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -257,7 +257,7 @@ Two thousand reports are not two thousand trials. The three largest works supply
 
 For the 168 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
 
-This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 362 episodes, 57 move up, 68 move down and 237 stay. Only when the strongest of all later versions is taken do more go up (69) than down (49). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 362 episodes, 56 move up, 66 move down and 240 stay. Only when the strongest of all later versions is taken do more go up (69) than down (48). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
 **One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. It shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
 
@@ -281,7 +281,7 @@ A Bayesian figure is not given. The answer would be set by three numbers nobody 
 |---|---|---|
 | T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
 | T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: 71% |
-| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 57 up and 68 down on the coarse scale |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 56 up and 66 down on the coarse scale |
 | T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
 | T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
 | T6 | Fewer than 10% of episodes have a participant's own account | Held: 94 of 2,239 (4.2%) |
