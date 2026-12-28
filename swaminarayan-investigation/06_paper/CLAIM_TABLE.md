@@ -1,6 +1,6 @@
 # Claim-by-claim table
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,239 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,180 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|

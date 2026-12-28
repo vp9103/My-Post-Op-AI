@@ -5,7 +5,7 @@
 - **What is well supported:** people around him fell into deep trances, some of them in public. A Bombay newspaper reported the claim in 1822, in his lifetime.
 - **What remains unexplained as described:** salt water that a named man found sweet, a light seen by an assembly on 14 April 1826, trances in which no pulse was felt, and deaths on announced days. In each, the observation that would decide the matter is missing.
 - **What was not found:** an outsider who saw a wonder, a prediction on paper from before its outcome, or two accounts of one wonder that are shown to be independent.
-- **What could change this:** 21 bodies of material that are unread or only partly examined, and archives that cannot be reached online.
+- **What could change this:** 19 bodies of material that are unread or only partly examined, and archives that cannot be reached online.
 
 The work was done by one AI system on 28 December 2026. It is not peer reviewed, not independently replicated and not preregistered.
 
@@ -40,7 +40,7 @@ PY
 ## How to resume
 
 1. Read `02_census/unread_material.csv`. UN19 (two manuscripts in Ahmedabad) and UN20 (letters and drafts) have the best chance of changing something.
-2. Being read or still to read at the time of this version: Purushottam Lila, the 127 pages of the Kutch Lila that differ from it, Aksharanand's talks, Vidhatranand, Achintyanand. The links are in `03_database/src/editions.csv`.
+2. Being read or still to read at the time of this version: Purushottam Lila, the 127 pages of the Kutch Lila that differ from it, Aksharanand's talks. The links are in `03_database/src/editions.csv`.
 3. Fetch a book with `code/fetch.sh`, turn it into text with `code/sulekh.py` or `code/ocr_pdf.sh`, cut it with `code/chunk_book.py`.
 4. Read it under `00_protocol/EXTRACTION_MANUAL.md`. Save records in `03_database/extract/`. Test them with `code/check_extract.py`, which compares every quotation with the text.
 5. Compare new reports with existing episodes (`code/dedupe/README.md`) and add the verdicts to `05_analysis/dedupe/pair_judgements.csv`.

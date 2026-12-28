@@ -26,7 +26,7 @@
 <text text-anchor="middle" x="1206.39" y="-131.2" font-family="Helvetica,sans-Serif" font-size="11.00">by 1829–31</text>
 </g>
 <!-- E1&#45;&gt;E2 -->
-<g id="edge7" class="edge">
+<g id="edge8" class="edge">
 <title>E1&#45;&gt;E2</title>
 <path fill="none" stroke="#888888" stroke-dasharray="1,5" d="M863.48,-99.69C949.81,-111.38 1064.8,-126.96 1136.97,-136.73"/>
 <polygon fill="#888888" stroke="#888888" points="1136.91,-140.26 1147.29,-138.13 1137.85,-133.32 1136.91,-140.26"/>
@@ -41,7 +41,7 @@
 <text text-anchor="middle" x="1206.39" y="-67.2" font-family="Helvetica,sans-Serif" font-size="11.00">before c.1883</text>
 </g>
 <!-- E1&#45;&gt;E7 -->
-<g id="edge9" class="edge">
+<g id="edge10" class="edge">
 <title>E1&#45;&gt;E7</title>
 <path fill="none" stroke="#c77700" stroke-dasharray="5,2" d="M863.4,-83.17C873.54,-83.11 883.65,-83.05 893.39,-83 953.68,-82.7 1020.53,-82.47 1076.84,-82.31"/>
 <polygon fill="#c77700" stroke="#c77700" points="1076.87,-85.81 1086.86,-82.28 1076.85,-78.81 1076.87,-85.81"/>
@@ -50,17 +50,32 @@
 <!-- E10 -->
 <g id="node10" class="node">
 <title>E10</title>
-<path fill="#f4f4f0" stroke="#555555" d="M1902.39,-168C1902.39,-168 1549.39,-168 1549.39,-168 1543.39,-168 1537.39,-162 1537.39,-156 1537.39,-156 1537.39,-136 1537.39,-136 1537.39,-130 1543.39,-124 1549.39,-124 1549.39,-124 1902.39,-124 1902.39,-124 1908.39,-124 1914.39,-130 1914.39,-136 1914.39,-136 1914.39,-156 1914.39,-156 1914.39,-162 1908.39,-168 1902.39,-168"/>
-<text text-anchor="middle" x="1725.89" y="-155.2" font-family="Helvetica,sans-Serif" font-size="11.00">E10</text>
-<text text-anchor="middle" x="1725.89" y="-143.2" font-family="Helvetica,sans-Serif" font-size="11.00">Harililakalpataru (Achintyanand, for Acharya Raghuvirji) 10.44–46</text>
-<text text-anchor="middle" x="1725.89" y="-131.2" font-family="Helvetica,sans-Serif" font-size="11.00">VS 1912–15 (1855–58)</text>
+<path fill="#f4f4f0" stroke="#555555" d="M1902.39,-199C1902.39,-199 1549.39,-199 1549.39,-199 1543.39,-199 1537.39,-193 1537.39,-187 1537.39,-187 1537.39,-167 1537.39,-167 1537.39,-161 1543.39,-155 1549.39,-155 1549.39,-155 1902.39,-155 1902.39,-155 1908.39,-155 1914.39,-161 1914.39,-167 1914.39,-167 1914.39,-187 1914.39,-187 1914.39,-193 1908.39,-199 1902.39,-199"/>
+<text text-anchor="middle" x="1725.89" y="-186.2" font-family="Helvetica,sans-Serif" font-size="11.00">E10</text>
+<text text-anchor="middle" x="1725.89" y="-174.2" font-family="Helvetica,sans-Serif" font-size="11.00">Harililakalpataru (Achintyanand, for Acharya Raghuvirji) 10.44–46</text>
+<text text-anchor="middle" x="1725.89" y="-162.2" font-family="Helvetica,sans-Serif" font-size="11.00">VS 1912–15 (1855–58)</text>
 </g>
 <!-- E2&#45;&gt;E10 -->
-<g id="edge8" class="edge">
+<g id="edge9" class="edge">
 <title>E2&#45;&gt;E10</title>
-<path fill="none" stroke="#c77700" stroke-dasharray="5,2" d="M1265.49,-146C1328.8,-146 1433.56,-146 1527.06,-146"/>
-<polygon fill="#c77700" stroke="#c77700" points="1527.24,-149.5 1537.24,-146 1527.24,-142.5 1527.24,-149.5"/>
-<text text-anchor="middle" x="1479.89" y="-148.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#c77700">partly dependent</text>
+<path fill="none" stroke="#c77700" stroke-dasharray="5,2" d="M1265.49,-149.48C1328.8,-153.27 1433.56,-159.55 1527.06,-165.15"/>
+<polygon fill="#c77700" stroke="#c77700" points="1527.04,-168.65 1537.24,-165.76 1527.46,-161.67 1527.04,-168.65"/>
+<text text-anchor="middle" x="1479.89" y="-167.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#c77700">partly dependent</text>
+</g>
+<!-- E15 -->
+<g id="node15" class="node">
+<title>E15</title>
+<path fill="#f4f4f0" stroke="#555555" d="M1884.89,-137C1884.89,-137 1566.89,-137 1566.89,-137 1560.89,-137 1554.89,-131 1554.89,-125 1554.89,-125 1554.89,-105 1554.89,-105 1554.89,-99 1560.89,-93 1566.89,-93 1566.89,-93 1884.89,-93 1884.89,-93 1890.89,-93 1896.89,-99 1896.89,-105 1896.89,-105 1896.89,-125 1896.89,-125 1896.89,-131 1890.89,-137 1884.89,-137"/>
+<text text-anchor="middle" x="1725.89" y="-124.2" font-family="Helvetica,sans-Serif" font-size="11.00">E15</text>
+<text text-anchor="middle" x="1725.89" y="-112.2" font-family="Helvetica,sans-Serif" font-size="11.00">Vidhatranand, tracts Sahajanand Arthadipika, meaning 226</text>
+<text text-anchor="middle" x="1725.89" y="-100.2" font-family="Helvetica,sans-Serif" font-size="11.00">after June 1830, before 1851</text>
+</g>
+<!-- E2&#45;&gt;E15 -->
+<g id="edge4" class="edge">
+<title>E2&#45;&gt;E15</title>
+<path fill="none" stroke="#c77700" stroke-dasharray="5,2" d="M1265.49,-142.52C1332.82,-138.49 1447.03,-131.64 1544.73,-125.79"/>
+<polygon fill="#c77700" stroke="#c77700" points="1544.96,-129.28 1554.73,-125.19 1544.54,-122.3 1544.96,-129.28"/>
+<text text-anchor="middle" x="1479.89" y="-134.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#c77700">partly dependent</text>
 </g>
 <!-- E3 -->
 <g id="node3" class="node">
@@ -79,7 +94,7 @@
 <text text-anchor="middle" x="746.69" y="-258.2" font-family="Helvetica,sans-Serif" font-size="11.00">undated, 19th c.</text>
 </g>
 <!-- E3&#45;&gt;E4 -->
-<g id="edge4" class="edge">
+<g id="edge5" class="edge">
 <title>E3&#45;&gt;E4</title>
 <path fill="none" stroke="#aa3333" d="M452.03,-262.88C509.27,-264.85 570.02,-266.94 621.32,-268.71"/>
 <polygon fill="#aa3333" stroke="#aa3333" points="621.33,-272.22 631.45,-269.06 621.58,-265.22 621.33,-272.22"/>
@@ -94,7 +109,7 @@
 <text text-anchor="middle" x="746.69" y="-196.2" font-family="Helvetica,sans-Serif" font-size="11.00">second generation (monk from VS 1890)</text>
 </g>
 <!-- E3&#45;&gt;E5 -->
-<g id="edge5" class="edge">
+<g id="edge6" class="edge">
 <title>E3&#45;&gt;E5</title>
 <path fill="none" stroke="#c77700" stroke-dasharray="5,2" d="M452.03,-237.79C507.53,-232.73 566.32,-227.37 616.6,-222.78"/>
 <polygon fill="#c77700" stroke="#c77700" points="617.23,-226.24 626.87,-221.84 616.59,-219.26 617.23,-226.24"/>
@@ -109,7 +124,7 @@
 <text text-anchor="middle" x="1206.39" y="-196.2" font-family="Helvetica,sans-Serif" font-size="11.00">second generation (monk from VS 1890)</text>
 </g>
 <!-- E5&#45;&gt;E6 -->
-<g id="edge6" class="edge">
+<g id="edge7" class="edge">
 <title>E5&#45;&gt;E6</title>
 <path fill="none" stroke="#aa3333" d="M866.45,-211C901.22,-211 940.44,-211 979.55,-211"/>
 <polygon fill="#aa3333" stroke="#aa3333" points="980.02,-214.5 990.02,-211 980.02,-207.5 980.02,-214.5"/>
@@ -178,7 +193,7 @@
 <text text-anchor="middle" x="560.5" y="-35.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#c77700">partly dependent</text>
 </g>
 <!-- BHP -->
-<g id="node15" class="node">
+<g id="node16" class="node">
 <title>BHP</title>
 <ellipse fill="#ffffff" stroke="#555555" cx="746.69" cy="-148" rx="128.89" ry="22.76"/>
 <text text-anchor="middle" x="746.69" y="-151.2" font-family="Helvetica,sans-Serif" font-size="11.00">Bhagavata Purana 11.31.4–11</text>

@@ -53,3 +53,10 @@
 - Outside check on a foretold death (D21, C10). The modern editors of the *Haricharitramrut Sagar* cite family registers and a memorial at Dharampur: queen Kushalkunvarba died on 10 March 1816 (EXT049, secondhand). The succession agrees with the Bombay Gazetteer, vol. VI (EXT048). Against the memoir's "fifteen days" the interval is about five weeks. The day given for her first meeting, "Posh vad 11, Monday" (HCS, LC), does not fit: that lunar day was a Thursday, 25 January 1816.
 - Web search: "Dharampur state Gujarat Raja Vijayadev II mother regent Kushalkunvarba rani death ..." (dynasty lists name Kushal Kunverba as regent and disagree on dates; not used as evidence).
 - *Dharampur, a brief sketch of its history and administration*: searched for the queen's name and for 1807-1831; she is not named.
+
+### 17:00-17:15 UTC
+
+- Vidhatranand's tracts (190 pages) and the volume on Achintyanand (159 pages) read in full by a smaller model.
+- Vidhatranand writes that Gopalanand, Nityanand, Shukanand and others saw the heavenly cars and the flowers at the death (D18, E15). He took the scene from a known line of telling and gives no words of theirs. The judgement on D18 stays.
+- Most of his third tract has the same text as the talks of Gopalanand, so its stories are counted once (`05_analysis/copying/README.md`).
+- Found while entering the 2014 life of Achintyanand: rule A9 had not been applied to the modern prefaces of the other books (ERR33). 139 reports counted until now were taken out, and 26 from the two new books were never counted. Reports fell from 3,166 to 3,071 and episodes from 2,239 to 2,180 (strict rule), with the new books added. The eleven strongest reports and all judgements are unchanged.

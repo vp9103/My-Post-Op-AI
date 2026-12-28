@@ -36,6 +36,10 @@ t=open('06_paper/PAPER.md',encoding='utf8').read();ck('paper: no placeholder lef
 al=t+open('06_paper/CLAIM_TABLE.md',encoding='utf8').read()+''.join(open('04_dossiers/'+f,encoding='utf8').read() for f in os.listdir('04_dossiers') if f.endswith('.md'))
 ck('paper, claims and dossiers: every EXT number exists',sorted(set(re.findall(r'\bEXTN?\d{3}\b',al))-ids('external_records')))
 ck('paper, claims and dossiers: every D number exists',sorted(set(re.findall(r'\bD\d\d\b',al))-ids('adjudications')))
+bf=open('06_paper/BRIEF.md',encoding='utf8').read();rm=open('README.md',encoding='utf8').read()
+ck('brief and README carry the current numbers',[k for k,x in(('works',f"{V['works_read']} works by followers"),('reports',f"{V['att']} reports of {V['ev_s']} to {V['ev_p']} episodes"),('unread',f"{V['unread_n']} bodies of material")) if x not in bf]+(['README unread'] if f"{V['unread_n']} bodies of material" not in rm else []))
+xr={r['report_id'] for r in T['excluded_reports']} if 'excluded_reports' in T else {r['report_id'] for r in csv.DictReader(open('03_database/src/excluded_reports.csv',encoding='utf8'))}
+ck('no excluded modern report is counted',sorted(xr&{r['attestation_id'] for r in A}),f'{len(xr)} excluded')
 def files():
     for r,d,f in os.walk('.'):
         for x in f: yield os.path.join(r,x)

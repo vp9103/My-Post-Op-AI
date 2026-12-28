@@ -34,6 +34,7 @@ He chose the time of his death, announced it, and left his body by an act of wil
 | E12 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2 (p. 831) | VS 1936 (1880) | P6 | source relationship unknown | On the last morning he announces his going, Muktanand asks to go with him, and he says 'feel our pulse'. Muktanand feels it and says it flows well. The author was away at Junagadh and does not name a source. |
 | E13 | [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talks 226–227 (scan pp. 300–302; pp. 301–302 checked on the page images) | after June 1830, before 1858 | P1 | author took part | The author takes leave of him as he lies on his side, Dada Khachar weeping before him. Sent to Dholera; next night at Kamiyala the light, and the thought that he has died. At Kariyani Vasta Khachar says: yesterday he gave out jaggery and said 'we are well, all go home', but it seems to me that he did it to scatter the crowd, and perhaps he will not keep the body. In the morning the author sees him at Gadhada, face uncovered for him by Nityanand. The next morning he dies. Litter, procession, rites by his brother Rampratap 'as is proper'. No wonder is told of the death itself. |
 | E14 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) (p. 383) | VS 1941 (1885) | P4 | narrator attributes speech to a participant | The same light, placed at Rojka, told as the sign of his death on the night before it. It does not say that he was still alive when the monk arrived. |
+| E15 | [Vidhatranand, tracts](https://archive.org/details/02_20260822_20260822_1134) Sahajanand Arthadipika, meaning 226 (pp. 99–101; again pp. 122–123) | after June 1830, before 1851 | P3 | narrator attributes speech to a participant | Attendants come with countless cars, worship him, seat him in a car and leave; music and cries of victory are heard in the sky; sandal and flowers fall. Gopalanand, Nityanand, Shukmuni and others in his service saw it directly. Devotees who died in trance to follow him are sent back into their bodies. No illness, body or funeral. |
 
 ### Original wording
 
@@ -106,6 +107,9 @@ He chose the time of his death, announced it, and left his body by an act of wil
 **E13** (Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 226–227): તે જેમ ઘટે તેમ દેહનો સંસ્કાર કરતા હવા  
 *He performed the rites of the body as is proper.*
 
+**E15** (Vidhatranand, tracts Sahajanand Arthadipika, meaning 226): ને શુકમુનિ આદિક હરિની સેવામાં હતા તેમણે પ્રત્યક્ષ દીઠું  
+*… and Shukmuni and others who were in Hari's service saw it directly.*
+
 ## How the versions differ
 
 Illness: five months in E1; days without food, a boil and collapse in E3–E5; bowel trouble in E8; unmentioned in E2 and E7. Body: washed and burned in E1, E4 and E5; vanished in E2 and E10. The pulse episode is on the tenth in E3 and E4, on the ninth in E5. Those beside him at the end: Gopalanand, Nityanand and Shukanand in E1; Bhajananand as well in E2; the two nephews, Gopalanand and Nityanand in E5. The Satsangijivan compares the disappearance to an actor's trick that fools unbelievers (5.68.72–74), which reads as an answer to people who asked how a god can die. The Bhagavata Purana makes the same comparison about Krishna (11.31.11), and the discourse Ahmedabad 4 applies it to God's leaving a body.
@@ -127,7 +131,7 @@ Dada Khachar's house at Gadhada, Kathiawar. Samvat 1886, Jyeshtha sud 10 = Tuesd
 
 ## Source dependence
 
-At most four lines of testimony reach the sickroom: the poets' circle (E1, E2), Monji or Shukanand (E3, E4), Raghuvir (E8), and Bhayatmanand (E13), who saw him the day before. They agree on the day and disagree on what was happening to his body.
+At most four lines of testimony reach the sickroom: the poets' circle (E1, E2), Monji or Shukanand (E3, E4), Raghuvir (E8), and Bhayatmanand (E13), who saw him the day before. They agree on the day and disagree on what was happening to his body. Vidhatranand (E15) names three monks as having seen the cars and the flowers. None of the three is known to say so himself, and the poem that sets the same three beside him (E1) also has him washed and burned.
 
 ![Dependence diagram](diagrams/D18.svg)
 
@@ -136,6 +140,7 @@ At most four lines of testimony reach the sickroom: the poets' circle (E1, E2), 
 | E13 | E14 | partly dependent | The same monk, the same light, the same question. The later teller moves the place and drops the visit to the living man. |
 | E13 | E1 | unknown | Agree on lying ill, death in the morning hours and a funeral; differ on nearly everything else. No shared wording. |
 | BHP | E2 | dependent | Same scene in the same order: sky filled with cars, flowers falling, eyes fixed and mind turned inward, departure that even gods cannot follow, birth and death as an actor's show. The lightning comparison shares its words: सौदामन्या ... गतिर्न लक्ष्यते मर्त्यैः (11.31.9) and सौदामन्यास्तिरोधानं ... मर्त्यैर्न लक्ष्यते तद्वद्गतिः (SJ 5.68.67). |
+| E2 | E15 | partly dependent | The author says he drew on the Satsangijivan, and the scene is the same: cars, sky music, flowers, no body. He adds that the monks at the bedside saw it. He says in another tract that he writes what he heard from Gopalanand and others, but not which of them told him this. |
 | E3 | E4 | dependent | Nearly identical wording from beginning to end. One text goes under two names; which came first is not known. Either way it is one testimony, not two. |
 | E3 | E5 | partly dependent | Same events, speech and order; a date moved and a second farewell added. |
 | E5 | E6 | dependent | Two printings of one work. |

@@ -13,12 +13,15 @@ READ={'full':'READ','READ':'READ','READ-OCR':'READ-OCR','partial (pages missing)
 OCR_WORKS={'HD','BY'}   # read from our own machine reading of page images, whatever the reader wrote
 def load():
     A,CH,NO,GE=[],[],[],[]
+    out={r['report_id'] for r in rd('03_database/src/excluded_reports.csv')}; hit=set()   # rule A9: modern lives, prefaces, insertions
     for f in sorted(glob.glob('03_database/extract/*.jsonl')):
         b=os.path.basename(f)[:-6]
         for i,l in enumerate(open(f,encoding='utf8'),1):
             r=json.loads(l); r['block']=b; r['n']=i
             r['id']={'episode':'AT','chapter':'PS','note':'NT','generic':'GN'}[r['type']]+f'.{b}.{i:03d}'
+            if r['id'] in out: hit.add(r['id']); continue
             {'episode':A,'chapter':CH,'note':NO,'generic':GE}[r['type']].append(r)
+    assert hit==out,out-hit
     return A,CH,NO,GE
 def agent(a):
     if a=='Swaminarayan': return 'Swaminarayan'
@@ -73,7 +76,7 @@ def cluster(A,rule):
     return [sorted(g,key=lambda r:(ORDER.get(r['work'],99),r['block'],r['n'])) for g in G.values()]
 def main():
     A,CH,NO,GE=load(); T=collections.OrderedDict()
-    T['works']=rd('02_census/works.csv'); T['work_codes']=list(WK.values()); T['repositories']=rd('02_census/repositories.csv'); T['manuscripts']=rd('02_census/manuscripts.csv'); T['library_catalogue_records']=rd('02_census/bl_records_1800_1832.csv')
+    T['works']=rd('02_census/works.csv'); T['work_codes']=list(WK.values()); T['excluded_reports']=rd('03_database/src/excluded_reports.csv'); T['repositories']=rd('02_census/repositories.csv'); T['manuscripts']=rd('02_census/manuscripts.csv'); T['library_catalogue_records']=rd('02_census/bl_records_1800_1832.csv')
     cov=collections.defaultdict(lambda:[0,0,0,0,0])
     ps=[]
     ep=collections.Counter(r['block'] for r in A)

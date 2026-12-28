@@ -21,7 +21,7 @@ for c in('2','3'): v['fp_a'+c]=n(len({r['event_id'] for r in _fp if r['anomaly_c
 v['f_a34'],v['f_p1'],v['f_a4'],v['f_early']=[n(F[i]['events left']) for i in range(1,5)]
 v['passages']=n(len(PS));v['zero']=n(sum(p['zero_findings']=='yes' for p in PS));v['quotes']=n(len(A)+len(N)+len(G))
 rd=[w for w in WC if any(p['work']==w for p in PS)];v['works_read']=str(len(rd));v['unread_n']=str(sum(not r['coverage_so_far'].startswith(('READ in full','READ-OCR')) for r in UN))
-v['one_pub']=n(K['attestations read in editions of one modern publisher']);v['one_pub_ev']=n(K["events known only through that publisher's editions"]);v['top3']=K['share of attestations in the three largest works'];v['late_only']=n(K['events first appearing only in later works'])
+v['one_pub']=n(K['attestations read in editions of one modern publisher']);v['one_pub_ev']=n(K["events known only through that publisher's editions"]);v['top3']=K['share of attestations in the three largest works'];v['excl']=str(len(R('03_database/src/excluded_reports.csv')));v['late_only']=n(K['events first appearing only in later works'])
 top=max(L,key=lambda r:int(r['events lost without it']));v['loo_max']=n(top['events lost without it']);v['loo_w']=WC[top['work']]['short_title']
 d=C(r['versions_disagree'] for r in V);v['t2_yes']=n(d['yes']);v['t2_pc']=pc(d['yes'],d['yes']+d['no'])
 d=C(r['direction_of_wonder_later_vs_earliest'] for r in V);v['t3_st'],v['t3_we'],v['t3_sa'],v['t3_mi']=[n(d[k]) for k in('stronger','weaker','same','mixed')]

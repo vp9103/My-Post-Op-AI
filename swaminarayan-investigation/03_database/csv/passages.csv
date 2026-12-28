@@ -1,4 +1,18 @@
 passage_id,work,locator,read_status,verses,summary,episodes_recorded,zero_findings
+PS.achintyanand.001,AN,p.0001-0017,READ,,"Title, preface, contents; modern 2014 biography begins: namesake saints, legendary previous birth, family, great-grandmother's sati.",0,yes
+PS.achintyanand.007,AN,p.0018-0027,READ,,Author born Samvat 1879; childhood and Gadhada meetings with Hari; leaves home 1900; Gopalanand reads minds; robbers vision; initiation 1901.,5,no
+PS.achintyanand.016,AN,p.0028-0038,READ,,Junagadh studies; Gopalanand cures urinary trouble; debates; Harisambhav poem; acharya's honours; tours; 1911 study camp; three-flowers talk.,2,no
+PS.achintyanand.023,AN,p.0039-0048,READ,,"Commissioning of Harililakalpataru: visions to acharya and author, drafts collected, writing 1855-58, commentary, readings, Gunatitanand's opinions.",3,no
+PS.achintyanand.035,AN,p.0049-0058,READ,,Teaching talks; Ahmedabad dialogue with old Anandanand; verse contest; Durgpur Mahatmya made from drafts; Bhavnagar and Junagadh debates.,0,yes
+PS.achintyanand.044,AN,p.0059-0068,READ,,Village visits; Jamnagar debate with visions; Mala Mehta's death; author as Junagadh mahant; letter explains Gunatitanand's knowledge; Gondal temple; Savji Shastri.,4,no
+PS.achintyanand.056,AN,p.0069-0079,READ,,Savji Shastri's announced death; Umreth and Vadodara debates; Harililapradip; Popat Sheth's leg; Unmattaganga Mahatmya; friendship with Krishnanand.,4,no
+PS.achintyanand.066,AN,p.0080-0090,READ,,"Parsi doctor's son; author's cataract, diabetes, accusation and death; disciple Shantanand; 1917 dream during Kalpataru reading; biography ends; Vivekshatak begins.",5,no
+PS.achintyanand.076,AN,p.0091-0102,READ,,Vivekshatak moral aphorisms in Sanskrit with Gujarati translation; start of Gunatitanand eulogy stotra. No occurrences.,0,yes
+PS.achintyanand.078,AN,p.0103-0114,READ,,End of Gunatitanand stotra; Gopalanand stotra by Balkrishnanand (rain in drought); kirtans signed Krishnanand on Swaminarayan's form and life.,1,no
+PS.achintyanand.085,AN,p.0115-0127,READ,,"Kirtans signed Krishnanand describing Swaminarayan's clothes, face, body marks and horse riding, in devotional style. No occurrences.",0,yes
+PS.achintyanand.086,AN,p.0128-0140,READ,,"Kirtans signed Krishnanand: body marks, form, love-and-separation songs, Kutchi-language praise mentioning wonders and samadhi.",1,no
+PS.achintyanand.088,AN,p.0141-0153,READ,,"Moral and festival kirtans: warnings against sense pleasures, Holi at Botad, swing, rakhi, thread ceremony; Tulsi wedding procession at Sadhi. No wonders.",0,yes
+PS.achintyanand.091,AN,p.0154-0159,READ,,"Tulsi wedding procession and feasting at Sadhi, guest names, songs on the groom; colophon gives Krishnanand as Achintyanand's other name. No wonders.",0,yes
 PS.av_a.001,AV,p.001-010,READ-OCR,,"Title page, second-edition preface, donors, life of the editor Shastri Harijivandas (born 1883).",0,yes
 PS.av_a.006,AV,p.011-020,READ-OCR,,"Editor's books, 1928 court cases, death in 1975; life of the collector Ghanshyamcharandas, who served Adbhutanand Swami five years.",0,yes
 PS.av_a.013,AV,p.021-030,READ-OCR,,"Collector's life ends; chronology of Swaminarayan; biography of Adbhutanand (Kalyandas of Kadu) begins: family, first meetings, father's beating.",0,yes
@@ -2250,3 +2264,10 @@ PS.vc2_c.056,VC,p.0788-0807,READ,,Tour through Saurashtra and Sorath to Gadhada;
 PS.vc2_c.063,VC,p.0808-0827,READ,,"Last Vartal festival and farewell, temple work, ill omens, fire rescue of pilgrims, Rajkot meeting with General Malcolm, instructions to builders.",4,no
 PS.vc2_c.072,VC,p.0828-0847,READ,,"Author leaves for Junagadh; Swaminarayan's death (samvat 1886, Jeth sud 10), cremation, later appearances and wonders; sect statement; deaths of senior disciples.",12,no
 PS.vc2_c.091,VC,p.0848-0869,READ,,"More deaths and parchas, Dada Khachar family, Dosabhai's trance, author's colophon, verse index of chapters, copy date, publisher lists.",3,no
+PS.vidhatranand.001,VD,p.0001-0029,READ,,"Title, 2009 publication data, editor's preface and biography of Vidhatranand, then first 26 of 230 meanings of 'Sahajanand'.",4,no
+PS.vidhatranand.014,VD,p.0030-0057,READ,,"Meanings 30-140: theology, brief mentions of samadhi visions by named devotees, multiple forms, food offerings, qualities.",8,no
+PS.vidhatranand.026,VD,p.0058-0084,READ,,"Meanings 141-208: samadhi, announced deaths, yogic powers, Akshardham gate game, vedantins and brahmins shown visions.",9,no
+PS.vidhatranand.045,VD,p.0085-0110,READ,,"Meanings 209-231 with scripture proofs, departure of 1830, later appearances, colophon; second work begins with childhood darshans.",6,no
+PS.vidhatranand.056,VD,p.0111-0137,READ,,"Second work: list of darshans and deeds, sectarians see own deities, departure retold, conjurer analogy, doctrine of form; colophon p.138.",6,no
+PS.vidhatranand.071,VD,p.0138-0165,READ,,Third work (Purushottam Nirupan Varta): talks attributed to Shriji and monks proving supremacy by trance tests; meditation rules.,7,no
+PS.vidhatranand.084,VD,p.0166-0190,READ,,End of third work with hymn of epithets; letter praising Muktanand and saints; publisher's pages.,0,yes

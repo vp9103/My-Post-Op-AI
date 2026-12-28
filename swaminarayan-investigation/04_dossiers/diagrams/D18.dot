@@ -14,11 +14,13 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "E12" [label="E12\nPrasadanand, Vicharan Lilamrut part 2\nVS 1936 (1880)"];
 "E13" [label="E13\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talks 226–227\nafter June 1830, before 1858"];
 "E14" [label="E14\nNirgundas, talks \nVS 1941 (1885)"];
+"E15" [label="E15\nVidhatranand, tracts Sahajanand Arthadipika, meaning 226\nafter June 1830, before 1851"];
 "BHP" [label="Bhagavata Purana 11.31.4–11
 (Krishna leaves the earth)",shape=ellipse,fillcolor="#ffffff"];
 "E13" -> "E14" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "E13" -> "E1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "BHP" -> "E2" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"E2" -> "E15" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "E3" -> "E4" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
 "E3" -> "E5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "E5" -> "E6" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];

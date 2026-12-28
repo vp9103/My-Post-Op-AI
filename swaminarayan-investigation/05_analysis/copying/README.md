@@ -48,3 +48,7 @@ Both printings of Achyutdas's book have the sentence on Indra (PL scan p. 296, K
 ## The two printings of Achyutdas's book
 
 The *Kutch Lila* (KL) has a damaged text layer, so its 619 pages were compared with PL by consonants only, ignoring spaces, in runs of 14 letters. 59% of its letters stand in runs shared with PL, and pages 53–555 match it nearly throughout. 127 pages, mostly the opening and pages 556–618, do not match and have to be read separately. Two unrelated books compared in the same way share 3% (Nirgundas) and 6% (Prasadanand, part 2). Made with `code/compare_printings.py`.
+
+## Vidhatranand and Gopalanand's talks
+
+Vidhatranand's tract *Purushottam Nirupan Varta* (VD pp. 141–167) has mostly the same text as the talks of Gopalanand (GV pp. 43–63): on 20 of these pages 51% to 93% of the letters stand in shared runs. Unrelated books share 4%. The stories in it (Mulji's naming test, the child who answers the merchant of Diu, the jamadar of Bhuj, Vyapkanand's many forms, Santdas and Daluji) are therefore one testimony under two names, and are counted once. Vidhatranand himself says that he writes what he heard from Gopalanand and others (p. 109). Which text came first is not known.
