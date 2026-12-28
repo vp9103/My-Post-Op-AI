@@ -44,3 +44,7 @@ Both printings of Achyutdas's book have the sentence on Indra (PL scan p. 296, K
 - It is one of five wonder scenes in this stretch. That is no rate, and the other four argue for generally faithful copying.
 - It says nothing on whether the rain itself was a wonder. That is dossier D25.
 - In the memoir some words stand in round brackets. The editors use these for additions, so nothing here rests on them.
+
+## The two printings of Achyutdas's book
+
+The *Kutch Lila* (KL) has a damaged text layer, so its 619 pages were compared with PL by consonants only, ignoring spaces, in runs of 14 letters. 59% of its letters stand in runs shared with PL, and pages 53–555 match it nearly throughout. 127 pages, mostly the opening and pages 556–618, do not match and have to be read separately. Two unrelated books compared in the same way share 3% (Nirgundas) and 6% (Prasadanand, part 2). Made with `code/compare_printings.py`.

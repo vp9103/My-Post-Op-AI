@@ -40,7 +40,7 @@ PY
 ## How to resume
 
 1. Read `02_census/unread_material.csv`. UN19 (two manuscripts in Ahmedabad) and UN20 (letters and drafts) have the best chance of changing something.
-2. Twelve reading blocks were prepared and not read by the time of this version: Purushottam Lila (3), Kutch Lila (3), Aksharanand's talks (4), Vidhatranand (1), Achintyanand (1). The links are in `03_database/src/editions.csv`.
+2. Being read or still to read at the time of this version: Purushottam Lila, the 127 pages of the Kutch Lila that differ from it, Aksharanand's talks, Vidhatranand, Achintyanand. The links are in `03_database/src/editions.csv`.
 3. Fetch a book with `code/fetch.sh`, turn it into text with `code/sulekh.py` or `code/ocr_pdf.sh`, cut it with `code/chunk_book.py`.
 4. Read it under `00_protocol/EXTRACTION_MANUAL.md`. Save records in `03_database/extract/`. Test them with `code/check_extract.py`, which compares every quotation with the text.
 5. Compare new reports with existing episodes (`code/dedupe/README.md`) and add the verdicts to `05_analysis/dedupe/pair_judgements.csv`.

@@ -1,6 +1,6 @@
 id,material,work_id,access_from_here,extent,coverage_so_far,why_it_matters,chance_of_changing_findings
 UN01,Purushottam Lila (Achyutdas),W062,"downloaded, decoded",802 pp.,KW,"second generation; copies Bhayatmanand's memoir with additions, so it shows how stories change",medium
-UN02,Kutch Lila,W063,downloaded; damaged text layer,619 pp.,KW,another printing of UN01,low
+UN02,Kutch Lila,W063,downloaded; damaged text layer,127 pp. that do not match UN01 (of 619),KW,another printing of UN01,low
 UN03,Aksharanand Swamini Vato,W044,"downloaded, decoded","1,034 pp.",KW,speaker born 1844; second generation,medium
 UN04,Vidhatranand Swamina Grantho,W051,"downloaded, decoded",190 pp.,KW,contemporary monk; tracts,medium
 UN05,Achintyanand Swami: life and works,W057,"downloaded, decoded",159 pp.,KW,second generation,low
