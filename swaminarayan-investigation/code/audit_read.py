@@ -1,5 +1,5 @@
 import json,sys,glob,re,os
-S='/tmp/claude-0/s/753093350823/scratchpad/work/'
+S='WORK/work/'
 tr=os.path.realpath(sys.argv[1]); files=sorted(glob.glob(sys.argv[2]))
 raw=[]
 for l in open(tr,encoding='utf8',errors='replace'):

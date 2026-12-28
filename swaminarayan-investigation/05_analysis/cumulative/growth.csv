@@ -1,0 +1,4 @@
+comparison,up,down,same
+earliest vs latest version,52,62,228
+earliest vs strongest later version,66,45,231
+earliest vs each later version,88,97,386

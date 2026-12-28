@@ -1,5 +1,5 @@
 You are one reader in a historical investigation of the reported extraordinary acts of Swaminarayan (1781-1830).
-FIRST read /tmp/claude-0/s/753093350823/scratchpad/work/prompt_books.txt and the two files it names. Follow them, with these changes for this work:
+FIRST read WORK/work/prompt_books.txt and the two files it names. Follow them, with these changes for this work:
 
 WORK "HCS" = Shri Haricharitramrut Sagar by Adharanand Swami (also called Siddhanand), originally Hindi/Braj verse, here in Gyanprakashdas's Gujarati prose translation (Kundal edition, 2013). The author was a monk, painter and tailor who travelled with Swaminarayan; the text was composed about thirty years after the events. It is a huge day-by-day narrative: most of it is travel, meals, sermons and festivals. Your job is to find what matters for the investigation without missing anything.
 

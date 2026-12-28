@@ -1,0 +1,60 @@
+"""Claim-by-claim table (deliverable I). Statuses follow 00_protocol/PROTOCOL.md section 7."""
+import csv
+EF,PE,UR,UO,CO,DV='established fact','probable event','uncertain report','unexplained observation','contradicted','demonstrated violation'
+R=[
+('Persons, places, chronology',[
+('Swaminarayan lived, led a large following in Gujarat and met Bishop Heber on 26 March 1825.',EF,'EXT001, EXT007, EXT008','Outside, independent, contemporary.'),
+('He died at Gadhada on 1 June 1830, a Tuesday.',EF,'D18; EXT011; calendar check','Followers\' works agree; his death was known in Bombay by the September 1830 issue of a hostile mission paper.'),
+('By January 1822 an outsider had been told that his followers entered "Sumadhee", in which "no wound or infliction produces the slightest effect, or pain".',EF,'EXT001 (Bombay Courier, 24 August 1822)','Establishes the reputation. The writer reports what others said, not something seen.'),
+('Ardeshar was Kotwal of the suburbs of Surat from 1820 and of the city from 1821.',EF,'D14; EXT030, EXT033, EXT034, EXT039','Four accounts outside the movement\'s own books. The later ones may share a source.'),
+('Memka and other villages of Wadhwan were ravaged in the wars of 1805-06.',EF,'EXT041, EXT042','Confirms the war, not a warning given beforehand.'),
+('Followers were beaten, robbed and expelled in several towns.',PE,'D09; works read','Many tellers; no outside record of a particular case found.'),
+('He was seriously ill more than once, and in his last months was treated and weakened.',PE,'D18; VC, NG, HCS, LC','Told against interest by followers.')]),
+('Trance (samadhi)',[
+('Numbers of people around him fell into deep trances in the first years after 1802, some publicly.',PE,'D01, D02, D07, D19; EXT001, EXT018, EXT020','The best-supported extraordinary element of the whole record.'),
+('Ladkibai entered a trance and cried out that she was burning.',PE,'D03; Vachanamrut Gadhada I-25','He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed.'),
+('A trance could be induced at his look or word.',PE,'D01, D19','Consistent with suggestion and expectation; also reported of others (EXT018, comparators).'),
+('Some people in trance were examined and no pulse could be felt.',PE,'D01, D19; NG pp. 74-75','At least seven works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner\'s own statement.'),
+('In those people the circulation had stopped.',UO,'D01, D19','Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described.'),
+('Pulse experts and hostile men at Ahmedabad tested people in trance by touch, fire and blade.',UR,'D01; SJ 2.44','No name, no exact date, no statement from any of them. BC 49 does not describe this gathering.'),
+('Sachchidanand was without breath for three days.',UR,'D07; BC 134','One line, no observer. He had long trances: that is probable.'),
+('Muktanand opposed the trances and was won over by the trance of Santdas.',PE,'D02','Opposition and change of mind are told by many. No account in his own words found.'),
+('Premanand writes that he taught followers to withdraw pulse and breath at will.',EF,'HK 37.44-63 (1854), page images read','The statement is established. It describes a skill he taught, and credits it to grace.'),
+('Hot coals were laid on people in trance who gave no sign.',PE,'D20','At least one version has the limb burnt (HLK 8.32): insensibility, not immunity.')]),
+('Public and physical wonders',[
+('He was present at Akha and Piplana at the same time.',UR,'D04; HD 27.52-62; SJ 2.9','The Sanskrit of SJ 2.9 has him go to one and then the other on the same day; they are about 2.8 km apart.'),
+('Salt water became sweet for Lalji Suthar.',UO,'D05; BC 55, 134','First-person. The same water was not tasted by another person or at the same spot and time.'),
+('A ball of light became three over Jetalpur on 14 April 1826.',UO,'D23; Vachanamrut Jetalpur 5','Minutes of the sitting. Fits a dividing fireball; none was found reported for that night in India.'),
+('The three lights were Brahma, Vishnu and Shiva.',UR,'D23','His statement; nobody saw a figure in the record of the time.'),
+('Figures standing on the sea lifted and emptied Lakshmiram\'s ship.',UR,'D24; LC ch. 67','First-person, one observer in fear of death. Storm, broken mast and safe arrival: probable.'),
+('Pranvallabh revived on the pyre.',UR,'D08; BC 137','Death was not established by any described test.'),
+('Followers recovered after being poisoned.',UR,'D09; BC 135','Dose, substance and interval unknown.'),
+('Jivram was saved at sea and came back when foretold.',UR,'D10; BC 136','Prediction told after the outcome.'),
+('Kala held red-hot iron without injury.',UR,'D11; BC 137; EXT043, EXT044','Such ordeals were in use, and leaves protected the hand.'),
+('Objects came back with people from trance.',UR,'D15; BC 138, 147','No one describes searching the person beforehand.'),
+('An unlettered man recited the Vedas for days at Umreth.',UR,'D22','The earliest account of the visit (BC 56) has no recital.'),
+('Followers died on days they had announced.',UO,'D21','Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it.'),
+('Umaiyabai\'s promise brought rain to Vadodara.',UR,'D13','Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain).'),
+('Food multiplied at feasts.',UR,'reports typed food-multiplication','No quantity before and after is recorded by anyone present.')]),
+('Foreknowledge and death',[
+('He foretold his own death to followers in the last days.',PE,'D18; BC 160, SJ 5.68','He was gravely ill and said so.'),
+('His body vanished in light and left no corpse.',CO,'D18; SJ 5.68.66-68 against BC 161.36-40','The Bhaktachintamani describes the washing, the procession and the burning of the body.'),
+('He chose the hour of his death and died by control over his body.',UR,'D18; BC 160-161, SJ 5.68','Claimed by followers. Months of illness are told in the same body of texts.'),
+('Any prediction is preserved in a document written before its outcome.',CO,'T7; D10, D13, D21; 05_analysis/case_search','Not one was found in what was read. Unread archives could change this.')]),
+('Sayings against',[
+('Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders.',EF,'HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293','That the works say so is established; the words themselves rest on them.'),
+('He turned down requests for a wonder, one of them from a British officer.',PE,'HCS 17.75; NG pp. 292-293; VC part 1 p. 165','Told by followers against the grain of their books.'),
+('On some occasions he did not know what was hidden or to come, and learned news by asking.',PE,'HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520','Told by followers.')]),
+('The central question',[
+('At least one act of his has been shown to conflict with a known physical or biological principle.','not demonstrated','All dossiers; 05_analysis/cumulative/filters.csv','No case passes all six gates.'),
+('It has been shown that no such act occurred.','not demonstrated','02_census/unread_material.csv; D05, D24','Silence of the record leaves cases undetermined. It does not refute them.')]),
+]
+rows=[]; n=0
+for g,L in R:
+    for c,s,e,w in L: n+=1; rows.append((f'C{n:02d}',g,c,s,e,w))
+w=csv.writer(open('06_paper/claim_table.csv','w',encoding='utf8',newline=''),lineterminator='\n'); w.writerow(['claim_no','group','claim','status','evidence','what_limits_it']); w.writerows(rows)
+import collections; c=collections.Counter(r[3] for r in rows)
+o=['# Claim-by-claim table','','Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,187 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.','','| Status | Claims |','|---|---|']+[f'| {k} | {c.get(k,0)} |' for k in(EF,PE,UO,UR,CO,DV,'not demonstrated')]+['']
+for g,_ in R:
+    o+=[f'## {g}','','| No. | Claim | Status | Evidence | What limits it |','|---|---|---|---|---|']+[f'| {r[0]} | {r[2]} | **{r[3]}** | {r[4]} | {r[5]} |' for r in rows if r[1]==g]+['']
+open('06_paper/CLAIM_TABLE.md','w',encoding='utf8').write('\n'.join(o)); print(c,n)

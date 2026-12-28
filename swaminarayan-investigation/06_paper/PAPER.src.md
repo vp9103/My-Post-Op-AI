@@ -1,0 +1,286 @@
+# Did Swaminarayan perform an act beyond the known limits of nature?
+
+**A documentary investigation of the extraordinary acts reported of Sahajanand Swami (1781–1830)**
+
+Version of 28 December 2026. Research and writing by one AI system (Claude) with helper instances of the same family. No human expert took part. The work is not peer reviewed, not independently replicated and not preregistered. Case numbers (D01) lead to `04_dossiers/`; outside records (EXT001), claims (C01) and report numbers (AT.…) lead to the database.
+
+## Abstract
+
+**Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
+
+**Material.** {{works_read}} works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1822 on were searched. No manuscript was handled, and no archive was visited.
+
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-four cases were examined against six conditions fixed beforehand.
+
+**Results.** The works contain {{att}} reports of {{ev_s}} to {{ev_p}} distinct episodes. About half ({{f_a34}}) claim something physical or public. In only {{f_p1}} of these does the author claim to have been there or to have seen a trace of it, and only {{f_a4}} of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. A Bombay newspaper of 1822 confirms that his followers' trances were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further {{unread_n}} bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+
+## 1. The question, and what would answer it
+
+The question is whether he performed at least one act that would force a substantial revision of what is held to be physically or biologically possible. Two others are left aside: whether he existed, which is certain, and whether he was God, which no result here can decide.
+
+Two errors had to be avoided. One is to treat a supernatural act as impossible and explain every report away. The other is to treat whatever is unexplained as supernatural. Both replace evidence with a prior opinion.
+
+A violation is called *demonstrated* only if a case meets six conditions:
+
+1. **Occurrence.** The occasion itself is at least probable.
+2. **Critical observation.** Someone made, and the record keeps, the observation that separates the wonder from an ordinary event: hours compared at both places, the box inspected before, the same water tasted by another.
+3. **Observer.** That observation goes back to a named person placed to make it.
+4. **Date and text.** It was written down soon enough, or for a prediction before the outcome, in a text whose date and wording are secure.
+5. **Alternatives.** Each ordinary explanation with real support predicts something that the record contradicts.
+6. **Principle.** The principle broken can be named.
+
+If a case misses a condition because the record is silent, it is *undetermined*. It has not been refuted.
+
+What would have changed the answer was also written down beforehand. Towards an act beyond nature: a dated prediction older than its outcome, an outsider's own note of the decisive observation, two independent accounts with times, a physician's notes of irreversible death followed by life. Away from it: an earlier version without the wonder, a common source behind accounts that seem separate, a participant who leaves the wonder out.
+
+## 2. Methods
+
+**What could be reached.** Public web search, the Internet Archive, open library catalogues, PubMed and Consensus. Works were read in Gujarati, Sanskrit, Braj or Hindi, and English; colonial records in English; some Marathi. No subscription archive, no reading room, no authenticated manuscript image of the main works. `01_log/CAPABILITIES.md` separates catalogue, searchable text, page image and physical access.
+
+**Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
+
+**Reading.** Works were read continuously, not by keyword. Each of {{passages}} chapters, discourses or page blocks has an entry, including {{zero}} with no report. Several works were read by a smaller model under the same written rules. Every quotation, {{quotes}} in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+
+**Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
+
+**Duplicates.** Under the strict rule, reports are one episode if they share the main person or the place and the same core events. Under the permissive rule all three must agree. The strict count is a lower bound and the permissive an upper bound. Likely pairs were found by a scoring program, grouped by a smaller model and reviewed across groups. Against {{lab_n}} pairs labelled by hand, joined pairs were right in {{lab_p}} of cases, and {{lab_r}} of true pairs were joined.
+
+**Independence.** Two accounts count as independent only with positive evidence. Common membership is not evidence of copying, and lack of evidence of copying is not proof of independence. "Unknown" is the default.
+
+**Second reading.** {{second_text}} These are internal checks by the same kind of system, not independent review.
+
+## 3. The sources (Q1, Q3)
+
+### 3.1 What exists
+
+The discoverable material has four layers.
+
+1. **Works of people who knew him, finished by about 1848.** The Vachanamrut, dated discourses of 1819–1829 written down by senior monks. The Bhaktachintamani of Nishkulanand, whose colophon falls on a Thursday that fits 30 September 1830. The Satsangijivan of Shatanand, finished within a year of the death by its own account. Shorter poems of Nishkulanand. The Lilachintamani of Lakshmiram Shastri also belongs here in part: its colophon says it was written from 10 January 1826.
+2. **Works of the next half century, mostly by younger people who had known him or his companions.** Haricharitramrut Sagar, Harililakalpataru, and the talks and recollections of Gopalanand, Adbhutanand, Prasadanand, Nirgundas, Ramji Sheth and others.
+3. **Later retellings,** down to the twentieth century.
+4. **Outside records,** beginning in January 1822.
+
+Two manuscripts not mentioned in any printed work read are listed at the B.J. Institute, Ahmedabad: a *Haricharitamrita* by one Krishnananda (accession 908) and an anonymous *Sahajananda Svami Katha* (accession 1080). They are the clearest hint that an unread voice may survive.
+
+### 3.2 What was read
+
+{{coverage_table}}
+
+Not read, or searched by keyword only: {{unread_n}} bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+
+### 3.3 Limits of the texts
+
+- **Most of what was read comes through one publisher.** {{one_pub}} of {{att}} reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. {{one_pub_ev}} of {{ev_s}} episodes are known here only from these editions.
+- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts.
+- **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
+- **Some statements thought to be early are not in the earliest text.** See section 4.3 on Akha and Piplana.
+
+## 4. Results
+
+### 4.1 How many episodes, and whose (Q2)
+
+| | Strict rule (lower bound) | Permissive rule (upper bound) |
+|---|---|---|
+| Distinct episodes | {{ev_s}} | {{ev_p}} |
+| Acts credited to Swaminarayan | {{ag_s_sw}} | {{ag_p_sw}} |
+| Acts credited to disciples | {{ag_s_di}} | {{ag_p_di}} |
+| Experiences credited to his influence | {{ag_s_in}} | {{ag_p_in}} |
+| Other beings or persons | {{ag_s_ot}} | {{ag_p_ot}} |
+
+These are episodes tied to a person or an occasion. A further {{generic}} general statements ("thousands went into trance") are kept apart. {{one_work}} episodes ({{one_work_pc}}) are told by one work only, {{two_works}} by two or more, and {{three_works}} by three or more.
+
+In the earliest work that tells each episode, {{c_a1}} are private experiences, {{c_a2}} claims of knowledge, {{c_a3}} public events within natural variation, {{c_a4}} claims that would conflict with known limits, and {{c_a0}} no wonder at all.
+
+### 4.2 Who saw it (Q4)
+
+| Best connection between author and event | Episodes |
+|---|---|
+| Author took part or was present | {{b_p1}} |
+| Author saw an object or trace | {{b_p2}} |
+| Author names an informant | {{b_p3}} |
+| Speech and acts told, source not said | {{b_p4}} |
+| Crowd | {{b_p5}} |
+| Repeats an older work, or unknown | {{b_p67}} |
+
+{{named_w}} episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+
+| Demand | Episodes left |
+|---|---|
+| All episodes, strict rule | {{ev_s}} |
+| Something public or physical is claimed (A3 or A4) | {{f_a34}} |
+| … by an author who was there or saw a trace | {{f_p1}} |
+| … and it would conflict with known limits (A4) | {{f_a4}} |
+| … and the work was finished by about 1848 | {{f_early}} |
+
+The eleven that reach the fourth step were each opened and read again:
+
+| Report | What the author says | What it can show |
+|---|---|---|
+| Salt water sweet to drink (D05), Nishkulanand | He drank and it was sweet; later it was salt | The strongest case. No common sample and no second taster |
+| Ship lifted from the sea (D24), Lakshmiram | He saw figures lift and empty it | One frightened man praying to the person he then saw; for the crew he claims only a light |
+| Rosary given at night to a dying woman (BC 138) | He has seen the rosary | An object proves that it exists, not how it came |
+| Moon and stars stood still at the Panchala dance (LC p. 471) | "I was in that dance circle" | Three other versions leave this out or place it in trance |
+| Spring came in bodily form (HCS 28.91) | "I saw with my own eyes" | It stands in a song scene; the "I" may be the author's or the singer's |
+| Krishna seen with eight queens at Mangrol (AV p. 120) | "I too had come" | The words are an insertion in brackets; two other versions have a vision |
+| His passing in a celestial car (HLK 10.46) | "I was near" | The speaker is Shukanand, but the book was written in 1855–58 under another man's name; it adds that nobody saw him go |
+| Fire and spells of Gajakarna failed (LC pp. 647–656) | He tells it as one who was there | A rival's failure needs no wonder |
+| A rival's tree that rained milk (LC pp. 430–432) | He was sent to test it | He reports that the rival could not produce it |
+| Ghosts weeping in Darya Khan's tomb (AV p. 157) | He was one of 150 monks who lodged there | He does not say what he himself saw; two other versions tell a different scene |
+| A jujube fruit of a maund (AV p. 292) | He ate a share of it | He does not say that he saw it whole or weighed it |
+
+### 4.3 The cases examined
+
+{{case_table}}
+
+**Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. That trances of this kind happened in public near him is probable.
+
+**Muktanand and Santdas (D02).** Muktanand, the senior disciple, objected openly to the trances and is said to have felt Santdas's hands and feet and found no pulse. Swaminarayan chose the subject, a man already known for trances. In the older telling the test did not settle the matter: Muktanand gave way after a vision of his own. His own account of the examination was not found. His other works remain largely unread, so this search is not finished.
+
+**Ladkibai (D03).** Swaminarayan himself tells this in a discourse dated 23 December 1819, as something recent: a woman in trance saw a very great light, screamed and said that she was burning. The date is that of the talk; the trance is undated. He offers it as a lesson, not as a wonder. No burn or test is mentioned.
+
+**Shobharam's son (D06).** The author says that the father told him this and that he wrote it down then. That is rare in these books. The father told of a pulse that broke and of breath that did not remain, until Swaminarayan appeared and left the boy to the family. Nobody says who felt the pulse or for how long. A second version has the boy with his breath "at the throat", laid out as the dying are, and not dead. Grave illness and recovery are probable; a return from death is not shown.
+
+**Akha and Piplana (D04).** The Sanskrit of Satsangijivan 2.9.4–5, checked on a page image of the 1931 edition, says that he went first to Akha and then "on that very day" to Piplana. The villages are about 2.8 km apart. Being in both at once appears in the Haridigvijay (27.52–62, undated), in words close to a famous scene of the Bhagavata Purana, and grows in later works. Four accounts by contemporaries or an attendant tell the visits with no doubling. No named person says "I was with him here at the hour when another was with him there".
+
+**The sweet water (D05).** The writer of the Bhaktachintamani (1830) is the thirsty man himself. At dusk by the salt waste he collapsed, close to death from thirst; told to drink, he objected that the water was salt, trusted, drank, and found it like the Ganges. His two accounts differ. In chapter 55 he stays behind, tastes again and finds salt; chapter 134 mentions no second taste. Six later tellings disagree about who was thirsty and who tasted. Two of them put a natural explanation into Swaminarayan's own mouth: a vein of fresh water that comes and goes. British surveyors describe river floods that push the salt water off this crossing (EXT045) and a spring at the head of the Gulf that "keeps its sweetness though overflowed by the sea" (EXT046). What is missing is one sample tasted by two people, or twice at the same spot within a short time.
+
+**Sachchidanand (D07) and Pranvallabh (D08).** The first was known for long trances, and he was taken for dead at least once. "Three days without breath" is one line without an observer; in the fullest reminiscence he lies in trance for three days with a companion beside him, and nothing is said of absent breath. The second sickened in an epidemic, stirred on the stacked wood, spoke, led a chant and then died. Nobody records a test of death.
+
+**The light at Jetalpur (D23).** The only wonder found inside the minutes of a dated sitting, at about half past ten on the night of 14 April 1826: a large ball of light appeared, became three, stood over the mansion for a little while and vanished, and everyone asked what it was. A meteor that breaks up looks like this, and catalogues of the time list several over India. None is listed for India that night. He said that they were three gods. Some thirty years later the Harililakalpataru has three flying chariots with crowned gods who bow and scatter flowers.
+
+**His death (D18).** Tuesday 1 June 1830 at Gadhada is certain. The two closest poems describe a composed, chosen departure in meditation. Yet Nishkulanand says that he had fallen ill five months earlier, and an account placed in the mouth of an attendant tells of refused food, a painful abscess, a body gone cold and an emergency pill. Four things must be kept apart. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour is claimed, not shown. So is bodily control over dying. The Satsangijivan adds that he vanished in light, and this is contradicted: the Bhaktachintamani describes the washing, the procession and the burning of the body.
+
+**Announced deaths (D21).** More than twenty followers are said to have named the day of their death. The best case is Panbai of Memka, told by her son, who heard her say it three days before. In the three cases told most fully, fever or illness is mentioned too. The corpus also keeps misses: one advertised death did not come, and one man named noon and died at dawn. No announcement was found in a paper written before a death.
+
+**Trances examined (D19) and coals (D20).** At least seven works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. In 1854 Premanand wrote that Swaminarayan taught followers to draw in pulse and breath at will (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). He credited this to grace. It is still a statement, from within, that the state could be taught. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
+
+**The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
+
+### 4.4 What outside records confirm (Q5)
+
+{{ext_n}} outside records were entered, and {{extn_n}} searches that found nothing are listed with their kind.
+
+- **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
+- **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
+- **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
+- **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
+
+Of {{tr_n}} traces that a case should have left, {{tr_abs}} were searched for and not found, {{tr_inacc}} lie in archives that cannot be read from here, and only {{tr_inf}} silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+
+## 5. Explanations and cumulative weight (Q6, Q7)
+
+### 5.1 Ordinary explanations with positive support
+
+| Reported | Ordinary mechanism | What it cannot explain |
+|---|---|---|
+| Trance with no pulse or breath | In recorded samadhi of about 30 minutes, an examiner felt no pulse and heard no heart sounds while the ECG was normal; breathing fell below 5% of its resting depth (Dutt 2025). Trained people miss a real pulse often: 45% did so in one study (Eberle 1996). | Hours of proven arrest |
+| Many at once in trance | A fifth of the pupils of a school at Sringeri fell into trance-like states at prayer; it could be set off by suggestion (Chandrashekar 1982). | Knowledge brought back from trance |
+| No pain from coals or blades | Surgery under mesmeric trance in India in the 1840s (Esdaile) | Skin that does not burn |
+| Return from apparent death | Cholera, snakebite, opium and long faints can pass for death; reports of 1819 describe a pulse not to be felt | Return after decay has begun |
+| Rain as promised | In a dry spell of the monsoon, rain falls within a week in about half of all cases in Kathiawar | Rain on a named day in the dry months |
+| Death on a named day | Fasting, illness and intent; a person's own sense of nearing death carries information | A healthy person who takes no step and dies on a day fixed in writing |
+| Figures seen in mortal danger | Shipwreck survivors and lone sailors report helpers (Suedfeld and Mocellin 1987) | The same figures seen by others |
+
+A mechanism shown elsewhere proves that something is possible. It does not prove what happened in 1805. Some objections are weaker than they sound. There is no evidence in what was read of drugs given to produce trance, and hostile charges of trickery name no witness. "Mass hysteria" and "legend" explain nothing by themselves and are not used here.
+
+### 5.2 Why the reports cannot be multiplied
+
+Two thousand reports are not two thousand trials. The three largest works supply {{top3}} of all reports. {{late_only}} of {{ev_s}} episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, {{dep_u}} of {{dep_n}} links between accounts are unknown, {{dep_p}} are partly or wholly dependent, and {{dep_i}} is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most {{loo_max}} episodes ({{loo_w}}), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+
+### 5.3 Do stories grow?
+
+For the {{three_works}} episodes told by three or more works, versions contradict one another on a material point in {{t2_yes}} ({{t2_pc}} of those that could be judged). Later versions claim more than the earliest in {{t3_st}}, less in {{t3_we}}, the same in {{t3_sa}} and both in {{t3_mi}}. A second reading of {{sr_n}} agreed well on contradiction (kappa {{k1}}) and only modestly on direction (kappa {{k2}}), though it found the same balance, {{sr_st}} stronger to {{sr_we}} weaker. 
+
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of {{gr_n}} episodes, {{gr_up}} move up, {{gr_dn}} move down and {{gr_sa}} stay. Only when the strongest of all later versions is taken do more go up ({{gs_up}}) than down ({{gs_dn}}). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+
+### 5.4 Selection and failures
+
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: {{n_doubt}} notes of doubt, {{n_acc}} of accusation, {{n_fail}} of failure, {{n_ill}} of illness and {{n_ref}} of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+
+### 5.5 Could the whole be stronger than its parts?
+
+It could. Many weak but independent signals pointing one way can add up to a strong one. For that, the reports would have to be at least partly independent, they would have to say more than an ordinary world would produce, and one would need some idea of how often such stories arise around revered teachers without a wonder.
+
+The first is not shown. The third can be tested, and it weakens the case: the same kinds of story surround other figures, including some for whom the wonder was disproved (section 7). For one element the whole does add up. Trances around him are attested by many followers, by opponents, by a newspaper of 1822 and by later observers. That they occurred should be accepted.
+
+A Bayesian figure is not given. The answer would be set by three numbers nobody knows: the prior probability of a supernatural act, the rate at which sincere communities produce such reports without one, and the correlation among authors. Reasonable values lead anywhere from a negligible change to a large one. A number would only hide this. What can be said is the direction: the material raises the probability that unusual states of consciousness and strong personal influence were at work. For a break in physical law it adds little, because in each case the ordinary and the extraordinary account predict nearly the same text.
+
+### 5.6 The predictions made beforehand
+
+| | Prediction | Result |
+|---|---|---|
+| T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
+| T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: {{t2_pc}} |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** {{t3_st}} to {{t3_we}} on a reader's judgment with modest agreement; {{gr_up}} up and {{gr_dn}} down on the coarse scale |
+| T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
+| T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: {{t6}} |
+| T7 | No prediction survives in a record written before the outcome | Held in what was read |
+
+T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
+
+## 6. Was a specific principle violated? (Q8)
+
+Several claims name a principle clearly enough: one body in two places, matter without a source, salt separated from water without work, life after irreversible death. For none does the record contain the observation needed:
+
+- **Two places:** the hour at each place by one clock, and people who saw him at both and compared notes at once.
+- **Sweetened water:** one vessel tasted by several people before and after.
+- **Revival:** signs of decay, or hours of proven arrest.
+- **Matter from nothing:** the person and container searched beforehand, and the thing weighed.
+- **Prediction:** a paper dated before the event, with enough detail that chance is no answer.
+
+So no violation is demonstrated.
+
+## 7. Comparison with other figures (Q9)
+
+Thirty-five cases of other figures were put to the same six conditions: Ramakrishna, Shirdi Sai Baba, Sathya Sai Baba, Joseph Smith and Bahá'u'lláh as requested, and Joseph of Cupertino, the convulsionaries of Saint-Médard, Haridas the fakir, D. D. Home, Eusapia Palladino, Padre Pio and Therese Neumann by a rule fixed beforehand. None passes all six. Of 23 cases that claim something beyond known limits, 21 fail on ordinary alternatives. Two fail no condition outright, though each leaves some open: a ring stone that vanished before the researcher Osis in 1974, and Home's accordion and balance before Crookes in 1871.
+
+Within this sample, and only there:
+
+- Swaminarayan's life is well documented for a rural teacher of his time, but far less so than Joseph Smith's or Sathya Sai Baba's.
+- His record holds more wonder reports than could be counted for most of the others. This partly reflects how fully it was searched.
+- For the physical claims, others had what his record lacks: investigators, signed certificates, measurements. These also exposed errors.
+- Trance is as well attested for him as for Ramakrishna.
+
+A worldwide ranking cannot be supported. The sample was chosen for a purpose, the records were made under different conditions, and Muslim wonder-workers of India in particular were searched only once.
+
+## 8. The two strongest arguments
+
+**For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
+
+**Against.** In {{passages}} chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+
+The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
+
+## 9. What would change this judgment
+
+{{gaps}}
+
+Any of these would lower it further: an early manuscript of Bhaktachintamani 55 without the sweet water, a fireball reported over western India on 14 April 1826, or a trance subject's own account of learning the state.
+
+## 10. Limitations
+
+1. **Incomplete reading.** The materials listed as unread include works by three contemporaries: Muktanand, Brahmanand and Nityanand.
+2. **Printed editions, not manuscripts.** Later changes may have gone unnoticed.
+3. **An AI read the texts.** Old Gujarati, Braj and Sanskrit were read without a philologist. Quotations are checked for presence, not for sense, except where a page image or second version is named.
+4. **Coding is a judgment.** {{second_short}}
+5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
+6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
+7. **Dates.** Only {{ev_year}} of {{ev_s}} episodes carry a year, and {{ev_day}} a day that could be computed.
+8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
+
+## 11. Conclusion
+
+Did Swaminarayan perform at least one act beyond the known limits of nature? **The evidence that could be read does not establish it, and does not rule it out.**
+
+What can be affirmed is considerable. He was a teacher whose presence sent people into deep trance, whose followers changed their lives, and about whom sincere witnesses reported things that surprised them. What cannot be affirmed is that any one of these things broke a law of physics or biology. In each case the detail that would decide the matter was not recorded, or has not been found.
+
+One poem by his followers has him say that conviction should come from good company and scripture, not from wonders (HLK 7.26.18–21), although he then gives way to those who ask. The historical question is separate. It depends on a few places where a decisive paper might still lie, and section 9 names them.
+
+## Sources and data
+
+Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`. Outside records: `03_database/csv/external_records.csv`. Medical and physical sources with the level at which each was read: `05_analysis/science_sources.csv`. Comparators: `03_database/comparators.jsonl`. Search log: `01_log/`. Every number in this paper that comes from the database is filled in by `code/build_paper.py`.
+
+Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.

@@ -1,6 +1,6 @@
 import json,re,sys
-RAW='/tmp/claude-0/s/753093350823/scratchpad/raw/comp/'
-OUT='/tmp/claude-0/s/753093350823/scratchpad/work/comparators.jsonl'
+RAW='WORK/raw/comp/'
+OUT='WORK/work/comparators.jsonl'
 IA='https://archive.org/details/'
 def S(c,u,rl,q,f):
     global LAST

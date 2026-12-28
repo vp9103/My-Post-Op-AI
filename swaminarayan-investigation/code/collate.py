@@ -1,5 +1,5 @@
 import json,glob,re,sys,os
-S='/tmp/claude-0/s/753093350823/scratchpad/work/extract/'
+S='WORK/work/extract/'
 rx=re.compile(sys.argv[1],re.I); types=set((sys.argv[2] if len(sys.argv)>2 else 'episode,note,generic').split(','))
 full=len(sys.argv)>3
 for f in sorted(glob.glob(S+'*.jsonl')):

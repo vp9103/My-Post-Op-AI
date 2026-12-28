@@ -1,0 +1,4 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"H1" [label="H1\nLakshmiram, Lilachintamani chapter 67\ncolophon: written from Posh sud 2, S.1882 (10 January 1826); finish uncertain, since one chapter ends with a date in S.1885"];
+}

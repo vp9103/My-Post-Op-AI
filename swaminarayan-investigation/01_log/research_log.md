@@ -11,3 +11,10 @@
 - 08:58 Search of the Internet Archive in Gujarati script found the complete Haricharitramrut Sagar, the Harililakalpataru and about twenty early reminiscence books. Earlier note "not online" withdrawn (ERR04).
 - 09:02 Decoder written for the old Gujarati fonts of these books (`code/sulekh.py`); character error rate 4.5% against 2,584 line pairs from another edition, most of it spelling differences.
 - 09:08 Thirteen readers started on the early reminiscence books; then the Haricharitramrut Sagar.
+- 09:15–13:10 Reading of the Haricharitramrut Sagar (12 volumes), the Harililakalpataru and the early books. The account's five-hour usage limit stopped about 30 readers part-way (ERR07); they were resumed. Cases D01 to D20 were written, each checked against the page text.
+- 13:10–14:30 Remaining volumes and books finished: the Haricharitramrut Sagar up to 29.4, the Harililakalpataru, *Vicharan Lilamrut* 1 and 2, Nirgundas, Premanand's *Harikrishna-Narayan-Charitramrut*, Shukanand and others. The modern completion of the Haricharitramrut Sagar was moved out of the counts (ERR10).
+- 14:10 Census finished: 57 repositories, 90 manuscript entries, 212 library records of 1800–1832.
+- 14:30–15:28 Evidence database built. Duplicate tellings joined under a strict and a permissive rule, then compared with 120 pairs labelled by hand. Cases D21 to D24 added. Differences between versions coded (T2, T3) with a blind second reading.
+- 15:28 Database pushed.
+- 15:30–15:45 Second coding of 59 random reports. Claims table and paper written. While checking quotations, a misattributed saying was found (ERR17). While recomputing the growth figures, T3 was changed from "held" to "not settled" (ERR18).
+- **Not done by this point:** the twelve reading blocks listed in the README, the works UN07 to UN11, continuous reading of the Sanskrit Satsangijivan, page-image checks of all priority chapters.

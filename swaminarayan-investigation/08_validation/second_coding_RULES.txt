@@ -1,0 +1,20 @@
+* any statement of **how the author knows** ("I saw", "X told me", "as seen so written"), composition dates, colophons, sources named, instructions on who may read the book;
+* any **failure, doubt, accusation, refusal to do a miracle, complaint, ordinary illness/injury of Swaminarayan or devotees, unanswered prayer, or a rival explanation (magic, mesmerism, fraud, drug) voiced in the text**;
+* any **checkable external fact** (dated event, ruler, official, famine, epidemic, earthquake, storm, tax, court case, building, sum of money).
+
+## Anomaly class (what is asserted)
+A0 none · A1 private experience only (vision, dream, trance content, deathbed vision) · A2 information claim (prediction, knowing thoughts or distant events) · A3 public outcome inside the range of known natural variation as described (recovery, rain, rescue, apparent breathlessness) · A4 public outcome that, if accurately described, conflicts with well-supported physical/biological principles (one body in two places, matter from nothing, revival after established death, passing through walls).
+
+## Proximity
+P1 author personally took part or saw it · P2 author saw aftermath/object · P3 author names an informant who took part · P4 narrator attributes speech/action to a participant without saying how he knows · P5 crowd report without individual accounts · P6 explicit repetition of an earlier work · P7 unknown.
+Use P1 only where the text itself (or the fact that the author is a named participant) shows it.
+
+## `types` vocabulary (one or more)
+samadhi, vision, dream, deathbed-escort, foreknown-death, healing, poison, revival, apparent-death, breathless, prediction, mind-reading, remote-knowledge, bilocation, appearance-at-distance, disappearance, food-multiplication, material-object, animal, weather, water, fire, rescue-at-sea, rescue-other, epidemic, spirit-possession, invulnerability, strength, fasting, light, footprint-or-marks, childhood-wonder, punishment, curse, idol, ordeal, conversion-by-wonder, other
+
+TASK: second, blind coding. sample.txt holds passages from old books in Gujarati, Sanskrit, Braj or English, each marked @@ number. The words between >>> and <<< are the key sentence. Read each passage in its original wording and code the named episode:
+ class = A0, A1, A2, A3 or A4 (what the text ASSERTS, whether or not true)
+ proximity = P1 ... P7 (how the AUTHOR of the work knows it)
+ agent = Swaminarayan | disciple | influence (an experience credited to his influence, with no act by him) | other
+ note = at most 15 words, only where unsure or where the title does not match the passage
+Write CSV with the header n,class,proximity,agent,note.

@@ -5,10 +5,11 @@ Dated 2026-12-28 (UTC). "Access" words mean exactly what is written here and not
 | Level | Meaning in this project | What was reached |
 |---|---|---|
 | Physical access | handling a manuscript or object | **None.** |
-| Authenticated manuscript images | colour or grey images of a handwritten folio, with a shelf mark confirmed by the holding institution | **None.** No repository offered these openly for the works needed. |
+| Authenticated manuscript images | colour or grey images of a handwritten folio, with a shelf mark confirmed by the holding institution | **One item:** Bodleian MS. Ind. Inst. Sansk. 72 (Shikshapatri), 13 of 384 images seen. It tells no wonder. For the books that do, none was open. |
 | Page images of printed editions | scans of printed books | Yes, for selected pages (Internet Archive scans). Each one inspected is listed in `08_validation/image_checks.csv`. |
 | Searchable text, clean | typed or born-digital text | Yes: Bhaktachintamani, Satsangijivan (Sanskrit, Gujarati, English), Vachanamrut (Gujarati, English), Harililamrut, Swamini Vato, some Nishkulanand and Muktanand poems. |
-| Searchable text, machine-read | OCR, characters uncertain | Yes: Haridigvijay, Adbhutanand Swami's Vartao, Mashruwala 1940, Satsangijivan Gujarati prose translation, colonial books. |
+| Searchable text, machine-read | OCR, characters uncertain | Yes: Haridigvijay (one passage read, the rest by keyword), an older edition of Adbhutanand Swami's talks, Mashruwala 1940, Satsangijivan Gujarati prose translation, colonial books. |
+| Text decoded from old Gujarati fonts | the PDF text layer uses a private font and was decoded by `code/sulekh.py` (character error about 4.5%, mostly spelling) | Yes: Haricharitramrut Sagar, Harililakalpataru (Gujarati part) and about twenty early books. |
 | Public catalogue | descriptions, not contents | Partly. See `02_census/`. |
 | Secondhand catalogue | a scholar's printed summary of an unpublished catalogue | Yes: Y. Trivedi's dissertation, Appendix A. |
 

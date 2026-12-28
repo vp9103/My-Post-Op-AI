@@ -1,0 +1,11 @@
+TASK: compare several old devotional accounts of the same reported event.
+Each block begins "@@ number event_id". Under it are the accounts, EARLIEST BOOK FIRST. Summaries were made by a reader; trust them but judge only what is stated.
+For every block write one CSV row:
+ n,event_id,disagree,details,direction,reason
+ disagree = yes | no | unclear. YES only if two accounts contradict each other on a material detail: who took part or who saw it, where, when, how many, the order of what happened, the means, or the outcome. An account that merely leaves something out does not disagree. Different spellings do not disagree.
+ details = which kinds disagree, joined with + : person, place, time, number, sequence, means, outcome. Empty if no.
+ direction = compare the EXTRAORDINARY part of the earliest account(s) (first book listed) with the later books: stronger (later ones claim something bigger, more public, more physical or more certain), weaker (later ones claim less, or supply an ordinary cause), same, mixed (some later ones stronger and others weaker), unclear (the earliest summary is too short to tell).
+   Do not count mere extra narrative detail as stronger. "Stronger" needs a bigger claim, for example: a vision becomes something everybody sees; one person becomes hundreds; a fall becomes a death and revival.
+ reason = at most 25 words, concrete, naming the two books that differ.
+Blocks that turn out not to be one event: disagree=unclear, direction=unclear, reason starts "NOT ONE EVENT".
+Be even-handed: expect all outcomes to occur, and do not look for a pattern. Decide by reading, not with a program. Quote CSV fields that contain commas.

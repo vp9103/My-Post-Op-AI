@@ -8,7 +8,7 @@ print('ids',len(S),'of',len(ids),'strict',len(set(S.values())),'permissive',len(
 one=set([7,12,13,19,22,32,35,36,38,40,43,46,48,50,51,55,58,60,61,62,64,65,67,68,78,79,83,84,87,88,89,91,92,93,94,95,97,98,99,100,101,102,103,105,110,111,114,115,116,117,119,120,121,122,123,124]); unk={33,44,52,80,82}
 key=collections.defaultdict(list)
 for i,r in ids.items(): key[(r['work'],r['loc'][:18],r['title'][:75])].append(i)
-t=open('/root/.claude/projects/-home-user-My-Post-Op-AI/3f277cf3-4f5b-5bb2-a50a-1b6e95a0b848/tool-results/bxqlfbn2t.txt',encoding='utf8').read()
+t=open('WORK/hand_label_sample.txt',encoding='utf8').read()
 tp=fp=fn=tn=0; miss=0
 for m in re.finditer(r'(?m)^#(\d+) .*\n A (.*)\n B (.*)',t):
     n=int(m[1]); 

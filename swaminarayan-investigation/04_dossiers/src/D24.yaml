@@ -1,0 +1,42 @@
+id: D24
+slug: lakshmiram-ship-to-surat
+title: "Lakshmiram's ship: 'that Shastri saw it'"
+priority: "Expansion beyond §7: a first-person report of a public, physical wonder in a book its colophon places in his lifetime"
+occasion_status: probable event
+anomaly_status: uncertain report
+summary: |
+  Lakshmiram Shastri, a Brahmin of Gadhada, was sent by sea to Surat in the stormy month of Jyeshtha to fetch Muktanand. Someone warned that ships go down at that season. In mid-sea the wind broke the mast and water filled the ship. Lakshmiram prayed, and saw Swaminarayan with huge radiant companions standing on the water as if on land; they lifted the ship, emptied it and set it upright. That night the crew were shown a great light. The mast was tied up with ropes and they reached the Surat creek. Of all the wonders told by a person about their own experience, this is the most public and most physical in what it claims. The storm, the broken mast and the arrival are believable as told. The lifting of the ship was seen by one frightened man in the act of praying; for the crew he claims a light and nothing more.
+claim: |
+  Swaminarayan, while at Gadhada, stood on the open sea with others and lifted, emptied and righted a sinking ship.
+principle: "Conservation of momentum and energy, and a body's presence in one place: a loaded ship would have been raised by persons who were elsewhere and who stood on water."
+attestations:
+- {ref: H1, work: LC, loc: "chapter 67", page: "pp. 517–519", written: "colophon: written from Posh sud 2, S.1882 (10 January 1826); finish uncertain, since one chapter ends with a date in S.1885", prox: P1, basis: part, says: "The author is sent with a sealed letter. After the warning he is told, 'What can happen to one whom God protects?' The mast breaks, the crew cry out, he prays. 'That Shastri saw them.' They stood in the deep as if on ground. Great waves filled the ship; the companions lifted, emptied and levelled it. 'Then, at night, he also showed the crew a very great light. Then the mast was bound with rope.'", q: ["જેની ઈશ્વર રક્ષા કરે, તેને શું થાય છે", "તેને તે શાસ્ત્રી દેખતો હતો.", "પછી તેના ખેવટોને પણ રાત્રીને વિશે અતિ પ્રકાશ દેખાડ્યો.", "પછી તે વહાણનો સ્થંભ દોરડેથી બાંધ્યો."], tr: ["What can happen to one whom God protects?", "That Shastri was seeing them.", "Then at night a very great light was shown to its crew as well.", "Then the ship's mast was tied up with rope."]}
+edges: []
+variants: "Only this one account was found. The editors' preface retells it (pp. 37–38); that is not a second source."
+setting: "Sea passage from the Kathiawar side to Surat across the Gulf of Khambhat. Jyeshtha (late May to June) is the onset of the south-west monsoon. No year is given. The chapter names Ardeshar as an official at Surat."
+people:
+- {name: "Lakshmiram Shambhuram", role: "traveller, author", affiliation: "lay follower of Gadhada, trained in scripture", skill: "a landsman; no knowledge of ships is claimed", own: "yes: this chapter, in the third person"}
+- {name: "The ship's crew", role: "witnesses of the storm; said to have seen a light", affiliation: "not stated", skill: "seamen", own: "no; none is named"}
+- {name: "Muktanand Swami", role: "met him on arrival and heard his message", affiliation: "senior monk", own: "nothing found"}
+dependence_note: "One voice. The colophon separates what the author saw from what he learned by asking; for this chapter he is the traveller, so no chain is needed. The printed text has been altered by its editors."
+traces:
+- {expect: "A vessel reaching Surat dismasted in May or June", where: "Surat customs and marine records; Bombay papers", type: inaccessible archive, found: "Not online. Small native craft were seldom listed."}
+- {expect: "A letter from Swaminarayan to Muktanand carried on this voyage", where: "Vadtal and Ahmedabad collections", type: inaccessible archive, found: "Not catalogued."}
+- {expect: "Muktanand telling of the traveller's escape", where: "works and lives read", type: searched and absent, found: "None."}
+alternatives:
+- {name: "The storm passed and the crew saved the ship", predicts: "Bailing, a jury-rigged mast, a limping arrival", supports: "The text has the mast bound with rope and the ship coming in to the creek; the sailors' work is not described because it did not strike him", against: "He says the companions emptied the ship", left: "Which came first, the bailing or the righting", standing: positively supported}
+- {name: "A sensed or seen presence in mortal danger", predicts: "Someone near death sees a helper, often the one they call on", supports: "Such reports by shipwreck survivors and lone sailors are common enough to have a literature (L01). He was calling on Swaminarayan at that moment", against: "Usually a presence, seldom a crowd doing heavy work", left: "Whether anyone else saw figures", standing: plausible}
+- {name: "Electric glow on the rigging (St Elmo's fire)", predicts: "A strange light about the ship at night in a storm, seen by all, taken as a good sign", supports: "This is the only thing he says the crew saw. The glow is well known on masts in storms (L03)", against: "He calls it very bright", left: "", standing: plausible for the light only}
+- {name: "The story grew in the telling", predicts: "Details beyond what he could have seen", supports: "The knowing of his prayer at Gadhada is the author's inference; he wrote by memory", against: "Written by the man himself, perhaps within ten years", left: "", standing: possible}
+- {name: "It happened as told", predicts: "Crew who say they saw men lift their ship", supports: "His word, in his own book", against: "He does not say the crew saw it, though it would have helped him to", left: "", standing: asserted}
+affirmative: "The author was there, says that he saw, and wrote within reach of the man he writes about. A dismasted, flooded boat in monsoon weather should have sunk. He had been told beforehand that he would come through."
+sceptical: "He limits the crew's part to a light. A single witness in terror, praying to the person he then sees, cannot tell us what moved the ship; and those ships that sank with praying passengers have left no authors."
+gates:
+  1: [pass, "The voyage and storm are told by the traveller himself; ordinary in themselves."]
+  2: [undetermined, "The lifting is stated, but nothing about how long, how high, or what the crew were doing."]
+  3: [fail, "One observer in fear of death, with a strong expectation; no second person is said to have seen the figures."]
+  4: [undetermined, "Colophon of 1826, but no year for the voyage, an uncertain finish and an altered edition."]
+  5: [fail, "Survival with a lashed mast is an ordinary outcome of a storm."]
+  6: [undetermined, "It would be a violation if exactly as told."]
+raise: "A statement by any of the crew that they saw persons lift the ship; a manuscript of the chapter older than 1830."
+lower: "An early copy in which the figures are missing, or a crew member's account of bailing her out."

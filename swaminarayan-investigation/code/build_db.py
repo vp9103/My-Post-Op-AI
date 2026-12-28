@@ -25,6 +25,7 @@ def agent(a):
     if a.startswith('disciple'): return 'disciple'
     return 'other being or person'
 BASIS={'P1':'author personally took part','P2':'author saw an object or aftermath','P3':'author names an informant who took part','P4':'narrator attributes speech or acts without saying how it was learned','P5':'crowd reported without individual accounts','P6':'repeats an earlier work','P7':'source relationship unknown'}
+JT=lambda x:';'.join(map(str,x)) if isinstance(x,(list,tuple)) else str(x or '').replace(', ',';').replace(',',';')
 def ddist(code):
     w=WK[code]; a=int(w['ce_from']); 
     d=a-1830
@@ -99,7 +100,7 @@ def main():
                 if p.get('prior'): q['prior'][p['prior']]+=1
                 if p.get('expertise'): q['exp'][p['expertise']]+=1
             ap.append(dict(attestation_id=r['id'],person_id=pid,name_original=p.get('name_orig',''),name_english=p.get('name_en',''),role=p.get('role',''),prior_affiliation=p.get('prior',''),expertise=p.get('expertise','')))
-        at.append(dict(attestation_id=r['id'],event_id=ev_of[r['id']],event_id_permissive=ep_of[r['id']],work=r['work'],author=w['author'],locator=r['loc'],page=r.get('page',''),title=r['title'],agent=r['agent'],agent_group=agent(r['agent']),place_original=r['place_orig'],place_english=r['place_en'],date_original=r['date_text'],crowd=r['crowd'],sequence=r['sequence'],asserted_anomaly=r['asserted_anomaly'],anomaly_class=r['class'],types=';'.join(r['types']),proximity=r['proximity'],basis=BASIS[r['proximity']],basis_note=r['proximity_basis'],date_distance=ddist(r['work']),written=w['date_text'],named_people=named,quote_original=r['quote'],quote_translation=r['quote_tr'],ordinary_notes='; '.join(map(str,r['ordinary_notes'])) if isinstance(r['ordinary_notes'],list) else r['ordinary_notes'],flags='; '.join(map(str,r['flags'])) if isinstance(r['flags'],list) else str(r['flags']),source_url=w['url'],accessed='2026-12-28',coder='smaller language model under written rules; quotations machine-checked against the text'))
+        at.append(dict(attestation_id=r['id'],event_id=ev_of[r['id']],event_id_permissive=ep_of[r['id']],work=r['work'],author=w['author'],locator=r['loc'],page=r.get('page',''),title=r['title'],agent=r['agent'],agent_group=agent(r['agent']),place_original=r['place_orig'],place_english=r['place_en'],date_original=r['date_text'],crowd=r['crowd'],sequence=r['sequence'],asserted_anomaly=r['asserted_anomaly'],anomaly_class=r['class'],types=JT(r['types']),proximity=r['proximity'],basis=BASIS[r['proximity']],basis_note=r['proximity_basis'],date_distance=ddist(r['work']),written=w['date_text'],named_people=named,quote_original=r['quote'],quote_translation=r['quote_tr'],ordinary_notes='; '.join(map(str,r['ordinary_notes'])) if isinstance(r['ordinary_notes'],list) else r['ordinary_notes'],flags='; '.join(map(str,r['flags'])) if isinstance(r['flags'],list) else str(r['flags']),source_url=w['url'],accessed='2026-12-28',coder='smaller language model under written rules; quotations machine-checked against the text'))
     T['attestations']=at
     dos=collections.defaultdict(set)
     if os.path.exists('05_analysis/dedupe/dossier_links.csv'):
@@ -123,8 +124,8 @@ def main():
     WR=re.compile(r'(?i)witness|observ|saw|beneficiar|subject|particip|informant|recipient|examin|tester|sceptic|skeptic|percipient|patient')
     T['witnesses']=[dict(witness_id=f"WT{i:05d}",event_id=ev_of[x['attestation_id']],**x) for i,x in enumerate((x for x in ap if WR.search(x['role'])),1)]
     T['places']=[dict(place_id=q['place_id'],normalised=q['normalised'] or top(q['spellings'],1),spellings=top(q['spellings'],10),original_script=top(q['original'],6),mentions=q['n'],match_basis='reviewed alias list' if q['normalised'] else 'first word only') for q in sorted(places.values(),key=lambda q:-q['n'])]
-    T['notes']=[dict(note_id=r['id'],work=r['work'],locator=r['loc'],title=r['title'],text=r['text'],quote_original=r['quote'],quote_translation=r['quote_tr'],tags=';'.join(r['tags'])) for r in NO]
-    T['generic_claims']=[dict(generic_id=r['id'],work=r['work'],locator=r['loc'],title=r['title'],text=r['text'],quote_original=r['quote'],quote_translation=r['quote_tr'],tags=';'.join(r['tags'])) for r in GE]
+    T['notes']=[dict(note_id=r['id'],work=r['work'],locator=r['loc'],title=r['title'],text=r['text'],quote_original=r['quote'],quote_translation=r['quote_tr'],tags=JT(r['tags'])) for r in NO]
+    T['generic_claims']=[dict(generic_id=r['id'],work=r['work'],locator=r['loc'],title=r['title'],text=r['text'],quote_original=r['quote'],quote_translation=r['quote_tr'],tags=JT(r['tags'])) for r in GE]
     ex=[]
     for l in open('03_database/external_records.jsonl',encoding='utf8'):
         r=json.loads(l); r.pop('raw_file',None); r.pop('quote_check',None); r.pop('verbatim_ocr_passage',None); ex.append({k:(v if not isinstance(v,(list,dict)) else json.dumps(v,ensure_ascii=False)) for k,v in r.items()})

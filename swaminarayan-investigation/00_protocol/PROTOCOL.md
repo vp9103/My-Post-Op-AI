@@ -145,3 +145,15 @@ Quotations from copyrighted editions are kept short. Full source texts are not r
 **A4 (same time). Readers.** Most works were read by copies of the main model. The *Haricharitramrut Sagar* is mostly read by a smaller model of the same family; the block table says which. Both follow the same manual, and all quotations are checked by machine.
 
 **A5 (same time). Outcome of test T1.** T1 (more than half of BC episodes are private experiences) **failed**: 52 of 278 raw BC episode records (19%) are class A1. This is recorded here before the other tests are evaluated.
+
+**A6 (2026-12-28, about 14:00–15:30 UTC). Added analyses.** None of these stood in version 1.0. They are exploratory: text-reuse comparison between books (`05_analysis/text_reuse`); keyword search for the priority cases in every text set (`05_analysis/case_search`); searches for pulse examinations and for coals laid on people in trance, which led to cases D19 and D20; pattern search for announced deaths (D21); computed eclipses for 1826–1852; a check of a printed catalogue of meteors for D23.
+
+**A7 (same time). Duplicate detection with model help.** Likely pairs were scored by a program on names, places and wording, then grouped by a smaller model in seven batches; 542 pairs across groups were checked separately; six of those judgments were overruled by the coordinator. Section 5's rules did not change. The result was compared with 120 pairs labelled by hand (`08_validation/dedupe_hand_labels.csv`).
+
+**A8 (same time). Coding of differences between versions (T2, T3).** A smaller model coded the 152 episodes told by three or more works. A blind second reading covered 26, drawn with a recorded seed.
+
+**A9 (same time). Exclusion.** Prefaces, modern insertions shown in brackets, and the modern completion of the Haricharitramrut Sagar (29.5 on) are left out of all counts. Records from the completion are kept in `03_database/extract_excluded/`.
+
+**A10 (2026-12-28, about 15:50 UTC). Outcomes.** T1 failed (see A5). T2 held: 104 of 147 judged. T3 is **not settled**: the reader's coding gives 63 stronger to 13 weaker, but agreement on direction was only fair, and comparing one early with several late versions favours "stronger". A like-for-like check on the coarse scale gives 52 up, 62 down, 228 unchanged (`code/growth.py`). This check was devised after the first result was seen. T4 to T7 held within the material reached.
+
+**A11 (same time). Second coding.** Fifty-nine of sixty randomly drawn reports were recoded from the original wording without sight of the first codes (seed 18300601; one was dropped because its passage could not be located by machine). See `code/recode_agreement.py`.
