@@ -856,3 +856,11 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T14:21:56Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.543489/2015.543489.Parsi-Prakash_djvu.txt,en,archive.org,851497 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.543489.txt
 2026-12-28T14:22:00Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.206978/2015.206978.History-Of_djvu.txt,en,archive.org,587518 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.206978.txt
 2026-12-28T14:22:07Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.206354/2015.206354.History-Of_djvu.txt,en,archive.org,581478 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.206354.txt
+2026-12-28T14:26:35Z,archive.org full-text,"""Sree Narrain Swamee""",en,archive.org p1,0 hits,no_result,
+2026-12-28T14:27:28Z,archive.org full-text,"""Swamee Narrain"" death 1830",en,archive.org p1,0 hits,no_result,
+2026-12-28T14:27:37Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.32576/2015.32576.Asiatic-Journal-And-Monthly-Register-1830-Vol-2_djvu.txt,en,archive.org,2608460 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.32576.txt
+2026-12-28T14:27:44Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.462512/2015.462512.The-Asiatic-Journal-And-Monthly-Register-Vol-3_djvu.txt,en,archive.org,2527746 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.462512.txt
+2026-12-28T14:27:50Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.32578/2015.32578.Asiatic-Journal-And-Monthly-Register-1831-Vol-4_djvu.txt,en,archive.org,2534037 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.32578.txt
+2026-12-28T14:28:25Z,archive.org full-text,"""અરદેશર કોટવાલ"" સુરત",en,archive.org p1,65 hits,found,
+2026-12-28T14:28:38Z,archive.org full-text,"""અરદેશર ધનજીશાહ""",en,archive.org p1,14 hits,found,
+2026-12-28T14:28:51Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.257305/2015.257305.Ahevale-Ardeshar_djvu.txt,en,archive.org,528182 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.257305.txt
