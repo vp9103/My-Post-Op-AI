@@ -31,7 +31,7 @@ traces:
 - {expect: "Early manuscript of his songs with a date before 1810", where: "B.J. Institute, Akshar Bhuvan, Trivedi's survey", type: inaccessible archive, found: "Catalogue lines only."}
 alternatives:
 - {name: "Deep trance in a practised subject, weak pulse missed by a layman", predicts: "One known trance subject, brief check at wrist and ankle", supports: "All stated in B1", against: "Muktanand was looking for fraud", left: "", standing: positively supported}
-- {name: "Deliberate pulse suppression", predicts: "Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel", supports: "Known demonstration technique (science_review.md)", against: "No sign of deceit by Santdas in the text", left: "", standing: possible, no direct evidence}
+- {name: "Deliberate pulse suppression", predicts: "Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel", supports: "Known demonstration technique (science_review.md); followers were taught to draw in the pulse, according to Premanand (HK 37.44-56; see D19)", against: "No sign of deceit by Santdas in the text", left: "", standing: plausible}
 - {name: "Real suspension of life", predicts: "Signs beyond pulse", supports: "B1's words", against: "Not looked for", left: "", standing: asserted}
 affirmative: "The examiner was the movement's most respected sceptic and had every motive to find fault."
 sceptical: "Even the text that tells it says the test did not convince him."

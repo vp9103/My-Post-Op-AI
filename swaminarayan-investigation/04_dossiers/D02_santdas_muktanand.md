@@ -78,7 +78,7 @@ The examination rests on one early text. Nishkulanand was not yet a monk in VS 1
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | Deep trance in a practised subject, weak pulse missed by a layman | One known trance subject, brief check at wrist and ankle | All stated in B1 | Muktanand was looking for fraud |  | positively supported |
-| Deliberate pulse suppression | Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel | Known demonstration technique (science_review.md) | No sign of deceit by Santdas in the text |  | possible |
+| Deliberate pulse suppression | Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel | Known demonstration technique (science_review.md); followers were taught to draw in the pulse, according to Premanand (HK 37.44-56; see D19) | No sign of deceit by Santdas in the text |  | plausible |
 | Real suspension of life | Signs beyond pulse | B1's words | Not looked for |  | asserted |
 
 ## Strongest case for an anomaly

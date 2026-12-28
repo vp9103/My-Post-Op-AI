@@ -8,7 +8,7 @@
 
 ## In short
 
-At least seven works describe someone feeling for a pulse in a person in trance and finding none. The best single case is at Vadtal in the winter of Samvat 1883 (1826–27): the physician Ramchandra, asked to examine an entranced man, finds no pulse, says he could bring a man back from a faint but not from this, and sees him wake at a sign of the finger. Taken together these reports make it probable that people in this fellowship did enter states in which a careful hand could not find a pulse. They do not show that circulation stopped. The same tradition tells of pulses lost in people who were awake and talking, credits followers with learning to draw the pulse in, and describes one follower who tried the feat to prove himself and got stuck. That pattern points to a bodily skill or reflex affecting the wrist pulse, which physicians have since recorded in yogis whose heart went on beating normally.
+At least seven works describe someone feeling for a pulse in a person in trance and finding none. The best single case is at Vadtal in the winter of Samvat 1883 (1826–27): the physician Ramchandra, asked to examine an entranced man, finds no pulse, says he could bring a man back from a faint but not from this, and sees him wake at a sign of the finger. Taken together these reports make it probable that people in this fellowship did enter states in which a careful hand could not find a pulse. They do not show that circulation stopped. The same tradition tells of pulses lost in people who were awake and talking, says outright that he taught followers to draw in their pulse and breath, and describes one follower who tried the feat to prove himself and got stuck. That pattern points to a bodily skill or reflex affecting the wrist pulse, which physicians have since recorded in yogis whose heart went on beating normally.
 
 ## What exactly is claimed
 
@@ -32,6 +32,8 @@ By his will, people passed into a state without pulse or breath, that is, withou
 | C3 | [Adbhutanand, talks](https://archive.org/details/000-01_202605) vat 22 (pp. 85–86) | about 1877–83 | P4 | narrator attributes speech to a participant | A failed case. Meghjit, who claimed to be God, gave away his goods, drew in pulse and breath, and lay for three days unable to leave the body or come back. |
 | C4 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 66 (pp. 258–259) | c.1870 | P4 | source relationship unknown | Counts drawing up the pulse and breath of others among Gopalanand's yogic skills. |
 | C5 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 47.32–40 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | The same sign taken as death. When no pulse is found in Ramanand Swami, the followers weep and burn the body. |
+| C6 | [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) 37.44–63 (scan pp. 448–451) | VS 1911 (1854) | P4 | narrator attributes speech to a participant | The skill described as a lesson. He taught followers 'again and again': the practised could contract and release their own pulse and breath at will, like a tortoise its limbs; in that state a cut to the body gives no pain; with eyes held open and unblinking they draw in the pulse and breath. Premanand adds that none of this was due to method, only to his grace. |
+| C7 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 87 (part 2 p. 431) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | Breath training at Gadhada. Monks take turns to hold the breath while counting a rosary. Nityanand holds it for three rounds and is told not to practise too much. |
 
 ### Original wording
 
@@ -74,6 +76,18 @@ By his will, people passed into a state without pulse or breath, that is, withou
 **C5** (Bhaktachintamani 47.33): જોઈ નાડી ચાલતાં ન જાણી રે, ત્યારે જનને આવ્યાં આંખ્યે પાણી રે; / મળી જન કરે સહુ શોક રે, કહે તજ્યું ઉદ્ધવે આ લોક રે.  
 *They felt for the pulse and did not find it moving; then tears came to people's eyes. All met and grieved, saying: Uddhav has left this world.*
 
+**C6** (Premanand, Harikrishna-Narayan-Charitramrut 37.44–63): છેદે જ્યારે દેહકા કોઈ, તદપિ પીરા તાહિ ન હોઈ  
+*Even when someone cuts the body, no pain is felt by them.*
+
+**C6** (Premanand, Harikrishna-Narayan-Charitramrut 37.44–63): નારી પ્રાનકા ખેંચત દાસા, શિખવે કાઉ કા અહિ અવિનાશા  
+*The servants draw in pulse and breath; so the Imperishable teaches some.*
+
+**C6** (Premanand, Harikrishna-Narayan-Charitramrut 37.44–63): સાધન બલ નાંઈ લવલેશા, આપ ક્રિપા બલ કરી સુરેશા  
+*There is not a trace of the force of method; the Lord does it by the force of his own grace.*
+
+**C7** (Prasadanand, Vicharan Lilamrut vishram 87): પછી પ્રાણાયામ કરીને ત્રણ માળા ફેરવીને શ્વાસ રુંધી શ્વાસ બંધ રાખ્યો.  
+*Then, doing breath-control, he stopped the breath and kept it stopped while he turned the rosary three times.*
+
 ## How the versions differ
 
 The sign is constant: the wrist, and in C1 every pulse point, yields nothing. Breath is mentioned in T6 and T7 only, once by lay visitors and once 'at the nose'. Nobody listens to the chest, waits a stated time, or reports cooling, stiffness, pupils or colour. Hemraj in C1 names the missing sign himself: once the pulse goes the body should turn cold, yet this man was as warm and alert as anyone.
@@ -100,6 +114,7 @@ Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, 
 
 | From | To | State | Reason |
 |---|---|---|---|
+| C6 | C4 | unknown | Two authors who knew the monks concerned both name the drawing-in of the pulse as a skill. |
 | T3 | T4 | partly dependent | The same place, host, order of tests and question. The later poem adds repeated testing and more explicit cutting. |
 | T2 | T3 | unknown | Different places; one circle of authors. |
 | T1 | T5 | unknown | No shared wording. Same type of scene, different subject, place and testers. |
@@ -119,7 +134,7 @@ Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | Pulse present but not felt | Misses by examiners, more often when they are tense, rushed or not physicians | Trained rescuers missed a pulse in 45% of patients whose systolic pressure was 80 or more (science review, topic A) | C1 and T4 speak of repeated searching; Ramchandra was a physician | Several examiners over many years | plausible for single cases |
-| Pulse hidden by breath-holding and straining | Trained subjects; works awake; the wrist pulse goes while the heart continues; the subject recovers at once | C1 and C2 show it in people awake and talking; C4 counts it among yogic skills. Wenger and colleagues found that yogis who claimed to stop the heart made pulse and heart sounds vanish by pressure in the chest while the recorded heartbeat went on. In a 2025 study a physician felt no pulse and heard no heart sounds during samadhi while the electrocardiogram stayed normal | Those manoeuvres last seconds to minutes; some stories run to hours | How long the pulse was missing, which no text says | positively supported |
+| Pulse hidden by breath-holding and straining | Trained subjects; works awake; the wrist pulse goes while the heart continues; the subject recovers at once | C1 and C2 show it in people awake and talking; C4 counts it among yogic skills, and C6 says he taught it, with loss of pain as one of its effects. Wenger and colleagues found that yogis who claimed to stop the heart made pulse and heart sounds vanish by pressure in the chest while the recorded heartbeat went on. In a 2025 study a physician felt no pulse and heard no heart sounds during samadhi while the electrocardiogram stayed normal | Those manoeuvres last seconds to minutes; some stories run to hours. C6 credits grace rather than method, and most subjects in the crowd scenes had no training that is mentioned | How long the pulse was missing, which no text says | positively supported |
 | Deep faint or low blood pressure | Limp, pale, cool; found after fasting, crowding or strong feeling; gradual recovery | Trance at first sight of a revered figure; crowds | Waking at a finger sign, and people standing or sitting upright |  | plausible |
 | Agreement between subject and guide | Subjects wake only for him or for someone he sends | Exactly this is told: Muktanand cannot wake them, a boy sent by Swaminarayan can (AV p. 89) | Does not by itself explain a missing pulse |  | positively supported for the waking |
 | Circulation really stopped | Cold, mottled skin; fixed pupils; brain injury after a few minutes; no one waking to talk at a gesture | The examiners' words 'no pulse', 'dead' | Immediate, full recovery in every case; no sign of cooling; in the one test where a wound is described, blood flows (HLK 8.32.10) | Would need proof that the heart had stopped | contradicted by the recovery |
@@ -130,7 +145,7 @@ Different authors, places and examiners, including a physician and hostile layme
 
 ## Strongest case against
 
-Nobody wrote it down on the day, nobody timed it, and nobody looked past the pulse and the nose. The physician was already a follower. In a tradition where a trained monk could lose his wrist pulse while chatting, a missing wrist pulse proves training, not death.
+Nobody wrote it down on the day, nobody timed it, and nobody looked past the pulse and the nose. The physician was already a follower. In a tradition where a trained monk could lose his wrist pulse while chatting, a missing wrist pulse proves training, not death. And one of his own poets says that he gave the training.
 
 ## The six gates
 
@@ -147,4 +162,4 @@ Nobody wrote it down on the day, nobody timed it, and nobody looked past the pul
 
 **Towards an anomaly:** An examiner's own dated note giving time without pulse, heart sounds, temperature and skin colour, or evidence that the subjects had no training.
 
-**Away from it:** Instructions within the fellowship for drawing in the pulse; the bandha and breath-holding texts taught to the monks.
+**Away from it:** Instructions within the fellowship for drawing in the pulse. This was named here as a disconfirming find before Premanand's life of 1854 had been read; C6 then supplied it on 28 December 2026. Still wanted: the actual exercises, and whether the subjects of T1 to T7 had done them.

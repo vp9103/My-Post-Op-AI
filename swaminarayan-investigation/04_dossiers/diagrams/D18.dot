@@ -8,7 +8,7 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "E6" [label="E6\nKutch Lila ch. 99–100\nprinted compilation; source layer undated"];
 "E7" [label="E7\nBhumanand, Harililamrut (prose) S.1886\nbefore c.1883"];
 "E8" [label="E8\nMaharajni Lila (ascribed to Gopalanand) lila 99\nundated, 19th c."];
-"E9" [label="E9\nVasudevcharandas, Haricharitra Chintamani kiran 49\nc.1870"];
+"E9" [label="E9\nVasudevcharandas, Haricharitra Chintamani kiran 53\nc.1870"];
 "E10" [label="E10\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 10.44–46\nVS 1912–15 (1855–58)"];
 "E11" [label="E11\nOutside record EXT011\nsee entry"];
 "E3" -> "E4" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];

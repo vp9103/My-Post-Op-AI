@@ -8,7 +8,7 @@
 
 ## In short
 
-Five works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
+Four works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
 
 ## What exactly is claimed
 
@@ -61,7 +61,7 @@ The coal goes out by itself (B1, B3) or in blood (B2). Swaminarayan lays the coa
 
 ## Date, place and jurisdiction
 
-Sorath (Manavadar, Junagadh), Gadhada and Bhuj, roughly VS 1860s to 1880s. None of the passages gives a day.
+Sorath (Manavadar, Junagadh), Gadhada and Bhuj, in his lifetime. None of the passages gives a day.
 
 ## People
 

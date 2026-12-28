@@ -8,7 +8,7 @@
 
 ## In short
 
-That Swaminarayan died at Gadhada on Tuesday 1 June 1830, aged 49, is established. A Bombay missionary monthly reported the death in September 1830, and the poet Nishkulanand finished his book within four months of it. The two closest poems describe a composed, chosen departure in meditation. Three things in the movement's own books cut against reading that as control over death. Nishkulanand himself says he fell ill five months earlier. A prose account that places its reported teller, Monji, in the room describes refused food, a painful abscess by the ear, a body gone cold, stimulants and an emergency pill. And Nishkulanand describes the washing and burning of the body, which the Satsangijivan leaves out while saying he vanished in light. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour, and bodily control over dying, are claimed but not shown.
+That Swaminarayan died at Gadhada on Tuesday 1 June 1830, aged 49, is established. A Bombay missionary monthly reported the death in September 1830, and the poet Nishkulanand finished his book, by its colophon, on a Thursday that fits 30 September 1830, four months after it. The two closest poems describe a composed, chosen departure in meditation. Three things in the movement's own books cut against reading that as control over death. Nishkulanand himself says he fell ill five months earlier. A prose account that places its reported teller, Monji, in the room describes refused food, a painful abscess by the ear, a body gone cold, stimulants and an emergency pill. And Nishkulanand describes the washing and burning of the body, which the Satsangijivan leaves out while saying he vanished in light. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour, and bodily control over dying, are claimed but not shown.
 
 ## What exactly is claimed
 
@@ -28,7 +28,7 @@ He chose the time of his death, announced it, and left his body by an act of wil
 | E6 | [Kutch Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 545–559) | printed compilation; source layer undated | P6 | repeats another work | Shares long runs of wording with E5. |
 | E7 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1886 (pp. 483–490) | before c.1883 | P4 | source relationship unknown | In his last winter he sometimes ate and sometimes did not. In late January he says his strength has come back. Farewell and meditation as in E1. No illness, body or funeral is mentioned. The list of those present includes his brother Ichchharam, whose death the same book tells three years earlier. |
 | E8 | [Maharajni Lila (ascribed to Gopalanand)](https://archive.org/details/000-01_202605) lila 99 (p. 262) | undated, 19th c. | P3 | author names a participant as informant | Told by the acharya Raghuvir. His brother Rampratap, pressing for a share of the property, falls ill and clasps his feet. He says 'let go, you will be well', walks off needing at once to relieve himself, and dies. Rampratap lives on. |
-| E9 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 49 (p. 208) | c.1870 | P2 | author took part | The attendant Gumanji, who says he saw what he tells, remembers low spirits and little food in the last period, and gives the death itself half a verse elsewhere. |
+| E9 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 53 (p. 208) | c.1870 | P2 | author took part | The attendant Gumanji, who says he saw what he tells, remembers low spirits and little food in the last period, and gives the death itself half a verse elsewhere. |
 | E10 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 10.44–46 (vol. 4 pp. 309–316) | VS 1912–15 (1855–58) | P4 | narrator attributes speech to a participant | Verse version close to E2: omens, siddhasana, light, no one saw him go. |
 | E11 | [Outside record](../03_database/external_records.jsonl) EXT011 (Oriental Christian Spectator I, Sept 1830, p. 289) | see entry | P7 | independent source on an observable component | Reports the news of his death. Gives no date, cause, prediction or wonder. |
 
@@ -85,7 +85,7 @@ He chose the time of his death, announced it, and left his body by an act of wil
 **E8** (Maharajni Lila (ascribed to Gopalanand) lila 99): મારે દિશાએ જાવું છે  
 *I need to go to relieve myself.*
 
-**E9** (Vasudevcharandas, Haricharitra Chintamani kiran 49): હતું પોતાનું ઉદાસી મન  
+**E9** (Vasudevcharandas, Haricharitra Chintamani kiran 53): હતું પોતાનું ઉદાસી મન  
 *His own mind was downcast.*
 
 **E11** (Outside record EXT011): We have just received the intelligence of the death of this individual.  

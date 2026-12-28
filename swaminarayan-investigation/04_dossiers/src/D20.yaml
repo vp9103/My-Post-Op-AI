@@ -5,7 +5,7 @@ priority: "extends §7, Ahmedabad mass samadhi and Sachchidanand's trances"
 occasion_status: probable event
 anomaly_status: uncertain report
 summary: |
-  Five works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
+  Four works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
 claim: |
   In the trance he gave, a person could be burned with live coals and feel nothing, and in some versions the coal itself went out harmlessly.
 principle: "None, if the claim is lack of pain. If the claim is that skin did not burn under a coal that would burn others: heat injury to living tissue."
@@ -25,7 +25,7 @@ edges:
 - {from: B8, to: B1, state: U, why: "The same author states the test as a rule and tells a case that follows it."}
 variants: |
   The coal goes out by itself (B1, B3) or in blood (B2). Swaminarayan lays the coal himself (B1), has it laid (B3, B4), or lets the doubter do it (B2); in B5 bystanders do. The skin is said to burn only in B2, and there the burning is a reproach to the tester. In a sixth passage he dares an opponent to try a coal, and the man declines (HCS 4.105.20–22).
-setting: "Sorath (Manavadar, Junagadh), Gadhada and Bhuj, roughly VS 1860s to 1880s. None of the passages gives a day."
+setting: "Sorath (Manavadar, Junagadh), Gadhada and Bhuj, in his lifetime. None of the passages gives a day."
 people:
 - {name: "Mulji of Maliya", role: "subject in B1", affiliation: "follower, formerly a troublemaker", own: "no"}
 - {name: "Nawab of Manavadar (Gajefar Khan in the text)", role: "requested B1 and stopped it", affiliation: outsider, sceptical: "curious, friendly", own: "none found"}
