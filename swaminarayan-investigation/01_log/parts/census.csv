@@ -142,3 +142,36 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T08:55:39Z,loc.gov json search,"""Vachanamrut""",en,Library of Congress,0 results,no_result,
 2026-12-28T08:55:58Z,loc.gov json search,"""Nishkulanand""",en,Library of Congress,0 results,no_result,
 2026-12-28T08:56:15Z,loc.gov json search,"""Satananda Muni""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:58:35Z,archive.org full-text,"""Satsangijivana""",en/sa,archive.org,15 hits,found,
+2026-12-28T08:58:45Z,archive.org full-text,"""Harililakalpataru""",en/sa,archive.org,26 hits,found,
+2026-12-28T08:58:56Z,archive.org full-text,"""Satsangibhusana""",en/sa,archive.org,0 hits,no_result,
+2026-12-28T08:59:06Z,archive.org full-text,"""Haridigvijaya""",en/sa,archive.org,1 hits,found,
+2026-12-28T08:59:19Z,archive.org full-text,"""Satsangijivanam""",en/sa,archive.org,22 hits,found,
+2026-12-28T08:59:41Z,archive.org full-text,"""Siksapatri"" catalogorum",en/sa,archive.org,12 hits,found,
+2026-12-28T08:59:54Z,archive.org full-text,"""New Catalogus Catalogorum"" ""Siksapatri""",en/sa,archive.org,8 hits,found,
+2026-12-28T09:01:17Z,archive.org advancedsearch,title:(desh vibhag),en,archive.org,1 item: desh-vibhag-no-lekh,found,39-p PDF with 15 photographed manuscript pages
+2026-12-28T09:01:17Z,archive.org advancedsearch,hastprat / હસ્તપ્રત and variants,gu,archive.org,"8 hits, all irrelevant",no_result,searched_absent
+2026-12-28T09:01:17Z,archive.org advancedsearch,vedras / vedaras,en,archive.org,"25 hits, all irrelevant",no_result,searched_absent
+2026-12-28T09:01:17Z,archive.org advancedsearch,satsangibhushan,en,archive.org,0,no_result,searched_absent
+2026-12-28T09:01:17Z,archive.org advancedsearch,gopalanand AND mediatype:texts,en,archive.org,"7 hits, 4 are scans of Gopalanand Swami ni Vato",found,dli.ernet.412003; dli.ernet.258820; dli.ernet.516523; in.ernet.dli.2015.250799
+2026-12-28T09:01:17Z,archive.org advancedsearch,hathaprat variants; hastalikhit gujarati; sankalit yadi,en,archive.org,0,no_result,searched_absent (K. K. Shastri union list of Gujarati MSS not found)
+2026-12-28T09:01:17Z,archive.org advancedsearch,kavi charit,en,archive.org,2,found,not relevant to manuscripts
+2026-12-28T09:01:17Z,archive.org advancedsearch,gujarati manuscripts,en,archive.org,6,found,includes Blumhardt catalogues
+2026-12-28T09:01:17Z,archive.org advancedsearch,catalogue manuscripts gujarat/baroda,en,archive.org,19,found,includes Gujarat Vidya Sabha Sanskrit catalogue Part I
+2026-12-28T09:01:17Z,curl+page images,https://archive.org/details/desh-vibhag-no-lekh,gu,archive.org,"15 photographed MS pages seen (12 thumbnail, 3 legible size) + transcription",read_part,court exhibit copy; colophon VS 1883 Magshar sud 15
+2026-12-28T09:01:17Z,pyephem tithi check,"8 dates: 5 with a weekday (1801-12-17, 1824-03-20, 1830-07-01, 1854-11-20, 1857-03-26); 3 tithi only (1800-03-15, 1815-08-11, 1826-12-14)",sa/gu,local,"all 5 weekday-bearing dates agree; the 3 without weekday are conversions, not tests",found,consistency check only; does not authenticate a document
+2026-12-28T09:01:17Z,curl,https://discovery.nationalarchives.gov.uk/API/search (8 queries),en,The National Archives UK,HTTP 503,error,inaccessible_archive (temporary)
+2026-12-28T09:01:17Z,curl,https://royalasiaticcollections.org/ search: Swaminarayan; Sahajanand; Kathiawar; Malcolm,en,Royal Asiatic Society,0 relevant hits,no_result,searched_absent in the digitised subset only; full RAS catalogue not searched
+2026-12-28T09:01:17Z,curl,https://asiaticsociety.org.in manuscripts page,en,Asiatic Society of Mumbai,"page read: over 3,000 MSS stated",catalogue_only,no online item search tried on this page
+2026-12-28T09:01:17Z,curl,https://forbesgujaratisabha.org,gu/en,"Forbes Gujarati Sabha, Mumbai",pages read; no online catalogue,catalogue_only,unindexed_series
+2026-12-28T09:01:17Z,grep of OCR text,Blumhardt & Master 1954 India Office Gujarati/Rajasthani MSS (in.ernet.dli.2015.125536): swaminarayan|sahajanand|satsang|muktanand|nishkulanand,en,archive.org,0 relevant,no_result,searched_absent in OCR
+2026-12-28T09:01:17Z,grep of OCR text,Blumhardt 1905 British Museum Marathi/Gujarati MSS (india.history.resource.89059; catalogueofmarag00brituoft): same terms,en,archive.org,0 relevant (Premananda/Dayarama hits are the older Gujarati poets),no_result,searched_absent in OCR
+2026-12-28T09:01:17Z,page images,"https://archive.org/details/ysvw_descriptive-catalogue-of-sanskrit-manuscripts-gujarat-vidya-sabha-collectio pp. 478-479, 490-493, preface, editorial note",en,archive.org,"8 catalogue entries read from page images (7 Swaminarayan-related certain, serials 1560,1561,1603-1607)",found,"P. Shah (ed.), Descriptive Catalogue ... Gujarat Vidya Sabha Collection Part I, March 1964"
+2026-12-28T09:01:17Z,page images,https://archive.org/details/efjq_a-descriptive-catalogue-of-sanskrit-manuscripts-gujarat-vidya-sabha-collect,en,archive.org,scan is NOT Part 2: it is a Library of Congress New Delhi Accessions List,error,missing_series: Part 2 of the catalogue not found online
+2026-12-28T09:01:17Z,grep of OCR text,New Catalogus Catalogorum XXXVII (oUwE_37-...) Satsangijivana,sa,archive.org,1 entry: by Satanandamuni; printed Nirnayasagara 1930-34; no MSS listed,found,catalogue of MSS lists only the printed edition; Gujarat Vidya Sabha MSS not registered there
+2026-12-28T09:01:17Z,curl,repository home pages batch - see repositories.csv column online_status_checked_utc,en,web,see repositories.csv,read_part,
+2026-12-28T09:04:03Z,archive.org full-text,"""Haricaritramrta""",en/sa,archive.org,0 hits,no_result,
+2026-12-28T09:04:14Z,archive.org full-text,"""Dinanatha Bhatta"" ""Sahajananda""",en/sa,archive.org,7 hits,found,
+2026-12-28T09:04:24Z,archive.org full-text,"""disciple of Sahajananda"" Siksapatri manuscript",en/sa,archive.org,1 hits,found,
+2026-12-28T09:04:36Z,archive.org full-text,"""Sahajananda"" ""Siksapatri"" ""Oriental Institute"" Baroda catalogue",en/sa,archive.org,18 hits,found,
+2026-12-28T09:04:47Z,archive.org full-text,"""Svaminarayana"" ""manuscripts"" Baroda ""alphabetical list""",en/sa,archive.org,30 hits,found,

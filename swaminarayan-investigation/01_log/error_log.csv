@@ -1,0 +1,7 @@
+id,utc_date,error,found_by,effect,correction
+ERR01,2026-12-28,"First build of the Satsangijivan Sanskrit files kept only commentary lines",own check of output,none on findings (caught before reading),"build_sj.py rewritten to take the verse line directly followed by its transliteration"
+ERR02,2026-12-28,"build_sj.py crashed after a patch while three readers were using its files",own monitoring,none found: all three readers report every file read,"rebuilt within a minute; readers' coverage records checked"
+ERR03,2026-12-28,"The Sanskrit files lack the first half of verse 1 and some later verse halves in many chapters",reader reports,"'Not in the Sanskrit' cannot be claimed for those verses from the built files","full verses are in the raw pages; statements about the Sanskrit are checked there"
+ERR04,2026-12-28,"First two web searches found no online Haricharitramrut Sagar and this was recorded as 'not found online'",later search of the Internet Archive in Gujarati script,"would have understated the accessible corpus by about 10,000 printed pages","complete 12-volume Gujarati translation found, decoded and added; note corrected"
+ERR05,2026-12-28,"Web text of Purushottam Prakash lost words that were glossary links",reader report,"some verse lines incomplete","checked against the Kundal edition of the same poems"
+ERR06,2026-12-28,"Requests with a made-up browser name were refused by one site",HTTP 403,none,"plain curl used"

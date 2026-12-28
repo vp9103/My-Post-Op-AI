@@ -136,4 +136,12 @@ Quotations from copyrighted editions are kept short. Full source texts are not r
 
 ---
 ## Amendments
-*(dated; none yet)*
+**A1 (2026-12-28, about 09:10 UTC). Corpus enlarged.** The protocol was written believing that the *Haricharitramrut Sagar*, the *Harililakalpataru* and most early reminiscence books were not online. A later search in Gujarati script found them. They are added as new works. The rules for coding, independence and thresholds are unchanged. By the time of this amendment the Bhaktachintamani, Satsangijivan, Vachanamrut, Purushottam Prakash and Swamini Vato had already been read and coded, so reading of the new works is **not blind** to those results.
+
+**A2 (same time). New work codes.** HCS (Haricharitramrut Sagar), HLK (Harililakalpataru), RJ (Ramji Sheth), LC (Lakshmiram, Lila-chintamani), GL (Maharajni Lila, ascribed to Gopalanand), GV (Gopalanand Vato), BH (Bhumanand, prose Harililamrut), HC (Haricharitrachintamani, Vasudevcharandas), GP (Paramchaitanyanand, Gadhpur Lila), HK (Harikrishna-Narayan-Charitramrut, Premanand), and others listed in `02_census/works.csv`.
+
+**A3 (same time). Unit of reading for the new works.** They are read in chunks of about 28,000 characters with PDF page numbers kept. The coverage record is one line per chunk, not per chapter. In very long works repeated generic lines are counted once per chunk.
+
+**A4 (same time). Readers.** Most works were read by copies of the main model. The *Haricharitramrut Sagar* is mostly read by a smaller model of the same family; the block table says which. Both follow the same manual, and all quotations are checked by machine.
+
+**A5 (same time). Outcome of test T1.** T1 (more than half of BC episodes are private experiences) **failed**: 52 of 278 raw BC episode records (19%) are class A1. This is recorded here before the other tests are evaluated.

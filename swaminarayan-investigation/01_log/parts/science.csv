@@ -307,3 +307,48 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T08:55:49Z,pubmed-titles,expectation[ti] AND taste[ti] AND sweet* AND perceived,en,,2 hits; titles viewed 30444000;21994389,found,
 2026-12-28T08:56:14Z,europepmc-fulltext,PMC8176094,en,,6660 words saved,found,read level recorded in science_sources.csv
 2026-12-28T08:56:22Z,europepmc-fulltext,PMC8299524,en,,7344 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:56:49Z,europepmc-fulltext,PMC13013280,en,,12090 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:56:50Z,curl,https://www.pure.ed.ac.uk/ws/files/15020439/WattIJoDRAuthorVersion.pdf,en,,HTTP 200; 358177 bytes,found,
+2026-12-28T08:56:51Z,pubmed-abstract,"21422139,36526516,34107337",en,,3 records,found,
+2026-12-28T08:56:54Z,pubmed-titles,hysterical[ti] AND epidemic*[ti] AND India,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:56:55Z,pubmed-titles,possession[ti] AND epidemic*[ti],en,,4 hits; titles viewed 22058566;21965927;13237911;14493895,found,
+2026-12-28T08:56:58Z,pubmed-titles,trance[ti] AND EEG,en,,12 hits; titles viewed 2272860;37301570;31843502;41734157;41336103;38670442;30815253;38505362;41693995;11897544;20284361;4215379,found,
+2026-12-28T08:57:01Z,pubmed-titles,trance[ti] AND ritual*[ti] AND pain,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:57:02Z,pubmed-titles,hook-swinging OR kavadi,en,,56 hits; titles viewed 40466065;37104748;25601342;39894268;31841363;38935373;41306116;23956241;32594875;40712984;37104723;42412023,found,
+2026-12-28T08:57:04Z,pubmed-titles,fire-walk*[ti],en,,13 hits; titles viewed 2864675;17829917;24586315;21536887;21130583;22446541;3281133;4149856;20779598;13612940;9114688;901159,found,
+2026-12-28T08:57:07Z,pubmed-titles,resurrection glide,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:57:08Z,pubmed-titles,mass sociogenic[ti] OR mass psychogenic[ti] AND review,en,,13 hits; titles viewed 24138153;37800220;33435739;21302017;12814329;2645391;8084927;17727084;40537604;18759721;14575763;11142471,found,
+2026-12-28T08:57:13Z,pubmed,slain in the spirit OR toronto blessing,en,,,error,"{""error"":""API rate limit exceeded"",""api-key"":""160.79.106.144"",""count"":""4"",""limit"
+2026-12-28T08:57:15Z,pubmed-titles,charismatic[ti] AND (healer OR leader OR prayer) AND brain,en,,1 hits; titles viewed 33192767,found,
+2026-12-28T08:57:17Z,pubmed-titles,hypnotizab*[ti] AND prevalence OR norms[ti],en,,7001 hits; titles viewed 27747844;36868742;38244607;35398285;31727860;39978307;34112207;34520935;37744983;34527631;28409486;39131115,found,
+2026-12-28T08:57:19Z,pubmed-titles,Schjoedt U[au] AND charismatic,en,,1 hits; titles viewed 20228138,found,
+2026-12-28T08:57:30Z,pubmed-abstract,"11897544,20228138,8084927,40537604,22058566",en,,5 records,found,
+2026-12-28T08:57:33Z,pubmed-titles,Harvard Group Scale of Hypnotic Susceptibility[ti],en,,72 hits; titles viewed 39144596;38250101;30939084;38768322;35193060;16076667;31914370;28230464;33513066;25978084;10641432;23427845,found,
+2026-12-28T08:57:35Z,pubmed-titles,hypnosis[ti] AND catalepsy,en,,11 hits; titles viewed 38386488;34723767;40147036;14510349;2258245;3506145;2083413;16608110;14077850;1316002;13869216,found,
+2026-12-28T08:57:37Z,pubmed-titles,stupor[ti] AND catatoni*[ti] AND duration,en,,1 hits; titles viewed 1293621,found,
+2026-12-28T08:57:40Z,pubmed-titles,dissociative stupor[ti] AND India,en,,1 hits; titles viewed 22988333,found,
+2026-12-28T08:57:42Z,pubmed-titles,possession[ti] AND India[ti],en,,4 hits; titles viewed 32866040;16019568;7258407;21965927,found,
+2026-12-28T08:57:44Z,pubmed-titles,dissociative[ti] AND India[ti],en,,11 hits; titles viewed 34387515;40656030;30992613;39436451;19762410;39564335;9111849;31398684;16958940;31142926;2912272,found,
+2026-12-28T08:57:46Z,openalex,Toronto Blessing falling slain in the spirit survey percent resting in spirit,en,,79 hits; viewed W2268513382;W7127119303;W2607927299,found,
+2026-12-28T08:57:47Z,openalex,Garanty OR Haraldsson end of life experiences prevalence deathbed phenomena caregivers survey percent,en,,97797 hits; viewed W7205225599;W1527280192;W1605844349,found,
+2026-12-28T08:57:47Z,openalex,fever end of life last days of life prevalence symptoms,en,,71655 hits; viewed W4294683785;W2019215940;W4378388881,found,
+2026-12-28T08:57:49Z,pubmed-titles,end-of-life dreams[ti] AND visions[ti],en,,23 hits; titles viewed 35912689;37042410;31509062;36947427;36942582;40735782;31977259;41292346;32840117;41449738;24443170;42343105,found,
+2026-12-28T08:57:52Z,pubmed-titles,cognitive test OR dying patients AND predicted own time of death,en,,8 hits; titles viewed 42475469;39182590;30604421;40242735;36182774;12793935;9469200;34295285,found,
+2026-12-28T08:57:54Z,pubmed-titles,patients' predictions[ti] AND survival,en,,1 hits; titles viewed 9624023,found,
+2026-12-28T08:57:56Z,pubmed-titles,physicians' survival predictions[ti],en,,2 hits; titles viewed 12881260;9140271,found,
+2026-12-28T08:57:58Z,pubmed-titles,sudden cardiac death[ti] AND psychological stress AND earthquake,en,,2 hits; titles viewed 8552142;18019098,found,
+2026-12-28T08:58:00Z,pubmed-titles,nocebo[ti] AND death,en,,7 hits; titles viewed 31103487;9327467;34622766;42712213;36305792;2650014;2734096,found,
+2026-12-28T08:58:27Z,pubmed-abstract,"12881260,35912689,8552142,22988333,31914370,1293621",en,,6 records,found,
+2026-12-28T08:58:27Z,openalex,rainy days Saurashtra Kutch monsoon frequency district normal,en,,42 hits; viewed W4206818299;W3130546949;W2948755554;W1973445424;W3177531733,found,
+2026-12-28T08:59:08Z,openalex,Kothari Bordia Gupta eight-day pit burial yogi electrocardiogram,en,,0 hits; viewed ,no_result,searched_absent
+2026-12-28T08:59:09Z,openalex,Anand Chhina investigations on yogis claiming to stop their heart beats,en,,14 hits; viewed W2187158198;W2616348301;W2408686505,found,
+2026-12-28T08:59:10Z,pubmed-titles,Anand BK[au] AND heart,en,,8 hits; titles viewed 14006121;13501870;23168716;14903132;5511237;14159003;13142655;14420293,found,
+2026-12-28T08:59:12Z,pubmed-titles,Satyanarayanamurthi,en,,3 hits; titles viewed 13242836;13549038;13604305,found,
+2026-12-28T09:01:23Z,doi.org handle API + Crossref,batch resolve check of 96 DOIs,en,,96 resolve; not resolved: [],found,
+2026-12-28T09:01:39Z,pubmed-abstract,"13604305,29017886,27016684",en,,3 records,found,
+2026-12-28T09:01:52Z,page image (archive.org PDF p.229/236),https://archive.org/download/FM21-76Survival1957/FM21-76Survival1957.pdf,en,,FM 21-76 (1957) Fig.196 survival-time table citing Adolph 1947; par. 82 on water/food,read_part,"printed pp. 225, 232; Adolph itself not opened"
+2026-12-28T09:01:52Z,archive.org text,https://archive.org/download/b30796027,en,,"Reports on the epidemic cholera (Bombay 1819), preface pp. ii, x-xi and appendix postscript",read_part,keyword-located passages
+2026-12-28T09:01:52Z,archive.org text,https://archive.org/download/b21944052,en,,"Kennedy, Notes on the epidemic cholera (1846): Surat-Baroda 1819, Jambusar 1821, Baroda 1826",read_part,keyword-located passages
+2026-12-28T09:01:52Z,archive.org text,https://archive.org/download/b21909957,en,,"Macnamara, History of Asiatic Cholera (1876): Bantool exempt 1818; Surat August 1818",read_part,
+2026-12-28T09:01:52Z,archive.org text,https://archive.org/download/b21456203,en,,"Corbyn, Treatise on epidemic cholera (1832): month list of places 1818",read_part,
+2026-12-28T09:01:52Z,archive.org text,tebb1896.txt / tebb1905.txt (Tebb & Vollum),en,,Premature Burial 1896 pp.133-135; 1905 p.160,read_part,
