@@ -17,6 +17,7 @@ The work was done by one AI system on 28 December 2026. It is not peer reviewed,
 | B | Paper | [`06_paper/PAPER.md`](06_paper/PAPER.md), also `.html` and `.docx`; one-page [`BRIEF.md`](06_paper/BRIEF.md) |
 | C | Database | `03_database/evidence.sqlite`, `evidence.xlsx`, `evidence.json.gz`, and one CSV per table in `03_database/csv/` |
 | D | Census of repositories and manuscripts | [`02_census/`](02_census/), with `unread_material.csv` for what is not covered |
+| – | Everything so far in one text file, for a second reader | [`06_paper/ALL_FINDINGS.md`](06_paper/ALL_FINDINGS.md) |
 | E | 26 case dossiers | [`04_dossiers/README.md`](04_dossiers/README.md) |
 | F | Search log | [`01_log/`](01_log/): `SEARCH_LOG.csv` (all queries), `research_log.md`, `access_failures.csv`, `error_log.csv` |
 | G | Code and checks | `code/`, [`08_validation/VALIDATION.md`](08_validation/VALIDATION.md) |

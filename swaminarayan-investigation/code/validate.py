@@ -34,6 +34,8 @@ ck('paper: classes add up to all episodes',sum(n(f'c_a{i}') for i in range(5))!=
 ck('paper: proximity rows add up to all episodes',sum(n(f'b_p{i}') for i in range(1,6))+n('b_p67')!=len(E))
 t=open('06_paper/PAPER.md',encoding='utf8').read();ck('paper: no placeholder left',re.findall(r'{{\w+}}',t))
 al=t+open('06_paper/CLAIM_TABLE.md',encoding='utf8').read()+''.join(open('04_dossiers/'+f,encoding='utf8').read() for f in os.listdir('04_dossiers') if f.endswith('.md'))
+hf=open('06_paper/ALL_FINDINGS.md',encoding='utf8').read()
+ck('all-findings file is current: numbers, every case, every claim, every outside record',[k for k in [f"{V['att']} reports; {V['ev_s']} episodes"]+[f'## {x}.' for x in ids('adjudications')]+sorted(set(re.findall(r'\| (C\d\d) \|',open('06_paper/CLAIM_TABLE.md',encoding='utf8').read())))+[f'**{x}**' for x in ids('external_records')] if k not in hf])
 ck('paper, claims and dossiers: every EXT number exists',sorted(set(re.findall(r'\bEXTN?\d{3}\b',al))-ids('external_records')))
 ck('paper, claims and dossiers: every D number exists',sorted(set(re.findall(r'\bD\d\d\b',al))-ids('adjudications')))
 bf=open('06_paper/BRIEF.md',encoding='utf8').read();rm=open('README.md',encoding='utf8').read()

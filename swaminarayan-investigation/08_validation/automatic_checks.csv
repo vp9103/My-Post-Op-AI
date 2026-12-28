@@ -43,9 +43,10 @@ paper: agent counts add up to all episodes,ok,
 paper: classes add up to all episodes,ok,
 paper: proximity rows add up to all episodes,ok,
 paper: no placeholder left,ok,
+"all-findings file is current: numbers, every case, every claim, every outside record",ok,
 "paper, claims and dossiers: every EXT number exists",ok,
 "paper, claims and dossiers: every D number exists",ok,
 brief and README carry the current numbers,ok,
 no excluded modern report is counted,ok,165 excluded
-no local path and no private e-mail address in text files,ok,356 files; two published temple addresses allowed
-files named in the documents exist,ok,143 mentions
+no local path and no private e-mail address in text files,ok,357 files; two published temple addresses allowed
+files named in the documents exist,ok,165 mentions

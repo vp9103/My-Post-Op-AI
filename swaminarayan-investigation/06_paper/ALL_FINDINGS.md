@@ -1,0 +1,2738 @@
+# Reported supernatural acts of Swaminarayan (1781-1830): all findings so far
+
+28 December 2026. Work in progress. This one file holds the whole state of an investigation carried out by an AI system. Nothing in it has been checked by a human expert, and a second AI reading it is not peer review.
+
+**Everything behind it** (every report, quotation, search and script) is public: https://github.com/vp9103/My-Post-Op-AI/tree/claude/gallant-galileo-3pgn7g/swaminarayan-investigation
+
+## How to use this file
+
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 26 cases in full; the later parts are lists to look things up in.
+
+1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
+2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
+3. Give for each new finding the exact link, the page or verse, the original words and a translation. Say which documents you opened and which you know only from memory or from someone else's citation. Never invent a page, a quotation or a shelf mark.
+4. Keep three questions apart: did something happen, was it extraordinary, and does it break a named principle of nature.
+5. An unexplained report is not a proven wonder. A silent record is not a refutation.
+6. Do not send letters or requests to anyone without the owner's consent.
+
+**Where a second reader can add most:**
+
+| Task | Why |
+|---|---|
+| Find a paper of the time: letters, court or temple daybooks, newspapers of 1820-1835 (Bombay Courier, Bombay Gazette, Bombay Samachar), agency records | One dated outside note could change a case. None has been found |
+| Attack the strongest cases: D05 sweet water, D19 trances with a physician, D23 light at Jetalpur, D21 announced deaths | They carry the answer |
+| Check the translations of the quoted Gujarati and Sanskrit | The machine check proves that the words are in the text, not that they were understood rightly |
+| Test the independence claims in D04, D18 and D25 | The conclusions there rest on who copied whom |
+| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Kutch Lila, Aksharanand's talks, songs of Muktanand. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
+| Look for reports that failed, or that a participant told without the wonder | They weigh as much as successes |
+
+**A form that can be merged back:** `case or report id | your finding | exact quotation in the original | translation | link and page | opened by you: yes/no | does it raise, lower or not change the judgment | why`.
+
+## Codes used throughout
+
+* **What a report claims:** A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation; A4 a public outcome that would conflict with known limits if it happened as told.
+* **How the author knew:** P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
+* **Six conditions for a demonstrated act:** 1 occurrence; 2 critical observation; 3 observer; 4 timing and provenance; 5 alternatives; 6 principle. All six must be met. *Undetermined* means that the record is silent.
+* **Dates:** V.S. is the Vikram Samvat year. Work codes such as BC or HCS are explained in Part 8.
+* **Numbers:** 31 works read in full; 28 of them hold reports that count. 3,071 reports; 2,180 episodes if doubtful duplicates are joined, 2,316 if they are kept apart.
+
+# Part 1. The short answer
+
+**Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
+
+**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,071 reports of 2,180 to 2,316 episodes. In 38 of the 1,108 episodes with a public or physical claim, a writer was there or saw a trace.
+
+| Strongest cases | Why strong | What is missing |
+|---|---|---|
+| Salt water turned sweet (D05) | Told by the man who drank | The same water tasted by two people. Fresh water was known on that crossing |
+| Trances with no pulse (D19) | At least eight works; in one a physician examines the man | Breath, heartbeat, duration. Three texts say that drawing in pulse and breath was taught |
+| Light over Jetalpur, 14 April 1826 (D23) | Dated to the hour, seen by an assembly, and told plainly by a second monk; but the discourse is outside the common collection and was written down from memory | A sighting from another place. A meteor that breaks up looks like this |
+| Followers who named their day of death (D21) | More than twenty reports, three told in detail | A note older than the death. Illness is mentioned in all three; some predictions failed |
+
+**Weaker than usually told.** Akha and Piplana at once (D04): two books by monks near him share whole verses here and part only on this point. One has him in both houses at the same moment, the other has him go to one and then the other on the same day. So one author changed the text. The villages are about 2.8 km apart, and nobody present is quoted. Ardeshar's dream (D14): British records put his appointment three years before the visit after which the dream is placed. The death (D18): prepared for with composure, but followers also describe months of illness, and the washing and burning of a body that one text says vanished in light. A disciple writes that three monks at the bedside saw heavenly cars; none of them is known to say so himself.
+
+**How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed.
+
+**In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
+
+**Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
+
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 19 bodies of material remain unread or partly read; see Part 9.
+
+# Part 2. The paper
+
+### Abstract
+
+**Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
+
+**Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1822 on were searched. No manuscript was handled, and no archive was visited.
+
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-six cases were examined against six conditions fixed beforehand.
+
+**Results.** The works contain 3,071 reports of 2,180 to 2,316 distinct episodes. About half (1,108) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 19 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+
+### 1. The question, and what would answer it
+
+The question is whether he performed at least one act that would force a substantial revision of what is held to be physically or biologically possible. Two others are left aside: whether he existed, which is certain, and whether he was God, which no result here can decide.
+
+Two errors had to be avoided. One is to treat a supernatural act as impossible and explain every report away. The other is to treat whatever is unexplained as supernatural. Both replace evidence with a prior opinion.
+
+A violation is called *demonstrated* only if a case meets six conditions:
+
+1. **Occurrence.** The occasion itself is at least probable.
+2. **Critical observation.** Someone made, and the record keeps, the observation that separates the wonder from an ordinary event: hours compared at both places, the box inspected before, the same water tasted by another.
+3. **Observer.** That observation goes back to a named person placed to make it.
+4. **Date and text.** It was written down soon enough, or for a prediction before the outcome, in a text whose date and wording are secure.
+5. **Alternatives.** Each ordinary explanation with real support predicts something that the record contradicts.
+6. **Principle.** The principle broken can be named.
+
+If a case misses a condition because the record is silent, it is *undetermined*. It has not been refuted.
+
+What would have changed the answer was also written down beforehand. Towards an act beyond nature: a dated prediction older than its outcome, an outsider's own note of the decisive observation, two independent accounts with times, a physician's notes of irreversible death followed by life. Away from it: an earlier version without the wonder, a common source behind accounts that seem separate, a participant who leaves the wonder out.
+
+### 2. Methods
+
+**What could be reached.** Public web search, the Internet Archive, open library catalogues, PubMed and Consensus. Works were read in Gujarati, Sanskrit, Braj or Hindi, and English; colonial records in English; some Marathi. No subscription archive, no reading room, no authenticated manuscript image of the main works. `01_log/CAPABILITIES.md` separates catalogue, searchable text, page image and physical access.
+
+**Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
+
+**Reading.** Works were read continuously, not by keyword. Each of 2,272 chapters, discourses or page blocks has an entry, including 1,310 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,163 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+
+**Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
+
+**Duplicates.** Under the strict rule, reports are one episode if they share the main person or the place and the same core events. Under the permissive rule all three must agree. The strict count is a lower bound and the permissive an upper bound. Likely pairs were found by a scoring program, grouped by a smaller model and reviewed across groups. Against 120 pairs labelled by hand, joined pairs were right in 98% of cases, and 93% of true pairs were joined.
+
+**Independence.** Two accounts count as independent only with positive evidence. Common membership is not evidence of copying, and lack of evidence of copying is not proof of independence. "Unknown" is the default.
+
+**Second reading.** Fifty-nine reports drawn at random (seed recorded) were coded again by a second reader who saw the original wording and not the first codes. The two agreed on the kind of claim in 52 of 59 (kappa 0.84) and on whether the author was present or saw a trace in 59 of 59. They agreed less on how an absent author knew (46 of 59, kappa 0.42). The second reader placed 14 reports in class A4 against 18. These are internal checks by the same kind of system, not independent review.
+
+### 3. The sources (Q1, Q3)
+
+#### 3.1 What exists
+
+The discoverable material has four layers.
+
+1. **Works of people who knew him, finished by about 1848.** The oldest dated text found is the *Satsang Shiromani* of Muktanand (Samvat 1875, July 1818 or July 1819); his *Dharmakhyan* followed in August 1828 or August 1829. The Vachanamrut, dated discourses of 1819–1829 written down by senior monks. The Bhaktachintamani of Nishkulanand, whose colophon falls on a Thursday that fits 30 September 1830. The Satsangijivan of Shatanand, finished within a year of the death by its own account. Shorter poems of Nishkulanand. The Lilachintamani of Lakshmiram Shastri also belongs here in part: its colophon says it was written from 10 January 1826.
+2. **Works of the next half century, mostly by younger people who had known him or his companions.** Haricharitramrut Sagar, Harililakalpataru, and the talks and recollections of Gopalanand, Adbhutanand, Prasadanand, Nirgundas, Ramji Sheth and others.
+3. **Later retellings,** down to the twentieth century.
+4. **Outside records,** beginning in January 1822.
+
+Two manuscripts not mentioned in any printed work read are listed at the B.J. Institute, Ahmedabad: a *Haricharitamrita* by one Krishnananda (accession 908) and an anonymous *Sahajananda Svami Katha* (accession 1080). They are the clearest hint that an unread voice may survive.
+
+#### 3.2 What was read
+
+| Work | Author | Written | Units read | Units with no report | Reports |
+|---|---|---|---|---|---|
+| Satsang Shiromani (SS) | Muktanand Swami | VS 1875, Monday, 4th of Ashadh (July 1818 or July 1819) | 24 page blocks | 23 | 3 |
+| Vachanamrut (VA) | talks of Swaminarayan set down by four monks | discourses dated 1819-1829; earliest dated copy reported 1832 | 274 discourses | 258 | 18 |
+| Vivek Chintamani and Panchratna (MV) | Muktanand Swami | Panchratna VS 1878, Shravan sud 2 (1821 or 1822); Vivek Chintamani VS 1882, Thursday, 11th of a dark half (probably 1 Jun 1826) | 70 page blocks | 70 | 0 |
+| Lilachintamani (LC) | Lakshmiram Shambhuram | from VS 1882 on; finish date uncertain | 34 page blocks | 6 | 74 |
+| Avatar Chintamani (AC) | Nishkulanand Swami | undated; within the author's lifetime | 1 poem | 1 | 0 |
+| Hari Smruti (HS) | Nishkulanand Swami | undated; within the author's lifetime | 7 chapters | 6 | 13 |
+| Hari Vicharan (HV) | Nishkulanand Swami | undated; within the author's lifetime | 8 chapters | 6 | 2 |
+| Premanand's minor works (PM) | Premanand Swami | undated; within the author's lifetime | 17 page blocks | 15 | 0 |
+| Dharmakhyan (DH) | Muktanand Swami | VS 1885, Shravan sud 3 (13 Aug 1828 or 2 Aug 1829) | 165 page blocks | 147 | 19 |
+| Satsangijivan (SJ) | Shatanand Muni | by 1829-31 (text says it was finished within a year of the death) | 328 chapters | 260 | 119 |
+| Bhaktachintamani (BC) | Nishkulanand Swami | VS 1887 (1830) | 164 chapters | 87 | 278 |
+| Bhayatmanand Swami-ni Vato (BY) | Bhayatmanand (Bhai Atmanand) Swami | undated; after June 1830 (tells the death) and, by the editors, before the author died in Samvat 1914 (1857-58) | 16 page blocks | 2 | 47 |
+| Haridigvijay (HD) | Nityanand Swami | between February and June 1830 by its own account; between 1830 and 1851 by HCS 12.2.7-8 | 53 page blocks | 19 | 75 |
+| Gopalanand Swami's talks (GV) | talks of Gopalanand set down by Chaitanyanand and others | talks before 1852; first printed 1904 | 17 page blocks | 7 | 26 |
+| Purushottam Prakash (PP) | Nishkulanand Swami | 1831-46 | 55 chapters | 51 | 6 |
+| Shukanand volume (SK) | Shukanand Swami and later hands | undated; one work VS 1912 (1855) | 16 page blocks | 7 | 37 |
+| Vidhatranand's tracts (VD) | Vidhatranand Swami | undated; tells the death in 1830; its author died, by the modern life sketch, in Samvat 1907 (1850-51) | 7 page blocks | 1 | 37 |
+| Harililamrut (prose) (BH) | Bhumanand Swami | before about 1883; copy dated 29 July 1885 | 24 page blocks | 3 | 92 |
+| Gadhpur Lila (GP) | Paramchaitanyanand Swami (identity inferred by editors) | undated, mid 19th century | 27 page blocks | 2 | 223 |
+| Maharajni Lila (GL) | ascribed to Gopalanand Swami; narrator unnamed | undated; after about 1843 | 15 page blocks | 1 | 65 |
+| Swamini Vato (SV) | talks of Gunatitanand Swami set down by hearers | talks, 1840s-1860s | 28 page blocks | 7 | 77 |
+| Achintyanand's works (AN) | Achintyanand Brahmachari | undated | 14 page blocks | 6 | 1 |
+| Harikrishna-Narayan-Charitramrut (HK) | Premanand Swami | VS 1911 (20 Nov 1854) | 41 page blocks | 17 | 40 |
+| Harililakalpataru (HLK) | Achintyanand Brahmachari for Acharya Raghuvirji | 28 Nov 1855 - 17 Nov 1858 | 164 chapters | 37 | 373 |
+| Haricharitramrut Sagar (HCS) | Adharanand (Siddhanand) Swami | begun VS 1914, 13 years or more | 517 page blocks | 238 | 482 |
+| Haricharitra Chintamani (HC) | Vasudevcharandas (Gumanji of Kauka) | about 1870 | 22 page blocks | 14 | 20 |
+| Adbhutanand Swami's talks (AV) | talks of Adbhutanand set down by Ghanshyamcharandas and rewritten by Harijivandas | heard about 1878-83; printed 1970s | 35 page blocks | 4 | 178 |
+| Monji Bhagat's talks (MJ) | Monji Bhagat | by order of Acharya Viharilalji (held office about 1879-1899) | 9 page blocks | 2 | 38 |
+| Lilacharitra talks (RJ) | Ramji Sheth of Memka | dictated in old age, one passage VS 1945 or later | 16 page blocks | 2 | 196 |
+| Vicharan Lilamrut (VC) | Prasadanand Swami | VS 1936 (May 1880); author about 80 | 77 page blocks | 9 | 233 |
+| Nirgundas Swami's talks (NG) | talks of Nirgundas Swami | VS 1941 (1885) | 27 page blocks | 2 | 299 |
+
+Each work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters.
+
+Not read, or searched by keyword only: 19 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+
+#### 3.3 Limits of the texts
+
+- **Most of what was read comes through one publisher.** 2,003 of 3,071 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,437 of 2,180 episodes are known here only from these editions.
+- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 165 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
+- **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
+- **The discourses were written down from memory.** The Satsangijivan says that Muktanand and other monks wrote them "after recalling them", 262 in number (5.68.79–80). The printed edition of 1877 closes with a note that four monks, Muktanand, Gopalanand, Nityanand and Shukanand, wrote them down "as they heard them and according to their understanding", and it counts the same 262, place by place. Both were checked on page images. Neither says how soon the writing followed. The twelve texts outside that number, among them the one with the light at Jetalpur, are less securely dated than the rest.
+- **The Bhaktachintamani is stable in print.** Its web text was compared with a printing of 1924. No couplet is missing or added on either side as far as the scan can be read; the machine read 8,413 of 8,527. No manuscript was compared, so changes before printing remain possible.
+- **Books of the same years can disagree on the wonder itself.** See section 4.3 on Akha and Piplana and on his death.
+
+### 4. Results
+
+#### 4.1 How many episodes, and whose (Q2)
+
+| | Strict rule (lower bound) | Permissive rule (upper bound) |
+|---|---|---|
+| Distinct episodes | 2,180 | 2,316 |
+| Acts credited to Swaminarayan | 1,706 | 1,816 |
+| Acts credited to disciples | 201 | 212 |
+| Experiences credited to his influence | 136 | 139 |
+| Other beings or persons | 137 | 149 |
+
+These are episodes tied to a person or an occasion. A further 697 general statements ("thousands went into trance") are kept apart. 1,759 episodes (81%) are told by one work only, 421 by two or more, and 160 by three or more.
+
+In the earliest work that tells each episode, 715 are private experiences, 377 claims of knowledge, 496 public events within natural variation, 561 claims that would conflict with known limits, and 31 no wonder at all.
+
+#### 4.2 Who saw it (Q4)
+
+| Best connection between author and event | Episodes |
+|---|---|
+| Author took part or was present | 92 |
+| Author saw an object or trace | 1 |
+| Author names an informant | 159 |
+| Speech and acts told, source not said | 1,725 |
+| Crowd | 160 |
+| Repeats an older work, or unknown | 43 |
+
+1,573 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+
+| Demand | Episodes left |
+|---|---|
+| All episodes, strict rule | 2,180 |
+| Something public or physical is claimed (A3 or A4) | 1,108 |
+| … by an author who was there or saw a trace | 38 |
+| … and it would conflict with known limits (A4) | 11 |
+| … and the work was finished by about 1848 | 2 |
+
+The eleven that reach the fourth step were each opened and read again:
+
+| Report | What the author says | What it can show |
+|---|---|---|
+| Salt water sweet to drink (D05), Nishkulanand | He drank and it was sweet; later it was salt | The strongest case. No common sample and no second taster |
+| Ship lifted from the sea (D24), Lakshmiram | He saw figures lift and empty it | One frightened man praying to the person he then saw; for the crew he claims only a light |
+| Rosary given at night to a dying woman (BC 138) | He has seen the rosary | An object proves that it exists, not how it came |
+| Moon and stars stood still at the Panchala dance (LC p. 471) | "I was in that dance circle" | Three other versions leave this out or place it in trance |
+| Spring came in bodily form (HCS 28.91) | "I saw with my own eyes" | It stands in a song scene; the "I" may be the author's or the singer's |
+| Krishna seen with eight queens at Mangrol (AV p. 120) | "I too had come" | The words are an insertion in brackets; two other versions have a vision |
+| His passing in a celestial car (HLK 10.46) | "I was near" | The speaker is Shukanand, but the book was written in 1855–58 under another man's name; it adds that nobody saw him go |
+| Fire and spells of Gajakarna failed (LC pp. 647–656) | He tells it as one who was there | A rival's failure needs no wonder |
+| A rival's tree that rained milk (LC pp. 430–432) | He was sent to test it | He reports that the rival could not produce it |
+| Ghosts weeping in Darya Khan's tomb (AV p. 157) | He was one of 150 monks who lodged there | He does not say what he himself saw; two other versions tell a different scene |
+| A jujube fruit of a maund (AV p. 292) | He ate a share of it | He does not say that he saw it whole or weighed it |
+
+Below that step stand 27 events of a public or physical kind that would break no known limit if they happened just as told, and 23 claims of knowledge, each reported by someone who was there. All are listed in `05_analysis/cumulative/first_person_reports.csv` and were read again. Some are good testimony. Prasadanand was at work in the well when the frames fell just after he and the others had come out (*Vicharan Lilamrut* 2, pp. 286–288), and he was soaked by the rain that came as they rode. Lakshmiram was in the room when he said that the forger Gebi "will flee this very night", and Gebi did; the same page gives the reason, that Gebi's friends had warned him of arrest (p. 302). The assembly at Jetalpur saw a light divide into three (D23). None of them records a warning, count or test that would separate a wonder from good judgement, recovery or chance.
+
+#### 4.3 The cases examined
+
+| Case | Occasion | The wonder | Missing observation |
+|---|---|---|---|
+| D01 Mass samadhi at Ahmedabad, tested by pulse, fire and blade | probable event | unexplained observation as described | A named examiner, breathing tested, duration, wounds described |
+| D02 Muktanand's doubt and the trance of Santdas | probable event | uncertain report | The test in Muktanand's own words |
+| D03 Ladkibai cries out "I am burning" | probable event | private experience | (no physical wonder claimed) |
+| D04 Simultaneous presence at Akha and Piplana | probable event | uncertain report | The hour at both places by one clock |
+| D05 Salt water in the Rann tastes sweet | probable event | unexplained observation in the first-person account | One sample tasted by two people, or twice at one spot |
+| D06 Shobharam Shastri's son | probable event | uncertain report | Who felt for pulse and breath, and for how long |
+| D07 Sachchidanand without breath for three days | probable event | unexplained observation as described | Any observer of the breathing |
+| D08 Pranvallabh on the funeral pyre | uncertain report | uncertain report | A test of death |
+| D09 Poisoned monks and followers who recovered | probable event for hostility and tainted alms | uncertain report | Substance, dose and an unaffected witness |
+| D10 Jivram's rescue at sea and foretold return | uncertain report | uncertain report | A record of the prediction before the return |
+| D11 Kala's red-hot iron ordeal over his land | uncertain report | uncertain report | The hands on the next day, the heat and the time of contact |
+| D12 The epidemic at Mandavdhar | uncertain report | uncertain report | Dates and numbers of deaths |
+| D13 Umaiyabai's promise of rain at Vadodara | uncertain report | uncertain report | A hearer outside the family, and the state of the sky |
+| D14 Ardeshar's dream and appointment at Surat | probable event | uncertain report | A date that fits the appointment |
+| D15 Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries | uncertain report | uncertain report | A full search before the trance, a watch during it |
+| D16 Jamunabai's food offering | uncertain report | uncertain report | Someone watching the plate |
+| D17 The Holi at Dhuva and other public appearances | uncertain report | uncertain report | An outside witness; the place where he was at that hour |
+| D18 His death at Gadhada on 1 June 1830 | established fact | contradicted | An examination; a physician's notes |
+| D19 'This man has no pulse': the examined trances | probable event | unexplained observation | Heart sounds, breath, duration |
+| D20 Burning coals on people in trance | probable event | uncertain report | The skin afterwards |
+| D21 Followers who announced the day of their death | probable event | unexplained observation | A dated note made before a death |
+| D22 The unlettered Brahmin of Umreth recites the Vedas | probable event | uncertain report | A check of what the man already knew |
+| D23 The ball of light over Jetalpur, 14 April 1826 | probable event | unexplained observation | A second place of observation |
+| D24 Lakshmiram's ship: 'that Shastri saw it' | probable event | uncertain report | Another witness on board |
+| D25 Rain at Kalatalav and Sarangpur: one memoir, two retellings | probable event | uncertain report | Date, season, length of the dry spell, and the times it did not rain |
+| D26 Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date' | uncertain report | uncertain report | The dated note itself, and when the messenger spoke |
+
+All 26 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+
+**Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
+
+**Muktanand and Santdas (D02).** Muktanand, the senior disciple, objected openly to the trances and is said to have felt Santdas's hands and feet and found no pulse. Swaminarayan chose the subject, a man already known for trances. In the older telling the test did not settle the matter: Muktanand gave way after a vision of his own. What does Muktanand himself say? His *Dharmakhyan*, finished in Swaminarayan's lifetime and read here in full, is a long testimony for the trances: pulse and breath stop, bodies are still as wood and stone, and this comes "only by the grace of Shri Hari; there is no strength of practice in it" (100). It names no subject and no examiner, and it does not say "I saw". It is silent on his own doubt, on Santdas and on any test. And it reports, as the Satsangijivan (2.8) does in closely parallel words, that Swaminarayan taught some followers to contract and release pulse and breath at will and had them practise it (108). So the best-known sceptic did become a convinced witness. The test that is said to have convinced him rests on others.
+
+**Ladkibai (D03).** Swaminarayan himself tells this in a discourse dated 23 December 1819, as something recent: a woman in trance saw a very great light, screamed and said that she was burning. The date is that of the talk; the trance is undated. He offers it as a lesson, not as a wonder. No burn or test is mentioned. The memoirist, who was visiting, tells of a contest with a woman of that name: she sets about leaving her body "by hatha yoga", drawing in pulse and breath, and he holds her back. To both of them it was something a person can attempt.
+
+**Shobharam's son (D06).** The author says that the father told him this and that he wrote it down then. That is rare in these books. The father told of a pulse that broke and of breath that did not remain, until Swaminarayan appeared and left the boy to the family. Nobody says who felt the pulse or for how long. A second version has the boy with his breath "at the throat", laid out as the dying are, and not dead. Grave illness and recovery are probable; a return from death is not shown.
+
+**Akha and Piplana (D04).** Two Sanskrit books by monks close to him disagree. Nityanand's *Haridigvijay* (27.51–62) says that he entered the houses of Narsinh at Piplana and Narayan at Akha at the same moment, and left both villages at the same moment. Its closing verses say that it was written at Gadhada beside him, by his order, and that he heard it and rewarded the author (49.63–69). If that is right, the claim was in writing before June 1830 with his knowledge. The Satsangijivan (2.9.4–5), finished within a year of his death, says that he went first to Akha and then "on that very day" to Piplana. Both were checked on page images. They are not two witnesses. The hosts, the nine villagers and the heap of money stand in the same verses in both, and only the verses about his movements differ. So one author changed what the other had written, or what both had before them (`05_analysis/hd_sj_parallels.md`). The same thing happens in the next journey: the *Haridigvijay* (33.14) has him enter Vadnagar and Visnagar, about 13 km apart, "at the same time", and the Satsangijivan (2.41) has the same names and dishes without it. The direction of the change is not proved. The wonder rests on one author, who tells it twice. The villages are about 2.8 km apart. The *Haridigvijay* scene follows a famous one of the Bhagavata Purana, as its own editors note, and it quotes nobody and gives no hour. The story grows in later works. Four accounts by contemporaries or an attendant tell the visits with no doubling. No named person says "I was with him here at the hour when another was with him there".
+
+**The sweet water (D05).** The writer of the Bhaktachintamani (1830) is the thirsty man himself. At dusk by the salt waste he collapsed, close to death from thirst; told to drink, he objected that the water was salt, trusted, drank, and found it like the Ganges. His two accounts differ. In chapter 55 he stays behind, tastes again and finds salt; chapter 134 says only that the water "became as it had been". Both passages read the same in the printing of 1924 (page images checked). Six later tellings disagree about who was thirsty and who tasted. Two of them put a natural explanation into Swaminarayan's own mouth: a vein of fresh water that comes and goes. British surveyors describe river floods that push the salt water off this crossing (EXT045) and a spring at the head of the Gulf that "keeps its sweetness though overflowed by the sea" (EXT046). What is missing is one sample tasted by two people, or twice at the same spot within a short time.
+
+**Sachchidanand (D07) and Pranvallabh (D08).** The first was known for long trances, and he was taken for dead at least once. "Three days without breath" is one line without an observer; in the fullest reminiscence he lies in trance for three days with a companion beside him, and nothing is said of absent breath. The second sickened in an epidemic, stirred on the stacked wood, spoke, led a chant and then died. Nobody records a test of death.
+
+**The light at Jetalpur (D23).** The only wonder told inside a dated discourse as happening there and then, at about half past ten on the night of 14 April 1826: a large ball of light appeared, became three, stood over the mansion for a little while and vanished, and everyone asked what it was. A meteor that breaks up looks like this, and catalogues of the time list several over India. None is listed for India that night. He said that they were three gods. The Satsangijivan says that the discourses were written down from memory, and counts 262; this one is outside that number, so when it was written is not known. The memoirist, without giving a year, tells of one light that came down, became three and vanished into the tree above the monks' lodging, while "everyone saw it coming"; he has the same answer and no figures. That makes the sighting itself more secure. Some thirty years later the Harililakalpataru has three flying chariots with crowned gods who bow and scatter flowers.
+
+**His death (D18).** Tuesday 1 June 1830 at Gadhada is certain. The two closest poems describe a composed, chosen departure in meditation. Yet Nishkulanand says that he had fallen ill five months earlier, and an account placed in the mouth of an attendant tells of refused food, a painful abscess, a body gone cold and an emergency pill. Four things must be kept apart. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour is claimed, not shown. So is bodily control over dying. The Satsangijivan adds that he vanished in light, and this is contradicted: the scene follows the departure of Krishna in the Bhagavata Purana (11.31), in one verse almost word for word, and the Bhaktachintamani describes the washing, the procession and the burning of the body. The memoirist saw him alive on his cot the day before, and tells of the litter and the rites. He also tells of a light one night on the road that sky and earth could not hold, and of his thought that Maharaj had died. But he had not: the monk found him living. A later book leaves that out and makes the light the sign of the death.
+
+**Announced deaths (D21).** More than twenty followers are said to have named the day of their death. The best case is Panbai of Memka, told by her son, who heard her say it three days before. In the three cases told most fully, fever or illness is mentioned too. The corpus also keeps misses: one advertised death did not come, and one man named noon and died at dawn. No announcement was found in a paper written before a death.
+
+**A note said to be older than the news (D26).** While Swaminarayan was at Dharampur early in 1816, the monk Sachchidanand is said to have described the visit from Gadhada, some 230 km away. A book finished in 1880 has the household say, "we have written it with weekday and date". The poem of 1830 and an eyewitness of the visit confirm the things he is said to have told: the elephant, the crown and the offered kingdom. So he told true things; the question is when. The note has not been found, and nobody in the story opens it. A messenger had come back to the same house before the festival, and a letter came ahead of the travellers. This is one of only two reports in the corpus that claim a note made before the news. Either note, if it survives, would be worth more than any further retelling.
+
+**Trances examined (D19) and coals (D20).** At least eight works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. The memoirist has Jain laymen at Jetalpur feel a monk's pulse, look for his breath and find neither. He adds elsewhere that countless people lost their breath at the sight of Swaminarayan, "but seeing it, nobody became a follower". Three disciples write that Swaminarayan taught followers to draw in pulse and breath at will: Muktanand (*Dharmakhyan* 108–109), the Satsangijivan (2.8.36–44) and Premanand in 1854 (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). The *Haridigvijay* (27.34–44) has it too. The first two and the *Haridigvijay* depend on one another. All credit the trances to grace. These are still statements, from within, that the state could be taught and practised, and that in it a cut or a burn was not felt. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
+
+**The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
+
+#### 4.4 What outside records confirm (Q5)
+
+49 outside records were entered, and 25 searches that found nothing are listed with their kind.
+
+- **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
+- **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
+- **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
+- **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
+
+Of 68 traces that a case should have left, 27 were searched for and not found, 19 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+
+### 5. Explanations and cumulative weight (Q6, Q7)
+
+#### 5.1 Ordinary explanations with positive support
+
+| Reported | Ordinary mechanism | What it cannot explain |
+|---|---|---|
+| Trance with no pulse or breath | In recorded samadhi of about 30 minutes, an examiner felt no pulse and heard no heart sounds while the ECG was normal; breathing fell below 5% of its resting depth (Dutt 2025). Trained people miss a real pulse often: 45% did so in one study (Eberle 1996). | Hours of proven arrest |
+| Many at once in trance | A fifth of the pupils of a school at Sringeri fell into trance-like states at prayer; it could be set off by suggestion (Chandrashekar 1982). | Knowledge brought back from trance |
+| No pain from coals or blades | Surgery under mesmeric trance in India in the 1840s (Esdaile) | Skin that does not burn |
+| Return from apparent death | Cholera, snakebite, opium and long faints can pass for death; reports of 1819 describe a pulse not to be felt | Return after decay has begun |
+| Rain as promised | In a dry spell of the monsoon, rain falls within a week in about half of all cases in Kathiawar | Rain on a named day in the dry months |
+| Death on a named day | Fasting, illness and intent; a person's own sense of nearing death carries information | A healthy person who takes no step and dies on a day fixed in writing |
+| Figures seen in mortal danger | Shipwreck survivors and lone sailors report helpers (Suedfeld and Mocellin 1987) | The same figures seen by others |
+
+A mechanism shown elsewhere proves that something is possible. It does not prove what happened in 1805. Some objections are weaker than they sound. There is no evidence in what was read of drugs given to produce trance, and hostile charges of trickery name no witness. "Mass hysteria" and "legend" explain nothing by themselves and are not used here.
+
+#### 5.2 Why the reports cannot be multiplied
+
+Two thousand reports are not two thousand trials. The three largest works supply 37.6% of all reports. 1,821 of 2,180 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 56 of 114 links between accounts are unknown, 57 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+
+#### 5.3 Do stories grow?
+
+For the 160 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
+
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 337 episodes, 52 move up, 63 move down and 222 stay. Only when the strongest of all later versions is taken do more go up (62) than down (47). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+
+**One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. It shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
+
+The same memoirist says near his end why he tells so few wonders: "we have not written of wonders"; a human body made from a drop is wonder enough (scan p. 302). Several stories that he tells plainly are wonders elsewhere. At Jetalpur the ghee runs to half a jar and carts arrive with more; in later books empty skins give ghee. In the raid at Gadhada one gun misfires and burns one man's beard; in another book thousands die.
+
+#### 5.4 Selection and failures
+
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 541 notes of doubt, 423 of accusation, 353 of failure, 439 of illness and 226 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+
+#### 5.5 Could the whole be stronger than its parts?
+
+It could. Many weak but independent signals pointing one way can add up to a strong one. For that, the reports would have to be at least partly independent, they would have to say more than an ordinary world would produce, and one would need some idea of how often such stories arise around revered teachers without a wonder.
+
+The first is not shown. The third can be tested, and it weakens the case: the same kinds of story surround other figures, including some for whom the wonder was disproved (section 7). For one element the whole does add up. Trances around him are attested by many followers, by opponents, by a newspaper of 1822 and by later observers. That they occurred should be accepted.
+
+A Bayesian figure is not given. The answer would be set by three numbers nobody knows: the prior probability of a supernatural act, the rate at which sincere communities produce such reports without one, and the correlation among authors. Reasonable values lead anywhere from a negligible change to a large one. A number would only hide this. What can be said is the direction: the material raises the probability that unusual states of consciousness and strong personal influence were at work. For a break in physical law it adds little, because in each case the ordinary and the extraordinary account predict nearly the same text.
+
+#### 5.6 The predictions made beforehand
+
+| | Prediction | Result |
+|---|---|---|
+| T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
+| T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: 71% |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 52 up and 63 down on the coarse scale |
+| T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
+| T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,180 (4.2%) |
+| T7 | No prediction survives in a record written before the outcome | Held in what was read |
+
+T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
+
+### 6. Was a specific principle violated? (Q8)
+
+Several claims name a principle clearly enough: one body in two places, matter without a source, salt separated from water without work, life after irreversible death. For none does the record contain the observation needed:
+
+- **Two places:** the hour at each place by one clock, and people who saw him at both and compared notes at once.
+- **Sweetened water:** one vessel tasted by several people before and after.
+- **Revival:** signs of decay, or hours of proven arrest.
+- **Matter from nothing:** the person and container searched beforehand, and the thing weighed.
+- **Prediction:** a paper dated before the event, with enough detail that chance is no answer.
+
+So no violation is demonstrated.
+
+### 7. Comparison with other figures (Q9)
+
+Thirty-five cases of other figures were put to the same six conditions: Ramakrishna, Shirdi Sai Baba, Sathya Sai Baba, Joseph Smith and Bahá'u'lláh as requested, and Joseph of Cupertino, the convulsionaries of Saint-Médard, Haridas the fakir, D. D. Home, Eusapia Palladino, Padre Pio and Therese Neumann by a rule fixed beforehand. None passes all six. Of 23 cases that claim something beyond known limits, 21 fail on ordinary alternatives. Two fail no condition outright, though each leaves some open: a ring stone that vanished before the researcher Osis in 1974, and Home's accordion and balance before Crookes in 1871.
+
+Within this sample, and only there:
+
+- Swaminarayan's life is well documented for a rural teacher of his time, but far less so than Joseph Smith's or Sathya Sai Baba's.
+- His record holds more wonder reports than could be counted for most of the others. This partly reflects how fully it was searched.
+- For the physical claims, others had what his record lacks: investigators, signed certificates, measurements. These also exposed errors.
+- Trance is as well attested for him as for Ramakrishna.
+
+A worldwide ranking cannot be supported. The sample was chosen for a purpose, the records were made under different conditions, and Muslim wonder-workers of India in particular were searched only once.
+
+### 8. The two strongest arguments
+
+**For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
+
+**Against.** In 2,272 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+
+The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
+
+### 9. What would change this judgment
+
+| Rank | Material | Holder | Which way it could move the answer |
+|---|---|---|---|
+| 1 | Any dated paper that states a prediction, a trance test or a double appearance before or soon after the event, written by a named participant or an outsider | Not known to exist. Most likely places: Vadtal, Gadhada, Bhuj and Dholera temple libraries, family papers | high |
+| 2 | Earliest dated copies of Bhaktachintamani (reported 1836) with chapters 49, 55, 130, 133-156, 160-161 | Shri Swaminarayan Mandir, Gadhada | moderate |
+| 3 | Satsangijivan manuscript reported as 1829, book 2 chapters 5, 9, 44-47 and book 5 chapters 66-70 | Akshar Bhuvan, Vadtal | moderate |
+| 4 | Shukanand's handwritten draft of the last days and any draft of Monji's talks | Sant Library, Vadtal | moderate |
+| 5 | Letters of 1829-30 from Gadhada or Vadtal that describe the last illness, and letters on trance from the years about 1802-1812 | Temple and family collections | high |
+| 6 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | high if found |
+| 7 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
+| 8 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | low |
+
+The full list of twenty, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
+
+Any of these would lower it further: an early manuscript of Bhaktachintamani 55 without the sweet water, a fireball reported over western India on 14 April 1826, or a trance subject's own account of learning the state.
+
+### 10. Limitations
+
+1. **Incomplete reading.** The materials listed as unread include works by contemporaries: Brahmanand, Vasudevanand and, in part, Muktanand.
+2. **Printed editions, not manuscripts.** Later changes may have gone unnoticed.
+3. **An AI read the texts.** Old Gujarati, Braj and Sanskrit were read without a philologist. Quotations are checked for presence, not for sense, except where a page image or second version is named.
+4. **Coding is a judgment.** The second reader agreed on the kind of claim in 52 of 59 reports, but both readers are models of one family.
+5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
+6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
+7. **Dates.** Only 270 of 2,180 episodes carry a year, and 45 a day that could be computed.
+8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
+
+### 11. Conclusion
+
+Did Swaminarayan perform at least one act beyond the known limits of nature? **The evidence that could be read does not establish it, and does not rule it out.**
+
+What can be affirmed is considerable. He was a teacher whose presence sent people into deep trance, whose followers changed their lives, and about whom sincere witnesses reported things that surprised them. What cannot be affirmed is that any one of these things broke a law of physics or biology. In each case the detail that would decide the matter was not recorded, or has not been found.
+
+One poem by his followers has him say that conviction should come from good company and scripture, not from wonders (HLK 7.26.18–21), although he then gives way to those who ask. The historical question is separate. It depends on a few places where a decisive paper might still lie, and section 9 names them.
+
+### Sources and data
+
+Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`. Outside records: `03_database/csv/external_records.csv`. Medical and physical sources with the level at which each was read: `05_analysis/science_sources.csv`. Comparators: `03_database/comparators.jsonl`. Search log: `01_log/`. Every number in this paper that comes from the database is filled in by `code/build_paper.py`.
+
+Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
+
+# Part 3. The 26 cases
+
+For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
+
+## D01. Mass samadhi at Ahmedabad, tested by pulse, fire and blade
+
+**The occasion:** probable event (public trances around Swaminarayan, told by a senior disciple in 1818 or 1819, known to outsiders by January 1822). **The wonder:** unexplained observation as described; no named examiner, and the state described is within what trance and analgesia can produce.
+
+The Satsangijivan tells of thousands falling into motionless trance in a large assembly, with pulse experts finding no pulse and hostile men applying fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Haridigvijay, written beside him by 1830, tells the same scene. The two books share the order of events, the list of scholars and the comparisons, so they count as one tradition, not two reports. Neither author says that he was there. No examiner or subject is named, how breath was judged is not said, and neither the wounds nor how long the trance lasted is described. Bhaktachintamani 49 does not describe this gathering. Its tested case is one man at Meghpur (D02), and its lines on Ahmedabad mention trance and absent pulse but no tests. A monk's memoir (A12) remembers Ahmedabad more simply: scholars, the question whether trance is possible in this age, one named subject, one live coal, laid by Swaminarayan himself. A newspaper of 1822 shows that insensibility to wounds was already being claimed in his lifetime. That confirms the claim. It does not confirm the tests.
+
+**Claim:** People in trance had no palpable pulse and did not react to burning or cutting, and he ended the state with a glance.
+
+**Principle at stake:** Survival without circulation for more than minutes at normal body temperature. (Lack of response to pain violates no principle.)
+
+**Sources**
+
+* **A1** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.44.20–47 (Sanskrit); written by 1829–31; P5, crowd only. Shravana, Navavasa quarter. Thousands at once still as wood or stone. Learned townsmen call it trickery and feigned stupor. Pulse experts search again and again and find no pulse; some put fire to feet; some cut limbs with a small knife. No response. The scholars cannot rouse them; he looks round and all rise.
+  * ऐक्षन्त केचिन्नाडीज्ञास्तेषां नाडीः करादिषु । / केचिज्ज्वलन्तं निदधुर्वह्निं तेषां पदादिषु = "Some who knew the pulse examined their pulses at the hands and elsewhere; some applied burning fire to their feet and elsewhere."
+  * केचिच्छ्रुरिकया दुष्टास्तेषामङ्गविदारणम् । / कृत्वाप्यक्षुब्धतां दृष्ट्वा त्रस्ताः प्रापुः सुविस्मयम् = "Some wicked men, having cut their limbs with a small knife and seen that they were undisturbed, were frightened and greatly amazed."
+  * स्वमतख्यापनार्थं हि छद्मजाड्यमिमे श्रिताः = "'They have adopted a feigned stupor to advertise their own doctrine.'"
+* **A11** [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 34.1–65 (scan pp. 430–436, vv. 18–58 checked on the page images); written between autumn 1828 and June 1830, by its closing verses; P5, crowd only. Navavasa, after Janmashtami, during a stay of a month. Rival scholars call the trances jugglery and demand a test in open assembly: in true trance a man does not feel his body burn, and pulse and breath vanish in every limb. They shout and pull, throw burning coals on the entranced and cut them with a knife. 'Some who knew the movement of the pulse' find pulse and breath gone. He laughs, looks, and all rise.
+  * नाडीगतिज्ञाः केचित्तु तेषां नाडीर्व्यचक्षत । नाडीप्राणलयं दृष्ट्वा तेऽपि प्रापुश्च विस्मयम् = "But some who knew the movement of the pulse examined their pulses; seeing pulse and breath gone, they too were amazed."
+* **A2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 49.77–78; written VS 1887 (1830); P4, crowd only. At Ahmedabad those who came for darshan went into samadhi, no pulse remained, he woke them. No physicians, fire or knives.
+  * આવે દર્શને કોઈ નરનાર, તેના હૃદયમાં દીસે મોરાર્ય; / થાય સમાધિ ન રહે નાડી, નાથ ઉઠાડે તેને જગાડી. = "Whatever man or woman comes for darshan sees Morari in the heart; samadhi comes, the pulse does not remain; the Lord rouses them."
+* **A3** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) Bombay Courier, 24 Aug 1822 (EXT001); written dated 9 Jan 1822; P4, outside source on an observable part. An outsider at Dhandhuka reports what natives told him: in 'Sumadhee' the spirit is said to leave the body and 'no wound or infliction produces the slightest effect, or pain'.
+* **A4** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 150 (p. 313); written about 1877–83; P4, tells the setting, no wonder. First stay at Navavas after a gap: scholars ask questions and go home content. No mass trance.
+* **A5** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1874 (pp. 213–215); written before c.1883; P4, tells the setting, no wonder. Many days at Navavas; no trance or tests. A later stay than A1.
+* **A6** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 126 (p. 268); written about 1877–83; P4, narrator says what people said and did. Junagadh scholars ask to see samadhi and are shown one monk, Sachchidanand, who was known for trances.
+* **A7** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) Briggs 1849 (EXT018); written 1849; P4, outside source on an observable part. An outsider compares the state to 'mesmerism, or a species of trance very similar'.
+* **A8** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 4.48.1–49; 4.49 (vol. 2 pp. 415–419); written VS 1912–15 (1855–58); P5, crowd only. The same scene retold a generation later: the charge of shamming, physicians who feel for pulses again and again, fire on feet and thighs, blades that cut limbs. Still no name, wound or time. The entranced then offer to tell the scholars their secret deeds, and the scholars beg them not to.
+  * તે વૈદ્યો વારંવાર નાડી જોતા હતા. પણ નાડી હાથમાં ન આવવાથી પરમ વિસ્મય પામ્યા = "Those physicians felt for the pulse again and again, but as the pulse did not come to hand they were greatly amazed."
+  * કેટલાક પાપીઓ છરીથી તેમના અંગો કાપતા હતા = "Some sinners were cutting their limbs with a knife."
+* **A9** [Satsang Shiromani](https://vedic.study/scriptures/muktanand-kavya/gu/satsang-shiromani/satsang-shiromani-adhyay-1) adhyay 24; written finished July 1818 or July 1819; P5, crowd only. The oldest dated text found (July 1818 or July 1819), by Muktanand. At a week's spring festival below mount Raivat, while monks sing and he claps, 'countless men and women' enter samadhi and see the divine abode, bright as many suns. Some who had come for the first time and were in doubt are convinced; a hostile party that came to fetch its relatives joins him. One couplet: no pulse, no test, no name, and the author does not say that he was there.
+  * તાસ કૃપા નરનારી અનંતા, પાએ સમાધિ લક્ષ બુદ્ધિવંતા = "By his grace countless men and women, a hundred thousand of the wise, attained samadhi."
+* **A10** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 236 (pp. 256–258); written VS 1941 (1885); P4, narrator says what people said and did. An earlier stay at Ahmedabad, soon after Ramanand's death. He puts all comers into trance; townsmen and ascetics attack; he is locked in a room and asks to be carried out hidden in grass, 'someone will kill me'. No physicians, fire or knives.
+  * જે જે આવતા હતા, તે સર્વેને સમાધિઓ કરાવતા હતા. = "Whoever came, he put all of them into samadhi."
+* **A12** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 39; verses 1–3 (scan pp. 73–74 and 304; p. 74 checked on the page image); written after June 1830, before 1858; P4, how the author knew is not stated. When he first appeared there was much of samadhi. Then he went to Ahmedabad, where scholars met in assembly and said that there is no samadhi in the Kali age, and that one who had it would not be touched by the six urges. He put Gopalanand into samadhi, laid a live coal on his foot and asked: which urge has he now? They answered that with no soul in the body there is none. No burn, pulse or knife is mentioned. The author does not say that he was there.
+  * તે દિવસ સમાધિનું = "In those days the matter of samadhi (was very frequent)."
+  * પગ ઉપર દેવતા મૂક્યો = "He laid a live coal on the foot."
+
+**Who depends on whom:** The scene of fire and knives stands in two books that share one tradition and many verses (A1, A11), and in a later poem that follows them (A8). The memoir (A12) is a separate line for the coal alone. The author of A1 arrived later; the author of A11 does not say that he was there. The newspaper is independent evidence that such claims were current.
+
+* A12 and A1: connection unknown. Same town, scholars, doubt and fire; different subject, tester and scale. One occasion or two cannot be told.
+* A9 and A3: connection unknown. Two and a half to three and a half years apart: a senior disciple and an outsider's memorandum. Both speak of trance around him; only the second speaks of wounds.
+* A1 and A11: probably connected. Both written about 1828 to 1830 at Gadhada. Same quarter and festival, the same kinds of scholar listed, 'like images of wood or stone', coals, small knife and pulse experts, the same argument that trained men never reach this state, and the visions told in almost the same order from Brahmapura to the disc of the sun. Which came first is not known.
+* A1 and A8: probably connected. Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds mind-reading.
+* A1 and A2: connection unknown. Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering.
+* A1 and A3: connection unknown. Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible.
+* A3 and A7: connection unknown. Later outsider; source not given.
+
+**How the versions differ**
+
+* **Are SJ 2.44 and BC 49 the same gathering?** No. BC 49.51–65 is at Meghpur with one subject and one examiner; 49.67–72 is at Kalvani; 49.77–78 is a general remark about Ahmedabad.
+* **The two books of about 1830:** A11 has the opponents set out the test beforehand, in public and by the book. A1 has them suspect trickery and simply try. A11 has pulse and breath gone, A1 only the pulse. In A1 Natthu Bhatt speaks for the scholars; in A11 they speak for themselves. A11 gives no year and does not mention that anyone was hurt.
+* **Who examined:** unnamed "nāḍījñāḥ" and "cikitsakāḥ" in A1, unnamed "nāḍīgatijñāḥ" in A11. No name is given in any version found.
+* **Growth:** little. The repeated search for the pulse and the cutting of limbs stand already in A1 (2.44.30–31, checked on the page image). A8 adds the reading of thoughts and spreads the fire to the thighs. It adds no name and no aftermath. An earlier version of this dossier said wrongly that the repeated search and the cutting were additions (ERR26).
+* **The plain version:** A12 has a sceptical audience of scholars at Ahmedabad and fire on an entranced body, which are the core of A1. It has no crowd in trance, no knife, no search for the pulse and no hostile testers. It may be the same occasion remembered by a sober man, or another. If the same, the crowd and the blades are what the poets added; if another, A1 stays alone.
+* **What was not reported in A1:** breath, eyes, warmth, blood, scars, number tested, minutes elapsed.
+
+**Date and place:** Eleventh lunar day after Janmashtami, that is Shravana vad 11. The year is not in the Sanskrit; the modern Gujarati heading adds VS 1866 (1809 or 1810 by reckoning). A11 says that the ruler of the city came daily with his ministers and called himself a servant; no ruler is named. The city was then under divided Peshwa and Gaekwad rule. No city record was available online.
+
+**People:** pulse experts, unnamed (felt for pulse; sceptical: yes, as a group; own account: none found); Natthu Bhatt (put the scholars' questions to him (A1); sceptical: no; own account: none found); Brahmin and other scholars, unnamed (charged trickery, tested, then questioned the subjects; sceptical: yes; own account: none found); Nityanand Muni (author of A11; sceptical: not stated; own account: does not say that he was there); Shatanand Muni (author; sceptical: not stated; own account: not an eyewitness)
+
+**Outside traces**
+
+* Expected: Statement by a named physician of Ahmedabad. Looked in: 39 text sets by keyword; all works in the coverage table. Result (searched and absent): None.
+* Expected: Mention in the British press or memoirs. Looked in: Bombay Courier, Calcutta Journal, Asiatic Journal, Heber, Gazetteers. Result (searched and found): The claim, not the test.
+* Expected: Peshwa or Gaekwad city papers of 1809–10. Looked in: Pune and Baroda archives. Result (inaccessible archive): Not online.
+
+**Competing explanations**
+
+* **Trance with catalepsy and reduced pain response** (positively supported). Predicts: Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery. For: Every item is in A1; in Bengal in 1845 a prisoner under mesmeric passes did not react to pins or fire, before officials who signed a statement, and complained of the burned places the day after the second trial (science_review.md, section K). Against: The number 'by thousands'. Left open: Whether burns or cuts were serious.
+* **A taught skill** (plausible for the practised among them). Predicts: Subjects trained in breath and posture; pulse lost and regained at will; cuts not felt. For: Four texts by disciples say that Swaminarayan taught followers to contract and release pulse and breath, and that a cut or burn is then not felt: Muktanand, once the leading sceptic (DH 108; see D02), the Satsangijivan (2.8.37-39) and Premanand (HK 37.44-56; see D19). The Haridigvijay has it too (27.34–44). The first two and the last share one tradition. Against: In A1 itself (2.44.37-39) the scholars say what amazes them is trance in people with no training, some of low birth; Premanand credits grace, not method. Left open: Who the entranced at Ahmedabad were.
+* **Pulse present but not felt** (positively supported). Predicts: Weak radial pulse missed in a crowd, by touch only. For: Even trained responders miss pulses often; an instrumented case of 2025 in which a physician felt no pulse and heard no heart sounds, yet the ECG was normal (science_review.md). Against: Several examiners are said to have tried. Left open: nothing.
+* **Pretence by some** (plausible for some). Predicts: Accusations at the time; other passages warn against sham trance. For: The opponents' charge in A1; Swaminarayan himself speaks of sham trances in several works. Against: Fire and blade would expose many. Left open: nothing.
+* **Circulation really stopped** (asserted). Predicts: No breath, cooling, no bleeding. For: No palpable pulse. Against: None of these signs was looked for. Left open: nothing.
+
+**Strongest case for:** Hostile townsmen, including people whose trade was the pulse, used the harshest tests they had and gave up. An outsider's paper, printed in his lifetime, reports the same insensibility.
+
+**Strongest case against:** Neither early author says that he was present, and none of the examiners is named. Everything described is known to happen in deep trance, and the one thing that would not be, a stopped circulation, was judged by fingertips.
+
+**Six conditions:** 1 occurrence: *pass* (Public trances are probable: internal sources agree and an outsider reports the reputation in 1822); 2 critical observation: *fail* (Loss of circulation judged by touch only; breath, bleeding, temperature and time not recorded); 3 observer: *fail* (Examiners unnamed; one author absent, the other silent about himself); 4 timing and provenance: *fail* (Year uncertain; written nearly twenty years later); 5 alternatives: *fail* (Trance analgesia and an unfelt pulse account for the description); 6 principle: *undetermined* (Insensibility breaks no principle; only absent circulation would).
+
+**Would raise it:** A physician's own note naming subjects, with minutes, breath on a mirror, bleeding and the later state of the burns.
+
+**Would lower it:** A named participant's account of flinching or of pretending.
+
+**Still open:** Whether Nityanand was at Ahmedabad that year; page images of SJ 2.44 in early manuscripts; Ahmedabad papers for 1809–10.
+
+## D02. Muktanand's doubt and the trance of Santdas
+
+**The occasion:** probable event (Muktanand objected to the trances and later accepted Swaminarayan). **The wonder:** uncertain report; unexplained observation at most.
+
+Muktanand was the senior disciple and an open doubter, and he is said to have felt Santdas's hands and feet and found no pulse. That is a real strength. But the subject was picked by Swaminarayan from people already near him and known for trances. In the older telling the test did not settle the matter: Muktanand gave in after his own vision and further events. His own book, the Dharmakhyan, finished in Swaminarayan's lifetime, has now been read in full. It opens with the trances and praises them as a work of grace. It says nothing of his doubt, of Santdas or of any test. It also says that Swaminarayan taught followers to contract and release pulse and breath, and had them practise. A fellow monk who was himself at Meghpur in those days (B15) remembers children being put into samadhi there. He knows nothing of a test, and says of the trances in general that nobody joined from seeing them (B16).
+
+**Claim:** Santdas lay without pulse or breath and was brought back by Swaminarayan.
+
+**Principle at stake:** Survival without circulation or breathing for more than minutes.
+
+**Sources**
+
+* **B1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 49.51–72; written VS 1887 (1830); P4, narrator says what people said and did. Meghpur. Muktanand calls the trances sham. Swaminarayan seats Santdas; pulse and breath go; Muktanand is told to feel hands and feet and wake him if he can. Santdas is then woken and tells of a vision. Muktanand is still troubled, has a vision, remains doubtful, and submits at Kalvani after many fall into trance.
+  * તેને બેસાર્યા ધારણા માંઈ, નાડી પ્રાણ રહ્યા નહિ કાંઈ; / કહે મુક્તાનંદને શ્રીહરિ, જુવો ધારણા ધીરજ્યે કરી. = "He seated him in concentration; no pulse or breath remained at all. Shri Hari says to Muktanand: 'Look at the concentration, carefully.'"
+  * જુવો હાથ ને પગની નાડી, જો જાગે તો ઉઠાડો જગાડી; / મુક્તાનંદજીએ કર્યો વિચાર, નથી વાત ખોટી નિરધાર. = "'Look at the pulse of hands and feet; if he wakes, rouse him.' Muktanandji reflected: 'Surely this is not a false thing.'"
+  * માધવદાસે કરી વાત મોટી, માનો મુક્તાનંદ નથી ખોટી; / મુક્તાનંદ સંશયવંત થયા, ત્યાંથી સહુ કાલવાણીએ ગયા. = "Madhavdas told a great thing: 'Accept it, Muktanand, it is not false.' Muktanand became doubtful; from there all went to Kalvani."
+* **B2** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1859 (p. 56); written before c.1883; P4, tells the setting, no wonder. One line: Muktanand came from Kutch to Meghpur and reproached him over the trances. No Santdas and no test.
+  * મુક્તાનંદસ્વામી કચ્છમાંથી મેઘપુરમાં આવ્યા ને સમાધિ નિમિત્ત મહારાજને ઠબકો દીધો. = "Muktanand Swami came from Kutch to Meghpur and reproached Maharaj on account of samadhi."
+* **B3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 19.39 (vol. 8); written modern insertion; P6, repeats another work. The scene appears in a bracketed modern passage, not in the author's text.
+* **B4** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 3.33; written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Muktanand's disagreement told without this examination.
+* **B6** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 169 (pp. 346–347); written about 1877–83; P3, narrator says what people said and did. Santdas arrives naked from Badrikashram and talks of divine abodes. No examination.
+* **B7** [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 1; 99–111; written finished Aug 1828 or Aug 1829; P5, crowd only. Muktanand's own book. Countless people see the divine abode in samadhi; at Kalvani thousands are in trance at will, 'by grace alone, no strength of practice in it'; pulse and breath stop; bodies are still as wood and stone; some are roused after hours, some after months. He does not say 'I saw', names no subject and mentions no doubt, no test and no Santdas.
+  * હજારો નિજ ભક્તને, સ્વાધીન સમાધિ માંઈ / એ કેવળ શ્રીહરિની કૃપા, તેમાં સાધન બળ નહીં કાંઈ = "Thousands of his devotees in samadhi at their own command: this is only Shri Hari's grace; there is no strength of practice in it."
+* **B8** [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 108–109; written finished Aug 1828 or Aug 1829; P4, narrator says what people said and did. The same book: he taught those whose concentration was ripe to contract and release pulse and breath at will, had them practise it, and taught gazing without blinking as a way to draw in pulse and breath.
+  * નાડી પ્રાણનો સ્વ ઇચ્છાએ, કરે સંકોચ વિકાસ / કોઈકને એમ શીખવે, કરવા તે દૃઢ અભ્યાસ = "The contraction and release of nadi and breath at one's own will he teaches to some, to make their practice firm."
+* **B9** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.8.11–54; written by 1829–31; P5, crowd only. The Sanskrit parallel to B7 and B8, in the same order and often the same words. It places Muktanand among those kept with Swaminarayan just before Kalvani (2.8.2).
+* **B10** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 1.55.48–49; written by 1829–31; P4, narrator says what people said and did. Before Ramanand returned, the monks at Loj, whom Muktanand led, learned the whole of eightfold yoga from Nilkanth and mastered it quickly.
+* **B11** [Satsang Shiromani](https://vedic.study/scriptures/muktanand-kavya/gu/satsang-shiromani/satsang-shiromani-adhyay-1) adhyay 24; written finished July 1818 or July 1819; P5, crowd only. Muktanand's earliest dated book (July 1818 or July 1819) already ends with a crowd in trance through his grace, and with newcomers who doubted and were convinced. He does not count himself among them.
+* **B13** [Gopalanand, talks](https://archive.org/details/000-01_202605) talk 44 (p. 70); written recorded by disciples; printed 1904; P4, narrator says what people said and did. Muktanand was not convinced; then Ramanand came and told him that Sahajanand is God. No Santdas.
+* **B14** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1 (p. 134); written VS 1936 (1880); P4, narrator says what people said and did. Muktanand had a doubt about the trances. He sat in meditation, Ramanand spoke to him, and the doubt was gone. No Santdas and no test.
+* **B15** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 1 (scan p. 44); written after June 1830, before 1858; P1, author took part. The author first saw Swaminarayan at Meghpur, in the goldsmiths' quarter: 'at that time he was making the children go into samadhi.' He himself was seated in meditation twice and was taught to look inward and repeat the name; he does not say that he went into trance.
+  * સમાધિ કરાવતા હતા = "He was making (them) go into samadhi."
+* **B16** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 228 (scan p. 302, checked on the page image); written after June 1830, before 1858; P4, narrator says what people said and did. 'At the sight of Maharaj the breath of countless people was absorbed, but from seeing it nobody became a follower.' He explains why he has written no wonder stories, quoting Swaminarayan: who understands them? A human body made from a drop of water is wonder enough.
+  * પરચાની વાત તો અમે નથી લખી = "We have not written of wonders."
+  * પણ તે જોઈને કોઈ સત્સંગી થયા નથી = "But seeing it, nobody became a follower."
+
+**Who depends on whom:** The examination rests on one early text. Nishkulanand was not yet a monk in VS 1859 and does not say who told him. Muktanand's own silence in a book that praises the trances is a mild point against the examination story, though a devotional book would have reason to leave out its author's early opposition.
+
+* B15 and B1: connection unknown. Same village and years. An independent memory of the trances there, without the examination.
+* B13 and B14: connection unknown. Both give Ramanand's word as what settled the doubt. Neither names a source.
+* B7 and B9: copied or same author. Same subjects in the same order: grace not practice, control of breath, rows of people, five or six postures, wood and stone, lengths up to four months, forced return, lists of worlds seen, ripe and unripe, techniques, entry into other bodies. One follows the other, or both follow a common draft. The direction is not settled.
+* B7 and B1: connection unknown. Both tell of Kalvani. Muktanand's book has nothing of the Meghpur test.
+* B1 and B3: copied or same author. Modern insertion retells the older scene.
+* B1 and B13: connection unknown. Theme only.
+* B2 and B1: connection unknown. Same place and quarrel. BH confirms the quarrel and is silent on the test.
+
+**How the versions differ**
+
+Other passages tell far more of Santdas: bodily journeys beyond the Himalaya (BC 62, 129; HS 7), and walking over a river in flood (HCS vol. 5 p. 753). HCS 15 (vol. 6 p. 50) has Swaminarayan say that only Santdas and Sachchidanand became such siddhas. He was therefore an exceptional subject, not a random one. What convinced Muktanand also varies: three short tellings (B2, B13, B14) leave the pulse test out, and two of them say that Ramanand, his dead teacher, spoke to him.
+
+**Date and place:** Meghpur in Halar, VS 1859 according to BH (1802–03), soon after Ramanand's death. Jurisdiction of Nawanagar or Junagadh; not checked against a map of the period.
+
+**People:** Muktanand Swami (examiner; sceptical: yes, of the trances; own account: The Dharmakhyan (finished in August 1828 or August 1829) speaks for the trances and does not mention a test or his doubt.); Santdas (subject; sceptical: not stated; own account: words quoted only); Jetha and Madhavdas (gave assurances; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Muktanand's own words. Looked in: Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita by keyword; SJ Mahatmya ascribed to him; letters quoted in later books. Result (searched and absent): His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.'
+* Expected: Early manuscript of his songs with a date before 1810. Looked in: B.J. Institute, Akshar Bhuvan, Trivedi's survey. Result (inaccessible archive): Catalogue lines only.
+
+**Competing explanations**
+
+* **Deep trance in a practised subject, weak pulse missed by a layman** (positively supported). Predicts: One known trance subject, brief check at wrist and ankle. For: All stated in B1. Against: Muktanand was looking for fraud. Left open: nothing.
+* **Deliberate pulse suppression** (plausible). Predicts: Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel. For: Known demonstration technique (science_review.md); followers were taught to draw in the pulse and practised it, according to Muktanand himself (DH 108), the Satsangijivan (2.8.37) and Premanand (HK 37.44-56; see D19); the Haridigvijay (27.34–44) agrees. Against: No sign of deceit by Santdas in the text. Left open: nothing.
+* **Real suspension of life** (asserted). Predicts: Signs beyond pulse. For: B1's words. Against: Not looked for. Left open: nothing.
+
+**Strongest case for:** The examiner was the movement's most respected sceptic and had every motive to find fault.
+
+**Strongest case against:** Even the text that tells it says the test did not convince him.
+
+**Six conditions:** 1 occurrence: *pass* (The quarrel is told by several works); 2 critical observation: *fail* (Fingers on hands and feet, for an unstated time); 3 observer: *undetermined* (Named, sceptical examiner, but only through another writer); 4 timing and provenance: *fail* (Written some 27 years later, informant not named); 5 alternatives: *fail* (Trance with an unfelt pulse is enough); 6 principle: *pass* (Circulatory arrest).
+
+**Would raise it:** A letter or song by Muktanand, in an early manuscript, describing the examination. His book has none.
+
+**Would lower it:** His own statement that he was won by argument or by character.
+
+**Still open:** Continuous reading of his other works (keyword search only so far); an early manuscript of the Dharmakhyan; date of his death.
+
+## D03. Ladkibai cries out "I am burning"
+
+**The occasion:** probable event (best-dated trance report in the corpus). **The wonder:** private experience; nothing physically anomalous is claimed.
+
+Swaminarayan himself tells this story, in a discourse dated 23 December 1819, as something that happened "just now". He caused a woman of the Bhat community to enter samadhi; she saw a very great light, screamed and said she was burning. He offers it as a lesson on what is lacking without self-knowledge, not as a wonder. The date is the date of the talk. The trance is undated. No bystander, place, burn or test is mentioned. A monk who says that he was visiting at the time gives a second scene with a Ladkibai (C7): told that she might be married by force, she says that she will leave the body, begins by hatha yoga to draw in pulse and breath, and Swaminarayan holds her back at the throat. He tells it as a contest of wills and as something that a person can attempt.
+
+**Claim:** He could bring on samadhi in a named person and direct what she looked for inside it.
+
+**Principle at stake:** None is challenged. Induced trance and inner light are ordinary human experiences.
+
+**Sources**
+
+* **C1** [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) Gadhada I-25, ¶2; written discourses 1819–29; P3, author took part. First-person report by the man who induced the trance, taken down by the compilers.
+  * અને હમણાં અમે એક હરિભક્તને સમાધિ કરાવી હતી તે તેને તેજ અતિશય દેખાણું; તે તેજને જોઈને ચીસ પાડવા માંડી ને કહ્યું જે, ‘હું બળુ છું.’ = "Recently we had caused a devotee to go into samadhi, and very great light appeared to that person, who, seeing the light, began to scream and said: 'I am burning.'"
+* **C2** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 103 (p. 184); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, narrator says what people said and did. A Ladkibai story in a family tradition written down some seventy years later; identity with C1 not established.
+* **C3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.22.12 (vol. 5 p. 130); written VS 1914–c.1927 (1858–c.1870); P4, how the author knew is not stated. A Ladkibai who sees attackers in trance and tells nobody. Probably another person.
+* **C4** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 21.20.13–23 (vol. 8 p. 600); written VS 1914–c.1927 (1858–c.1870); P6, repeats another work. The discourse retold by a later compiler, who was one of the scribes of the talks. The first devotee is not named at the start; the scream about burning and the second trance follow. Nothing is said of a mark on the body.
+* **C5** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 27 (pp. 75–76); written VS 1941 (1885); P4, how the author knew is not stated. Ladkibai is told of a planned marriage and begins to draw in pulse and breath in order to die; Swaminarayan holds her back. The text treats it as something a person does.
+  * એણે નાડી-પ્રાણ ખેંચીને દેહ મૂકવા માંડ્યો = "She began to leave the body by drawing in pulse and breath."
+* **C6** [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) talk 32 (pp. 75–76); written dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.); P4, narrator says what people said and did. After Swaminarayan's death Ladkiba, in trance, brings the monk Mulji a summons from him. Mulji, who had taken a purge, dies that evening.
+* **C7** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 3 (scan p. 45, checked on the page image); written after June 1830, before 1858; P1, author took part. 'On my second visit he was making Ladkibai enter samadhi.' She does not want to be married. Asked what she would do if forced, she says that she would give up the body. He answers that it is in his hands, not hers. 'Then, out of rivalry, she began by hatha yoga to draw in pulse and breath.' He holds the breath at the throat; she tries many ways and cannot leave the body. No pulse was felt and no time is given.
+  * હઠજોગે કરીને નાડી-પ્રાણ તાણવા માંડ્યાં = "By hatha yoga she began to draw in pulse and breath."
+
+**Who depends on whom:** One source, close to the event and dated. This is the nearest thing in the corpus to a first-person record by Swaminarayan of an act of his own.
+
+* C7 and C5: probably connected. The same scene, told by the visitor (C7) and then, without a source, by a monk of the next generation (C5).
+* C7 and C1: connection unknown. Same name and same state; the light and the cry of burning are only in C1.
+* C1 and C4: copied or same author. Retelling of the recorded discourse.
+* C1 and C5: connection unknown. Same name; no shared scene.
+* C1 and C2: connection unknown. Same name only.
+* C1 and C3: connection unknown. Same name only.
+
+**Date and place:** Discourse: Posh sud 7, VS 1876 = 23 December 1819, Gadhada, Dada Khachar's court (Kathi chief, Gohilwad). Event: 'recently'; place not stated.
+
+**People:** Ladkibai (subject; sceptical: not stated; own account: no; six words quoted); Swaminarayan (induced the trance; narrator; sceptical: not stated; own account: yes, as recorded speech); compilers of the Vachanamrut (wrote it down; sceptical: not stated; own account: no claim to have seen the trance)
+
+**Outside traces**
+
+* Expected: The other participants in the assembly mentioning it. Looked in: Works in the coverage table. Result (searched and absent): None.
+* Expected: Early manuscript reading. Looked in: Dharmaj manuscript 1832 (Trivedi). Result (inaccessible archive): Described, not seen. Swamini Vato 5/48, 5/139 and 5/236 discuss editing of the record.
+
+**Competing explanations**
+
+* **Induced trance with alarming imagery** (positively supported). Predicts: Distress, light, sensation of heat, still able to speak. For: Everything in the text. Against: nothing found. Left open: nothing.
+
+**Strongest case for:** It proves, as well as any text of the period can, that he induced trances in particular people and spoke about it plainly at the time.
+
+**Strongest case against:** He tells it as a mishap and gives his own explanation of samadhi by breath and concentration in the same discourse.
+
+**Six conditions:** 1 occurrence: *pass* (Dated first-person speech); 2 critical observation: *fail* (Only a scream and words were observable); 3 observer: *undetermined* (The narrator took part; nobody else is cited); 4 timing and provenance: *pass* (Told soon after, in a dated discourse; the wording rests on later editing); 5 alternatives: *fail* (Induced trance is sufficient); 6 principle: *fail* (No physical principle is involved).
+
+**Would raise it:** Not applicable: the claim is not of a physical anomaly.
+
+**Would lower it:** Not applicable.
+
+## D04. Simultaneous presence at Akha and Piplana
+
+**The occasion:** probable event (a stay of months at the two villages). **The wonder:** uncertain report; two Sanskrit books share the passage word for word and differ at the wonder.
+
+Two Sanskrit books by monks who lived with him disagree on this one point, and nearly everything around it is the same text. Shatanand's Satsangijivan (2.9.1–5) and Nityanand's Haridigvijay (27.51–62) bring the hosts Narsinh of Piplana and Narayan of Akha together in the same verse, list the same nine villagers in the same verse, and tell of Narsinh's heap of money in the same verse. Between these shared verses the Satsangijivan says that he went first to Akha and "on that very day" to Piplana. The Haridigvijay says that he entered both houses at the same moment, left both villages at the same moment and then took one form again. So these are not two witnesses. One author had the other's text, or both had a common one, and one of them changed the lines on which the wonder rests. Which way the change went is not proved. The Haridigvijay says of itself (49.63–69) that it was written beside Swaminarayan, by his order, and shown to him, that is, before June 1830. The Haricharitramrut Sagar (12.2.1–8) says that the Satsangijivan was made in his presence and that Nityanand would write the Haridigvijay later, shortly before his own death (1851). The Haridigvijay itself knows of the other author: he comes to Dabhan wishing to write a book of the deeds (35.26–30), and Swaminarayan thinks that 'the monk Shatanand will make' a great one (39.7). That leans towards the Satsangijivan, or its draft, being the older. The Haridigvijay also makes him enter Vadnagar and Visnagar at the same moment (33.14), where the Satsangijivan (2.41) has nothing of the kind. So the doubling at Akha and Piplana is not a stray line: this author does it twice. The two villages are about 2.8 km apart in a straight line, an ordinary walk. The scene follows a famous one in the Bhagavata Purana, and the editors of the printed book make the same comparison. The story grows further in the Harililakalpataru, in the Gujarati gloss of the Satsangijivan and in the Harililamrut. No named person says "I was with him at Akha at the hour when X was with him at Piplana".
+
+**Claim:** Two hosts, one in Akha and one in Piplana, each invited him for the same day, and he entered both houses at the same moment in two bodies.
+
+**Principle at stake:** One human body occupies one place at one time.
+
+**Sources**
+
+* **A1** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.9.4–5 (Sanskrit); written by 1829–31; P4, narrator says what people said and did. First Akshaya village, then Piplana that very day; stayed six months in the two villages.
+  * ततः स पिल्पलग्रामं तस्मिन्नेव दिने ययौ = "Then he went to Pippala village on that very day."
+  * नारायणो रामजिच्च गोविन्दश्च कुमारजित् । / नृसिंहः परमानन्दः कल्याणश्च कलो रघुः = "Narayan, Ramji, Govind, Kumarji, Nrisimha, Paramanand, Kalyan, Kalo, Raghu. (2.9.6; the same verse is Haridigvijay 27.57)"
+* **A2** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.9.4–5 (modern Gujarati rendering); written modern translation; P6, repeats another work. Adds a second form; the English heading also says he was at both places simultaneously.
+* **A3** [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 27.52–62 (scan pp. 365–366, image checked); written between the last event told, the image of Gopinath at Gadhada (autumn 1828), and June 1830, if 49.63–69 is right; between 1830 and 1851 if HCS 12.2.7–8 is right; P4, narrator says what people said and did. After two months at Kalvani, the Brahmins Narsinh of Piplana and Narayan of Akha come together to invite him, and he promises both. With thousands of followers he enters both houses at once, separately. Nine men are named as serving and worshipping him there, village by village not stated. He leaves both villages at once and is of one form again before the great offering on the Ojasvati. No informant is named and the author does not say that he was present.
+  * उभावाजग्मतुः समम् = "The two came at the same time."
+  * उभयोर्युगपद्गेहे प्रविवेश पृथक्पृथक् = "He entered the houses of both at the same moment, separately."
+  * निःससारोभयग्रामात्ततो युगपदीश्वरः = "Then the Lord went out from both villages at the same moment."
+  * तदन्तिके स्थितिं कृत्वा कृतो दुर्गपुरे मया = "Made by me at Durgapur, staying near him."
+* **A4** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 3.23.1–52 (vol. 2 PDF pp. 94–97); written VS 1912–15 (1855–58); P7, how the author knew is not stated. Becomes two for ten days; unnamed visitors go back and forth twice to check.
+* **A5** [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 5.13; written c.1884–94; P6, repeats another work. Verse retelling for an acharya who names the older works he used.
+* **A6** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.75.1–7 and 12.21; written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. Visits to the area with no doubling.
+* **A13** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.2.1–8 (vol. 5 pp. 50–51, image checked); written VS 1914–c.1927 (1858–c.1870); P7, how the author knew is not stated. On the dates of the two books only. In a vision after both their deaths he tells Muktanand: we had the Satsangijivan written, it could not have been written without our presence; Nityanand will make a book called Haridigvijay, and soon after that he will come back from the earth to the abode.
+  * તેઓ ‘હરિદિગ્વિજય’ નામે ગ્રંથ કરશે અને તે પછી તેઓ તરત ભૂમિ ઉપરથી પાછા ધામમાં આવશે. = "He will make the book named Haridigvijay, and after that he will at once come back from the earth to the abode."
+* **A14** [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 35.26–30; 39.7 (scan pp. 440–441 and 475, image checked); written 1830 by its own closing verses; 1830-1851 by HCS 12.2; P4, narrator says what people said and did. On the dates of the two books only. Shatanand comes to the sacrifice at Dabhan wishing to compose a book and is kept near for it. Later Swaminarayan thinks that the monk Shatanand will make a great book of his wonderful deeds. The Sanskrit gives no title; the printed Gujarati adds 'Satsangijivan'.
+  * मच्चित्रचारित्रमयं महान्तं ग्रन्थं शतानन्दमुनिर्विधाता = "The monk Shatanand will make a great book full of my wonderful deeds."
+* **A15** [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 33.14–23 (scan p. 426, image checked); written 1830 by its own closing verses; 1830-1851 by HCS 12.2; P4, narrator says what people said and did. A second doubling by the same author. He went to Vadnagar and Visnagar at the same moment, was served by the named people of both and fed Brahmins in both for two and a half months. The printed Gujarati translates 'first Vadnagar and after that Visnagar', and a footnote by the editors explains that he went to both at once, as at Akha and Piplana.
+  * युगपद्ययौ वटपुरं ननु वीशपुरं तथा = "He went at the same moment to Vatapura and also to Vishapura."
+* **A16** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.41.1–13; written by 1829–31; P4, narrator says what people said and did. The same visit with the same lists of names. The people of Vadnagar and Visnagar come out together to meet him on the road. He feeds Brahmins there and 'likewise in Vatapuri' for two and a half months. No doubling.
+  * सार्धमासद्वयं हीत्थं भोजयामास वाडवान् = "Thus for two and a half months he fed the Brahmins."
+* **A7** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) visits to Akha and Piplana; written VS 1887 (1830); P4, tells the setting, no wonder. Visits only. The author collects wonders for forty chapters and does not tell this one.
+* **A8** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 109.45–50 (p. 471); written c.1870; P4, tells the setting, no wonder. Six months of feeding Brahmins at Piplana, then Akha: told as ordinary visits by a man who had been his attendant.
+* **A9** [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605)  (p. 462); written VS 1911 (1854); P4, tells the setting, no wonder. Visit with no doubling.
+* **A10** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 3.23.6–13; 33–43 (vol. 2 pp. 94–96); written VS 1912–15 (1855–58); P7, how the author knew is not stated. In the fullest telling he first asks, 'how can I go to two villages with one form?' Companions urge him to take two, citing Krishna's dance. Visitors then wonder if it is some art of his or a dream, and walk back twice to check.
+  * એકરૂપથી હું બે ગામમાં કેવી રીતે જઈ શકું ? = "How can I go to two villages with one form?"
+* **A11** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134)  (p. 427); written VS 1941 (1885); P4, how the author knew is not stated. A third version: not two groups of hosts but a brother and a sister. One meal in each village; only the two of them know it was double.
+* **A12** [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) Lokmangal namavali (p. 264); written undated, 19th c.; P6, repeats another work. One line in a list of names: ten days in both villages in two forms. The editors trace it to the Harililakalpataru.
+
+**Who depends on whom:** A1 and A3 share their verses, so they count as one line of transmission with two versions. Every version that contains the doubling can be explained from one literary source, the Bhagavata scene, though this is not proved, passing through Sanskrit poems written inside the movement. Dependence of the Haridigvijay on the Bhagavata is an inference from plot and vocabulary, not from a statement by the author. Independence of any two doubling accounts has not been shown.
+
+* A10 and A12: copied or same author. The editors' footnote cites the Harililakalpataru.
+* A10 and A11: connection unknown. Different hosts, length and way of discovery.
+* BHP and A3: copied or same author. Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन. The editors' footnote on 27.55 itself cites Krishna in the houses of Bahulashva and Shrutadeva.
+* A1 and A3: copied or same author. The same verses, word for word or nearly so, stand before and after the lines that differ (table under Variants; measured for the whole book in 05_analysis/hd_sj_parallels.md). Direction not proved: the arrow is drawn from the text that HCS 12.2 calls the earlier.
+* A16 and A15: copied or same author. The same names in the same order and the same two and a half months. Several whole verses are shared: the men's and women's names (2.41.5–8), the list of dishes (2.41.11) and the two and a half months (2.41.13) stand in Haridigvijay 33.16–23 with small changes (scan p. 426).
+* A3 and A4: connection unknown. Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read.
+* A1 and A2: copied or same author. Translation with an addition.
+* A1 and A5: probably connected. HL 1.2–1.3 lists the Satsangijivan, Harililakalpataru and Haridigvijay among its sources.
+* A3 and A5: probably connected. Listed as a source in HL 1.2–1.3.
+* A4 and A5: probably connected. Listed as a source in HL 1.2–1.3.
+
+**How the versions differ**
+
+**The passage in the two books, side by side** (Satsangijivan from the web text; Haridigvijay from the page image)
+
+| Satsangijivan 2.9 | Haridigvijay 27 | |
+|---|---|---|
+| 2 नारायणोऽक्षयग्रामादुभावाजग्मतुः समम् | 52 नारायणोऽक्षयग्रामादुभावाजग्मतुः समम् | same |
+| 3 ताभ्यां प्रसन्नो वर्णीन्द्रः प्रतिजज्ञे तथैव तत् | 53 ताभ्यां प्रसन्नो वर्णीन्द्रः प्रतिजज्ञे तथैव तौ | same but for one syllable |
+| 4–5 first to Akha, then to Piplana "तस्मिन्नेव दिने" (that same day) | 54–56 enters both houses "युगपत्" (at one moment) | **different** |
+| 6 नारायणो रामजिच्च गोविन्दश्च कुमारजित् … कल्याणश्च कलो रघुः | 57 नारायणो रामजिच्च गोविंदश्च कुमारजित् … कल्याणश्च कलो रघुः | same |
+| 9 उदारो नरसिंहस्तु कृष्णस्याग्रे धनोच्चयम् … प्रापुः सर्वेऽपि विस्मयम् | 59 उदारो नरसिंहस्तु हरेरग्रे धनोच्चयम् … प्रापुः सर्वेऽपि विस्मयम् | same but for the name of God |
+| (nothing) | 60–61 leaves both villages at one moment, takes one form | **only in one** |
+
+* **Which came first:** not proved; the balance leans to the Satsangijivan or its draft. For that: HCS 12.2; the Haridigvijay speaks of Shatanand's book as something planned (A14), while the Satsangijivan never mentions Nityanand's; and the wonder sits in a passage that reads smoothly without it. For the Haridigvijay as the older, or of equal age: its own closing verses, and "will make" in A14, which speaks as if the other book were still to come. That may be only the scene's point of view. In either case somebody close to him had the other version of these lines and did not keep it.
+* **When:** one day (A1), the moment of entry and of leaving (A3), ten days (A4).
+* **Checking:** none (A1, A3); unnamed people walk between the villages twice (A4). The check appears only in the latest strand.
+* **A second pair of towns:** Vadnagar and Visnagar, about 13 km apart, in the same author's next journey (A15), again beside a parallel in the Satsangijivan with the same names and the same two and a half months but no doubling (A16). The wonder belongs to one author's way of telling, twice over.
+* **The same plot is told elsewhere** of other pairs of hosts: Hirji and Gangaram at Bhuj (Vicharan Lilamrut I p. 178), two kitchens at Bhuj (Purushottam Lila p. 174), Umreth and Pansora (Bhumanand pp. 34, 136), and Ladki and Kalyanji at Akha itself (Nirgundas p. 427). That is what a travelling story pattern looks like. It could also be read as many separate wonders; nothing in the texts decides it.
+
+**Date and place:** Akha (Vanthali taluka) 21.4176 N, 70.2286 E; Piplana (Manavadar taluka) 21.4395 N, 70.2421 E (OpenStreetMap/Nominatim, 28 Dec 2026). Great-circle distance **2.81 km**, roughly 35–45 minutes on foot if the river Ozat (Ojasvati in A1) could be forded. Jurisdiction then: Nawab of Junagadh. No route survey or period map was examined.
+
+**People:** Swaminarayan (alleged agent; sceptical: not stated; own account: none found on this event); Narsinh of Piplana and Narayan of Akha (A3); other tellings differ or give no names (said to have received him; sceptical: not stated; own account: no); Ramji, Govind, Kumarji, Paramanand, Kalyan, Kalo and Raghu (A3) (said to have served him in the two villages; sceptical: not stated; own account: no); visitors who went between the villages (A4) (said to have checked; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Two people's own statements fixing the hour at each place. Looked in: All works listed in the coverage table; keyword search for both village names together over 39 text sets. Result (searched and absent): None. Only narrators speak.
+* Expected: Mention by the attendant or by Nishkulanand. Looked in: HC, BC, PP, HS, HV read in full. Result (informative absence): They tell the visits without the wonder.
+* Expected: Junagadh court or revenue record of the feasts. Looked in: not online. Result (inaccessible archive): Would confirm feasts, not a doubling.
+
+**Competing explanations**
+
+* **One author rewrote the other's lines** (positively supported). Predicts: Shared verses on both sides of a changed centre. For: Exactly this is found. Against: Does not by itself say which version is true. Left open: Direction of the change.
+* **Both villages visited the same day** (positively supported). Predicts: Honest reports that he ate at both places that day. For: A1 says exactly this; the distance is 2.8 km. Against: Contradicts A3, which by its own account was finished in his lifetime. Left open: Nothing in A1.
+* **Literary modelling on the Bhagavata** (positively supported). Predicts: Shared plot and words; no one quoted; no hour. For: A3's vocabulary and its editors' own comparison; the doubling stands in lines that replace, or were replaced by, a plain itinerary; the same plot told of other places; nobody quoted, no hour given. Against: A3 names the hosts and seven other men; a real event could also be described in scriptural language. Left open: What the named men would have said.
+* **Genuine double presence** (asserted without observational detail). Predicts: Some participant at each place fixing the time. For: A3, A4 assert it. Against: A1, of the same years, says one after the other; four other biographies tell the visits without it. Left open: nothing.
+
+**Strongest case for:** A leading monk who lived with him states it plainly, names the hosts, and says that he wrote beside him, by his order, and that he heard the finished book with pleasure. He had every chance to strike it out. A second Sanskrit work says that people went to check.
+
+**Strongest case against:** The other book, in the same verses, says "first there, then here, the same day". So one of two monks at the same centre knew the wonder and left it out, or knew the plain itinerary and turned it into a wonder. The villages are neighbours. The attendant and the chief collector of wonders leave the doubling out. The version that has it retells a well-known Krishna story, in a poem written to praise him, names nobody who noticed the two of him, and says nothing of the hour. A later monk of the same circle dates that poem after his death. If he did accept it, that shows what he allowed to be said of him, not what happened.
+
+**Six conditions:** 1 occurrence: *pass* (The stay at the two villages is told by at least five works; probable); 2 critical observation: *fail* (No record of the hour at both places, with or without a clock); 3 observer: *undetermined* (Hosts are named at both places in A3. None is quoted, or said to have known the hour at the other village); 4 timing and provenance: *undetermined* (By its own account A3 was finished before June 1830; HCS 12.2 puts it later. No dated manuscript has been seen, and A1, in the same verses, says otherwise); 5 alternatives: *fail* (A visit to two neighbouring villages on one day, told after the model of the Bhagavata, fits every text); 6 principle: *pass* (One body, one place).
+
+**Would raise it:** A dated manuscript, or letters by one person at each village, fixing his presence at both at the same hour.
+
+**Would lower it:** An early manuscript of the Haridigvijay without 27.52–61, or a finished draft of Satsangijivan canto 2 older than it.
+
+**Still open:** Manuscripts of the Haridigvijay and their dates, to test its closing verses; the Sanskrit of the Harililakalpataru; the 1829 Vadtal manuscript of the Satsangijivan, to check that 2.9.4–5 reads as printed.
+
+## D05. Salt water in the Rann tastes sweet
+
+**The occasion:** probable event (a thirsty crossing of the Little Rann by Maliya in which water was drunk). **The wonder:** unexplained observation in the first-person account; the critical test is missing.
+
+This is the best-attested physical claim in the corpus, because the writer of the Bhaktachintamani is the thirsty man himself (Lalji Suthar became Nishkulanand). But his own two accounts disagree. In one he goes back, tastes and finds salt; in the other he says beforehand that the water is salt, and afterwards that it 'became as it had been' (134.16), without saying who tasted it. The two passages stand in the same words in the printing of 1924, checked on page images. Later works disagree about who was thirsty, who tasted, and even who the companion was. Two of them put a natural explanation into Swaminarayan's own mouth: a vein ("ser") of fresh water that comes and goes. Two outside descriptions show that fresh water on this crossing was not a wonder in itself. Captain MacMurdo, writing before 1820 about the Maliya–Vandhiya pass, says that late river floods "carry out all the salt water". The Kathiawar Gazetteer describes a spring at the head of the Gulf "which keeps its sweetness though overflowed by the sea".
+
+**Claim:** Brine in the Rann of Kutch became sweet drinking water at his word and turned salt again when they left.
+
+**Principle at stake:** Dissolved salt does not leave water without a physical process (conservation of matter; no spontaneous unmixing).
+
+**Sources**
+
+* **B1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 55.6–11; written VS 1887 (1830); P1, author took part. In mid-Rann he gives his last water to a stranger. The sea water becomes sweet, he and his servant drink, the servant stays behind, tastes, and it is salt.
+  * પોતાના તો પીડાતાતાં પ્રાણ, તોય ન કરી નકારની વાણ; / તિયાં મીઠાં થયાં સિંધુજળ, સુંદર સ્વાદુ નીર નિરમળ. = "Though his own life was in distress he spoke no word of refusal; there the sea waters became sweet, fine, tasty, clear."
+  * પીધાં પોતે ને પોતાને દાસ, પછી ત્યાંથી ચાલ્યા અવિનાશ; / વાંસે રહ્યો સેવક એ સારુ, ચાખ્યું જળ ત્યાં નીસર્યું ખારું. = "He drank and so did his servant, then the Lord walked on; the servant stayed behind for this reason, tasted the water there, and it came out salt."
+* **B2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 134.5–24; written VS 1887 (1830); P1, author took part. At dusk by the sea both are exhausted. The servant collapses into the water near death, says it is salt, is told it is not, trusts, drinks, and it is like Ganges water. 'As it was seen, so the servant wrote it.' He is named as Lalji Suthar.
+  * સુણો દાસ કહે અવિનાશ, પીવો જળ જો હોય પિયાસ; / કહે દાસ પિયાસ છે ભારી, કેમ પીવાય ખારું આ વારી. = "'Listen, servant,' says the Imperishable, 'drink the water if you are thirsty.' The servant says: 'My thirst is great, how can this salt water be drunk?'"
+  * કહે નાથ નથી ખારું નીર, પીવો જળ જે રહે શરીર; / ત્યારે વિશ્વાસી દાસે તે પીધું, વાલે ગંગાજળ જેવું કીધું. = "The Lord says: 'It is not salt; drink, if the body is to survive.' Then the trusting servant drank it; the Beloved had made it like Ganges water."
+  * એમ આપ્યો પરચો અવિનાશે, જેવો દેખ્યો તેવો લખ્યો દાસે; / પછી ત્યાંથી ચાલ્યા બહુનામી, આવી મળ્યા રામાનંદ સ્વામી. = "Thus the Imperishable gave a proof; as he saw it, so the servant wrote it; then they went on and met Ramanand Swami."
+* **B3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.24.7–15 (vol. 5 p. 137); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Swaminarayan is the thirsty one. He tells the servant to bring salt water; where it is drawn it has become sweet; 'all' watched; they fill a vessel; a servant who stays behind finds it very salt.
+* **B4** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605)  (p. 73); written before c.1883; P4, narrator says what people said and did. Swaminarayan is thirsty and says 'taste it and see'; Nishkulanand tastes, finds it sweet, gives it to him; tasted again it is salt.
+  * પાણી ચાખી તો જુવો ! = "Just taste the water and see!"
+* **B5** [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 29 (p. 165); written second generation (monk from VS 1890); P4, narrator says what people said and did. Lalji is thirsty. Swaminarayan shows him a vein of water in the Rann and says that the streams of Ganga and Jamuna join here; tasted, it is sweet; tasted again, salt.
+  * આ પાણીમાં તો ગંગા-જમુનાની સેર્યુ મળે છે = "In this water the veins of Ganga and Jamuna join."
+* **B6** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 9 (pp. 55–56); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, narrator says what people said and did. A different companion, the Brahmin Devkrishna of Vadhvan, with monks. He tastes: poison-salt. Told to go on, they walk 20–25 steps to where 'the vein has come'; it is sweet and all drink. He lingers and it is salt. 'That vein does not stay still; it moves on and sea water comes back.'
+  * એ ગંગા-જમુનાની સેરુ તો સ્થિર રહેતી નથી = "That vein of Ganga and Jamuna does not stay fixed."
+* **B7** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 90 §18 (p. 700); written second generation (monk from VS 1890); P4, narrator says what people said and did. Same story of Devkrishna, shorter: salt first, sweet 10–20 steps on, salt afterwards.
+* **B8** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 432 (p. 384); written VS 1941 (1885); P6, repeats another work. Lalji; follows B2 (Ganges water) and adds the re-tasting from B1.
+* **B9** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2, vishram 85 (pp. 400–401); written VS 1936 (1880); P4, narrator says what people said and did. A separate event at the tidal river Bhadar: the whole party drinks sweet water, later comers find it salt. Muktanand compares it to 'the Rann of Maliya, for one servant'.
+* **B10** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 109 (p. 471); written c.1870; P4, tells the setting, no wonder. Stay with Lalji at Shekhpat with no seawater story.
+* **B11** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1 (p. 139); written VS 1936 (1880); P4, narrator says what people said and did. He gives his water to a man; Nishkulanand later nearly dies of thirst; 'the sweet stream that is spoken of in the salt sea has come, drink'. Both drink and fill a gourd; afterwards it tastes salt.
+  * ખારા સમુદ્રમાં જે મીઠી સેર કહી છે તે આવી. = "The sweet stream that is spoken of in the salt sea has come."
+* **B12** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134)  (pp. 401–402); written VS 1941 (1885); P4, narrator says what people said and did. Devkrishna as companion. Told to look for fresh streams that enter the sea, he tastes salt, walks ten or twenty paces, tastes again and finds it sweet. All drink. Later it is salt.
+
+**Who depends on whom:** Only one route demonstrably leads back to a participant: Nishkulanand's own. The Devkrishna strand may be a second event, or the same story attached to another man; the texts do not settle it.
+
+* B6 and B12: probably connected. Same companion and same idea of river streams in the sea.
+* B5 and B11: connection unknown. Both speak of a sweet vein or stream in the salt sea; wording differs.
+* B1 and B2: probably connected. Same author, same book; one memory told twice with different details.
+* B1 and B3: probably connected. Same sequence (last water given to a stranger, re-tasting, meeting with Ramanand), but the thirsty person is changed.
+* B2 and B8: copied or same author. Same phrases: like Ganges water, 'how can salt water be drunk?', the salute by a being in the water.
+* B1 and B5: probably connected. Stranger asks for water; meeting with Ramanand; Bhumanand-type chronology.
+* B4 and B5: probably connected. Same itinerary sentence by sentence (Bhadra, letters, Pipaliya, Maliya Rann, Vandhiya, Lakadiya, Adhoi).
+* B6 and B7: probably connected. Same companion, same steps, same vein of Ganga and Jamuna; direction not established.
+* B5 and B6: connection unknown. Share the unusual 'vein of Ganga and Jamuna', but name different companions.
+
+**How the versions differ**
+
+| Point | B1 | B2 | B3 | B4 | B5 | B6 |
+|---|---|---|---|---|---|---|
+| Companion | servant | Lalji | Lalji | Nishkulanand | Lalji | Devkrishna |
+| Who is thirsty | both | both, Lalji near death | Swaminarayan | Swaminarayan | Lalji | Devkrishna |
+| Tasted before as salt | no | no, assumed | no, assumed | no, assumed | no, assumed | yes, at another spot |
+| Same spot re-tasted | yes | not said by whom | yes | "that water" | "that water" | yes |
+| Explanation offered | none | "I made it sweet" | none | none | vein of fresh water | moving vein of fresh water |
+
+**Date and place:** Route: Bhadra → Pipaliya/Kothariya → Maliya → across the western Little Rann → Vandhiya → Lakadiya → Adhoi (B3, B4, B5), about VS 1864 (B4's section heading), when Lalji Suthar left home. HCS has them leave Maliya with four ghadis (about 96 minutes) of daylight left. Jurisdictions: Morbi/Maliya (Kathiawar) and Kutch. The season is not stated in B1 or B2.
+
+**People:** Lalji Suthar, later Nishkulanand Swami (companion and taster; sceptical: no; the text calls him trusting; own account: yes: B1 and B2, first person in effect); Devkrishna of Vadhvan (companion in B6 and B7; sceptical: says it is poison-salt; own account: no); stranger who asks for water (receives the last water; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Fresh water at or near the Maliya–Vandhiya crossing. Looked in: MacMurdo on the passes of the Rann (EXT045); Kathiawar Gazetteer (EXT046). Result (searched and found): Yes, in three ways. River floods after a late rainy season push the salt water out of this pass. A spring on Sathsaida island stays sweet though the sea covers it. Drinkable water could be found along the Kathiawar edge even in the hot weather with 'a little care'.
+* Expected: Evidence that the water of the Rann is always salt. Looked in: MacMurdo's account of Kutch, read 1818 (Trans. Lit. Soc. Bombay II p. 205). Result (searched and found): He writes that the northern Rann in the monsoon is 'covered with water, generally salt, and in no place sweet'. That is the larger Rann north of Kutch, not this pass, but it shows why travellers expected salt.
+* Expected: Season and tide. Looked in: All versions. Result (searched and absent): No month or tide given in the versions read.
+* Expected: A kept sample (B3 says a vessel was filled). Looked in: All versions. Result (searched and absent): Nobody reports what the vessel's water tasted like the next day. That was the decisive observation, and it was within reach.
+
+**Competing explanations**
+
+* **Shallow fresh lens or seep, patchy and quickly fouled** (positively supported). Predicts: Sweet at one spot, salt a few steps away or after disturbance or tide. For: B5 and B6 say exactly this in Swaminarayan's own words; in HCS 17.75.15–16 he explains to an officer that wells in the Bhal give a little sweet water near the top and are useless if dug deeper; EXT045 and EXT046 for this very stretch. Against: B1 and B2 present it as made sweet by him; the season and the exact spot are not recorded, so the match cannot be proved. Left open: How he knew where to look: he had crossed and may have known; not stated.
+* **Altered taste in extreme thirst plus assurance** (plausible). Predicts: Water assumed salt is drunk with relief; no lasting relief if truly sea-salt. For: B2's order of events: exhaustion, near collapse, told 'it is not salt', then tastes like Ganges water. Against: Later re-tasting found a clear difference; sea water at about 35 g/L would not relieve thirst for long. Left open: Slightly brackish water could do both.
+* **Memory reshaped over about 25 years** (positively supported for details only). Predicts: The author's two accounts differ. For: They do, on who was thirsty, the stranger's drink and the re-tasting. Against: Core is constant: he drank, it was good, it was the Rann. Left open: nothing.
+* **Salt water actually changed** (asserted; critical observation missing). Predicts: Same water salt, then sweet, then salt. For: The author's sincere statement. Against: No version has the same water tasted before and after. Left open: nothing.
+
+**Strongest case for:** The narrator is the man who drank. He was desperate, he expected salt, he found sweet water, and in one telling he went back to test and found salt. He says he wrote it as he saw it.
+
+**Strongest case against:** He never says he tasted that water before drinking it. The one version with a clear "before" puts it at a different spot, twenty-odd steps away. Two tellings make Swaminarayan himself explain it as a wandering vein of fresh water. That is an ordinary, if lucky, thing to find in the Rann.
+
+**Six conditions:** 1 occurrence: *pass* (First-person source; route and companion agree in several works); 2 critical observation: *fail* (The same water was never sampled before, during and after; the vessel said to have been filled was not followed up); 3 observer: *pass* (Lalji Suthar was there and tasted); 4 timing and provenance: *undetermined* (Written about 25 years later by the participant himself; earliest manuscript 1836 (reported by Trivedi, not seen)); 5 alternatives: *fail* (A shallow fresh lens fits every detail of B5 and B6 and most of B1); 6 principle: *pass* (Conservation of dissolved salt).
+
+**Would raise it:** An early note by Nishkulanand saying that he tasted that same pool first and that the water he carried away stayed sweet, or turned salt in the vessel.
+
+**Would lower it:** Field evidence of seasonal fresh seeps on the Maliya–Vandhiya track.
+
+**Still open:** Whether a spring like that of Sathsaida lay on the track; how far Achyutdas (B5) rewrote his sources; whether the Devkrishna event is separate; seasonal hydrology of the crossing.
+
+## D06. Shobharam Shastri's son
+
+**The occasion:** probable event (a grave illness from which the son recovered). **The wonder:** uncertain report; unexplained observation at most.
+
+This account has an unusual strength: the author says that the father told him, and that he wrote it down then. The father says the pulse "broke" and breath did not remain. Nobody says who felt the pulse, how long the state lasted, or what happened next medically. A second early version names the boy, Vishnu Shastri, and describes something less: a child laid on the floor for the dying with his breath "at the throat", who then recovers. No outside record of the family's experience was found.
+
+**Claim:** A child who had died was returned to life when Swaminarayan appeared and decided to leave him.
+
+**Principle at stake:** Irreversible death (cessation of circulation and brain function) is not reversed.
+
+**Sources**
+
+* **C1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 144.41–50; written VS 1887 (1830); P3, author names a participant as informant. The son's time came; pulse broke, breath did not remain, he could not speak or recognise anyone. The father prayed. Swaminarayan appeared to all, said he had come to fetch the boy but would leave him. The boy sat up and said he had been going with him. When Shobharam said this, Nishkulanand wrote it.
+  * ત્રૂટી નાડી ને ન રહ્યા પ્રાણ, બોલી ન શકે નહિ ઓળખાણ્ય; / એવું દીઠું શોભારામે જ્યારે, કરી સ્તુતિ મહારાજની ત્યારે. = "The pulse broke and the breath of life did not remain; he could not speak and knew no one. When Shobharam saw this, he praised Maharaj."
+  * કહે આવ્યાતા તેડવા નાથ, હું જાતોતો મહારાજની સાથ; / પણ મૂકી ગયા નાથ મને, એમ કહી છે વાત સહુને. = "He says: 'The Lord came to fetch me, I was going with Maharaj; but the Lord left me here.' So he told everyone."
+  * વળી દર્શન દીધાં સહુને, રાખ્યો મનુષ્યની હારમાં મુને; / એમ કહ્યું શોભારામે જ્યારે, લખ્યું નિષ્કુળાનંદે તે વારે. = "'And he gave darshan to all, and kept me in the ranks of men.' When Shobharam said this, at that time Nishkulanand wrote it."
+* **C2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.36.1–17 (vol. 4 pp. 430–431); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Son named Vishnu Shastri. His breath is at the throat, he is laid on ground smeared and strewn with darbha. The father prays that he be taken to the divine abode; the family see Swaminarayan in a heavenly car; he leaves the boy 'for your relatives' satisfaction'; the boy gets up. No loss of pulse or breath is stated.
+* **C3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 20.32 (vol. 8 pp. 392–397); written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. Shobharam's conversion through a month of talk with Khushal; no wonder told.
+* **C4** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605)  (pp. 631–632); written from VS 1882 on (colophon); P4, tells the setting, no wonder. A debate with Shobharam only.
+* **C5** [Adbhutanand, talks](https://archive.org/details/000-01_202605)  (pp. 22, 424–427); written about 1877–83; P4, tells the setting, no wonder. Shobharam asks a theological question; no mention of his son.
+
+**Who depends on whom:** One traceable route: father to Nishkulanand. The second version may be independent family tradition (it adds the name) or an elaboration.
+
+* SHO and C1: probably connected. The author names him as informant and says he wrote when told.
+* SHO and C2: connection unknown. No informant named; could come from the family, from C1, or from both.
+* C1 and C2: connection unknown. Same core and same chapter neighbourhood as other BC 133–155 stories retold in Skandha 11, but the boy's name and the floor-laying are new.
+
+**How the versions differ**
+
+* **Medical state:** "pulse broke, breath did not remain" (C1); breath at the throat, dying (C2).
+* **The father's prayer:** praise and appeal (C1); asks that the boy be taken to the abode (C2).
+* **Who saw Swaminarayan:** "everyone" (C1); father, mother and others (C2).
+* The same chapter of C2 tells the "came to fetch him, left him" pattern three times: Shobharam's son, Naru Pant's only son Bapu (where a neighbour's son dies instead), and Bapubhai's son Ramsevak.
+
+**Date and place:** Vadodara (Baroda), Gaekwad state. The illness is undated. It precedes the Bhaktachintamani (1830). Shobharam is known in several works as a learned Baroda Brahmin.
+
+**People:** Shobharam Shastri (father, present throughout; sceptical: earlier a debater, not at the bedside; own account: no separate statement; reported by Nishkulanand); Vishnu Shastri (named only in C2) (the patient; sceptical: not stated; own account: words quoted in C1 only); the mother and household (present; sceptical: not stated; own account: no); Nishkulanand Swami (wrote down the father's account; sceptical: not stated; own account: yes, as recorder)
+
+**Outside traces**
+
+* Expected: Physician's attendance (Baroda had court vaidyas). Looked in: C1–C5. Result (searched and absent): No physician is mentioned in any version.
+* Expected: Later career of a Vishnu Shastri of Baroda. Looked in: Gazetteers and printed Baroda documents searched for the scholar's name. Result (unindexed series): Not located; Baroda pandit pension and Dakshina registers would be the place.
+* Expected: The son's own later statement. Looked in: All works in the coverage table (name search). Result (searched and absent): None.
+
+**Competing explanations**
+
+* **Severe illness with faint pulse and shallow breath, then recovery** (positively supported). Predicts: Lay observers unable to find a pulse; sudden return of speech. For: C2 describes dying, not dead; trained responders miss a pulse in a large share of tests even at normal pressure (science_review.md). Against: C1's flat statement that breath did not remain. Left open: Coincidence of recovery with the vision.
+* **Febrile delirium or faint with a vision, in a household expecting him to appear** (plausible). Predicts: The boy reports the visitor the family prayed to. For: His reported words. Against: The family also say they saw him. Left open: Shared vision; see the discussion of private experiences.
+* **Return from death** (asserted; critical observation missing). Predicts: Established death, then life. For: C1's words. Against: No test, interval or examiner; C2 lacks it. Left open: nothing.
+
+**Strongest case for:** A learned father, present at the bedside, told a serious author who says he wrote it down at the time. The father had no reason to misremember whether his son nearly died.
+
+**Strongest case against:** What the father could observe was a child who looked dead for an unstated time. The other early telling says he looked as if he were dying. Sick children have sunk and rallied in every culture.
+
+**Six conditions:** 1 occurrence: *pass* (Named informant, author records on the spot; probable); 2 critical observation: *fail* (No interval, no named pulse examination, no sign that excludes deep coma or shock); 3 observer: *pass* (The father was present); 4 timing and provenance: *undetermined* (Author's statement of immediate recording; event undated; earliest manuscript 1836, not seen); 5 alternatives: *fail* (Severe illness with recovery is not contradicted by anything recorded); 6 principle: *pass* (Irreversibility of death).
+
+**Would raise it:** A physician's or household note giving hours without breath, with rigor or cooling, before recovery.
+
+**Would lower it:** A family or court record showing an illness without apparent death.
+
+**Still open:** Identity of Vishnu Shastri; Baroda pandit registers.
+
+## D07. Sachchidanand without breath for three days
+
+**The occasion:** probable event (he had long trances; followers and strangers thought him dead at least once). **The wonder:** unexplained observation as described; three days without breath rests on one line without an observer.
+
+On the way to Kutch by ship Sachchidanand is said to have lost pulse and breath and to have been laid on the pyre after three days. The other versions already call it samadhi. In the closest reminiscence with a named watcher, he lies in trance for three days on a hill road beside Chaitanyanand, and nothing is said of absent breath. He was well known for such states and for frailty, bleeding and giant meals. Nobody is said to have tested his breath.
+
+**Claim:** A man lived through three days without breathing or heartbeat.
+
+**Principle at stake:** Irreversible brain injury within minutes of circulatory arrest at normal temperature.
+
+**Sources**
+
+* **D1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 134.34–38; written VS 1887 (1830); P4, narrator says what people said and did. At sea, in joy at remembering Hari, pulse and breath go. Three days pass without breath. The body is stacked in wood and fire is ready. Swaminarayan comes and raises him. Those who had come for the burning are amazed.
+  * સંભારી શ્રીહરિની મૂરતિ, આવ્યું અંગમાં આનંદ અતિ; / તેણે ન રહ્યાં નાડી ને પ્રાણ, મૂક્યો દેહ મળિયાં એંધાણ. = "He remembered Shri Hari's form and great joy came in his body; through it pulse and breath did not remain; the body dropped, the signs were found."
+  * તેને વહી ગયા દિવસ ત્રણ, શ્વાસ ન ચાલે પામિયા મરણ; / પછી કાષ્ટમાં ખડકી કાયા, દેવા અગનિ તૈયાર થયા. = "Three days went by over him; no breath moved, he had met death; then they stacked the body in wood and made ready to give fire."
+  * તેહ સમે આવ્યા સુખકંદ, સાર લેવા સ્વામી સહજાનંદ; / ચિતા માંહિથી ઉઠાડ્યો દાસ, આપ્યો પરચો એ અવિનાશ. = "At that moment the root of joy came, Swami Sahajanand, to take care; he raised the servant from the pyre; the Imperishable gave this proof."
+* **D2** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134)  (p. 701); written second generation (monk from VS 1890); P4, narrator says what people said and did. Calls it samadhi. People on shore take him for dead and lay him on a pyre.
+* **D3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 432 (p. 384); written VS 1941 (1885); P6, repeats another work. Short version of the ship and pyre story.
+* **D4** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 211 (pp. 420–421); written about 1877–83; P3, author names a participant as informant. On a hill road he falls into trance on news of Swaminarayan. Chaitanyanand alone guards him with stones three days and nights. On the fourth day a cot is sent. Pulse and breath are not mentioned.
+* **D5** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 92.21–30; written VS 1887 (1830); P3, narrator says what people said and did. Lies in samadhi for days on the bank of the Gomti at Dwarka; a companion says he will wake in five or ten days.
+
+**Who depends on whom:** The pyre story has one root. The hill-road story has a named watcher and is probably separate.
+
+* D1 and D2: probably connected. Same ship, shore and pyre; D2 softens death to samadhi.
+* D1 and D3: probably connected. Same order in fewer words.
+* D4 and D1: connection unknown. Same man and same three days in another place; the number may have moved from one story to another.
+
+**How the versions differ**
+
+Three days occurs at sea (D1) and on the hill road (D4). Length of trance in D5 is a companion's forecast.
+
+**Date and place:** Coast of Kutch or passage to it, undated, before 1830. Kutch state.
+
+**People:** Sachchidanand Swami (subject; sceptical: not stated; own account: none found); people on shore (prepared the pyre; sceptical: not stated; own account: no); Chaitanyanand (guarded him in D4; sceptical: not stated; own account: his report lies behind D4)
+
+**Outside traces**
+
+* Expected: Report by a named shipmate or port official. Looked in: Works in the coverage table; Kutch records. Result (searched and absent): No name in any version. Port records not online.
+
+**Competing explanations**
+
+* **Prolonged trance with very shallow breath** (positively supported). Predicts: Still, pale, breath too slight for laymen to see; wakes to a voice. For: His history of trances; D2 and D4; an instrumented case with breathing under 5% of baseline and a normal ECG for about half an hour (science_review.md). Against: Three days without water would leave him very weak; not mentioned. Left open: The claim of no breath at all.
+* **Exaggerated length** (positively supported). Predicts: The same number in different stories. For: D1 against D4. Against: nothing found. Left open: nothing.
+* **Real absence of breath for three days** (asserted). Predicts: Stiffening, cooling, decay. For: 'The signs were found' (134.35). Against: The signs are not listed, and no decay is mentioned after three days on a warm coast. Left open: nothing.
+
+**Strongest case for:** People who had no wish to burn a living monk waited three days and still judged him dead.
+
+**Strongest case against:** They would have smelt it if he had been. Three days' stillness without decay is what shows that he was alive.
+
+**Six conditions:** 1 occurrence: *pass* (Long trances told by several works); 2 critical observation: *fail* (No observer is said to have tested breath; the signs of death are not named); 3 observer: *fail* (No named witness of the pyre story); 4 timing and provenance: *fail* (Undated; informant not named); 5 alternatives: *fail* (Trance with slight breathing); 6 principle: *pass* (Survival without circulation or breathing).
+
+**Would raise it:** A shipmate's or official's report with repeated tests by mirror or water vessel over the three days.
+
+**Would lower it:** A shipmate's report that he was seen to breathe.
+
+## D08. Pranvallabh on the funeral pyre
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+A Brahmin of Ahmedabad, on pilgrimage to the Godavari, sickens in an epidemic, is taken for dead, stirs on the stacked wood, speaks, leads a chant and then dies. Two related texts tell it; neither names an informant. Rapid collapse and hurried cremation are typical of cholera, and a short revival before death is what mistaken death looks like. Swaminarayan was not there in any ordinary sense.
+
+**Claim:** A dead man's spirit returned to his body long enough to deliver a message.
+
+**Principle at stake:** Irreversible death is not reversed.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 137.41–50; written VS 1887 (1830); P4, narrator says what people said and did. Falls ill of the epidemic (marki) at the Godavari and dies quickly. Swaminarayan comes for him; he asks leave to tell the others; by then the body is at the burning ground. It stirs in the wood. He speaks, claps, leads the chant, takes leave.
+  * એક વાર ગોદાવરી ગયો, મરકી રોગ માંહિ માંદો થયો; / રહ્યો નહિ રોગ ઘણા દન, તર્ત તજી ચાલ્યો જીવ તન. = "Once he went to the Godavari and fell ill in the marki disease; the illness did not last many days; the soul quickly left the body and went."
+  * ખડક્યા કાષ્ટમાં સળવળ્યું તન, સહુ આશ્ચર્ય પામિયાં મન; / એક કહે ગયો તો એ મરી, કેમ આવ્યો જીવ પાછો ફરી. = "In the stacked wood the body stirred; all were astonished in mind. One says: 'He had died and gone; how has the soul come back?'"
+  * આ તો કાળનો વેગ છે ભારી, નાખશે નરનારીને મારી; / માટે સ્વામિનારાયણ કહો, તો તમે સર્વે જીવતા રહો. = "'This force of Death is great, it will kill men and women; therefore say Swaminarayan, then you will all live.'"
+* **E2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.43 (vol. 4 pp. 453–456); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Same story, longer. Travels with Brahmin companions; body put on the pyre; limbs move; he tells of his end and of many deaths to come; they convert; he departs and is cremated.
+
+**Who depends on whom:** One line of transmission so far as can be shown. The companions are the only possible informants and are not named.
+
+* E1 and E2: probably connected. Same man, place, disease, warning, hand-clapping chant and order; E2 only enlarges the speeches.
+
+**How the versions differ**
+
+In E1 the promise is that chanters will **live** ("તો તમે સર્વે જીવતા રહો"). In E2 the companions are told to worship **for release**, and many deaths are foretold. No test of death or interval is given in either.
+
+**Date and place:** A bathing place on the Godavari, probably at the time of a pilgrim gathering; undated. The Bombay Medical Board's cholera reports of 1819 describe the epidemic that spread from 1817 (science_sources.csv B14); the text's word is only marki, 'epidemic'. British or Peshwa/Bombay jurisdiction depending on place and year. Not identifiable further from the text.
+
+**People:** Pranvallabh (the man said to have died and revived; sceptical: not stated; own account: no; words quoted); companions, unnamed (carried him to the burning ground; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Epidemic among Godavari pilgrims. Looked in: Bombay Medical Board cholera reports, 1819 (science_sources.csv B14). Result (searched and found): A cholera epidemic did reach the Bombay territories from 1817–18. No record of this gathering was found, and none can be sought without a year.
+* Expected: Conversion of a group of Brahmins from Ahmedabad. Looked in: Works in the coverage table. Result (searched and absent): No name or group appears.
+
+**Competing explanations**
+
+* **Mistaken death in cholera-like collapse** (positively supported). Predicts: Cold, pulseless, still body; hurried cremation; brief revival, then death. For: All of this is in the text; nineteenth-century reports of the same are cited in science_review.md. Against: His coherent speech and chant are more than usual. Left open: Length of the speech, which a narrator can easily extend.
+* **Pious story about a companion's good death** (plausible). Predicts: Didactic speech, unnamed witnesses, conversions. For: E2's growth of the speeches. Against: Real place, disease and home town. Left open: nothing.
+* **Return from death** (asserted). Predicts: Established death. For: The narrator's word. Against: No sign or interval. Left open: nothing.
+
+**Strongest case for:** Strangers preparing to burn a body are strong witnesses that he seemed dead, and in the later version they changed their religion over it.
+
+**Strongest case against:** They were wrong that he was dead, by the story's own account, and he died again shortly after. That is exactly the ordinary course of a premature laying-out.
+
+**Six conditions:** 1 occurrence: *undetermined* (One line of transmission, no informant; not contradicted); 2 critical observation: *fail* (No interval, sign or test of death); 3 observer: *fail* (No named observer); 4 timing and provenance: *fail* (Undated event; no statement how the author learned it); 5 alternatives: *fail* (Mistaken death predicts the recorded facts); 6 principle: *pass* (Irreversibility of death).
+
+**Would raise it:** A companion's dated letter with hours elapsed and unmistakable signs.
+
+**Would lower it:** A dated pilgrim-epidemic record showing the usual same-hour cremations.
+
+## D09. Poisoned monks and followers who recovered
+
+**The occasion:** probable event for hostility and tainted alms; each poisoning an uncertain report. **The wonder:** uncertain report.
+
+Four separate accounts belong here: Muktanand's poisoned sandal paste at Ahmedabad, sixteen monks at Surat, four at Jalsen, and the merchant Jadavji. No poison is identified, no dose is known, and in the group cases nobody unaffected is named as a witness. In the Jadavji case the companions who ate the same powder died, which shows selection: the survivors tell the story. The sandal-paste incident is the most revealing, because a later but plainer source describes skin burns, wiping with a wet cloth and recovery.
+
+**Claim:** Lethal poison was made harmless at his appearance.
+
+**Principle at stake:** Dose-dependent toxicity.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 135.5–12; written VS 1887 (1830); P4, narrator says what people said and did. Muktanand refuses poisoned consecrated food. Poisoned sandal is smeared on him: no harm to him, but the smearer's skin comes off and a man who stared at it loses his sight.
+  * તે તો ચર્ચ્યું મુક્તાનંદ તને, તિયાં સહાય કરી ભગવને; / મુક્તાનંદને ન આવ્યો આલ, ગઈ ચર્ચનારા કરખાલ. = "It was smeared on Muktanand's body; there the Lord helped him. Muktanand came to no harm; the skin of the smearers' hands went."
+* **E2** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 19.31.7–22 (vol. 8 p. 160); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. A packet taken for scented powder is mixed in. Muktanand's skin burns and reddens, Ravaji's fingers burn. He wipes it off, finishes the reading; sniffing it gives a headache; they bury it. No wonder.
+* **E3** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.9.18–36 (vol. 4 pp. 352–353); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Poisoned sweets and camphor. Muktanand burns; Swaminarayan appears and names the poison; the applier's skin peels.
+* **E4** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 135.13–18 (Surat); written VS 1887 (1830); P4, narrator says what people said and did. Sixteen eat and fall; throats close, pulses leave their place; he appears and the pain is gone.
+  * ખાધું ષટદશ સંતે મળી, જમતાં વેત પડ્યા ભોંયે ઢળી; / મળ્યો કંઠ પડી જીભ ટૂંકી, નાડી સહુની ગઈ ઘર મૂકી. = "Sixteen monks together ate it; as they ate they fell to the ground; the throat closed, the tongue shrank, and the pulse of all left its home."
+* **E5** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 178 (p. 361); written about 1877–83; P3, narrator says what people said and did. At Surat poison was put in the bag; all recovered. Sickness was already widespread.
+* **E6** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.10 (vol. 4 pp. 353–356); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Surat (Niranjanand's sixteen) and Jalsen (Atmanand's four), with a visible god on Garuda at Jalsen.
+* **E7** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 135.19–29 (Jalsen); written VS 1887 (1830); P4, narrator says what people said and did. Atmanand and three others turn blue as glass, lose speech, pray inwardly, see him, recover.
+  * નીલા કાચ સમ થઈ કાયા, આવી મૂંઝ્ય ને સંત મુઝાયા; / રૂધ્યો કંઠ બોલી બંધ થઈ, ઊગરવાની આશા ન રઈ. = "The body became like blue glass; fear came and the monks were distressed; the throat was blocked, speech stopped; no hope of survival remained."
+* **E8** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 133.37–48 (Jadavji); written VS 1887 (1830); P4, narrator says what people said and did. A physician gives poison by mistake for a digestive. Four others die, Jadavji lives.
+* **E9** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.11.6–36 (vol. 4 pp. 356–358); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Same story: three die; the physician checks his bag and admits the error.
+
+**Who depends on whom:** E2 looks like a separate line from E1, close to the household it describes.
+
+* E1 and E3: probably connected. Same setting and injury to the applier; E3 adds the appearance.
+* E1 and E2: connection unknown. Same attack; E2 gives plainer, different detail and names Ravaji and Damodar.
+* E4 and E6: probably connected. Same number, place and order.
+* E4 and E5: connection unknown. Same city and act. Adbhutanand was with the monks sent to Surat; E5 is a single sentence.
+* E7 and E6: probably connected. Same leader, village and number.
+* E8 and E9: probably connected. Same man and mistake. The number of dead differs, four against three.
+
+**How the versions differ**
+
+Muktanand unharmed (E1), burnt and wiped clean (E2), burnt and warned by an apparition (E3). Dead companions of Jadavji: four (E8), three (E9).
+
+**Date and place:** Ahmedabad, Surat and Jalsan (Kaira district). Undated; the Surat group by AV's editor around VS 1866. Peshwa, Gaekwad and Company territory.
+
+**People:** Muktanand Swami (target (E1–E3); sceptical: not stated; own account: none found); Atmanand and three monks (victims (E7); sceptical: not stated; own account: none found); Jadavji (survivor; sceptical: not stated; own account: none found); the physician (E8, E9) (gave the powder; sceptical: not stated; own account: his admission is quoted in E9)
+
+**Outside traces**
+
+* Expected: Police or court notice of three or four deaths by a physician's error. Looked in: Works searched; state records. Result (inaccessible archive): E9 says the caste shielded the physician from punishment, so a record may never have existed.
+* Expected: Statement by one of the twenty monks. Looked in: Works in the coverage table. Result (searched and absent): None beyond E5's sentence.
+
+**Competing explanations**
+
+* **Sub-lethal dose or spoiled food** (plausible). Predicts: Sudden vomiting, faintness, fear, then recovery of all. For: All recovered; E5 speaks of sickness about. Against: Blue skin and lost speech suggest something serious. Left open: nothing.
+* **Survivorship** (positively supported). Predicts: Stories come from groups or people who lived. For: E8 states that companions died. Against: nothing found. Left open: nothing.
+* **Skin irritant** (positively supported for the Ahmedabad case). Predicts: Burning, redness, peeling where applied. For: E2 in full. Against: nothing found. Left open: nothing.
+* **Neutralised poison** (asserted). Predicts: Proof of a lethal dose taken. For: The narrators. Against: Never tested; nobody unaffected watched. Left open: nothing.
+
+**Strongest case for:** Twenty monks in two places were all struck down and all recovered, and hostile rivals had the motive.
+
+**Strongest case against:** In none of these cases is it known what was swallowed or how much, and the one incident with a sober second account turns into a rash.
+
+**Six conditions:** 1 occurrence: *undetermined* (Hostility is well attested. Each poisoning rests on few lines); 2 critical observation: *fail* (No substance, dose, or unaffected observer); 3 observer: *fail* (No named examiner); 4 timing and provenance: *fail* (Undated); 5 alternatives: *fail* (Sub-lethal dosing and survivorship); 6 principle: *pass* (Toxicology).
+
+**Would raise it:** Contemporary identification of the poison from remains, with animals or others dying of the same portion.
+
+**Would lower it:** A monk's own account of an ordinary sickness.
+
+## D10. Jivram's rescue at sea and foretold return
+
+**The occasion:** uncertain report, plausible in every ordinary detail. **The wonder:** uncertain report (rescue); retrospectively narrated prediction (return).
+
+A Brahmin of Wankaner returning from Sindh with rice is robbed by pirates, wounded, thrown overboard and picked up by a boat. News that he is dead reaches home before him. His mother says he is alive and will come tomorrow noon, and he does. The rescue as told needs only a passing boat. The prediction is the interesting part, but it is known only from accounts written after it came true, and the mother had already refused to believe the news.
+
+**Claim:** Swaminarayan appeared in the sea with a boat, freed and landed the drowning man, and told his mother a day ahead the hour of his return.
+
+**Principle at stake:** No person can appear at a remote place at will; future arrivals cannot be known without information.
+
+**Sources**
+
+* **F1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 136.5–23; written VS 1887 (1830); P4, narrator says what people said and did. Pirates bind him, strike his head with knives and throw him in alive. Swaminarayan comes with a small boat, unties both hands, seats him and brings him slowly to shore. At home the mother resists the widow's rites; Swaminarayan tells her to wager he will come at noon tomorrow; he comes.
+  * એમ કહી થઈ દીન અતિ, ત્યારે વારે આવ્યા પ્રાણપતિ; / લાવ્યા સુંદર કોટિયું સાથ, છોડ્યા બંધ થકી બેઉ હાથ. = "Saying so he became very wretched; then the Lord of life came to help; he brought a fine boat with him and freed both his hands from the bond."
+  * બાંય ગ્રહિને બેસાર્યો બેડી, ચાલ્યા દયાળુ દાસને તેડી; / હાલી હળવે હળવે હુડી, લાવ્યા પાર પ્રભુ રીત્યે રૂડી. = "Taking him by the arm he seated him in the boat, and the merciful one went, taking the servant; the boat went slowly, slowly; the Lord brought him well to the shore."
+  * બોલ્ય સહુને આગે હોડ બકી, કાલ બપોરે આવશે નકી; / પછી ડોશિયે તેમ જ કહ્યું, આવ્યો જીવરામ સત્ય થયું. = "'Say it before everyone, stake a wager: he will surely come at noon tomorrow.' Then the old woman said just that; Jivram came, it proved true."
+* **F2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.6.1–45 (vol. 4 pp. 342–345); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Wankaner in Jhalawad. Head cut with a knife, thrown into the sea. Swaminarayan comes disguised as a merchant with a helmsman, feeds him and puts him ashore; a rich merchant nurses him. The family is told he is dead. Swaminarayan appears to the mother: he will come at midday tomorrow. He does.
+* **F3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) a prayer (p. 508); written VS 1941 (1885); P6, repeats another work. Lists 'the Brahmin Jivram protected in the sea' among known rescues.
+* **F4** [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) Lokmangal Namavali 958 (p. 342); written undated, 19th c.; P6, repeats another work. Names Jivram among devotees saved from water.
+
+**Who depends on whom:** Both full versions descend from one story. Neither says who told it.
+
+* F1 and F2: probably connected. Same town, errand, wounds, false death news, mother, noon arrival; F2 changes the rescuer's form and adds the nurse.
+* F1 and F3: probably connected. Allusion after the book was well known.
+* F1 and F4: connection unknown. Bare name; date of the hymn not established.
+
+**How the versions differ**
+
+* **Rescuer:** Swaminarayan recognised at once, with a small boat (F1); a "merchant" with a boat and helmsman (F2). F2 is therefore closer to an ordinary rescue by a trader, identified later.
+* **After landing:** nothing (F1); a rich merchant nurses him (F2).
+* **Prediction:** same content in both.
+
+**Date and place:** Sindh to the Gulf of Kutch; grain trade in rice; pirates of the Okhamandal coast, against whom Col. Walker marched in 1807 (Kathiawar Gazetteer, Bombay Gazetteer VIII, general history). Wankaner was a Jhala state in Jhalawad, Kathiawar. Undated. The date cannot be narrowed from the text.
+
+**People:** Jivram (victim and only possible witness of the rescue; sceptical: not stated; own account: no); his mother, unnamed (received the vision and announced the return; sceptical: not stated; own account: no); relatives (heard the wager; sceptical: yes, thought him dead; own account: no); crew (jumped overboard (F1); sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Loss of a boat from Sindh with rice. Looked in: Bombay Marine and Kathiawar agency piracy papers. Result (inaccessible archive): Not online; without a year or vessel name a search would be blind.
+* Expected: Wankaner state or family record. Looked in: not online. Result (inaccessible archive): 
+* Expected: Record of the wager made before noon. Looked in: All versions. Result (searched and absent): The announcement is known only after its success.
+
+**Competing explanations**
+
+* **Rescue by a passing trading boat** (positively supported). Predicts: An unknown merchant with a crew takes him aboard, feeds him and lands him. For: F2 says he looked like a merchant with a helmsman; the coast was busy. Against: F1 says the victim knew him. Left open: Identification of the stranger as Swaminarayan.
+* **Mother's conviction, later sharpened to an hour** (plausible). Predicts: She refuses the death news before any vision. For: F1 136.19: 'my Jivram is not dead', spoken before the vision. Against: The hour is stated in both versions. Left open: A coincidence or a messenger ahead of him if the hour is accurate.
+* **Foreknowledge** (asserted). Predicts: A record or independent hearer of the wager before noon. For: Relatives are said to have heard it. Against: None left a statement. Left open: nothing.
+
+**Strongest case for:** The mother stakes her standing publicly on a day and hour against all the evidence, before a sceptical family. That is the right shape for a test.
+
+**Strongest case against:** Everything we know of the test comes from narrators who already knew the result, and the rescue described is done with a boat, rope-untying and slow rowing.
+
+**Six conditions:** 1 occurrence: *undetermined* (Plausible; one line, no informant); 2 critical observation: *fail* (The rescuer was not identified by anyone else; the prediction has no record made before the outcome); 3 observer: *fail* (Neither Jivram nor his mother is cited as informant); 4 timing and provenance: *fail* (Undated; first written by 1830); 5 alternatives: *fail* (A passing boat explains the rescue; F2 almost says so); 6 principle: *pass* (Remote appearance; foreknowledge).
+
+**Would raise it:** A relative's letter written between the wager and noon.
+
+**Would lower it:** A ship's or agency paper recording the pick-up of a wounded Brahmin.
+
+**Still open:** Date; vessel; Wankaner family traditions.
+
+## D11. Kala's red-hot iron ordeal over his land
+
+**The occasion:** uncertain report; the procedure is historically ordinary. **The wonder:** uncertain report; injury outcome barely described.
+
+A farmer whose fields were taken by relatives or neighbours because of his faith carries a red-hot iron ball and wins his land. The older text does not say the hands were looked at afterwards. The later one says the onlookers saw they were not burnt. Hot-iron ordeals were a real way of settling land disputes in western India, and people did sometimes come through them. The size and heat of the ball, the seconds of contact and the state of the palms the next day are not recorded. A British judge who had watched such ordeals in Gujarat wrote that leaves laid on the hand "usually protect the person from injury", and the same region told the same wonder of a goldsmith with no stated tie to the movement.
+
+**Claim:** He held a glowing iron ball in both hands while walking and was not burnt.
+
+**Principle at stake:** Heat conduction from metal at about 700–900 °C destroys skin within a fraction of a second of firm contact.
+
+**Sources**
+
+* **G1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 137.5–18; written VS 1887 (1830); P4, narrator says what people said and did. Kala's brothers seize his fields to make him leave the fellowship. The ruler has been bribed. All agree on an oath by ordeal. An iron ball is heated red. Swaminarayan appears and tells him to take it in both hands without fear. He holds it and takes his land.
+  * કર્યો તપાવી લોહગોળો લાલ, કહે સાચો હો તો લઈ ચાલ્ય; / જોઈ કલો કરે છે વિચાર, પ્રભુ કેમ ઉતારશો પાર. = "They heated an iron ball red and said: 'If you are true, take it and walk.' Seeing it Kala thinks: 'Lord, how will you bring me across?'"
+  * આવી બોલ્યા એમ અવિનાશ, કહે રહે નિર્ભય તું દાસ; / બીક તજી ગોળો લે બેહાથ, નહિ દાઝ્ય કહે એમ નાથ. = "The Imperishable came and said: 'Be without fear, servant. Leave fear and take the ball in both hands; you will not be burnt,' so says the Lord."
+  * પછી કલે ગોળો કર ઝાલી, લીધી પૃથવી પોતાની ચાલી; / સહુ કહે સુજ્યો સતસંગી, કાળું મોં લઈ ગયા કુસંગી. = "Then Kala, holding the ball in his hands, walked and took his own land. All say the fellowship showed itself; the opponents went off with black faces."
+* **G2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.13 (vol. 4 pp. 362–364); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Kala, a merchant-caste devotee of Kundalya. Officials, bribed, deny his title; the king himself orders the test: both hands, twenty steps. Done in front of officials and enemies. The villagers and officials see the hands are not burnt; the officials reward him.
+* **G3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) a prayer (p. 508); written VS 1941 (1885); P6, repeats another work. Names three men, the brazier Gopal, Patel Kala and Patel Trikam, as protected from a heated iron ball.
+* **G4** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) Forbes, Ras Mala II pp. 282–284 (EXT043); written 1856; P2, outside source on an observable part. Not about Kala. Hot iron on leaves in the hand, seen by Forbes himself: 'The leaves usually protect the person from injury.' A goldsmith lifts a glowing ring unhurt; his opponent is blistered.
+* **G5** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) Report on Prantij and Harsol (EXT044); written 1820s; P7, outside source on an observable part. Not about Kala. Kolis proved innocence by 'carrying a red-hot ball a certain distance'.
+
+**Who depends on whom:** One story in two forms, plus a later list that knows of two more ordeals. Nobody is named as informant.
+
+* G1 and G2: probably connected. Same man, motive, bribery, ball, promise and outcome; G2 adds caste, distance, officials and the inspection.
+* G1 and G3: connection unknown. Adds two other names, so it draws on something beyond G1.
+
+**How the versions differ**
+
+* **Opponents:** his brothers (G1); fellow villagers (G2).
+* **Who orders the ordeal:** by common agreement after the ruler gives no judgement (G1); the king (G2).
+* **Distance:** not given (G1); twenty steps (G2).
+* **Palms inspected:** not stated (G1); seen unburnt (G2). The decisive observation appears only in the later version.
+* **Caste:** not stated in G1; vaishya in G2; "Patel" in G3.
+
+**Date and place:** Village Kundal or Kundalya in Gujarat/Kathiawar (G2), under a local chief whose court is not named. Undated. Private ordeals over fields lay outside the Company's courts in the princely states.
+
+**People:** Kala (Kalo) (underwent the ordeal; sceptical: not stated; own account: no); opponents (prepared the ball; sceptical: yes; own account: no); officials (G2) (supervised; sceptical: yes; own account: no)
+
+**Outside traces**
+
+* Expected: Land judgement or settlement in Kala's favour. Looked in: Kathiawar agency and state records. Result (inaccessible archive): Village and state cannot be fixed; no index online.
+* Expected: Custom of the hot-iron test in disputes. Looked in: Ras Mala vol. II (EXT043); Ahmedabad survey report (EXT044). Result (searched and found): Practised in Gujarat in this period. Leaves were placed on the hand and usually prevented injury. Whether leaves were used for Kala is not told.
+
+**Competing explanations**
+
+* **Real ordeal, protected or brief contact** (positively supported as local custom). Predicts: Leaves on the palms; a short walk; light or no burns. For: Forbes saw the ordeal with leaves in Gujarat and says that they usually prevented injury. Against: The texts mention no leaves. Left open: Glowing metal held firmly for twenty steps would still burn badly without protection.
+* **Ordeal accepted on nerve** (speculative). Predicts: Opponents or officials yield when he picks it up or is ready to. For: G1 ends with possession of the land, not inspection of hands. Against: He is said to have held it. Left open: nothing.
+* **Real immunity to heat** (asserted). Predicts: Examined palms unburnt after firm contact with glowing iron. For: G2. Against: G2 is later and may supply what G1 left out. Left open: nothing.
+
+**Strongest case for:** The test was set and prepared by enemies who had every reason to make it hot and to check his hands.
+
+**Strongest case against:** The first writer does not say that anyone looked at the hands afterwards. That detail turns up a generation later. Other people in Gujarat, with no part in this faith, were also said to have passed the same test.
+
+**Six conditions:** 1 occurrence: *undetermined* (Ordinary procedure; one line, no informant); 2 critical observation: *fail* (Temperature, contact time, protection and palms are not recorded in the earliest text); 3 observer: *fail* (No named observer other than Kala, who is not cited); 4 timing and provenance: *fail* (Undated; no provenance); 5 alternatives: *undetermined* (Protected or brief contact is not contradicted, but is not described either); 6 principle: *pass* (Heat transfer and burn threshold).
+
+**Would raise it:** A state record of the ordeal noting distance, leaves or none, and inspection of the hands after a day or more, as custom often required.
+
+**Would lower it:** A record showing a settlement or a protected grip.
+
+**Still open:** Location of Kundalya; the ordeals of Gopal and Trikam.
+
+## D12. The epidemic at Mandavdhar
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+People were dying so fast at Mandavdhar, a village close to Gadhada, that a second death followed while the first body burned. Followers asked Swaminarayan to come; he came with monks and the epidemic left. The text gives no date, no number of dead and no interval, so it cannot show that the deaths stopped sooner than they would have. A later work tells the same visit as driving a disease-spirit out of the village and mentions no patients at all.
+
+**Claim:** His arrival ended a running epidemic.
+
+**Principle at stake:** None that the record can test. Epidemics end; a claim needs a count of deaths by day, before and after. Seeing the epidemic "in bodily form" is a vision by monks.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 136.42–47; written VS 1887 (1830); P4, narrator says what people said and did. Deaths day and night. Followers ask him to come. He sends them ahead, comes with monks, and the epidemic leaves the village. Monks saw it embodied, teeth full of blood.
+  * પછી મરીને મરકી થઈ, માર્યાં માંડવધારમાં કંઈ; / એક બાળી આવે ઘર બહાર, ત્યાં તો બીજું થયું હોય ત્યાર. = "Then, dying, she became the epidemic and killed many in Mandavdhar; they burn one and come home, and by then another is ready."
+  * તેને ઉપાડી જઈ મૂકે આગ્ય, ત્યાં તો ત્રીજું કરે તન ત્યાગ; / એમ અહોનિશ માનવી મરે, મરકી ભક્ષ માણસનો કરે. = "They carry that one off and set the fire, and by then a third gives up the body; so day and night people die; the epidemic feeds on people."
+  * ત્યારે નાથ કહે જાઓ તમે, સારું સંત ને આવશું અમે; / પછી પધાર્યા સંત ને શ્યામ, ત્યારે મૂકી ગઇ મરકી ગામ. = "Then the Lord said, 'You go; the saints and we shall come.' Then the saints and Shyam arrived, and the epidemic left the village."
+  * દીઠી સંતે તે મૂરતિમાન, ભર્યા દંત રુધિરે નિદાન; / એવા પરચા બીજા અપાર, કહેતાં લખતાં ન આવે પાર. = "The saints saw it in bodily form, its teeth full of blood. Such proofs are others without limit; telling and writing does not reach the end."
+* **E2** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) no. 400 (p. 618); written undated, 19th c.; P5, crowd only. A 'Maghri' lived at Mandavdhar by the river Ghela. He went, drove it out and bathed; thousands saw it flee. No sick or dead are mentioned.
+  * માંડવધારમાં ઘેલાને કાંઠે એક મઘરી રહેતી હતી. = "At Mandavdhar, on the bank of the Ghela, there lived a 'maghri'."
+
+**Who depends on whom:** Two texts, neither with a named informant. Their relation is unknown.
+
+* E1 and E2: connection unknown. Same village and same act, but E2 has a spirit and thousands of watchers, and E1 has a run of deaths. Whether 'maghri' is a miswriting of 'marghi', the plague goddess named elsewhere in the same book, is the coder's reading and not certain.
+
+**How the versions differ**
+
+Who saw the disease leave: monks only (E1), thousands (E2). E1 blames the epidemic on the ghost of a nun of a rival, 'godless' order (apparently Jain), which is polemic. Other works name Mandavdhar often, for a night raid, a land dispute, a bathing place, and tell no epidemic there (HCS vol. 6 pp. 190–191; HC p. 485).
+
+**Date and place:** Mandavdhar lies near Gadhada in Kathiawar, in Dada Khachar's holding. No date. Two well-reported waves fall in his ministry: the Kutch and Kathiawar plague of 1815–20 (science source I01) and the cholera that spread through the Bombay Presidency in 1818 (I04). The text does not say which disease it means. BH p. 260 dates a cholera (marki) at Gadhada itself to S.1877 (1820–21) and tells of curds and sugar given to the sick, with no claim that he ended it.
+
+**People:** followers from the village, unnamed (asked him to come; sceptical: not stated; own account: no); monks, unnamed (saw the disease in bodily form; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: A death or cremation count for the village by week. Looked in: Village and district records of Kathiawar. Result (missing series): No village death registration existed in Kathiawar in these years so far as this search found.
+* Expected: Medical reports of cholera or plague in the Gadhada district. Looked in: Bombay Medical Board cholera reports, 1819; reports on the Kathiawar plague of 1815–20 (science_sources.csv). Result (searched and absent): The epidemics are recorded for the province. Mandavdhar is not named in what was read.
+* Expected: The visit told by those who travelled with him. Looked in: BH, HC, HCS, GP. Result (searched and absent): They name the village for other events. Only GP p. 618 has a related act.
+
+**Competing explanations**
+
+* **The epidemic had burned through the village** (positively supported). Predicts: A sharp peak, then an end within weeks; relief credited to whatever was done last. For: Small villages lose susceptible people quickly; help is sought at the peak, so almost any act is followed by decline (science_review.md). Against: The text implies the end was immediate. Left open: Nothing that the text measures.
+* **Fewer exposures after a mass visit** (speculative). Predicts: New water, cleaning or people leaving. For: None in the text. Against: No such measure is mentioned. Left open: nothing.
+* **He ended it** (asserted). Predicts: Deaths stop on the day of arrival in a village where they were still rising. For: The word of the author. Against: No count, day or interval. Left open: nothing.
+
+**Strongest case for:** Deaths were continuous, the village asked for help, and the epidemic is said to have left when he came. If deaths truly stopped that day after rising steadily, that would be striking.
+
+**Strongest case against:** The author does not say how many died, for how long, or how soon after his coming the last one died. Every epidemic in a village ends, and people seek holy help when it is at its worst.
+
+**Six conditions:** 1 occurrence: *undetermined* (An epidemic there is plausible; no date or outside notice); 2 critical observation: *fail* (No count of deaths before and after); 3 observer: *fail* (No named observer; the visible disease-form was seen by monks only); 4 timing and provenance: *fail* (Undated); 5 alternatives: *fail* (Natural decline explains the only stated outcome); 6 principle: *fail* (No physical or biological rule is broken by an epidemic ending).
+
+**Would raise it:** A dated letter giving the dead day by day and the day he arrived.
+
+**Would lower it:** A dated notice showing the deaths had already fallen, or went on after the visit.
+
+**Still open:** Whether 'maghri' in GP p. 618 is the plague goddess needs a reader with the manuscript.
+
+## D13. Umaiyabai's promise of rain at Vadodara
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+In a failing monsoon a Brahmin father sent his daughter into trance to ask when it would rain. She came back and said within four ghadis (about an hour and a half), and it did. This is the clearest prediction among the priority cases, because the text puts the statement before the event. It has no date, no named hearer outside the family, no account of the sky, and no written trace earlier than the outcome. An hour-and-a-half forecast that comes true by luck is unlikely on a random dry day, but not when clouds have gathered, and the record does not say which it was.
+
+**Claim:** A girl learned in trance, from Swaminarayan, when rain would come.
+
+**Principle at stake:** Knowledge of a future event without any ordinary means of forecasting it.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 143.32–41; written VS 1887 (1830); P4, narrator says what people said and did. Rain long overdue; all give up hope. Sadashiv asks through Umaiya. She is told rain will come within four ghadis, reports it, and it comes.
+  * વળી એક દિવસની વાત, અતિ તાણી ગયો વરષાત; / સહુ લોક થયા છે ઉદાસ, મેલી મેઘ આવવાની આશ. = "Again, the matter of one day: the rain had held off very long; all the people were downcast, having given up hope of the cloud's coming."
+  * કહે ઉમૈયા હું નથી કહેતી, મેં તો પૂછ્યું છે લોકની વતી; / ત્યારે નાથ કહે જા તું ત્યાંઇ, થાશે મેઘ ઘડી ચ્યાર માંઇ. = "Umaiya says, 'I am not asking; I have asked on behalf of the people.' Then the Lord says, 'Go there; there will be rain within four ghadis.'"
+  * કહેજ્યે તિયાં જઈને તું વાત, નથી વાર આવ્યો વરષાત; / આવી એમનું એમ જ કહ્યું, ઘડી ચ્યાર માંહિ સાચું થયું. = "'Go there and tell it: rain is here, there is no delay.' She came and said just that; within four ghadis it came true."
+* **E2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.33.4–16 (vol. 4 p. 424); written VS 1912–15 (1855–58); P4, narrator says what people said and did. The same girl, father and question. The answer is 'at once after one muhurta' (48 minutes). The father announces it to people; heavy rain falls.
+  * એક મુહૂર્ત પછી તત્કાળ વરસાદ થશે. = "After one muhurta there will at once be rain."
+
+**Who depends on whom:** One line of transmission from one family, two texts.
+
+* E1 and E2: probably connected. Same family, setting, dialogue and order in a work composed 1855–58 inside the movement. E2 shortens the interval from four ghadis (96 minutes) to one muhurta (48 minutes) and adds a public announcement.
+
+**How the versions differ**
+
+Interval: four ghadis against one muhurta (two ghadis), so the later version is twice as sharp. Public: E1 has her tell 'it' with no hearers named; E2 has the father tell the people beforehand.
+
+**Date and place:** Vadodara (Baroda), capital of the Gaekwad. Season: overdue monsoon, so June to September. No year. E2's preceding story of drought rain at Vadodara after Gopalanand's prayer (BC 142.46–48; HLK 11.23) may be the same season; the texts do not say so.
+
+**People:** Umaiya (entered trance and gave the answer; sceptical: not stated; own account: no); Sadashiv (asked the question; possible hearer; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Daily weather for Vadodara. Looked in: No daily rain record for Vadodara before 1830 was found. Result (missing series): None. A year would be needed as well.
+* Expected: A letter or diary with the statement before the rain. Looked in: Letters and works read; Trivedi's survey. Result (searched and absent): None.
+
+**Competing explanations**
+
+* **Rain already building** (plausible). Predicts: Clouds, wind or thunder nearby; the question asked because the sky was changing. For: The question is about the hour, not the week. Against: People are said to have lost hope. Left open: The narrator's silence about the sky.
+* **Chance, with hits remembered** (plausible; the number of failed questions is unknown). Predicts: Many such questions over a long dry spell; the one followed by rain is told. For: The girl went into trance daily and was asked things often. Rain within seven days of a monsoon dry spell comes in about half of cases in a modern Kathiawar series, and on the same day in 6–10% (rain analysis, 05_analysis/rain). Against: Those figures are for a day, not for ninety minutes, and come from Kathiawar in the twentieth century, not Vadodara. Left open: An interval of ninety minutes.
+* **The interval sharpened in retelling** (positively supported in the later step). Predicts: A looser first promise, a tighter later one. For: E2 halves E1's interval. Against: No earlier, looser version survives. Left open: nothing.
+* **Foreknowledge** (asserted). Predicts: A record written before the rain, repeated successes under count. For: The text's order of events. Against: No such record. Left open: nothing.
+
+**Strongest case for:** The answer was sharp, given to a father who had asked for other people's sake, and the outcome was one nobody could arrange. BC was finished in 1830, within the lifetime of all concerned.
+
+**Strongest case against:** It is told by an author who does not claim to have been there, with no year, no sky and no tally of other questions. In the next version the interval has shrunk by half.
+
+**Six conditions:** 1 occurrence: *undetermined* (A named family in a named city; no date); 2 critical observation: *fail* (The state of the sky and the time of asking are not given); 3 observer: *fail* (No named hearer outside the household); 4 timing and provenance: *fail* (Nothing shows the promise was fixed before the rain); 5 alternatives: *fail* (Gathering rain and selective memory are not excluded); 6 principle: *pass* (Knowing the hour of rain with no ordinary means would be anomalous).
+
+**Would raise it:** A dated note, made before the rain, giving the promise and the state of the sky, and the full list of such answers.
+
+**Would lower it:** Evidence of failed answers from the same girl, or of clouds before the question.
+
+## D14. Ardeshar's dream and appointment at Surat
+
+**The occasion:** probable event. **The wonder:** uncertain report.
+
+A Parsi follower in Surat dreams that Swaminarayan marks his forehead and tells him the ruler will raise him in the morning. He wakes with the mark on his face, and that morning he is given the city office. The man is real and well recorded: Ardeshir Dhanjisha Bahadur, Kotwal of Surat. British sources, however, put his appointment as city Kotwal in 1821, three years before the visit after which the text places the dream. The later honours of 1825 and 1829–30 could fit loosely. No other work read here tells the dream.
+
+**Claim:** A dream correctly foretold an honour the next morning, and a mark given in the dream was physically on his forehead.
+
+**Principle at stake:** Two separate claims: knowledge of a future decision, and a material mark produced by a dream.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 151.33–44; written VS 1887 (1830); P4, narrator says what people said and did. Ardeshar, a Parsi, hosts him in Surat for nine days with 500 monks. Many days later he dreams; is marked and promised honour; sees the mark in a mirror; is given the city office that morning.
+  * કરી અનેક જનનાં કાજ, ત્યાંથી પાછા પધાર્યા મહારાજ; / તેને વીતી ગયા બહુ દન, થયું અરદેશરને સ્વપ્ન. = "Having done many people's work, Maharaj returned from there; many days passed for him, and Ardeshar had a dream."
+  * પછી નાથ કુંકુમ લઈ લાલ, કર્યો ચંદ્ર અરદેશર ભાલ; / કહ્યું સવારે તને રાજન, દેશે મોટ્ય માનજ્યે મન. = "Then the Lord took red kumkum and made a moon on Ardeshar's forehead; he said, 'In the morning the king will give you greatness; believe it in your mind.'"
+  * એમ કહી પધાર્યા દયાળ, જાગ્યો અરદેશર તતકાળ; / લઈ દર્પણ ને મુખ દેખ્યું, દીઠો ચાંદલો આશ્ચર્ય લેખ્યું. = "So saying the merciful one left. Ardeshar woke at once; he took a mirror and looked at his face; he saw the mark and held it a wonder."
+  * થયું કહ્યું હતું તે મહારાજે, આપી શહેર સુબાગરી રાજે; / જે જે કહીતી સ્વપને વાત, તે તો સવારે થઈ સાક્ષાત્. = "What Maharaj had said happened: the ruler gave the city office ('subagari'). What was told in the dream came true in the morning."
+* **E2** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) EXT030, EXT033, EXT034, EXT038; written see entry; P7, outside source on an observable part. Ardeshir's public career from English-language sources: Kotwal of the suburbs 1820, city Kotwal 1821, robe of honour November 1825, title Bahadur 22 December 1829, gold medal 1 January 1830. No dream and no Swaminarayan in the notices of his honours.
+
+**Who depends on whom:** One text for the dream. The public career is independently recorded.
+
+* E1 and E2: independent. Government and biographical notices written for other purposes. They confirm the man and the honours, and correct the chronology. They say nothing of a dream.
+
+**How the versions differ**
+
+AV p. 320 says only that he received 'a proof'. BH pp. 302–307 and HC pp. 131, 253, 442 describe the Surat visit and Ardeshar's welcome without the dream. HCS vol. 8 pp. 452–453 has him join after questioning; HCS vol. 10 pp. 371–372 has him and his brother persuaded by the ascetic Munibawa. HCS 27.13 tells of him without the dream.
+
+**Date and place:** Surat, British territory since 1800. The visit is dated in the movement's works to Magsar S.1881, late 1824. 'Subagari' looks like a word for the office of head of the city; the texts do not define it.
+
+**People:** Ardeshir Dhanjisha (dreamer and only source for dream and mark; sceptical: not stated; own account: none found)
+
+**Outside traces**
+
+* Expected: The appointment or honour, with its date. Looked in: Biographical notices and Surat histories (EXT030, EXT033, EXT034, EXT038). Result (searched and found): City Kotwal in 1821, before the late-1824 visit. Robe in November 1825, Bahadur in December 1829.
+* Expected: Ardeshir's own diary or letters. Looked in: Family papers, Surat. Result (inaccessible archive): Not located online.
+* Expected: The government order. Looked in: Bombay Judicial Consultations, British Library. Result (inaccessible archive): Not digitised so far as found.
+
+**Competing explanations**
+
+* **The later honour was meant** (plausible). Predicts: Dream before November 1825 or December 1829; 'city office' used loosely. For: Both dates follow the visit by 'many days'. Against: The text says the city was given, which happened in 1821. Left open: nothing.
+* **Honour expected beforehand** (plausible). Predicts: A public officer hears of a coming durbar, robe or title. For: Robes and titles were awarded at announced ceremonies. Against: No statement that he knew. Left open: nothing.
+* **The story grew after the honour** (positively supported). Predicts: Dream first told later; other visitors to his house know nothing of it. For: Four other accounts of the same visit omit it; the office is misdated. Against: BC was written by 1830, in his lifetime. Left open: nothing.
+* **The mark was already there** (speculative). Predicts: A follower wears or received a forehead mark. For: He was an admirer of a movement that marks the forehead. Against: He is said to have been surprised. Left open: nothing.
+
+**Strongest case for:** The man, his high office and his welcome of Swaminarayan are all real, and the account was in circulation while he was alive and could have denied it.
+
+**Strongest case against:** The one checkable detail, that the city was given after the visit, does not match the date of his appointment. The dream is known only through him, at best, and works by people who stayed at his house do not mention it.
+
+**Six conditions:** 1 occurrence: *undetermined* (The person, visit and honours are established; the dream is not); 2 critical observation: *fail* (No time of the dream, no record of what he already knew); 3 observer: *fail* (Dreamer alone; nobody else is said to have seen the mark); 4 timing and provenance: *fail* (Office misplaced in time; nothing written beforehand); 5 alternatives: *fail* (Expected honour, or a later story, is not excluded); 6 principle: *pass* (Foreknowledge or a mark from a dream would be anomalous).
+
+**Would raise it:** Ardeshir's own dated note of the dream before a dated honour.
+
+**Would lower it:** A dated letter showing he expected the honour, or a family account in which the dream is different.
+
+## D15. Objects brought out of trance: Dayaram's garland, Bechar's sweets, Dayalji's rosaries
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+Three accounts in which a physical thing is said to come from Swaminarayan at a distance. The strongest is one the brief did not name: sceptics strip a child, Bechar, before he goes into trance, and he wakes with three sweets (BC 146.44–49). It is the only object story in this book in which opponents set a control. The control as told covers clothing alone. Nobody is said to have checked his mouth, hands, seat, the floor or the people beside him, or to have watched the sweets appear.
+
+**Claim:** Solid objects arrived in a closed setting without being carried there.
+
+**Principle at stake:** A material object does not appear without passing from somewhere to where it is found.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 138.8–17; written VS 1887 (1830); P4, narrator says what people said and did. Dayaram is visited, given a garland, and leaves to fetch his sister. On return no one is there. Villagers say Swaminarayan is at Tera in Kutch. He shows the garland.
+  * માટે આવ્ય ઓરો આપુ હાર, જા તો ઝાઝી કરીશ મા વાર; / દીધો હાર ગયો દયારામ, થયા અદ્રશ્ય સુંદર શ્યામ. = "'So come close, let me give you a garland; if you go, do not be long.' He gave the garland; Dayaram went; the beautiful Shyam vanished."
+  * પરસ્પર સહુને પૂછી વળ્યા, પણ વાલોજી ક્યાંઈ ન મળ્યા; / કહે સત્સંગી બેસો જઈ ઘેરે, પ્રભુ વિરાજે છે કચ્છ તેરે. = "They asked everyone, one another, but found the dear one nowhere. The satsangis say, 'Go sit at home; the Lord is staying at Tera in Kutch.'"
+  * કહે દયારામ તેહ વાર, આ જો આપ્યો હમણાં જ હાર; / કહે સતસંગી ધન્ય ધન્ય, થયું અલૌકિ તને દર્શન. = "Dayaram then says, 'Look at this garland, given just now.' The satsangis say, 'Blessed, blessed, you had a more-than-worldly sight.'"
+* **E2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 146.44–49; written VS 1887 (1830); P5, crowd only. Non-followers call the child Bechar, take off his clothes and tell him to go into trance. He wakes and shows three pedas.
+  * કહે કુસંગી પારખ્યું લહીએ, ત્યારે સ્વામીજીને સાચા કહીએ; / એમ કહીને લીધો બોલાવી, બેસ બેચરિયા આંહીં આવી. = "The non-followers say, 'Let us have a test, then we shall call the Swami true.' So saying they called him: 'Sit here, Bechariya.'"
+  * તારાં વસ્ત્ર ઉતારીને લહીએ, લાવ્ય પ્રસાદી તો સાચો કહીએ; / પછી ઉતારી લીધાં અંબર, કહે સમાધિ હવે તું કર્ય. = "'Let us take off your clothes; bring prasad, and then we call it true.' Then they took off his garments and said, 'Now go into samadhi.'"
+  * આપ્યા ત્રણ્ય પેંડા તેહ વારે, જાગી દેખાડ્યા સહુને ત્યારે; / જોઈને સહુ આશ્ચર્ય પામ્યાં, ધન્ય સ્વામી કહી શીશ નામ્યાં. = "He gave three pedas at that time; waking, he then showed them to all; seeing it all were amazed and bowed, saying 'Blessed is the Swami.'"
+* **E3** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 147.8–17; written VS 1887 (1830); P4, narrator says what people said and did. Six named men and Dayalji's father order items: six rosaries, one bracelet, one bead-bag. He sits in trance and returns with each as ordered.
+  * સુણી સંદેશા એટલા કાને, પછી દયાળજી બેઠો ધ્યાને; / ગયો ધારણામાં પ્રભુ પાસ, અતિ હેતે બોલ્યા અવિનાશ. = "Having heard all these messages, Dayalji then sat in meditation; he went in trance to the Lord; with great love the imperishable one spoke."
+  * એક બેરખો ગઉમુખી એક, આપો મને તો વળી વિશેક; / પછી આપ્યાં સઘળાં એ નાથે, જાગી દયાળજી લાવ્યો સાથે. = "'One bracelet, one bead-bag; give me these besides.' Then the Lord gave them all; waking, Dayalji brought them with him."
+  * જેણે જેણે મગાવીતી જેવી, દીધી સહુને માળાઓ તેવી; / જાડી ઝીણી સુખડ્ય તુલસીની, આપી ગૌમુખી એક નવિની. = "To each he gave rosaries of the kind he had ordered: thick, thin, of sandalwood, of tulsi; and one new bead-bag."
+
+**Who depends on whom:** Single text throughout. The sceptics' words reach us only through a believing author who does not say he was present.
+
+**How the versions differ**
+
+None of the three has a second telling in the works read. The Harililakalpataru retells many cases of these chapters but, in the part read so far, not these. Objects from trance are a repeated motif: towels (BC 140.22–28, 143.13–19), garlands, fruit, sweets, coconuts (BC 143, 147.18–21).
+
+**Date and place:** E1: a village in the author's list of cases, with a claim that Swaminarayan was then in Kutch; the winged or 'feathered' mare suggests a visionary scene. E2 and E3: Vadodara. None is dated.
+
+**People:** Dayaram (only person who saw visitor and mare; sceptical: not stated; own account: no); Bechar (small child in trance; sceptical: not stated; own account: no); non-followers, unnamed (set the test and removed his clothes; sceptical: yes, by the text; own account: no); Trikamji, Ichchharam, Ranchhod, Laldas, Ragnath, Bhagvandas, Vanarshi (placed the orders; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: One of the objects, with its history. Looked in: Collections of relics listed in the census. Result (searched and absent): Relic lists name garlands and rosaries given in person. None was found described as brought from trance.
+* Expected: A complaint or pamphlet by one of the sceptics. Looked in: Outside notices of the movement, 1822–1849 (external_records.csv). Result (searched and absent): None describes such a test.
+* Expected: Swaminarayan's whereabouts for E1. Looked in: Dated itineraries in the works read. Result (undated, cannot be searched): The account has no date.
+
+**Competing explanations**
+
+* **The object was near by or passed to him** (plausible; no positive trace of trickery). Predicts: Common small objects; no search of place or people; attention on the trance. For: Pedas, rosaries and garlands were ordinary items; only clothes were checked. Against: Followers are described as astonished. Left open: How a small child would do it unaided.
+* **Bought to order** (plausible). Predicts: Orders known in advance; time to obtain them; goods available in the city. For: In E3 every item was ordered beforehand and was sold in Vadodara. Against: The text puts order and trance together. Left open: nothing.
+* **A test story shaped by retelling** (plausible). Predicts: Doubters set terms and are defeated; no names. For: The same pattern recurs in BC 148.39–46 (D16). Against: The detail of the naked child is unusual. Left open: nothing.
+* **Objects crossed the distance** (asserted). Predicts: The item missing at the far end at that hour. For: The text's assertion. Against: No check with the far end is ever reported. Left open: nothing.
+
+**Strongest case for:** In E2 opponents chose the control and carried it out themselves, the performer was a small child, and the object was seen by all. Within this literature that is close to a designed test.
+
+**Strongest case against:** A test is only as good as what it closes off. Clothes were removed; hands, mouth, seat, floor and neighbours were not mentioned. The author names no opponent and does not say who told him.
+
+**Six conditions:** 1 occurrence: *undetermined* (Family and place are plausible; no second account); 2 critical observation: *fail* (Nobody is said to have seen an object appear; the first sight is on waking); 3 observer: *fail* (Sceptics are unnamed); 4 timing and provenance: *fail* (Undated; source not stated); 5 alternatives: *fail* (Hidden, handed over or bought items are not excluded); 6 principle: *pass* (Appearance of matter without transport would be anomalous).
+
+**Would raise it:** A named opponent's own dated account of the Bechar test with search of the place and continuous watch.
+
+**Would lower it:** A confession, or a sceptic's account naming how the sweets reached the child.
+
+## D16. Jamunabai's food offering
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+Doubters tell Jamunabai, a betel-seller, that they will believe her only if they see the food on the plate grow less. She prepares a plate; afterwards half of it is gone and a flower garland lies there. The doubters framed exactly the right question. The answer, as told, does not say they watched the plate. It says what was seen afterwards.
+
+**Claim:** Food was eaten by someone not physically present, and a garland was left.
+
+**Principle at stake:** Food does not disappear and garlands do not arrive without a physical agent.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 148.39–46; written VS 1887 (1830); P5, crowd only. Doubters call it false and set a test. She cooks at home. He eats and leaves a garland. The plate is half empty and the garland is seen by all.
+  * કરો તમારે ઘેર ભોજન, ભાણે બેસી જમે ભગવાન; / જે જે ભોજન ધરિયે થાળે, થાય ઓછું તેમાં તેહ કાળે. = "'Make the meal at your own house; let the Lord sit at the plate and eat; whatever food we set in the dish, let it become less at that very time.'"
+  * તે અમારી આંખ્યે જો દેખિયે, તો સહુ વારતા સાચી લેખિયે; / એવું સુણી હરિજન બાઈ, કર્યો થાળ પોત્યે ઘર માંઇ. = "'If we see that with our own eyes, we shall count the whole matter true.' Hearing this the devotee woman made the dish in her own house."
+  * થયો સુંદર થાળ તૈયાર, પ્રીત્યે જમિયા પ્રાણઆધાર; / જમી પધાર્યા જીવન જ્યારે, ફૂલહાર દેતા ગયા ત્યારે. = "A beautiful dish was made ready; the support of life ate with love; when the dear one had eaten and left, he gave a flower garland then."
+  * જે જે ભોજને ભર્યો તો થાળ, થયું અર્ધું જમિયા દયાળ; / દીઠો ફૂલનો પ્રકટ હાર, જોઈ ચકિત થયાં નરનાર. = "The dish that had been filled with foods: the merciful one ate and half was left. The flower garland was plainly seen; men and women were astonished."
+
+**Who depends on whom:** Single text, no informant named.
+
+**How the versions differ**
+
+No second telling was found. HC p. 105 names a Jamunabai of Kheda and tells an ordinary meal in his presence with no wonder; whether she is the same woman is unknown.
+
+**Date and place:** Probably Vadodara, from the author's grouping of cases; undated.
+
+**People:** Jamunabai (cooked, served and was in charge of the plate; sceptical: not stated; own account: no); doubters, unnamed (set the test and saw the result; sceptical: yes, by the text; own account: no)
+
+**Outside traces**
+
+* Expected: A second account by neighbours or doubters. Looked in: Works and outside notices read. Result (searched and absent): None.
+
+**Competing explanations**
+
+* **The food was taken by a person** (plausible; no positive trace). Predicts: No continuous watch; the cook alone with the plate at some point. For: The text moves from cooking to 'half gone' without saying anyone watched. Against: The doubters had asked to watch. Left open: nothing.
+* **Test story** (plausible). Predicts: Unnamed doubters who end by believing. For: Same shape as the Bechar test (D15); neither names a doubter. Against: nothing found. Left open: nothing.
+* **The food was eaten by an unseen or visiting agent** (asserted). Predicts: Watchers see it diminish. For: The author's word. Against: No watcher says so. Left open: nothing.
+
+**Strongest case for:** The doubters named in advance what would convince them, and are said to have been convinced.
+
+**Strongest case against:** The one thing they asked for, to see the food grow less at that very time, is the one thing the author does not say they saw.
+
+**Six conditions:** 1 occurrence: *undetermined* (No second account); 2 critical observation: *fail* (The decrease is reported after the event, not observed); 3 observer: *fail* (Observers unnamed); 4 timing and provenance: *fail* (Undated; source not stated); 5 alternatives: *fail* (Ordinary removal of food is not excluded); 6 principle: *pass* (Unaided disappearance of food would be anomalous).
+
+**Would raise it:** A doubter's own account of an unbroken watch at the plate.
+
+**Would lower it:** An account in which she served the plate behind a closed door or curtain, as is usual when food is offered to a deity.
+
+## D17. The Holi at Dhuva and other public appearances
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+At Holi in the village of Dhuva, followers throwing colour and chanting see Swaminarayan join them, clap hands with them and vanish; followers and non-followers are said to have seen him while he was known to be elsewhere. This is a public, daylight, touch-and-sight report, and stronger in form than a private vision. It has no named witness from outside. The tradition itself gives a reason for caution: at another dance the largest source says only those in trance saw many figures of him, and people not in trance saw one.
+
+**Claim:** He was bodily present at Dhuva while bodily somewhere else.
+
+**Principle at stake:** One body is not in two distant places at the same time.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 155.24–39; written VS 1887 (1830); P5, crowd only. He joins the circle, claps hands, plays. Followers and non-followers see him and say he is far away. He vanishes; they compare what each touched.
+  * તેનું હેત જોઈ હરિરાય, આવ્યા અલબેલો તર્ત ત્યાંય; / આવી ભળ્યા મંડળીમાં નાથ, રાચ્યા રમવા જનને સાથ. = "Seeing their love the Lord came there at once; the Lord joined the circle and was glad to play with the people."
+  * દીઠા સતસંગી કુસંગી જને, જોઈ આશ્ચર્ય પામિયા મને; / કહે મહારાજ છે પરદેશે, આંહીં આવ્યા છે અલૌકિક વેશે. = "Followers and non-followers saw him and wondered: 'Maharaj is in another land; here he has come in a more-than-worldly form.'"
+  * જેને નીરખવા હોય તે નીર્ખો, વળી પરખવા હોય તે પરખો; / એમ કરતાં માંહોમાંહિ ઉચ્ચાર, પ્રભુ અદ્રશ્ય થયા તે વાર. = "'Who wants to look, look; who wants to test, test.' As they were saying this among themselves, the Lord vanished then."
+  * પછી સર્વે રહ્યા છે વિમાસી, કહે કિયાં ગયા અવિનાશી; / એક કહે રમ્યા મુજ સાથે, એક કહે લીધી તાળી હાથે. = "Then all stayed wondering: 'Where has the imperishable one gone?' One says, 'He played with me'; one says, 'He clapped my hand.'"
+  * એક કહે હતા મારે પાસ, મારે હતી મળવાની આશ; / આ તો આપણે ન જાણ્યું કાંઈ, ચડ્યા રમાવાના તાન માંઇ. = "One says, 'He was next to me; I had hoped to embrace him; but we understood nothing, caught up in the rush of the game.'"
+* **E2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.39.1–21 (vol. 4 pp. 440–441); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Same scene. He comes in white and throws colour; people remark that he is now living at Gadhpur; he vanishes. Some local people then join.
+* **E3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) vol. 9, Diwali dance (p. 660); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. A comparable public scene elsewhere. Those in trance saw a figure of him with every monk; those not in trance saw only one.
+
+**Who depends on whom:** Two texts, one dependent in part. No informant in either.
+
+* E1 and E2: probably connected. Same village, festival, order of events and comment on his absence; composed about 25 years later inside the movement. E2 names the place where he then was, which E1 leaves as 'another land'.
+* E1 and E3: connection unknown. A different event by a different author; used here only for what it says about who could see such figures.
+
+**How the versions differ**
+
+In a neighbouring Dhuva story, HLK 11.38.24 says devotees saw him and non-devotees did not. E1 says both did. The whole Dhuva cycle (BC 154–155) has seven appearances in one village, told by one poet, so they are not seven independent reports.
+
+**Date and place:** Dhuva, not securely located; full moon of Phalguna in an unstated year. No jurisdiction can be fixed.
+
+**People:** villagers, unnamed (saw, clapped and played; sceptical: some, by the text; own account: no)
+
+**Outside traces**
+
+* Expected: Where he spent that Holi. Looked in: Festival lists in BC, BH, HC, HCS. Result (undated, cannot be searched): HC p. 170 counts thirty-one Holi festivals kept by him up to 1830, and dated lists name the town for several years (for example Sarangpur VS 1868, Gadhada 1869, Botad 1875, Ahmedabad 1882: Nishkulanand's minor works 8.9–8.30). So an overlap would exist for nearly any year; the missing link is Dhuva's side, not his.
+* Expected: A non-follower's statement. Looked in: Works and outside notices read. Result (searched and absent): None.
+
+**Competing explanations**
+
+* **Another person in the crowd** (plausible). Predicts: Coloured faces, a stranger joins and leaves, recognition afterwards. For: Everyone was covered in colour; they say 'we understood nothing' during the game; talk of who he was starts late. Against: They are said to have known him. Left open: nothing.
+* **Shared devotional vision** (positively supported as a pattern in this community). Predicts: Chanting, clapping, expectation; those not in that state see nothing. For: E3 and HLK 11.38.24 say exactly this of other scenes. Against: E1 says non-followers saw him too. Left open: The touch reports.
+* **Growth of an ordinary report** (plausible). Predicts: Later version adds his true location. For: E2 adds 'at Gadhpur'. Against: nothing found. Left open: nothing.
+* **He was in two places** (asserted). Predicts: Named independent observers at both places on one date. For: The author's word. Against: No date and no such observers. Left open: nothing.
+
+**Strongest case for:** Many people, in the open, touched and played with him, including people who did not follow him, and they compared notes at once.
+
+**Strongest case against:** It is a festival of masks and colour. No one is named, the year is not given, and the author says people only worked out what had happened after he had gone.
+
+**Six conditions:** 1 occurrence: *undetermined* (A Holi gathering there is likely; nothing dated); 2 critical observation: *fail* (No date, so presence elsewhere cannot be matched; recognition basis not given); 3 observer: *fail* (Nobody is named); 4 timing and provenance: *fail* (Undated; no informant); 5 alternatives: *fail* (Mistaken identity and shared vision are not excluded); 6 principle: *pass* (Two simultaneous bodily locations would be anomalous).
+
+**Would raise it:** A dated statement by a named non-follower at Dhuva who knew him by sight, with a dated record of him elsewhere the same day.
+
+**Would lower it:** A named local person who says who joined the game.
+
+## D18. His death at Gadhada on 1 June 1830
+
+**The occasion:** established fact. **The wonder:** contradicted.
+
+That Swaminarayan died at Gadhada on Tuesday 1 June 1830, aged 49, is established. A Bombay missionary monthly reported the death in September 1830, and the poet Nishkulanand finished his book, by its colophon, on a Thursday that fits 30 September 1830, four months after it. The two closest poems describe a composed, chosen departure in meditation. Three things in the movement's own books cut against reading that as control over death. Nishkulanand himself says he fell ill five months earlier. A prose account that places its reported teller, Monji, in the room describes refused food, a painful abscess by the ear, a body gone cold, stimulants and an emergency pill. And Nishkulanand describes the washing and burning of the body, which the Satsangijivan leaves out while saying he vanished in light. A fourth line of testimony has now been read, the memoir of the monk Bhayatmanand (E13). He tells in the first person that some days before, at Kamiyala, he saw a light that sky and earth could not hold and thought, 'has Maharaj died?' He had not. The monk hurried to Gadhada, found him alive and lying on his cot with Nityanand beside him, and only the next morning did he die. The memoir has no light at the death and no vanishing: the body was seated in a litter, carried to the garden and given the usual rites by his brother. It also has him give out jaggery two days before and say 'we are well, go home', which a bystander took as a way to send the crowd home. Deliberate preparation on the last day is well attested. Foreknowledge beyond that of a very sick man is not. Choosing the hour, and bodily control over dying, are claimed but not shown.
+
+**Claim:** He chose the time of his death, announced it, and left his body by an act of will in meditation; in one version the body itself vanished in a mass of white light.
+
+**Principle at stake:** No healthy person is known to end life at a chosen moment by meditation alone, and a body cannot cease to exist.
+
+**Sources**
+
+* **E1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 160.25–48; 161.1–44; written VS 1887 (1830); P4, how the author knew is not stated. Work complete; followers called and told not to mourn; omens; bath, gifts, kusha and sesame bed; sits in siddhasana with a fixed gaze, Gopalanand, Nityanand and Shukanand beside him; heavenly cars. Then, separately: midday, Tuesday, Jyeshtha sud 10; he had been ill since Posh sud 2; earlier grave illnesses are listed; the body is washed, dressed, carried to the garden and burned.
+  * ધર્યું પોત્યે પોતાનું ધ્યાન રે, મેલ્યું વિસારી નિજ તન ભાન રે; / પાસે ગોપાળાનંદાદિ બહુ રે, નિત્યાનંદ ને શુકમુનિ સહુ રે. = "He fixed the meditation of himself and let go all awareness of his body; near him were Gopalanand and many others, Nityanand and Shukmuni."
+  * સંવત્ અઢાર છાશી અઘન રે, જ્યેષ્ઠ શુદિ દશમીનો દન રે; / મંગળવારે મધ્યાહ્ને મહારાજ રે, ચાલ્યા કરી અનેકનાં કાજ રે. = "In Samvat 1886, on the tenth of bright Jyeshtha, a Tuesday, at midday, Maharaj left, having done the work of many."
+  * પછી સંવત્ અઢાર છાશીના રે, પોષ સુદિ તે બીજ તે દિના રે; / થયા માંદા પોત્યે મહારાજ રે, નિજધામે પધારવા કાજ રે. = "Then in 1886, on the second of bright Posh, Maharaj himself fell ill, in order to go to his own abode."
+  * પછી કર્યો અગ્નિસંસ્કાર રે, જોઈ દુઃખ પામ્યાં સહુ અપાર રે; / બહુ ઘૃતે દેહ દાગ દીધો રે, સર્વે શાસ્ત્રવિધિ તિયાં કીધો રે. = "Then the fire rite was done; all who saw it felt boundless grief. The body was burned with much ghee; the whole rite of scripture was carried out there."
+* **E2** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 5.68; written by 1829–31; P4, narrator says what people said and did. He decides that his work is done, tells the assembly, forbids suicide and starvation, sends them away for his daily rite, prepares the ground himself and sits in meditation with four named monks beside him. A great white light is seen; he vanishes and nobody perceives him. No illness, body or cremation.
+  * तत्र सिद्धासनं कृत्वा निषण्णः स्थिरवीक्षणः । / आत्मानमात्मना दध्यौ दुर्निरीक्ष्यः स तेजसा = "There, seated in siddhasana with steady gaze, he meditated on the self by the self, hard to look at for his radiance."
+  * तेजःपुञ्जो महानादौ ददृशेऽतिसितो घनः । / ततस्तिरोदधे सद्यः स नालक्ष्यत कैश्चन = "First a great mass of light, very white and dense, was seen; then he vanished at once and was perceived by no one."
+* **E3** [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) vat 42 (pp. 95–98); written dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.); P1, author took part. Ten or fifteen days before, he says his body is not certain and makes all promise not to weep or kill themselves. On the last night, with Gopalanand, Nityanand, Monji and Harji present, he says he will eat no more. In the morning he asks for a tooth-stick for the first time in four or five days, bathes, eats sweet semolina, and all think he will recover. A sore by the ear hurts as he turns; his body goes cold; he takes musk and has it rubbed on. The pulse is felt and is 'in place'. He 'draws in' his pulses and asks again; now it is 'not in place'. 'Then how am I speaking?' A mineral pill is given.
+  * તે સમયે શ્રીજીમહારાજની પાસે ગોપાળાનંદસ્વામી તથા નિત્યાનંદસ્વામી તથા મોનજીભાઈ તથા હરજી પાળો એટલા હતા. = "At that time those near Shriji Maharaj were Gopalanand Swami, Nityanand Swami, Monjibhai and Harji the guard, so many."
+  * મારું શરીર ટાઢું પડી ગયું છે, માટે કસ્તુરી લાવો. = "My body has gone cold, so bring musk."
+  * હે મહારાજ ! નાડી તો ઠેકાણે નથી. = "Maharaj! The pulse is not in its place."
+  * તો બોલાય છે કેમ = "Then how is it that I can speak?"
+* **E4** [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) Dehotsav Lila draft (pp. 95–102); written undated, 19th c.; P7, how the author knew is not stated. The same account almost word for word, under Shukanand's name. The dead man's words are then carried back by Sachchidanand, who is found covered in blood and later wakes. The text never says 'I' and does not list Shukanand among those present that night.
+  * આ વાત સંવત્ 1886 ના જેઠ સુદ નોમ મોરની(પહેલાની) છે. = "This matter is of the time before the ninth of bright Jeth, Samvat 1886."
+  * પછી થોડીક વાર પછી શ્રીજીમહારાજના કાને ગૂમડું થયું હતું, તે પોતાની મેળે પડખું ફેરવતાં દુઃખાયું. તેથી શરીર ટાઢું પડી ગયું. = "A little later a boil that Shriji Maharaj had at the ear hurt as he turned on his side. From that his body went cold."
+* **E5** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 769–784); written second generation (monk from VS 1890); P6, repeats another work. Retells E3 and puts it on the ninth. On the tenth adds a second farewell, in which Muktanand feels the pulse and says it still flows well; breath control; then washing, dressing and cremation. Followers name three earlier illnesses and ask why he will not take pity this time.
+  * મહારાજ, નાડી તો સુધી સારી વહે છે. = "Maharaj, the pulse still flows well."
+  * અને એક વખતે આંહીં ગઢડામાં માંદા થયા હતા ત્યારે પણ અમારા ઉપર દયા કરીને દેહ રાખ્યો. અને આ વખતે કેમ દયા નથી લાવતા = "And once when you were ill here in Gadhada, then too you took pity on us and kept your body. Why do you not take pity this time?"
+* **E6** [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 545–559); written second generation (monk from VS 1890); P6, repeats another work. Another printing of the same author's work as E5, not a further account.
+  * હે મહારાજ ! નાડી તો હજી સુધી સારી વહે છે. = "Maharaj, the pulse still flows well even now."
+* **E7** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1886 (pp. 483–490); written before c.1883; P4, how the author knew is not stated. In his last winter he sometimes ate and sometimes did not. In late January he says his strength has come back. Farewell and meditation as in E1. No illness, body or funeral is mentioned. The list of those present includes his brother Ichchharam, whose death the same book tells three years earlier.
+  * તેની વિગત રામપ્રતાપજીભાઈ, ઇચ્છારામજીભાઈ, અયોધ્યા પ્રસાદજી, રઘુવીરજી, મુક્તાનંદસ્વામી, = "Their details: Rampratapji, Ichchharamji, Ayodhyaprasadji, Raghuvirji, Muktanand Swami."
+* **E8** [Maharajni Lila (ascribed to Gopalanand)](https://archive.org/details/000-01_202605) lila 99 (p. 262); written undated, 19th c.; P3, author names a participant as informant. Told by the acharya Raghuvir. His brother Rampratap, pressing for a share of the property, falls ill and clasps his feet. He says 'let go, you will be well', walks off needing at once to relieve himself, and dies. Rampratap lives on.
+  * મારે દિશાએ જાવું છે = "I need to go to relieve myself."
+* **E9** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 53 (p. 208); written c.1870; P2, author took part. The attendant Gumanji, who says he saw what he tells, remembers low spirits and little food in the last period, and gives the death itself half a verse elsewhere.
+  * હતું પોતાનું ઉદાસી મન = "His own mind was downcast."
+* **E10** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 10.44–46 (vol. 4 pp. 309–316); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Verse version close to E2: omens, siddhasana, light, no one saw him go.
+* **E11** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) EXT011 (Oriental Christian Spectator I, Sept 1830, p. 289); written see entry; P7, outside source on an observable part. Reports the news of his death. Gives no date, cause, prediction or wonder.
+  * We have just received the intelligence of the death of this individual.
+* **E12** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 2 (p. 831); written VS 1936 (1880); P6, how the author knew is not stated. On the last morning he announces his going, Muktanand asks to go with him, and he says 'feel our pulse'. Muktanand feels it and says it flows well. The author was away at Junagadh and does not name a source.
+  * નાડી તો સુધી સારી વહે છે. = "The pulse is flowing quite well."
+* **E13** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talks 226–227 (scan pp. 300–302; pp. 301–302 checked on the page images); written after June 1830, before 1858; P1, author took part. The author takes leave of him as he lies on his side, Dada Khachar weeping before him. Sent to Dholera; next night at Kamiyala the light, and the thought that he has died. At Kariyani Vasta Khachar says: yesterday he gave out jaggery and said 'we are well, all go home', but it seems to me that he did it to scatter the crowd, and perhaps he will not keep the body. In the morning the author sees him at Gadhada, face uncovered for him by Nityanand. The next morning he dies. Litter, procession, rites by his brother Rampratap 'as is proper'. No wonder is told of the death itself.
+  * તેજ આકાશ ને પૃથ્વીમાં સમાય નહીં એવું દેખાણું = "A light was seen such as sky and earth could not hold."
+  * પછી સવારે મહારાજે દેહઉત્સવ કર્યો = "Then in the morning Maharaj left the body."
+  * તે જેમ ઘટે તેમ દેહનો સંસ્કાર કરતા હવા = "He performed the rites of the body as is proper."
+* **E14** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134)  (p. 383); written VS 1941 (1885); P4, narrator says what people said and did. The same light, placed at Rojka, told as the sign of his death on the night before it. It does not say that he was still alive when the monk arrived.
+* **E15** [Vidhatranand, tracts](https://archive.org/details/02_20260822_20260822_1134) Sahajanand Arthadipika, meaning 226 (pp. 99–101; again pp. 122–123); written after June 1830, before 1851; P3, narrator says what people said and did. Attendants come with countless cars, worship him, seat him in a car and leave; music and cries of victory are heard in the sky; sandal and flowers fall. Gopalanand, Nityanand, Shukmuni and others in his service saw it directly. Devotees who died in trance to follow him are sent back into their bodies. No illness, body or funeral.
+  * ને શુકમુનિ આદિક હરિની સેવામાં હતા તેમણે પ્રત્યક્ષ દીઠું = "… and Shukmuni and others who were in Hari's service saw it directly."
+
+**Who depends on whom:** At most four lines of testimony reach the sickroom: the poets' circle (E1, E2), Monji or Shukanand (E3, E4), Raghuvir (E8), and Bhayatmanand (E13), who saw him the day before. They agree on the day and disagree on what was happening to his body. Vidhatranand (E15) names three monks as having seen the cars and the flowers. None of the three is known to say so himself, and the poem that sets the same three beside him (E1) also has him washed and burned.
+
+* E13 and E14: probably connected. The same monk, the same light, the same question. The later teller moves the place and drops the visit to the living man.
+* E13 and E1: connection unknown. Agree on lying ill, death in the morning hours and a funeral; differ on nearly everything else. No shared wording.
+* BHP and E2: copied or same author. Same scene in the same order: sky filled with cars, flowers falling, eyes fixed and mind turned inward, departure that even gods cannot follow, birth and death as an actor's show. The lightning comparison shares its words: सौदामन्या ... गतिर्न लक्ष्यते मर्त्यैः (11.31.9) and सौदामन्यास्तिरोधानं ... मर्त्यैर्न लक्ष्यते तद्वद्गतिः (SJ 5.68.67).
+* E2 and E15: probably connected. The author says he drew on the Satsangijivan, and the scene is the same: cars, sky music, flowers, no body. He adds that the monks at the bedside saw it. He says in another tract that he writes what he heard from Gopalanand and others, but not which of them told him this.
+* E3 and E4: copied or same author. Nearly identical wording from beginning to end. One text goes under two names; which came first is not known. Either way it is one testimony, not two.
+* E3 and E5: probably connected. Same events, speech and order; a date moved and a second farewell added.
+* E5 and E6: copied or same author. Two printings of one work.
+* E1 and E2: connection unknown. Two poets of the same circle writing within a year of the death. They share the preparation, posture, omens and sky-cars, and part ways on illness and body.
+* E2 and E10: probably connected. Same scheme of omens, posture, light and vanishing in a later Sanskrit epic of the movement.
+* E1 and E7: probably connected. Farewell speech, omens, date and hour follow E1; the impossible name in the list is in E1 as well (BC 160.28).
+
+**How the versions differ**
+
+Illness: five months in E1; days without food, a boil and collapse in E3–E5; bowel trouble in E8; unmentioned in E2 and E7. Body: washed and burned in E1, E4 and E5; vanished in E2 and E10. The pulse episode is on the tenth in E3 and E4, on the ninth in E5. Those beside him at the end: Gopalanand, Nityanand and Shukanand in E1; Bhajananand as well in E2; the two nephews, Gopalanand and Nityanand in E5. The Satsangijivan compares the disappearance to an actor's trick that fools unbelievers (5.68.72–74), which reads as an answer to people who asked how a god can die. The Bhagavata Purana makes the same comparison about Krishna (11.31.11), and the discourse Ahmedabad 4 applies it to God's leaving a body.
+
+**Date and place:** Dada Khachar's house at Gadhada, Kathiawar. Samvat 1886, Jyeshtha sud 10 = Tuesday 1 June 1830; the weekday agrees with the astronomical calendar. Posh sud 2 of the same year fell on 27 December 1829. The last dated Gadhada discourse is from 25 July 1829. He travelled to Rajkot in late February 1830 to meet the Governor (BH pp. 485–486), so he was not bedridden throughout.
+
+**People:** Monji (named as present through the last night and awake; reported teller of E3; sceptical: not stated; own account: yes, by dictation, many years later); Shukanand (placed beside him by BC and SJ; named author of E4; sceptical: not stated; own account: claimed; not in the first person); Gopalanand, Nityanand (beside him at the end; sceptical: not stated; own account: none found); Bhajananand (gave the medicine; beside him in SJ; sceptical: not stated; own account: none found); Ayodhyaprasad, Raghuvir (his adopted sons and successors; performed the funeral; sceptical: not stated; own account: E8 is told on Raghuvir's word); Gumanji (Vasudevcharandas) (attendant in the last years; sceptical: not stated; own account: yes, E9, about forty years later)
+
+**Outside traces**
+
+* Expected: Notice of the death in the press or in official papers. Looked in: Oriental Christian Spectator 1830; Bombay Courier and Gazette 1830. Result (found in part): OCS September 1830 (EXT011). Runs of the newspapers for June to August 1830 were not reached.
+* Expected: Letters announcing the illness or fixing the day beforehand. Looked in: Letters printed in the works read; temple collections. Result (inaccessible archive): No letter with a day named in advance was found. Temple letter files could not be searched.
+* Expected: Storm, fires, meteors, rain of stones and blood over the province. Looked in: Gazetteers and newspapers. Result (searched and absent): Nothing found; the newspapers for that month were not reached.
+* Expected: A British medical or political note on his last illness. Looked in: Kathiawar Agency records, Bombay Political Consultations. Result (inaccessible archive): Not online.
+
+**Competing explanations**
+
+* **The light seen at a distance as a sign of the death** (contradicted by the man who saw it). Predicts: The vision falls at the hour of death. For: The monk's first thought on seeing it. Against: By his own account Swaminarayan was then alive and lived at least one more day. Nirgundas (E14), retelling it, leaves that out, and the light becomes the sign of the death. Left open: What was seen; he had left the sickbed against his own wish, uneasy.
+* **Death from illness, with a customary good death** (positively supported). Predicts: Months of decline, poor appetite, a final collapse, and the rites laid down for the dying. For: BC 161.28; the boil, the cold body and the pill in E3; little food in E7 and E9; dung-washed floor, kusha, sesame, bath and gifts are the usual preparation. Against: BC and SJ do not say that he looked near death that morning. Left open: The disease itself; no diagnosis is attempted here.
+* **Knowledge of approaching death as sick people have it** (positively supported). Predicts: Warnings that grow firmer as he worsens, no day named early. For: 'My body is not certain' ten to fifteen days before (E3); the plain announcement only on the last day (E2); studies show that people's own sense of nearness to death does carry information. Against: Followers told of a decision, not a presentiment. Left open: nothing.
+* **Refusing food and medicine** (supported by one account). Predicts: A statement that he will not eat, then decline. For: E3: 'I will eat no more and do not mean to keep this body, whatever you try'. Against: He ate the next morning. Left open: How far it hastened death.
+* **Pulse not felt because the circulation was failing** (positively supported). Predicts: Cold skin, a wrist pulse found and then lost, speech kept for a time. For: Exactly this order is told in E3 and E4, and he was given stimulants for it; 1819 cholera reports describe patients whose pulse could not be felt at the wrist. Against: The text says he withdrew it himself. Left open: Whether he also held his breath or strained, which can hide a wrist pulse.
+* **Voluntary control of the moment of death** (asserted; the predicted evidence is missing or contrary). Predicts: Good health until the hour; a day fixed in writing beforehand; a watched, sudden end with no other cause. For: The posture, gaze and calm; the poets' word. Against: Illness, collapse and medicine in the same tradition; no advance record. Left open: nothing.
+* **The body vanished** (contradicted). Predicts: No body, no funeral. For: The Sanskrit of SJ 5.68.66–68. Against: BC 161.36–40 describes the washing, procession and burning; E4 and E5 also speak of the funeral rites for his body, and so does E13, by a monk who had reached Gadhada the day before. The scene follows Bhagavata Purana 11.31, in part word for word, so it can be explained without any report of a missing body. Left open: What the four monks named in E2 would themselves have said.
+
+**Strongest case for:** The date is certain and the poets wrote within a year. All accounts agree that he put his affairs in order, named successors, forbade suicide and mourning, had the ground prepared, sat upright and died composed around midday. An account put in the mouth of a man in the room says he ate and joked about his missing pulse that same morning. To die seated, at peace, at the end of a finished work is remarkable, and the witnesses may well have reported it truthfully.
+
+**Strongest case against:** He had been ill for five months. The account nearest to the bed is one of failing circulation: no food for days, a painful sore, a cold body, a pulse that could no longer be felt, and drugs given in haste. The announcement came when death was hours away. The most glorious version omits the illness and the corpse that another disciple, writing the same year, records.
+
+**Six conditions:** 1 occurrence: *pass* (Death, date and place are secure, with one outside notice); 2 critical observation: *fail* (No account shows good health until the hour, and no one checked breath and pulse at the end); 3 observer: *undetermined* (Monji and Shukanand are placed in the room, but E3 and E4 are one text of unsettled origin written down later); 4 timing and provenance: *fail* (No record names the day before it came); 5 alternatives: *fail* (Terminal illness explains the death and the presentiment; the vanished body is contradicted); 6 principle: *undetermined* (A chosen death in health, or a vanished body, would qualify; what is described does not).
+
+**Would raise it:** A dated letter written while he was well that names the day; a physician's or outsider's note that he was in good health that morning.
+
+**Would lower it:** A dated letter from the spring of 1830 describing the illness; the earliest manuscript of the Dehotsav draft with a date.
+
+## D19. 'This man has no pulse': the examined trances
+
+**The occasion:** probable event. **The wonder:** unexplained observation.
+
+At least eight works describe someone feeling for a pulse in a person in trance and finding none. The best single case is at Vadtal in the winter of Samvat 1883 (1826–27): the physician Ramchandra, asked to examine an entranced man, finds no pulse, says he could bring a man back from a faint but not from this, and sees him wake at a sign of the finger. A memoir by a monk of the first circle (T8) has the plain form of one of them: Jain laymen at Jetalpur feel a monk's pulse, look for his breath, find neither and are frightened. Taken together these reports make it probable that people in this fellowship did enter states in which a careful hand could not find a pulse. They do not show that circulation stopped. The same tradition tells of pulses lost in people who were awake and talking, says outright that he taught followers to draw in their pulse and breath, and describes one follower who tried the feat to prove himself and got stuck. That pattern points to a bodily skill or reflex affecting the wrist pulse, which physicians have since recorded in yogis whose heart went on beating normally.
+
+**Claim:** By his will, people passed into a state without pulse or breath, that is, without life, and came back at a sign.
+
+**Principle at stake:** A human being cannot remain without circulation for more than a few minutes and then wake unharmed and at once.
+
+**Sources**
+
+* **T1** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1883, Vadtal (p. 370); written before c.1883; P4, narrator says what people said and did. An unnamed follower is entranced. Ramchandra the physician feels the pulse, finds none 'in the body', is asked whether there is life in him, and answers that he can bring a man back from a faint with medicine, but this man has gone beyond that. Woken by a finger sign, the man says he was in Akshardham.
+  * ત્યારે તેમણે નાડી જોઈ, તે શરીરમાં નાડી ન જણાણી. = "Then he felt for the pulse, and in the body no pulse was found."
+  * મૂર્છા સુધીથી ઔષધ વતે કરીને હું પાછો લાવું, પણ આ તો મૂર્છાથી આઘો ગયો છે. = "From as far as a faint I can bring him back by means of medicine, but this one has gone further than a faint."
+* **T2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 49.57–72; written VS 1887 (1830); P4, narrator says what people said and did. Muktanand, sceptical, feels the pulse of the entranced (see D02). In a group trance 'the pulse does not remain'; bodies are lifted aside and all wake together.
+  * થાય ધારણા ન રહે નાડી, મેલે કોરે ઉપાડી ઉપાડી; / એવી સામર્થી સહુને દેખાડી, કહ્યું એકને આવ્ય જગાડી. = "Trance comes and the pulse does not remain; they lift them and lay them aside. He showed everyone such power, and told one person: go and wake them."
+* **T3** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.44; written by 1829–31; P5, crowd only. Ahmedabad: physicians feel for pulses; others use fire and blades (see D01).
+* **T4** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 4.48.19–21 (vol. 2 p. 416); written VS 1912–15 (1855–58); P5, crowd only. The Ahmedabad test retold. Physicians feel again and again; burning fire is put on limbs; 'some sinners' cut limbs with a knife. No names, wounds or aftermath.
+  * તે વૈદ્યો વારંવાર નાડી જોતા હતા. પણ નાડી હાથમાં ન આવવાથી પરમ વિસ્મય પામ્યા = "Those physicians felt for the pulse again and again, but as the pulse did not come to hand they were greatly amazed."
+* **T5** [Adbhutanand, talks](https://archive.org/details/000-01_202605) vat 25 (p. 92); written about 1877–83; P4, narrator says what people said and did. Scholars feel the pulse of Gopalanand in trance and find it nowhere. A red-hot coal laid on his right hand hisses and goes out, then a second.
+  * ત્યારે તેમણે નાડી જોઈ પણ નાડીનું ઠેકાણું નહીં. = "Then he felt for the pulse, but the pulse was nowhere to be found."
+* **T6** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) vat 26 (p. 75); written VS 1941 (1885); P4, narrator says what people said and did. Jain laymen at Jetpur, who had come to dispute, find neither pulse nor breath in a monk and say he is dead. Told to burn, bury or drown him, they beg that he be woken, fearing the guilt of a killing.
+  * તે નાડી પણ નહિ ને શ્વાસ પણ નહીં. = "There was no pulse, and no breath either."
+  * આ સાધુના નાડી-પ્રાણ નથી, ને એ તો મરી ગયો છે. = "This monk has no pulse or breath; he is dead."
+* **T7** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 3.33.39–42 (vol. 1 p. 812); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Muktanand takes the hand of a boy in trance: body senseless, no breath at the nose. The boys are then held under water.
+  * હાથ પકડીને તેની નાડી દેખી. શરીર અચેતન હતું. નાકમાં શ્વાસ પણ બંધ હતો. = "Taking his hand he felt the pulse. The body was senseless. The breath in the nose was stopped too."
+* **C1** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) vat 761–762 (pp. 608–610); written second generation (b. VS 1901); P4, narrator says what people said and did. Awake cases. A hostile physician, then the court physician Hemraj Shah, are called to feel Gopalanand's pulse. They search every pulse point and find none, while he goes on chatting with them.
+  * પણ નાડી ક્યાંઈ હાથ આવી નહીં. અને સ્વામી તો શેઠ સાથે વાતો કરતા હતા. = "But the pulse came to hand nowhere. And the Swami was talking with the merchant."
+* **C2** [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) vat 42 (p. 96); written dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.); P1, author took part. Awake case. On his last morning Swaminarayan's own pulse is found, then not found, while he speaks (see D18).
+  * તો બોલાય છે કેમ = "Then how is it that I can speak?"
+* **C3** [Adbhutanand, talks](https://archive.org/details/000-01_202605) vat 22 (pp. 85–86); written about 1877–83; P4, narrator says what people said and did. A failed case. Meghjit, who claimed to be God, gave away his goods, drew in pulse and breath, and lay for three days unable to leave the body or come back.
+  * પછી નાડી-પ્રાણ તાણીને હૃદયને વિશે જીવને લાવ્યો. = "Then, drawing in pulse and breath, he brought his soul into the heart."
+* **C4** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 66 (pp. 258–259); written c.1870; P4, how the author knew is not stated. Counts drawing up the pulse and breath of others among Gopalanand's yogic skills.
+  * તાણે પરના તે નાડી પ્રાણ, જોગ સાધ્યામાં સારા સુજાણ । = "He draws up the pulse and breath of others, well skilled in accomplishing yoga."
+* **C5** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 47.32–40; written VS 1887 (1830); P4, narrator says what people said and did. The same sign taken as death. When no pulse is found in Ramanand Swami, the followers weep and burn the body.
+  * જોઈ નાડી ચાલતાં ન જાણી રે, ત્યારે જનને આવ્યાં આંખ્યે પાણી રે; / મળી જન કરે સહુ શોક રે, કહે તજ્યું ઉદ્ધવે આ લોક રે. = "They felt for the pulse and did not find it moving; then tears came to people's eyes. All met and grieved, saying: Uddhav has left this world."
+* **C6** [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) 37.44–63 (scan pp. 448–451); written VS 1911 (1854); P4, narrator says what people said and did. The skill described as a lesson. He taught followers 'again and again': the practised could contract and release their own pulse and breath at will, like a tortoise its limbs; in that state a cut to the body gives no pain; with eyes held open and unblinking they draw in the pulse and breath. Premanand adds that none of this was due to method, only to his grace.
+  * છેદે જ્યારે દેહકા કોઈ, તદપિ પીરા તાહિ ન હોઈ = "Even when someone cuts the body, no pain is felt by them."
+  * નારી પ્રાનકા ખેંચત દાસા, શિખવે કાઉ કા અહિ અવિનાશા = "The servants draw in pulse and breath; so the Imperishable teaches some."
+  * સાધન બલ નાંઈ લવલેશા, આપ ક્રિપા બલ કરી સુરેશા = "There is not a trace of the force of method; the Lord does it by the force of his own grace."
+* **C7** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 87 (part 2 p. 431); written VS 1936 (1880); P4, narrator says what people said and did. Breath training at Gadhada. Monks take turns to hold the breath while counting a rosary. Nityanand holds it for three rounds and is told not to practise too much.
+  * પછી પ્રાણાયામ કરીને ત્રણ માળા ફેરવીને શ્વાસ રુંધી શ્વાસ બંધ રાખ્યો. = "Then, doing breath-control, he stopped the breath and kept it stopped while he turned the rosary three times."
+* **C8** [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 108–109; written finished Aug 1828 or Aug 1829; P4, narrator says what people said and did. Muktanand, the former sceptic: he taught some to contract and release pulse and breath at will, had them practise, and taught gazing with fixed eyes. In that state the body can be cut or burnt without pain.
+  * નાડી પ્રાણનો સ્વ ઇચ્છાએ, કરે સંકોચ વિકાસ / કોઈકને એમ શીખવે, કરવા તે દૃઢ અભ્યાસ = "The contraction and release of pulse and breath at one's own will he teaches to some, to make their practice firm."
+* **C9** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.8.36–44; written by 1829–31; P4, narrator says what people said and did. The Sanskrit parallel: some trances were judged unripe and practised again; the drawing-in of pulse and breath was taught, with fixed eyes.
+  * नाडीप्राणाकर्षणं च कांश्चिद्भक्तानशिक्षयत् = "And he taught some devotees the drawing-in of pulse and breath."
+* **T8** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 43 (scan pp. 76–77; p. 77 checked on the page image); written after June 1830, before 1858; P4, narrator says what people said and did. Jetalpur. Jain laymen say that there is no perfected man (kevali) in this age. He makes a sign to a monk, who goes into samadhi, and says: throw him in water, burn him or bury him. They feel the pulse and look at the breath and find neither. They are frightened and ask that he be woken. 'Can a dead man live? Burn him.' They plead; he wakes the monk. The monk is not named, the time is not given, and the author does not say that he was there.
+  * સાધુની નાડી જોઈ ને શ્વાસ જોયો, તે ન મળે = "They looked at the monk's pulse and looked at his breath; they were not found."
+* **C10** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) after talk 56 (scan p. 94); written after June 1830, before 1858; P4, narrator says what people said and did. A failed case with an ordinary subject. Pragji Dave asks for samadhi. Told to look at Swaminarayan, he feels the pulse begin to be drawn and shuts his eyes. Told to look within, he feels it again and opens them. No trance follows. 'Keep on praying; samadhi will come.'
+  * નાડી તણાવા માંડી = "The pulse began to be drawn."
+* **C11** [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 27.6–13; 27.34–44 (scan pp. 357, 361–364, page images); written 1830 by its own closing verses; 1830-1851 by HCS 12.2; P4, narrator says what people said and did. The Haridigvijay tells the same teaching of drawing in pulse and breath and of the fixed gaze as SJ 2.8, in part in the same verses. It is not a further witness.
+
+**Who depends on whom:** Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, Gopalanand's displays, the last illness). All come through authors inside the fellowship. None is an examiner's own record.
+
+* T8 and T6: probably connected. The same scene. Jetalpur in the memoir, Jetpur in the later book; the same plea and the same answer. T6 is the later.
+* C9 and C11: copied or same author. Shared verses (05_analysis/hd_sj_parallels.md).
+* C8 and C9: copied or same author. The same teachings in the same order. Direction not settled.
+* C8 and C6: connection unknown. Same skill in other words, a generation of writing apart; both authors belonged to the circle at Gadhada.
+* C6 and C4: connection unknown. Two authors who knew the monks concerned both name the drawing-in of the pulse as a skill.
+* T3 and T4: probably connected. The same place, host, order of tests and question. The repeated search and the cutting are in both.
+* T2 and T3: connection unknown. Different places; one circle of authors.
+* T1 and T5: connection unknown. No shared wording. Same type of scene, different subject, place and testers.
+* T1 and T6: connection unknown. No shared wording. In both the examiner is asked to pronounce him dead or alive.
+* C1 and T5: connection unknown. Both attach the feat to Gopalanand, one awake and one in trance.
+
+**How the versions differ**
+
+The sign is constant: the wrist, and in C1 every pulse point, yields nothing. Breath is mentioned in T6 and T7 only, once by lay visitors and once 'at the nose'. Nobody listens to the chest, waits a stated time, or reports cooling, stiffness, pupils or colour. Hemraj in C1 names the missing sign himself: once the pulse goes the body should turn cold, yet this man was as warm and alert as anyone.
+
+**Date and place:** Vadtal, under a neem north of the temple, winter 1826–27 (T1); Meghpur and Kalvani about 1802–04 (T2); Ahmedabad (T3, T4); Jetpur (T6). T1 is one of the few dated within a year.
+
+**People:** Ramchandra Vaidya of Vadodara (examiner in T1; sceptical: no longer, by the time of the test; own account: no; his words are quoted by Bhumanand, who does not say he was there); Hemraj Shah of Sundariyana (examiner in C1; sceptical: outsider at the time; own account: no; told by a monk born after his time); Jain laymen of Jetpur (examiners in T6; sceptical: yes; own account: no); Muktanand (examiner in T2 and T7; sceptical: yes, at first; own account: no account of his own was found); Gopalanand (subject in T5 and C1; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: A physician's casebook or letter. Looked in: Private medical papers at Vadodara. Result (inaccessible archive): None known.
+* Expected: Outside mention of such trances. Looked in: Bombay Courier, 24 Aug 1822; Briggs 1849. Result (found in part): The 1822 memorandum (EXT001) reports as talk that votaries enter 'a Sumadhee' and that 'no wound or infliction produces the slightest effect, or pain'. It names no test and mentions no pulse. Briggs compares the practice to mesmerism (EXT018).
+* Expected: Injuries after fire and blades. Looked in: All works read. Result (searched and absent): No healing or scar is described. One poem has the limb burn and bleed (HLK 8.32.9–10; see D20).
+
+**Competing explanations**
+
+* **Pulse present but not felt** (plausible for single cases). Predicts: Misses by examiners, more often when they are tense, rushed or not physicians. For: Trained rescuers missed a pulse in 45% of patients whose systolic pressure was 80 or more (science review, topic A). Against: C1, T3 and T4 speak of repeated searching; Ramchandra was a physician. Left open: Several examiners over many years.
+* **Pulse hidden by breath-holding and straining** (positively supported). Predicts: Trained subjects; works awake; the wrist pulse goes while the heart continues; the subject recovers at once. For: C1 and C2 show it in people awake and talking; C4 counts it among yogic skills, and C6 says he taught it, with loss of pain as one of its effects. Wenger and colleagues found that yogis who claimed to stop the heart made pulse and heart sounds vanish by pressure in the chest while the recorded heartbeat went on. In a 2025 study a physician felt no pulse and heard no heart sounds during samadhi while the electrocardiogram stayed normal. Against: Those manoeuvres last seconds to minutes; some stories run to hours. C6 credits grace rather than method, and most subjects in the crowd scenes had no training that is mentioned. Left open: How long the pulse was missing, which no text says.
+* **Deep faint or low blood pressure** (plausible). Predicts: Limp, pale, cool; found after fasting, crowding or strong feeling; gradual recovery. For: Trance at first sight of a revered figure; crowds. Against: Waking at a finger sign, and people standing or sitting upright. Left open: nothing.
+* **Agreement between subject and guide** (positively supported for the waking). Predicts: Subjects wake only for him or for someone he sends. For: Exactly this is told: Muktanand cannot wake them, a boy sent by Swaminarayan can (AV p. 89). Against: Does not by itself explain a missing pulse. Left open: nothing.
+* **Circulation really stopped** (contradicted by the recovery). Predicts: Cold, mottled skin; fixed pupils; brain injury after a few minutes; no one waking to talk at a gesture. For: The examiners' words 'no pulse', 'dead'. Against: Immediate, full recovery in every case; no sign of cooling; in the one test where a wound is described, blood flows (HLK 8.32.10). Left open: Would need proof that the heart had stopped.
+
+**Strongest case for:** Different authors, places and examiners, including a physician and hostile laymen, report the same surprising finding, and in T1 the physician commits himself aloud. These were not all invented from one story. Something happened that experienced people had not met before.
+
+**Strongest case against:** Nobody wrote it down on the day, nobody timed it, and nobody looked past the pulse and the nose. The physician was already a follower. In a tradition where a trained monk could lose his wrist pulse while chatting, a missing wrist pulse proves training, not death. And one of his own poets says that he gave the training.
+
+**Six conditions:** 1 occurrence: *pass* (Several separate story lines and one outside rumour make trances with an unfelt pulse probable); 2 critical observation: *fail* (Only the pulse was felt; heart, warmth, colour and time were not recorded); 3 observer: *undetermined* (Some examiners were competent or hostile, but no examiner left an account); 4 timing and provenance: *undetermined* (T1 is dated within a year and written within about fifty-five); 5 alternatives: *fail* (A known way of losing the palpable pulse with a beating heart fits, including the awake cases); 6 principle: *fail* (An unfelt pulse breaks no principle; stopped circulation would, and was not shown).
+
+**Would raise it:** An examiner's own dated note giving time without pulse, heart sounds, temperature and skin colour, or evidence that the subjects had no training.
+
+**Would lower it:** Instructions within the fellowship for drawing in the pulse. This was named here as a disconfirming find before Premanand's life of 1854 had been read; C6 then supplied it on 28 December 2026. Still wanted: the actual exercises, and whether the subjects of T1 to T7 had done them.
+
+## D20. Burning coals on people in trance
+
+**The occasion:** probable event. **The wonder:** uncertain report.
+
+Five works tell of glowing coals laid on a person in trance: Mulji before the Nawab of Manavadar, an unnamed man at Junagadh, Gopalanand before scholars, Sachchidanand before the horse dealer Ali Mohammad, and Ladhibai at Bhuj. The simplest version is in the memoir of a contemporary monk (B10): one coal on Gopalanand's foot at Ahmedabad, laid by Swaminarayan to make a point in a debate, with nothing said of the skin. With the newspaper report of 1822 that "no wound or infliction" was felt, this makes real insensibility to pain in some of these trances probable. Two details from inside the tradition set its limits. In the most explicit version the flesh burns and the coal goes out in the man's own blood, so his blood was flowing. And the horse dealer, an outsider, said at once that he had seen the same among fakirs. A Bengal prison experiment of 1845, signed by two officials, shows the same insensibility without any religion, followed by pain in the burned places on the third day. No version here tells what the skin looked like afterwards.
+
+**Claim:** In the trance he gave, a person could be burned with live coals and feel nothing, and in some versions the coal itself went out harmlessly.
+
+**Principle at stake:** None, if the claim is lack of pain. If the claim is that skin did not burn under a coal that would burn others: heat injury to living tissue.
+
+**Sources**
+
+* **B1** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 3.28.31–40 (vol. 1 p. 786); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Manavadar. The Nawab asks to see samadhi. All sit; breath and pulse stop. Swaminarayan has red coals brought and laid on Mulji's leg. He does not twitch and the coal goes out. The Nawab holds his hand back from a second one.
+  * તેમાં મૂળજી નામે લુવાણા ભક્ત માળિયા ગામના હતા = "Among them Mulji, a Luhana devotee, was of the village of Maliya."
+  * છતાં તેણે એક રુંવાટાં જેટલું પણ અંગ ખેચ્યું (ચોર્યું) નહિ. અંગારો જ બુઝાઈ ગયો. = "Yet he did not draw back his limb by as much as a hair. It was the coal that went out."
+* **B2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 8.32.1–20 (vol. 3 pp. 456–457); written VS 1912–15 (1855–58); P4, narrator says what people said and did. Junagadh. The ruler's commander privately doubts the trance and is invited to test it as he likes. He puts a large burning coal on one devotee. The limb burns, blood flows out and slowly quenches the coal; the man stays still. The commander begs pardon for having burned him.
+  * તે બળતો મોટો અંગારો તો સમાધિસ્થ ભક્તના અંગને બાળતો હતો. = "That large burning coal was burning the limb of the entranced devotee."
+  * નીકળતા રુધિરવડે તે ધીરેથી ઓલવાઈ ગયો. = "By the blood coming out it slowly went out."
+* **B3** [Adbhutanand, talks](https://archive.org/details/000-01_202605) vat 25 (p. 92); written about 1877–83; P4, narrator says what people said and did. Scholars feel no pulse in Gopalanand. Told to bring a coal, they lay a glowing one on his right hand; it hisses and dies, and so does a second.
+  * ત્યારે તેમણે જમણા કર ઉપર રાતો ચોળ અંગારો મેલ્યો. તે ખદ્ખદ થઈને ઓલાઈ ગયો ત્યારે બીજો મેલ્યો = "Then they put a coal glowing red on his right hand. It hissed and went out; then they put a second."
+* **B4** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) charitra 113 (pp. 349–350); written undated, 19th c.; P4, narrator says what people said and did. Gadhada. Ali Mohammad asks to see samadhi; Swaminarayan first refuses, then entrances Sachchidanand and has coals laid on his body. The visitor is not impressed. Conversion comes later, through his own vision.
+  * આવું તો ફકીરુમાં પણ ભાળેલું છે. = "I have seen such a thing among fakirs too."
+* **B5** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 5.59.31–32 (vol. 2 p. 757); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Bhuj. People lay fire and coals on the hand of Ladhibai as she sits in trance; she knows nothing of it.
+  * સમાધિ કરીને બેઠેલા તે લાધીબાઈના હાથ ઉપર લોકોએ સળગતો અગ્નિ અને અંગારા મૂક્યા. = "On the hand of Ladhibai, who sat in samadhi, people put blazing fire and coals."
+* **B6** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.44; written by 1829–31; P5, crowd only. Ahmedabad: opponents use fire and small blades (see D01).
+* **B7** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) Bombay Courier, 24 Aug 1822 (EXT001); written dated 9 Jan 1822; P4, outside source on an observable part. Local people tell an outsider that during 'Sumadhee' 'no wound or infliction produces the slightest effect, or pain'. No instance is described.
+* **B8** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.68 (vol. 3 p. 310); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. He offers coals of khair wood as the way to tell true samadhi from sham.
+  * ખેરના લાકડાંનાં અંગારાને શરીર ઉપર મૂકવામાં આવે, છતાં થોડીએ પીડા જેને ન જણાય. = "Even if coals of khair wood are laid on the body, one who feels not the least pain."
+* **B9** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 386 (pp. 362–363); written VS 1941 (1885); P4, how the author knew is not stated. Ahmedabad scholars ask if trance frees one from bodily feeling. He puts Gopalanand into trance and lays burning coals on his hands. They say that he is not in the body. Nothing on the skin.
+* **B10** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 39 (scan pp. 73–74); written after June 1830, before 1858; P4, how the author knew is not stated. Ahmedabad scholars. He entrances Gopalanand, lays a live coal on his foot and asks which of the six urges is left in him. No hissing, no going out, no burn.
+  * પગ ઉપર દેવતા મૂક્યો = "He laid a live coal on the foot."
+
+**Who depends on whom:** Five authors and five subjects. The authors belong to one community and wrote decades later; the newspaper is independent of all of them, though not of the community's talk.
+
+* B10 and B9: probably connected. Same subject, town and question. The foot becomes the hands and one coal several.
+* B10 and B3: connection unknown. Same subject and scholars. In B3 the coal hisses and dies, twice, and the pulse is felt.
+* B1 and B2: connection unknown. Both have a Muslim ruler in Sorath, a mass trance and one coal. The town, the tester, the reason and the injury differ. They may be one event retold or two.
+* B1 and B3: connection unknown. The coal that dies on the skin is common to both; subject, place and testers differ.
+* B6 and B2: connection unknown. The same poet's work (HLK 4.48) also retells B6, so he knew that scene.
+* B8 and B1: connection unknown. The same author states the test as a rule and tells a case that follows it.
+
+**How the versions differ**
+
+The coal goes out by itself (B1, B3) or in blood (B2). Swaminarayan lays the coal himself (B1), has it laid (B3, B4), or lets the doubter do it (B2); in B5 bystanders do. The skin is said to burn only in B2, and there the burning is a reproach to the tester. In a sixth passage he dares an opponent to try a coal, and the man declines (HCS 4.105.20–22).
+
+**Date and place:** Sorath (Manavadar, Junagadh), Gadhada and Bhuj, in his lifetime. None of the passages gives a day.
+
+**People:** Mulji of Maliya (subject in B1; sceptical: not stated; own account: no); Nawab of Manavadar (Gajefar Khan in the text) (requested B1 and stopped it; sceptical: curious, friendly; own account: none found); commander at Junagadh, unnamed (chose and applied the test in B2; sceptical: yes; own account: none found); Ali Mohammad (observer in B4; sceptical: yes; gave a parallel; own account: none found); Sachchidanand, Gopalanand (subjects in B4 and B3; sceptical: not stated; own account: no); Ladhibai (subject in B5; sceptical: not stated; own account: no)
+
+**Outside traces**
+
+* Expected: Papers of the Manavadar or Junagadh courts. Looked in: Junagadh records; Tarikh-i-Sorath (EXT041). Result (searched and absent): The published history does not mention a test. The records themselves are not online.
+* Expected: Scars or healing remembered in the village. Looked in: All works read. Result (searched and absent): None.
+
+**Competing explanations**
+
+* **Trance analgesia** (positively supported). Predicts: No flinch; real burns; pain on waking. For: B2 has a real burn. Esdaile's prisoner in 1845 did not shrink from fire on the knee and complained of the burned places on the third day (science review K). Against: No version mentions pain on waking. Left open: Whether anyone asked.
+* **Coal cooled by short contact and moisture** (positively supported for B1 and B3). Predicts: Hissing, quick dimming, little injury. For: B3 hisses; charcoal holds and conducts little heat, so brief contact can leave skin whole without any trance. Against: B2 burned. Left open: Contact time, never given.
+* **Endurance by a determined follower** (plausible). Predicts: Stillness, burn, no complaint. For: Subjects were devoted men picked by the leader in B1, B3 and B4. Against: Complete stillness is hard to keep up. Left open: nothing.
+* **Protection of the flesh from heat** (asserted only by later readers; the texts themselves claim lack of feeling). Predicts: Whole skin under a coal that burns another person. For: Coals 'go out' in B1 and B3. Against: In B2 the limb burns; no one examined the skin in the others. Left open: nothing.
+
+**Strongest case for:** Independent stories with different subjects, one test chosen by a doubting soldier, and a newspaper from his lifetime all agree that people entranced around Swaminarayan did not react to injury. That is very probably true of some of them.
+
+**Strongest case against:** An outsider in the tradition's own book called it a fakir's feat. A surgeon produced it in a prisoner who believed nothing. It shows a remarkable state of mind and nothing about heat, flesh or blood that was not already known.
+
+**Six conditions:** 1 occurrence: *pass* (Several stories and an outside report from his lifetime); 2 critical observation: *fail* (Skin afterwards, contact time and later pain are not recorded); 3 observer: *undetermined* (Hostile or neutral testers appear, but none left an account); 4 timing and provenance: *fail* (Undated and told decades later); 5 alternatives: *fail* (Trance analgesia and the physics of charcoal cover every version); 6 principle: *fail* (Not feeling pain breaks no principle).
+
+**Would raise it:** A dated outside note that a coal of known heat lay for a stated time on skin found whole the next day.
+
+**Would lower it:** A subject's account of burns that hurt afterwards.
+
+## D21. Followers who announced the day of their death
+
+**The occasion:** probable event. **The wonder:** unexplained observation.
+
+More than twenty followers are said to have named the day of their death, usually after a vision in which Swaminarayan promised to come for them. Three cases are told well enough to weigh. Panbai of Memka told her son three days ahead; that son dictated the book, and the grandson who wrote it down was at her side. Santokbai's day was known in the town, and Jain relatives came intending to shame her if she lived. Devram the carpenter had his hour called out before a gathering while a clock was watched. These are probably real deaths near a named time. In each the text also mentions fever or illness, and each person expected and wanted to go. The corpus also keeps misses: Meghjit's advertised death failed, Ramdasji named noon and died at dawn, and Sakarbai lived past her fourth day. Panbai's case has an unusual addition. Her sister, a Jain nun in another town, is said to have told fifteen or twenty women that same night that Panbai was being fetched, and a man was sent and confirmed it. How that part reached the book is not stated.
+
+**Claim:** He told followers, in visions, the day or hour on which he would take them, and they died then; a distant outsider saw him on the way.
+
+**Principle at stake:** None by itself. Information about a future date of death, or about a distant death, with no ordinary source would conflict with what is known of how people learn things.
+
+**Sources**
+
+* **C1** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) vat 58 (pp. 128–131); written VS 1945 (1888-89) or later; one undated manuscript copy; P1, author took part. Jivuba had promised Panbai three days' notice. She dreams it, tells Ramji in the morning and has hymns sung. The text calls her free of illness; on the third morning a fever comes that had been returning every fourth day. A child dreams that midnight is the hour. Ramji and others sit up with her. She greets the visitors, says farewell and dies quietly.
+  * વળી પોતાના શરીરમાં કોઈ રોગની પણ કસર નહિ, સાજોનરવો દેહ હતો. = "Moreover there was no trace of any disease in her body; it was a sound body."
+  * તાવલી શરીરમાં સવારમાં આવી, તોપણ પોતે નદીએ નાહી આવ્યાં. = "The fever came on in the morning, and still she went to the river and bathed."
+  * મને તેડવા આવ્યા છે તે હું હવે જાઉં છું. તે સહુને જય સ્વામિનારાયણ છે. = "They have come to fetch me and now I am going. Jay Swaminarayan to you all."
+* **C2** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) vat 58 (end) (pp. 130–131); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, how the author knew is not stated. At that hour Panbai's sister Putlibai, a Jain nun awake at Limbdi, sees light, chariots and monks in the sky and hears that they are going to fetch Panbai. She tells the fifteen or twenty women sleeping there. In the morning a man is sent to Memka and finds Panbai dead.
+  * ત્યારે એ ઊંચેથી શબ્દ થયો જે, “અમે સ્વામિનારાયણ છીએ ને તમારી બેન પાનબાઈ મેમકે છે, તેમને તેડવા જાઈએ છીએ.” = "Then from above came the words: 'We are Swaminarayan, and your sister Panbai is at Memka; we are going to fetch her.'"
+* **C3** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) vat 59 (pp. 131–133); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, how the author knew is not stated. Santokbai, married into a Jain house, dreams that she will be taken in two months. She moves her goods to her parents'. Then the eighth evening is named, and the whole town hears of it. Jain relatives agree to be there and expose her. After five days she has some fever. On the eighth evening she has lamps lit, speaks and dies.
+  * આજથી આઠમે દાડે સંધ્યા વખતે દીવા થાય તે ટાણે તમને તેડવા આવશું. = "On the eighth day from today, at dusk, when the lamps are lit, we shall come to fetch you."
+  * પછી પાંચ દિવસ ગયા ત્યારે એ સંતોકબાઈને થોડોક તાવ આવ્યો. = "Then, when five days had passed, Santokbai had a little fever."
+* **C4** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1882 (pp. 332–333); written before c.1883; P4, narrator says what people said and did. Gadhada. Devram says he will die at midnight, by a pact with a dead friend. Swaminarayan has it said aloud so that all hear, and visits him. Devram asks the time, sits down in posture ten minutes before, and dies at twelve. His state of health is not mentioned.
+  * એ વાત સૌ સાંભળે એમ કહો. = "Say that so that everyone hears it."
+  * ઝીણાભાઈ અને મહારાજ તેડવા આવ્યા છે, તે હું અક્ષરધામમાં જાઉં છુંં. = "Jhinabhai and Maharaj have come to fetch me; I am going to Akshardham."
+* **C5** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 28.128.30–129.8 (vol. 12 pp. 496–497); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. The same death. Devram came to Gadhada in order to die there; high fever, ten or twelve days ill; Swaminarayan feels his pulse and finds him very weak. No hour is announced.
+  * આ રીતે દેવરામભાઈ દસ-બાર દિવસ સુધી બીમાર રહ્યા. = "In this way Devrambhai was ill for ten or twelve days."
+* **C6** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) charitra 27 (pp. 194–196); written undated, 19th c.; P4, narrator says what people said and did. Ramdasji, very ill, says he will die next day, Ekadashi, by twelve o'clock. He dies at dawn on Ekadashi.
+  * તે કાલના બાર વાગતા મારો દેહ છૂટશે. = "So tomorrow as it strikes twelve my body will drop."
+* **C7** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 141.2–13; written VS 1887 (1830); P4, narrator says what people said and did. Jekarna is told a year ahead, then again a month ahead, builds a hall, and dies. He tells followers a month before, asking them to keep it to themselves. HLK 11.50 retells it and adds his son.
+  * તેને મહારાજે મોરથી, વર્ષ આગમ જણવી વાત; / આજ થકી દ્વાદશ માસે, પિંડ થાશે તારું પાત. = "Maharaj told him in advance, foretelling by a year: twelve months from today your body will fall."
+* **C8** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 151.1–14; written VS 1887 (1830); P4, narrator says what people said and did. A miss, explained. Sakarbai is told she will die in four days. On the fourth he tells her niece that he will not take her today.
+  * એવું સાંભળી બોલ્યા મહારાજ, નહિ તેડી જાયે એને આજ; / પણ ચાર દન મોર્ય આવી, એને તેડ્યાનું ગ્યાતા ઠરાવી. = "Hearing this Maharaj said: she will not be taken today; but it was settled that she be told four days before the taking."
+* **C9** [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.4.12–30; written by 1829–31; P4, narrator says what people said and did. A failure. Meghajit, a rival, gives away his goods and sits to die on the fourth day before the town. He cannot. He lies helpless for five days.
+* **C10** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talks 128 and 139 (scan pp. 190–191 and 222); written after June 1830, before 1858; P4, narrator says what people said and did. Two short cases. Queen Kushalkunvarba of Dharampur says that her body will not last once he has gone, and dies a fortnight later. She was eighty (HCS 16.21.6). A deaf woman of Sarangpur tells her son in the morning that Maharaj will fetch her that day; he goes to the fields, she sits down on fresh-plastered ground, repeats the name and dies, and 'many in the village' see him come.
+* **C11** [Nityanand, Haridigvijay](https://archive.org/details/shree-hari-digvijay) 26.54–82 (scan pp. 351–354); written 1830 by its own closing verses; 1830-1851 by HCS 12.2; P4, narrator says what people said and did. Meghajit's failure again, as in C9: announced for the fourth day, stuck, five days helpless, released. One tradition with the Satsangijivan.
+
+**Who depends on whom:** C1 to C3 come from one family. C4 and C5 are two authors on one death. The rest are single reports. The shared pattern (vision, promise, day, escort, farewell) is a fixed story form, and it shaped both how people died and how deaths were told.
+
+* C9 and C11: copied or same author. The two books share a tradition and many verses.
+* C1 and C2: connection unknown. Same talk, but the teller was at Memka and not at Limbdi. He may have it from his aunt or the messenger; he does not say.
+* C4 and C5: probably connected. Same man, pact and place. The announced hour stands only in C4; the long fever only in C5.
+* C1 and C3: connection unknown. One book and one family; different town and people.
+* C7 and C8: connection unknown. One author; separate persons.
+
+**How the versions differ**
+
+Devram shows how the wonder depends on what is left out. With the hour and without the illness (C4) it is astonishing. With the illness and without the hour (C5) it is a sickbed. In HCS a bracketed passage from an "old draft" even has Swaminarayan stand by and cause the death; the main text says he heard of it afterwards and walked over. Panbai is described as free of disease and, seven lines later, as having her four-day fever.
+
+**Date and place:** Memka, Sayla, Limbdi and Vithalpar in Jhalawar; Gadhada; Rajpur; Utrad. Devram's death falls in Samvat 1882 (1825–26). C1 and C3 are undated and later than 1830.
+
+**People:** Ramji Sheth (son; sat with Panbai; teller of the book; sceptical: not stated; own account: yes, by dictation in old age); Amarshi (grandson; pressing her back that night; scribe; sceptical: not stated; own account: wrote the book; no separate statement); Putlibai (saw the procession at Limbdi; sceptical: outsider; own account: none found); Jain relatives of Santokbai (came to expose a failure; sceptical: yes; own account: none found); Narayanji (Devram's brother, kept the clock; sceptical: not stated; own account: none found)
+
+**Outside traces**
+
+* Expected: A letter or diary noting the date before the death. Looked in: Works read; printed letters. Result (searched and absent): None.
+* Expected: Jain records at Limbdi for the nunnery. Looked in: Limbdi Jain library. Result (inaccessible archive): Not searchable online for such an entry.
+* Expected: All announced dates that failed. Looked in: The same works. Result (found in part): C6, C8 and C9, and HLK 11.51, where a sick man is told he will recover. Private failures would not be told.
+* Expected: The date of death of queen Kushalkunvarba of Dharampur (C10). Looked in: Family registers and memorial at Dharampur, as cited by modern editors (EXT049); gazetteer (EXT048). Result (found secondhand): 10 March 1816. Lakshmiram, who was there, has him leave within two days or so of the festival of 3 February 1816 (LC ch. 26-27). So she died about five weeks after he left, not fifteen days.
+
+**Competing explanations**
+
+* **The dying know they are dying** (positively supported). Predicts: Notices of days rather than years; illness in the story; error of hours or a day. For: Fever in C1, C3 and C5; Ramdasji gravely ill; self-rated nearness to death carries real information (science review H). Against: The two-month and one-year notices in C3 and C7. Left open: The exact hour.
+* **Expectation helping death along** (plausible). Predicts: Fasting, readiness, farewell, no struggle. For: All sit ready and glad; Devram had a pact; a bath in the river with fever. Against: Death by expectation alone is only a hypothesis in medicine (science review H). Left open: nothing.
+* **Selection** (positively supported). Predicts: Hits are retold, misses drop out or are explained. For: C8 explains a miss; C9 is kept because it shames a rival. Against: C3 had hostile hearers in advance. Left open: How many such dates were named in all.
+* **Sharpening in retelling** (positively supported). Predicts: Hour and day become exact, illness fades. For: C4 against C5. Against: C1 is told by a person who was there and keeps the fever in. Left open: nothing.
+* **For C2, news travelling and memory joining two events** (plausible). Predicts: The nun knew her sister expected to die that night; the timing was matched afterwards. For: Panbai had told people three days before; Limbdi is a day's errand from Memka in the story itself. Against: The text says the nun was told by a voice and spoke before the messenger went. Left open: Her own words.
+* **Knowledge given from outside** (not excluded, not shown). Predicts: Healthy people naming a distant day in writing; no misses. For: Panbai's and Santokbai's early notices. Against: Illness, misses, no writing. Left open: nothing.
+
+**Strongest case for:** A son who sat up with his mother tells what she said three days earlier and what happened at midnight. Opponents came to see a girl fail and saw her die at lamp-lighting. A Jain nun announced a death before the messenger went to check. If each detail is right, chance and illness do not explain it comfortably.
+
+**Strongest case against:** Every well-told case has a fever in it. Nobody wrote a date down beforehand. The one death told by two authors loses either its hour or its illness, depending on who tells it. The three misses that survive are only those that could be turned to use.
+
+**Six conditions:** 1 occurrence: *pass* (Panbai's death near an expected day is told by people who were there); 2 critical observation: *undetermined* (The advance notice is told by participants, but not recorded in advance); 3 observer: *undetermined* (Hostile watchers in C3 and an outsider in C2, both without their own statements); 4 timing and provenance: *fail* (No writing before the outcome; C1 was dictated in old age); 5 alternatives: *fail* (Illness, expectation and selection are present in the accounts themselves); 6 principle: *undetermined* (Knowing a date in advance is anomalous only if no ordinary signs existed).
+
+**Would raise it:** A dated paper naming the day, written by or for an outsider while the person was well; a statement by the women of the Limbdi nunnery.
+
+**Would lower it:** The number of dates announced in the community that passed without a death.
+
+## D22. The unlettered Brahmin of Umreth recites the Vedas
+
+**The occasion:** probable event. **The wonder:** uncertain report.
+
+Six works tell how the Brahmins of Umreth asked Swaminarayan to make a buffalo recite the Veda, as Shankaracharya was said to have done, and accepted a dull, unlettered Brahmin instead, who then recited. On its face this is one of the best tests in the corpus, because the doubters chose the man. The earliest poem to describe the visit, finished in 1830, tells of the stay but not of the recital: he stayed seven days at Rupram's house and many people went into meditation. The later books disagree on who the man was, where he came from, who chose him, and whether he recited at once, for three days and nights, or for seven days, which is the length of the stay itself. None says how his ignorance was checked. A Brahmin who cannot read may still know Vedic chant by ear, since it is taught by ear.
+
+**Claim:** A man with no Vedic training recited the Vedas correctly, and answered questions on them, at Swaminarayan's word.
+
+**Principle at stake:** Long, exact verbal knowledge cannot appear in a mind that has never been exposed to it.
+
+**Sources**
+
+* **U1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 56.22–23; written VS 1887 (1830); P4, tells the setting, no wonder. The earliest account of the visit. He stays seven days, 'shows much power', meditation and concentration without end are seen, and people are convinced. Nothing about the Veda.
+  * રહ્યા સાત દિન સુધી તિયાં, બહુ પ્રતાપ જણાવ્યો ઇયાં; / થાય ધ્યાન ધારણા અપાર, જોઈ નિશ્ચય કરે નરનાર્ય. = "He stayed there seven days and made much power known; boundless meditation and concentration took place, and men and women who saw it were convinced."
+* **U2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 7.26.11–38 (vol. 3 pp. 185–186); written VS 1912–15 (1855–58); P4, narrator says what people said and did. He first objects that wonders are not the way to faith. The Brahmins bring forward the wholly unlettered Harishankar of Dabhan, who is already sitting in the assembly. Looked at and touched, he sings the Sama Veda with its word-divisions and answers whatever the pandits ask on three Vedas, for three nights and three days.
+  * સભામાં બેઠેલા તદ્દન નિરક્ષર હરિશંકર બ્રાહ્મણને = "the wholly unlettered Brahmin Harishankar, seated in the assembly"
+  * આવી રીતે ત્રણ રાત્રિ ને ત્રણ દિવસ સુધી તે બ્રાહ્મણમાં તે સમયે વેદ ધ્વનિનો સતત સંચાર રહ્યો. = "In this way, for three nights and three days, the sound of the Veda ran on in that Brahmin without a break."
+* **U3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 5.60.30–32 (vol. 2); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Asked for the wonder, he answers that nothing is gained by it and that power shows itself unasked. Then a Brahmin of Dabhan arrives, called Haribhakta, whom all Umreth knew as unlettered; the Veda is made to come from his mouth and the Brahmins bow.
+  * ત્યારે ત્યાં ડભાણનો એક વિપ્ર આવ્યો. તેને એક અક્ષર પણ આવડતો ન હતો. શ્રીહરિએ તેના મુખે વેદ બોલાવ્યા. = "Then a Brahmin of Dabhan came there. He did not know even one letter. Shri Hari made the Vedas be spoken by his mouth."
+* **U4** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 20 (part 1 p. 254); written VS 1936 (1880); P4, narrator says what people said and did. He asks what 'this Brahmin' is like, snaps his fingers, and the man speaks verses of all four Vedas. The Brahmins say it seems astonishing, sit about an hour and a half more, and leave. Nobody converts.
+  * ત્યારે તે જે બોલવા માંડ્યો, તે ચારે વેદની શ્રુતિઓ બોલ્યો. = "Then, once he began to speak, he spoke verses of all four Vedas."
+* **U5** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1865 (pp. 83–84); written before c.1883; P4, narrator says what people said and did. The Brahmins point to an illiterate man. He answers: 'He is a Brahmin; he will certainly speak the Veda.' The man begins at once. Some think him as great as Shankaracharya, some think him God. The seven days belong here to the bathing at the tank.
+  * એ તો બ્રાહ્મણ છે, તે વેદ બોલશે જ. = "He is a Brahmin; he will certainly speak the Veda."
+  * ઉગમણા આરાને વિષે પોતે સાત દિવસ સુધી નાતા હવા. = "At the eastern bathing-place he himself bathed for seven days."
+* **U6** [Adbhutanand, talks](https://archive.org/details/000-01_202605) vat 109 (pp. 238–239); written about 1877–83; P4, narrator says what people said and did. The Brahmins fetch a Dabhan Brahmin who is begging in the village. He recites whichever Veda they name, for seven days; on the eighth it ends. Asked afterwards, he says he cannot read a letter.
+  * એવી રીતે સામવેદ આદિક ચારેય વેદ સાત દિવસ સુધી મહારાજે તે બ્રાહ્મણને બોલાવ્યા. = "In this way Maharaj had that Brahmin recite all four Vedas, the Sama Veda and the rest, for seven days."
+  * મને તો કાળો અક્ષર આવડતો નથી. = "I do not know one black letter."
+* **U7** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) vat 71 (p. 149); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, narrator says what people said and did. The man is Harishankar, dull and unlettered, of Umreth itself. He recites all four Vedas and every Brahmin joins.
+  * ત્યારે તે અભણ બ્રાહ્મણ શુદ્ધ ભાષણે કરીને ચારેય વેદ બોલ્યો. = "Then that unlettered Brahmin recited all four Vedas in pure speech."
+
+**Who depends on whom:** All six accounts of the recital come from inside the fellowship and were written at least twenty-five years after the visit. The model, Shankaracharya's buffalo, is named in the story itself.
+
+* U1 and U2: connection unknown. The same visit; the later poem supplies the recital that the earlier one does not have.
+* U2 and U7: connection unknown. Both name the man Harishankar, but place him in different towns.
+* U2 and U3: connection unknown. Both bring him from Dabhan. No shared wording can be tested, since one is a translation from Braj and the other from Sanskrit.
+* U5 and U6: connection unknown. The same challenge and the same reply about the buffalo.
+
+**How the versions differ**
+
+Who: Harishankar (U2, U7), 'Haribhakta' (U3) or unnamed (U4 to U6). Home: Dabhan (U2, U3, U6) or Umreth (U7). Choice: the doubters pick him (U2, U5, U6, U7), he simply arrives (U3), or Swaminarayan points to him (U4). Length: not stated (U3, U4, U5, U7), three days and nights (U2), seven days (U6). Outcome: general conversion (U2, U7), many converts (U6), some (U5), none (U4). The seven days are the stay in 1830 (U1), the bathing in U5 and the recital in U6.
+
+**Date and place:** Umreth, east of the Vatrak in central Gujarat, a town of Khedaval Brahmins. U5 puts the visit in VS 1865 (1808–09); U1 gives it no year.
+
+**People:** Harishankar, or an unnamed Brahmin (reciter; sceptical: not stated; own account: one reported sentence in U6); Brahmins of Umreth (challengers and judges; sceptical: yes; own account: no; none is named); Prasadanand (author of U4; sceptical: not stated; own account: does not say he was present)
+
+**Outside traces**
+
+* Expected: Local Brahmin memory or caste papers of a famous public recital of three to seven days. Looked in: Umreth family and caste records. Result (inaccessible archive): Not searched; no catalogue found.
+* Expected: Mention in the earliest poem, which describes the very visit. Looked in: BC 56. Result (informative absence): Seven days and many trances; no recital.
+* Expected: Mention in the Satsangijivan. Looked in: SJ, read in full. Result (searched and absent): No recital at Umreth.
+
+**Competing explanations**
+
+* **He knew some chant by ear** (plausible). Predicts: A Brahmin male; unlettered but fluent in some verses; surprise among people who took him for a fool. For: Vedic recitation is learned by ear, not from books; every version proves his ignorance only by his not knowing letters; in U5 Swaminarayan's own answer is 'he is a Brahmin, he will certainly speak'. Learned recitals took place at large sacrifices such as the one at Dabhan, his reported home. Against: All four Vedas, or answers to questions, go beyond what a village Brahmin would pick up. Left open: What he actually recited.
+* **Growth of a story about trances** (positively supported). Predicts: The earliest account has trances only; later ones add a test, a name and a length. For: Exactly this order is found (U1 against U2 to U7); the length grows from none to three days to seven. Against: Six works agree on the challenge and the reply about the buffalo. Left open: Whether some small recital started it.
+* **Speech in trance** (plausible). Predicts: Chant-like speech, judged by the excited. For: Trances are attested for this visit. Against: The judges are said to be learned. Left open: No verse is preserved.
+* **Arranged with the man beforehand** (no positive evidence). Predicts: He is already present or known to the party. For: In U2 he sits in the assembly; in U4 Swaminarayan points him out. Against: In four versions the doubters choose him. Left open: nothing.
+* **Knowledge given on the spot** (asserted). Predicts: Correct long recital by someone shown to have had no exposure. For: The words of U2 to U7. Against: No check of exposure; no verse, length or judge agreed. Left open: nothing.
+
+**Strongest case for:** Hostile experts framed the test, picked a subject they thought hopeless, and heard their own scriptures from him. Six writers tell it, three of them name the man, and one of the plainest (U4) admits that nobody converted, which a pure invention would hardly do.
+
+**Strongest case against:** The one author who wrote within the generation describes this very week and leaves it out. The rest cannot agree on the man, his town or the number of days, and 'unlettered' is not the same as 'has never heard the Veda'.
+
+**Six conditions:** 1 occurrence: *undetermined* (The visit is probable. The recital is absent from the earliest account of it); 2 critical observation: *fail* (No verses, length or check of correctness that the versions agree on); 3 observer: *undetermined* (Learned judges are mentioned, but none is named and none left a word); 4 timing and provenance: *fail* (First written about 45 years or more after the visit); 5 alternatives: *fail* (Learning by ear was never excluded); 6 principle: *undetermined* (Exact unlearned knowledge would be a real anomaly if shown).
+
+**Would raise it:** A dated note by one of the Umreth Brahmins saying what was recited, for how long, and how the man's ignorance had been tested.
+
+**Would lower it:** Evidence that Harishankar or his father had been a reciter, or an early version with trances alone.
+
+## D23. The ball of light over Jetalpur, 14 April 1826
+
+**The occasion:** probable event. **The wonder:** unexplained observation.
+
+At the close of the discourse numbered Jetalpur 5, dated Chaitra sud 7 of Samvat 1882 (Friday 14 April 1826) at about half past ten at night, the text says that a large ball of light appeared in the sky, became three, was seen over the mansion for a little while and vanished. Everyone asked what it was. He answered that Brahma, Vishnu and Shiva come daily and had this time been made visible. It is dated to the hour, seen by a whole assembly, and told inside the discourse itself. Two limits apply. The Satsangijivan (5.68.79–80) says that the discourses were written down by Muktanand and other monks after recalling them, so this is not a note made on the spot. And it counts 262 of them, which is the number of the common collection; this discourse is one of the twelve outside that collection, and when it was written down is not known. The printed edition of 1877 likewise ends at 262 and counts none from Jetalpur (page image). It is also what a bright meteor that breaks up looks like. A second plain account has now been read, in the memoir of the monk Bhayatmanand (L6). A disc of light came down, became three on the way and vanished into the rayan tree above the monks' lodging; everybody saw it come; the women asked him, and he gave the same answer. It gives no year, has no persons in the lights and says nothing of a discourse. What was seen is probably real; that it was three gods rests on his word alone. The later versions show what a story can become in thirty years: three flying chariots with crowned gods who bow and scatter flowers.
+
+**Claim:** Three gods in flying chariots came to see him and were made visible as lights by his will.
+
+**Principle at stake:** None in the observation itself. Lights that appear, divide and vanish in the night sky are a known natural event.
+
+**Sources**
+
+* **L1** [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) Jetalpur 5 (serial 274); written discourses 1819–29; P1, author took part. While he is speaking a large ball of light is seen in the sky, becomes three balls, is seen over the mansion for a little while and disappears. 'All said: Maharaj, what was that?' No figure is seen. The meaning comes afterwards, from him.
+  * આકાશમાં એક મોટો તેજનો ગોળો દેખાણો અને તે એક ગોળાના ત્રણ ગોળા થઈ ગયા ને મોહોલ ઉપર ઘડીક આકાશમાં દેખાઈને અદૃશ્ય થઈ ગયા. = "A large ball of light was seen in the sky, and that one ball became three balls, and after being seen in the sky above the mansion for a little while they vanished."
+  * હે મહારાજ! એ શું હતું? = "O Maharaj! What was that?"
+* **L2** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 4.56.1–15 (vol. 2 p. 435); written VS 1912–15 (1855–58); P4, narrator says what people said and did. A huge round mass of light comes slowly down, lighting every quarter; near by it is seen as three; in the three globes they see three chariots, and in them three gods with jewelled crowns, who bow to him and scatter sandal and flowers. Adbhutanand asks who they were.
+  * પછી અતિ વિસ્મય પામેલા તે જનોએ તેજના ત્રણ ગોળાઓમાં ભ્રમ પૂર્વક ત્રણ મનોહર વિમાનો જોયા. = "Then those greatly astonished people saw, in bewilderment, three beautiful chariots in the three globes of light."
+* **L3** [Adbhutanand, talks](https://archive.org/details/000-01_202605) vat 40 (p. 122); written about 1877–83; P4, narrator says what people said and did. The monks sit in a garden west of the lake while he is on the upper floor. A strong light comes from the west with three in flying cars; the glare is such that nobody can recognise them.
+  * તે સમે તેજ બહુ થઈ ગયું, તેથી કોઈને ઓળખાણ પડી નહિ. = "At that time there was so much light that nobody could recognise them."
+* **L4** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 21 (part 1 pp. 261–262); written VS 1936 (1880); P4, narrator says what people said and did. He is asleep upstairs. Monks at meditation in the garden see a ball of light go to where he sleeps. An hour and a half later three balls come from him, bow to the monks, stand in the sky and leave. Bhai Ramdas tells him in the morning.
+  * પછી ચાર ઘડી કેડે ત્રણ ગોળા મહારાજની પાસેથી આવ્યા. = "Then, four ghadis later, three balls came from Maharaj."
+* **L5** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1867 (pp. 125–126); written before c.1883; P4, narrator says what people said and did. Placed fifteen years earlier. Monks are at their studies. Mahanubhavanand sees a mass like a flame in the west and asks Govind Swami, 'Is there a threshing floor there?' A ball rises, passes over a tree, becomes two, enters the mansion as three, lights the trees and the lake, and is gone. 'What can that have been?' He explains next day when his cook Gangama asks.
+  * અગ્નિની જ્વાળા સરખો મોટો તેજનો સમૂહ પ્રથમ મહાનુભાવાનંદસ્વામીએ દેખ્યો. = "Mahanubhavanand Swami was the first to see a great mass of light like a flame of fire."
+  * આંયે ખળા છે = "Is there a threshing floor here?"
+  * આ તે શું હશે = "What can this be?"
+* **X1** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) R. P. Greg, catalogue of meteorites and fireballs, 1861 (EXT047); written see entry; P7, outside source on an observable part. Lists Indian fireballs of the period: at Calcutta four in November and December of 1825, one with a trail visible for five minutes; at Delhi on 23 June 1832 one 'formed as if by three balls uniting into one'. For 14 April 1826 it has a fireball at Glasgow, which cannot be the same object. Nothing for western India that night.
+* **L6** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 138 (scan pp. 215–216; p. 216 checked on the page image); written after June 1830, before 1858; P4, narrator says what people said and did. Some days after the Sarangpur festival, at mango time, at Jetalpur. 'One day a disc of light came down from the sky. As it came down it became three, and coming into the rayan tree under which the monks lodged they dissolved in it; everyone saw it coming.' He was lying down in the mansion; the women there all saw it, and asked. 'They were Brahma, Vishnu and Shiva; they had come to see the monks.'
+  * આકાશમાંથી તેજનો એક બિંબ હેઠો ઊતર્યો = "A disc of light came down from the sky."
+  * તેને આવતા સૌએ ભાળ્યા = "Everyone saw it coming."
+
+**Who depends on whom:** L1 is the only version in the form of a dated record. The others were written 30 to 60 years later and differ in setting so much that they cannot be independent checks on it. L6 is by a monk who writes from his own memory and appears in the scenes around this one, though he does not say 'I saw'. It agrees with L1 on one light becoming three and on the answer, and differs on where he was and who asked, so it was not copied from the discourse.
+
+* L1 and L6: connection unknown. Agree on the light, the number and the answer; differ on place and questioner. No shared wording. The best sign of two memories of one evening, though not proof.
+* L6 and L5: connection unknown. In both the light is first seen by the monks in the garden and women ask him in the mansion. Bhumanand may have had it from the same circle.
+* L1 and L2: connection unknown. Same place, one ball becoming three, same question and answer. The later poem supplies chariots, crowns and flowers.
+* L1 and L5: connection unknown. Either one event with a wrong date, or two events at one place explained in the same words.
+* L3 and L4: connection unknown. Both put the monks outside in the garden and him upstairs.
+* L3 and L5: connection unknown. Both have the light come from the west.
+
+**How the versions differ**
+
+Where he was: speaking to the assembly (L1), present (L2), upstairs awake (L3), asleep upstairs (L4), inside the mansion (L5), lying down in the mansion (L6). Who asked: all at once (L1), Adbhutanand (L2), Bhai Ramdas next morning (L4), Gangama the cook next day (L5), the women of the house (L6). What was seen: lights only (L1, L4, L5, L6); flying cars with unrecognisable riders (L3); crowned gods who bow and throw flowers (L2). Year: 1826 (L1); 1810–11 (L5).
+
+**Date and place:** Jetalpur, south of Ahmedabad, inner court of the mansion. One and a half watches after sunset on 14 April 1826 is about 22:35 local time by computation; the half-lit moon then stood about 19 degrees up in the west. Discourses called Jetalpur 1 to 5 are not in every edition of the Vachanamrut.
+
+**People:** The assembly at Jetalpur (observers; sceptical: not stated; own account: in effect, through the discourse; the recorder is not named, and wrote from memory if SJ 5.68.80 covers this discourse too); Mahanubhavanand and Govind Swami (first observers in L5; sceptical: not stated; own account: no; Mahanubhavanand wrote a life of Swaminarayan that is not online)
+
+**Outside traces**
+
+* Expected: A bright fireball seen across Gujarat. Looked in: Greg's catalogue, 1861; Bombay papers for April 1826. Result (searched and absent): Not in the catalogue, which for India depends on what English residents reported. The April 1826 Bombay newspapers were not found online.
+* Expected: The same light in another follower's dated letter or notes. Looked in: Vadtal, Ahmedabad and Gadhada collections. Result (inaccessible archive): Not catalogued.
+
+**Competing explanations**
+
+* **A bright meteor that broke up** (positively supported). Predicts: Sudden large light, division into pieces, a short time over one spot of the skyline, disappearance, puzzled onlookers, no sound needed. For: Matches L1 at every point. Dividing fireballs, and trails that lasted minutes, stand in the catalogue for these same years. Against: 'For a little while' is longer than most meteors last; no direction is given. Left open: A second observer elsewhere would settle it.
+* **A fireball seen going down behind trees** (positively supported). Predicts: Watchers below a tall tree say that it went into the tree. For: L6: 'coming into the rayan tree, they dissolved in it'. Against: nothing found. Left open: nothing.
+* **Burning straw, torches or a sky lantern** (plausible for L5). Predicts: Flame colour, slow rise, drift with the wind. For: In L5 the first thought was a threshing floor, and the light rose. Against: L1 has it appear in the sky. Left open: nothing.
+* **A shared vision in a charged moment** (possible). Predicts: Not all would see it, or not the same thing. For: He had just been promising protection. Against: All are said to ask the same question; the wording is matter-of-fact. Left open: nothing.
+* **Three gods made visible** (asserted). Predicts: Something in the sight itself that marks persons. For: His statement; the later versions. Against: In the dated discourse nobody saw any person. Left open: nothing.
+
+**Strongest case for:** The report stands inside the discourse of that very evening, with the hour. A hall full of people saw something they could not name, and said so. It began as he was speaking of his divine power.
+
+**Strongest case against:** The discourse describes lights and then an interpretation. Take the interpretation away and a meteor is left. The chariots and crowns come in only a generation later.
+
+**Six conditions:** 1 occurrence: *pass* (A dated discourse; seen by many; told in sober words); 2 critical observation: *undetermined* (Clear on one light becoming three; silent on direction, height and duration); 3 observer: *undetermined* (Many observers with a plain view; none is named); 4 timing and provenance: *undetermined* (Inside a dated discourse, but one outside the common collection of 262, written down from memory at a time not known); 5 alternatives: *fail* (A fragmenting fireball fits); 6 principle: *fail* (No principle is touched by lights in the sky).
+
+**Would raise it:** An early manuscript of the Jetalpur discourses with its date; a second dated note describing figures, or a light that answered a request made aloud beforehand.
+
+**Would lower it:** A report of a fireball over western India on the night of 14 April 1826.
+
+## D24. Lakshmiram's ship: 'that Shastri saw it'
+
+**The occasion:** probable event. **The wonder:** uncertain report.
+
+Lakshmiram Shastri, a Brahmin of Gadhada, was sent by sea to Surat in the stormy month of Jyeshtha to fetch Muktanand. Someone warned that ships go down at that season. In mid-sea the wind broke the mast and water filled the ship. Lakshmiram prayed, and saw Swaminarayan with huge radiant companions standing on the water as if on land; they lifted the ship, emptied it and set it upright. That night the crew were shown a great light. The mast was tied up with ropes and they reached the Surat creek. Of all the wonders told by a person about their own experience, this is the most public and most physical in what it claims. The storm, the broken mast and the arrival are believable as told. The lifting of the ship was seen by one frightened man in the act of praying; for the crew he claims a light and nothing more.
+
+**Claim:** Swaminarayan, while at Gadhada, stood on the open sea with others and lifted, emptied and righted a sinking ship.
+
+**Principle at stake:** Conservation of momentum and energy, and a body's presence in one place: a loaded ship would have been raised by persons who were elsewhere and who stood on water.
+
+**Sources**
+
+* **H1** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) chapter 67 (pp. 517–519); written colophon: written from Posh sud 2, S.1882 (10 January 1826); finish uncertain, since one chapter ends with a date in S.1885; P1, author took part. The author is sent with a sealed letter. After the warning he is told, 'What can happen to one whom God protects?' The mast breaks, the crew cry out, he prays. 'That Shastri saw them.' They stood in the deep as if on ground. Great waves filled the ship; the companions lifted, emptied and levelled it. 'Then, at night, he also showed the crew a very great light. Then the mast was bound with rope.'
+  * જેની ઈશ્વર રક્ષા કરે, તેને શું થાય છે = "What can happen to one whom God protects?"
+  * તેને તે શાસ્ત્રી દેખતો હતો. = "That Shastri was seeing them."
+  * પછી તેના ખેવટોને પણ રાત્રીને વિશે અતિ પ્રકાશ દેખાડ્યો. = "Then at night a very great light was shown to its crew as well."
+  * પછી તે વહાણનો સ્થંભ દોરડેથી બાંધ્યો. = "Then the ship's mast was tied up with rope."
+
+**Who depends on whom:** One voice. The colophon separates what the author saw from what he learned by asking; for this chapter he is the traveller, so no chain is needed. The printed text has been altered by its editors.
+
+**How the versions differ**
+
+Only this one account was found. The editors' preface retells it (pp. 37–38); that is not a second source.
+
+**Date and place:** Sea passage from the Kathiawar side to Surat across the Gulf of Khambhat. Jyeshtha (late May to June) is the onset of the south-west monsoon. No year is given. The chapter names Ardeshar as an official at Surat.
+
+**People:** Lakshmiram Shambhuram (traveller, author; sceptical: not stated; own account: yes: this chapter, in the third person); The ship's crew (witnesses of the storm; said to have seen a light; sceptical: not stated; own account: no; none is named); Muktanand Swami (met him on arrival and heard his message; sceptical: not stated; own account: nothing found)
+
+**Outside traces**
+
+* Expected: A vessel reaching Surat dismasted in May or June. Looked in: Surat customs and marine records; Bombay papers. Result (inaccessible archive): Not online. Small native craft were seldom listed.
+* Expected: A letter from Swaminarayan to Muktanand carried on this voyage. Looked in: Vadtal and Ahmedabad collections. Result (inaccessible archive): Not catalogued.
+* Expected: Muktanand telling of the traveller's escape. Looked in: works and lives read. Result (searched and absent): None.
+
+**Competing explanations**
+
+* **The storm passed and the crew saved the ship** (positively supported). Predicts: Bailing, a jury-rigged mast, a limping arrival. For: The text has the mast bound with rope and the ship coming in to the creek; the sailors' work is not described because it did not strike him. Against: He says the companions emptied the ship. Left open: Which came first, the bailing or the righting.
+* **A sensed or seen presence in mortal danger** (plausible). Predicts: Someone near death sees a helper, often the one they call on. For: Such reports by shipwreck survivors and lone sailors are common enough to have a literature (L01). He was calling on Swaminarayan at that moment. Against: Usually a presence, seldom a crowd doing heavy work. Left open: Whether anyone else saw figures.
+* **Electric glow on the rigging (St Elmo's fire)** (plausible for the light only). Predicts: A strange light about the ship at night in a storm, seen by all, taken as a good sign. For: This is the only thing he says the crew saw. The glow is well known on masts in storms (L03). Against: He calls it very bright. Left open: nothing.
+* **The story grew in the telling** (possible). Predicts: Details beyond what he could have seen. For: The knowing of his prayer at Gadhada is the author's inference; he wrote by memory. Against: Written by the man himself, perhaps within ten years. Left open: nothing.
+* **It happened as told** (asserted). Predicts: Crew who say they saw men lift their ship. For: His word, in his own book. Against: He does not say the crew saw it, though it would have helped him to. Left open: nothing.
+
+**Strongest case for:** The author was there, says that he saw, and wrote within reach of the man he writes about. A dismasted, flooded boat in monsoon weather should have sunk. He had been told beforehand that he would come through.
+
+**Strongest case against:** He limits the crew's part to a light. A single witness in terror, praying to the person he then sees, cannot tell us what moved the ship; and those ships that sank with praying passengers have left no authors.
+
+**Six conditions:** 1 occurrence: *pass* (The voyage and storm are told by the traveller himself; ordinary in themselves); 2 critical observation: *undetermined* (The lifting is stated, but nothing about how long, how high, or what the crew were doing); 3 observer: *fail* (One observer in fear of death, with a strong expectation; no second person is said to have seen the figures); 4 timing and provenance: *undetermined* (Colophon of 1826, but no year for the voyage, an uncertain finish and an altered edition); 5 alternatives: *fail* (Survival with a lashed mast is an ordinary outcome of a storm); 6 principle: *undetermined* (It would be a violation if exactly as told).
+
+**Would raise it:** A statement by any of the crew that they saw persons lift the ship; a manuscript of the chapter older than 1830.
+
+**Would lower it:** An early copy in which the figures are missing, or a crew member's account of bailing her out.
+
+## D25. Rain at Kalatalav and Sarangpur: one memoir, two retellings
+
+**The occasion:** probable event (Kalatalav). **The wonder:** uncertain report.
+
+The monk Bhai Atmanand (Bhayatmanand) tells in the first person how Swaminarayan was asked at Tera, in Kutch, whether rain would come or had gone. He answered that it would come if he left. Next day he moved to Kalatalav and lay down in a hut. The monk sat fanning him and noticed that he kept looking at the sky and was restless. A cloud the size of a cot appeared, large drops fell, the sky filled, and it rained hard. He sat up, pleased, and asked everybody who came whether it had rained enough to plough. This is a prediction that came true within a day or so, told by the man at his side. The same memoir has a second rain story, without saying whether its author was there. At Sarangpur the crops were drying. Followers asked for rain, he answered 'is it in our hands?', they insisted, and he stood in the yard clapping and calling 'Swaminarayan'; then rain came, so much that two walls fell. The second story is the stronger as a wonder, because the rain is asked for and comes while he chants. Neither gives a date, says how long the wait was, or tells how often he was asked and no rain came. In the first the narrator describes a man watching the weather. The special value of the case is what happened to the text. Two later monks used it. Nirgundas (1885) keeps the hut, the monk and the cloud the size of a cot. Achyutdas copies the passage almost word for word, puts "Atmanand Swami" where the monk wrote "I", drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The narrator who was there says nothing of the kind. Here the growth of a wonder can be watched on the page.
+
+**Claim:** He said that rain would come if he left Tera, and it came the next day. Asked for rain at Sarangpur, he chanted and it came. In a later copy of the first story the god of rain also came in person.
+
+**Principle at stake:** None for a rain forecast. Rain called up by a person would be: weather is not known to answer to anyone. A visible god would be outside all known nature.
+
+**Sources**
+
+* **K1** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 58 (scan pp. 96–97, p. 97 checked on the page image); written after June 1830, before 1858; P1, author took part. At Tera Pragji reports that the ruler asked: ask Swaminarayan whether rain will come or has gone. 'If we go from here, it will come.' Next day he leaves for Kalatalav. 'I sat beside him and fanned. Maharaj looked again and again at me, and again and again at the sky; he was restless so.' A cloud, big drops, much rain. He asks everyone whether it is enough to plough.
+  * આકાશમાં ખાટલાક જેટલી એક વાદળી = "In the sky a cloud as big as a cot."
+  * અમે જાઈએ તો વરસાદ આવે, માટે આવ્યો = "(I said that) if we go, rain will come; so it came."
+* **K2** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 30 (pp. 78–79); written VS 1941 (1885); P4, narrator says what people said and did. Shorter, with the same particulars: the hut, 'Atmanand Swami sat before him', the repeated looks at the sky, the cloud the size of a cot, the question about ploughing. It ends: 'in this way he made much rain'.
+  * ત્યારે ખાટલા જેવડું વાદળું દેખાતું હતું. = "Then a cloud the size of a cot was seen."
+* **K3** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 36 (pp. 295–296, p. 296 checked on the page image); written second generation (monk from VS 1890); P6, repeats another work. K1 word for word for most of its length, in the third person. The cloud the size of a cot is gone: 'the sky was all water'. After the first drops the god Indra comes embodied, bows, praises him and returns to his place. The author's own chapter summary lists it: 'he went to Tera and Indra praised him' (p. 302).
+  * ઇન્દ્રે પણ મૂર્તિમાન આવીને મહારાજને સાષ્ટાંગ દંડવત પ્રણામપૂર્વક સ્તુતિ ઘણી કરી = "And Indra too, coming in bodily form, praised Maharaj much, with full-length prostration."
+* **K4** [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 36 (p. 203, page image); written second generation (monk from VS 1890); P6, repeats another work. The Bhuj temple's own printing of the same work (third edition). It has the same added sentence, so the addition is not a modern editor's.
+* **K5** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 139 (scan p. 221, checked on the page image); written after June 1830, before 1858; P4, how the author knew is not stated. Sarangpur, Jiva Khachar's court, during a dry spell. The followers: 'the crops are drying for want of one rain.' He: 'Is it in our hands?' They: 'if you do it, all is in your hands.' He stands in the yard, clapping and calling 'Swaminarayan'; then rain came. His hair was soaked. The back wall of the room fell, he warned that the side wall would fall too, and it did. The author does not say that he was there.
+  * વરસાદની તાણ્ય હતી = "There was want of rain."
+  * શું અમારા હાથમાં = "Is it in our hands?"
+* **K6** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 28 (pp. 76–77); written VS 1941 (1885); P4, narrator says what people said and did. The Sarangpur story again. He answers: 'where is it in our hands to make rain? It happens when God does it.' He walks in the yard bareheaded, calls the name and looks at the sky; 'at that time a cloud the size of a cot was seen', it grew and rained hard. Then rain for three days.
+  * આકાશમાં જોતા જાય. તે સમયે ખાટલા જેટલું વાદળું દેખાણું = "He kept looking at the sky. At that time a cloud the size of a cot was seen."
+
+**Who depends on whom:** One witness. K2 to K4 go back to him and add no witness of their own.
+
+* K5 and K6: probably connected. Same place, host, request, answer, chant and falling walls. The cot-sized cloud, which K5 lacks, seems to have come over from the story of Kalatalav (K1, K2).
+* K1 and K3: copied or same author. Runs of up to thirty identical words before and after; 'I' turned into the monk's name. 7,630 of the 14,678 words on pp. 78–137 of the memoir stand in shared runs with Achyutdas's book (05_analysis/copying).
+* K1 and K2: probably connected. The same rare particulars in the same order: the cot-sized cloud, the monk by name, the ploughing question. Little shared wording, so perhaps by word of mouth.
+* K3 and K4: copied or same author. Two printings of one work.
+
+**How the versions differ**
+
+| | memoir (K1) | Nirgundas (K2) | Achyutdas (K3, K4) |
+|---|---|---|---|
+| who tells | "I sat beside him" | "Atmanand Swami sat before him" | "Atmanand Swami sat beside him" |
+| he looks at the sky again and again | yes | yes | yes |
+| the cloud | "as big as a cot" | "the size of a cot" | gone; "the sky was all water" |
+| Indra | no | no | comes in bodily form, bows, praises him, leaves |
+| his closing words | "I said that if we go rain will come; so it came" | (none; "he made much rain") | as in the memoir |
+
+In the Sarangpur story the later version (K6) is, if anything, the soberer: it has the cloud, the looks at the sky and a fuller disclaimer. It also adds three days of rain. So retelling did not always push one way.
+
+The modern printings add headings of their own. That of K2 reads "Maharaj made it rain in Kutch".
+
+**Date and place:** Tera and Kalatalav in Kutch, under the Rao of Kutch and the Thakor of Tera. No year or month is given. The question, whether the rain will come or has gone, belongs to the monsoon, when it is overdue or seems to have ended early.
+
+**People:** Bhai Atmanand (Bhayatmanand) (sat beside him; author of K1; sceptical: no; own account: yes, the memoir, written from memory by order of the acharya Raghuvir); Pragji Dave (carried the ruler's question; sceptical: not stated; own account: none found); Thakor of Tera (asked the question; sceptical: not stated; own account: none found)
+
+**Outside traces**
+
+* Expected: Rain or its failure in Kutch that year. Looked in: Kutch Agency letters; gazetteers. Result (not searchable without a year): The memoir gives no date.
+* Expected: The Thakor's remembrance of the answer. Looked in: Tera estate papers. Result (inaccessible archive): Not online.
+
+**Competing explanations**
+
+* **A forecast by someone who watches the sky** (positively supported). Predicts: He keeps looking up; a cloud is already forming; the rain comes in the season for it. For: All three are in K1. Against: He spoke the day before, and tied the rain to his own leaving. Left open: How long the dry spell had lasted.
+* **Chance** (plausible). Predicts: Rain on a given day of the monsoon is common; misses are not told. For: K1 itself tells of a man pleased, and asking everyone, when it came. Against: nothing found. Left open: How often he said such a thing in vain.
+* **He caused the rain** (asserted). Predicts: Rain out of season or from a clear sky, on demand and in front of doubters, and no failures. For: In K5 it comes on request and while he chants; at Tera he drew the link himself. Against: Nothing is out of season; K6 has a cloud in sight first; his own words in K5 and K6 disclaim the power. Left open: The wait between chant and rain, the state of the sky, the number of failed requests: none is told.
+* **Indra came in person** (contradicted by the eyewitness). Predicts: The man who sat fanning him would mention it. For: K3 and K4. Against: K1, from which K3 is copied, does not mention it. Left open: nothing.
+
+**Strongest case for:** A man who was in the hut remembers the answer given at Tera, the move, the looks at the sky and the downpour, and tells it with small useless details of the kind that people do not invent. The forecast was made to a ruler and came true. The same careful writer says that in a drought, with people pleading, he began to chant and the rain came down until the walls fell.
+
+**Strongest case against:** He said rain would come in the rainy season, and it came. He was watching the clouds. People ask for rain in every dry spell, and every dry spell ends; the day it ended is the one that is told. The only thing in the whole tradition of this day that would be a wonder was written in later by a copyist.
+
+**Six conditions:** 1 occurrence: *pass* (First-person account, circumstantial and plain); 2 critical observation: *pass* (The narrator was beside him the whole time; what he says he saw is a cloud and rain); 3 observer: *undetermined* (One devoted observer, no outsider's account); 4 timing and provenance: *fail* (Undated and written from memory; the forecast is not recorded in advance); 5 alternatives: *fail* (A seasonal forecast by a man watching the sky fits everything in K1); 6 principle: *fail* (Rain from a cloud breaks no principle. The part that would is not in the witness's account).
+
+**Would raise it:** A note made at the Thakor's court of the answer, with a date in the dry season.
+
+**Would lower it:** Other occasions on which he promised rain and it did not come.
+
+**Still open:** The manuscripts of the memoir, to make sure that no copy older than Achyutdas has Indra in it.
+
+## D26. Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date'
+
+**The occasion:** uncertain report. **The wonder:** uncertain report.
+
+Early in 1816 Swaminarayan was at Dharampur in south Gujarat, some 230 km from Gadhada in a straight line, across the Gulf of Khambhat. The monk Sachchidanand had stayed behind. Four later works say that at Gadhada he knew, or shared in, what was going on there. One of them, finished in 1880, adds what almost every other story of distant knowledge lacks. The household says, "we have written it with weekday and date."
+
+What he is said to have told was true. The elephant, the crown, the offered kingdom and the visit to Vansda all stand in the poem of 1830, and all but the visit in the account of Lakshmiram, who was at Dharampur. So everything turns on when he told it, and no text says when. The note has not been found, and in the story nobody opens it. Swaminarayan first tells them about the visit himself, and only then do they speak of the note.
+
+News had come by ordinary means as well. The attendant Bhaguji returned to Gadhada with it before the festival, and a letter from Vadtal arrived ahead of the travellers. Two of the works also have the monk leave a locked and guarded house. The poem of 1830 tells that too, but gives no place or occasion.
+
+**Claim:** A monk at Gadhada knew by trance, day by day, what Swaminarayan did some 230 km away, and it was written down before he came back. His body also left a locked and guarded house.
+
+**Principle at stake:** No known means carries news of a distant place to a person who is not told. A body does not pass through a closed door.
+
+**Sources**
+
+* **S1** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1, vishram 28 (p. 338); written VS 1936 (1880); P4, narrator says what people said and did. Back at Gadhada, asked about the people of Dharampur, he tells of the queen, the offered kingdom and his footprints. Then they say: here Sachchidanand was in samadhi; he told us of the elephant ride, the crown, the offered kingdom and your doings at Vansda; 'we have written it with weekday and date'. The meal is served. No comparison follows.
+  * તે અમે વાર તિથિ સહિત લખી છે. = "We have written it with weekday and date."
+  * અહીંયાં સચ્ચિદાનંદ સ્વામીને સમાધિ થઈ હતી. = "Here Sachchidanand Swami had gone into samadhi."
+* **S2** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 16.28.40–16.29.8 (vol. 6, PDF pp. 527–528); written VS 1914–c.1927 (1858–c.1870); P7, how the author knew is not stated. From the day of departure a monk (the editors add the name) sits in meditation. He tells the others at Gadhada which meal was eaten at each halt, and what happened at Dharampur and Vansda, 'as it was'. No writing is mentioned. His body moves about as he sees Swaminarayan move; he is shut in, the door locked, people keep watch; he gets out unseen and is seen roaming in the woods; devotees bring him back.
+  * બારણા બહાર લોકો ચોકી કરવા બેઠા, છતાં પણ તે સ્વામીનું શરીર બહાર નીકળી ગયું. = "People sat on guard outside the door, and yet the swami's body went out."
+* **S8** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 433 (pp. 386–387); written VS 1941 (1885); P4, narrator says what people said and did. The same occasion again, told by a monk of the next generation. Sachchidanand is ploughing at Radhavav when the cart comes back. He asks where Maharaj is and is told 'at Dharampur'. He falls down, changed. Shackled, locked in and watched, he gets out 'his body having become divine', and is caught and shut in again. Offered food, he says that Maharaj eats twice a day and gives him his leavings. Ladha Thakkar: 'you are lying'. He vomits up sweet rice that, he says, Maharaj has just eaten. No writing, and no word of the doings at Dharampur.
+  * મહારાજ બે વખત થાળ જમીને પ્રસાદી આપે છે, તે હું જમું છું. = "Maharaj eats twice a day and gives me his leavings; that is what I eat."
+  * તમે જૂઠ્ઠું બોલો છો. = "You are lying."
+* **S11** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 986 (pp. 758–759); written second generation (b. VS 1901); P7, repeats another work. By a brahmachari born in 1844. He was away for a month and sent leavings from Dharampur, which the swami ate sitting at Gadhada. Harji Thakkar asks why he eats nothing, and answers: 'that cannot be held true'. The swami says that he has just been given curds and rice, and brings them up. 'Then all believed.'
+  * તે વાત સત્ય મનાય નહીં. = "That cannot be held true."
+* **S9** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 72.29–51; written VS 1887 (1830); P4, how the author knew is not stated. The visit itself, fourteen years later: he reaches Dharampur; the queen, called back from another village, offers him the kingdom and he declines; the party from Surat puts the great crown on his head; he rides the elephant by torchlight; then three days at Vansda; then back to Dharampur for the spring festival. No word of Sachchidanand.
+  * સુંદર ગજ શણગારિયો, તે ઉપર્યે બેઠા હરિ; / શહેર સર્વે સનાથ થયું, નાથ નીર્ખ્યા નયણાં ભરી. = "A fine elephant was decked out, and on it sat Hari; the whole town was blessed, seeing the Lord to their eyes' fill."
+  * એમ અનંત કરી લીલા, પછી વાંસદે આવિયા; / સામૈયે સુખપાલ લાવી, રાયે મોતીડે વધાવિયા. = "Having done countless such things he then came to Vansda; the raja went to meet him with a litter and welcomed him with pearls."
+* **S10** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 25–27 (pp. 230–255); written from VS 1882 on (colophon); P1, author took part. Lakshmiram, who was there: the queen comes back from Vansda; the party from Surat brings a crown; he rides the elephant wearing it, and the crown is so tall that the canopy has to come off; on the fourth of the bright half of Magh she offers him the kingdom, and he calls it a basket of hell. On the road Muktanand's party had been told that he had gone to Vansda. No word of Sachchidanand.
+  * આ રાજ્ય ને દ્રવ્યાદિક સર્વે સમૃદ્ધિ તે હું તમને અર્પણ કરું છું. = "This kingdom and all its wealth and riches I offer to you."
+* **S3** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 134.42–45; written VS 1887 (1830); P4, how the author knew is not stated. The locked house only. Lost in meditation, he is taken for mad and shackled; the shackles break. Then he is shut in the house, locked, with a guard; the Beloved takes him out while locks and doors stay shut. No place, no year, no journey.
+  * પિંડ બ્રહ્માંડ ન રહ્યું ભાન, કરતાં શ્રીમહારાજનું ધ્યાન; / જાણી બાવરા બેડી પહેરાવી, ભાંગી બેડી અલબેલે આવી. = "Body and world were forgotten as he meditated on Maharaj; taking him for mad they put him in fetters; the Beloved came and broke the fetters."
+  * ત્યારે ઘરમાં ઘાલી દીધું તાળું, રાખ્યું રખવાળે રખવાળું; / તે માંહિથી વાલો કાઢી ગયા, તાળાં કમાડ તે દીધાં રહ્યાં. = "Then they put him in the house and locked it, and set a guard; from inside it the Beloved took him out; locks and door stayed shut."
+* **S4** [Nishkulanand, Hari Smruti](https://archive.org/details/000-01_202605) 7.16–17; written c.1828–32; P4, how the author knew is not stated. The same writer in a shorter work: shut in a house, locks and a guard; he got out and the locks stayed as they were.
+* **S5** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 89.13–15 (p. 358); written c.1870; P4, how the author knew is not stated. The locked house again, close to S4 in wording.
+* **S6** [Maharajni Lila (ascribed to Gopalanand)](https://archive.org/details/000-01_202605) lila 38 (pp. 129–130); written undated, 19th c.; P4, narrator says what people said and did. Another occasion of the same kind, with a doubter. In the assembly Sachchidanand whispers that Swaminarayan 'has gone' to fetch a dying man. Kevalatmanand says: he is sitting here, why do you tell such a lie? He answers that news of a death will come. News comes that Rama Khachar has died.
+  * હું ખોટું નથી બોલતો, મહારાજ તો ગયા છે ત્યારે હું કહું છું. = "I am not lying; Maharaj has gone, that is why I say so."
+* **S7** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) after talk 299 (p. 307); written VS 1941 (1885); P4, narrator says what people said and did. The other report of a written note. At Ahmedabad the brahmachari Vasudev dreams that Gopalanand's father Motiram has died and that he and three others took him to heaven. 'He told this to others at dawn and had it written down. Weekday and date proved true.'
+  * એ વાત પ્રાતઃકાળે બીજાને કહીને લખાવી રાખી હતી. તિથિવાર તે પ્રમાણે સત્ય થઈ. = "He told this matter to others at dawn and had it written down. The date and weekday proved true accordingly."
+
+**Who depends on whom:** For knowledge from afar there are four later works whose connection is not known. No one who was in the house left an account. For the locked house the oldest text is the poem of 1830; the later ones may go back to it.
+
+* S1 and S2: connection unknown. The same monk, journey and content in two works, one begun in 1857 and one finished in 1880. S1 has the note and not the locked house; S2 has the locked house and not the note. The two passages share no sentence.
+* S3 and S4: copied or same author. One author.
+* S4 and S5: probably connected. Same details in the same order, nearly the same closing words.
+* S3 and S2: probably connected. Shut in, locked, guarded, out all the same. S2 is some decades later. S3 gives no place or occasion; S2 and S8 give Gadhada or Radhavav in 1816.
+* S2 and S8: connection unknown. The same occasion, the locks, the being caught and brought back, and the meals. S8 has the ploughing, the shackles and the doubter; S2 has the telling of the doings. They may share a tradition of the monks, or S8 may draw on S2.
+* S8 and S11: probably connected. One story: the refusal to eat, the doubter, the food brought up. The doubter is Ladha Thakkar in one and Harji Thakkar in the other; the dish is sweet rice in one and curds and rice in the other.
+* S9 and S10: connection unknown. The same events in much the same order. S10 has details of its own.
+
+**How the versions differ**
+
+| | Bhaktachintamani 1830 (S3, S9) | Haricharitramrut Sagar, 1857 on (S2) | Vicharan Lilamrut 1880 (S1) | Nirgundas (S8) |
+|---|---|---|---|---|
+| told from afar | no | the meals and the doings | elephant, crown, kingdom, Vansda | the meals only |
+| written down | – | not mentioned | "with weekday and date" | not mentioned |
+| compared with travellers | – | "as it was", by the narrator | no; he had told them first | no |
+| the locked house | yes, no place or occasion | yes, at Gadhada | no | yes, near Gadhada |
+| how it began | "lost in meditation" | from the day of departure | not said | on being told that he had gone to Dharampur |
+
+A fifth version (S11) has the meals only, with another doubter and another dish.
+
+The order differs too. In S1 the visit to Vansda follows the festival; in the poem of 1830 it comes before it. A dated note would settle which is right, and S1 does not use it for that.
+
+The Harililakalpataru (11.3.16–24) tells the fetters and the locked room of a Kshatriya called Motabha at Moda. Whether this is the same man was not settled.
+
+**Date and place:** Gadhada, in the court of Dada Khachar, winter of Samvat 1872. He was at Dharampur by the eleventh of the dark half of Paush, late January 1816, and kept the spring festival there on 3 February. He was at Vadtal for the festival of colours in March and back at Gadhada by 24 March (LC ch. 25–27).
+
+**People:** Sachchidanand (the monk in trance; sceptical: no; own account: none found); The household at Gadhada (heard him; say that they wrote it down; sceptical: not stated; own account: the note, if it existed, has not been found); Bhaguji (attendant; came back from Dharampur with news; sceptical: not stated; own account: none found); Prasadanand (author of S1; sceptical: not stated; own account: does not say that he was at Gadhada that day or saw the note); Ladha Thakkar (called him a liar over the meals (S8); sceptical: yes, on this point; own account: none found. In HCS 16.22.7 a Ladharam Thakar sails to Dharampur with the monks, before the festival); Kevalatmanand (the doubter in S6; sceptical: yes, on this occasion; own account: none found)
+
+**Outside traces**
+
+* Expected: The note itself, with weekday and date. Looked in: Gadhada and Ahmedabad temple libraries; Khachar family papers. Result (unindexed series): Not in any catalogue seen. Asked for in the acquisition list (G22).
+* Expected: An ordinary route for the news. Looked in: The narratives themselves. Result (found): HCS 16.22.1–6: Bhaguji came to Gadhada and told that he had gone to Dharampur; Muktanand then sailed from Talaja to join him. HCS 16.32.36 and 16.33.5: a letter from Vadtal reached Gadhada in three days, before his return. By HCS 16.20 he had ridden the elephant on arrival, before Bhaguji can have left; by S10 the ride came some days later, after Muktanand had arrived.
+* Expected: That the things told did happen. Looked in: Independent accounts of the visit. Result (found): S9 and S10 confirm the elephant, the crown and the offered kingdom; S9 confirms Vansda. This makes the telling true, not early.
+* Expected: A mention by those who made the journey. Looked in: Lakshmiram (LC), who was at Dharampur; the memoir of Bhayatmanand (BY). Result (searched, absent): Neither mentions Sachchidanand's telling. Neither was at Gadhada then, so the silence says little.
+
+**Competing explanations**
+
+* **News by messenger and letter** (positively supported). Predicts: What he tells is of the kind a messenger would tell, and is known in the house by the time of the return. For: Bhaguji's report and the letter, both in HCS; in S8 he is told where Swaminarayan is before anything begins; an elephant and a crown are the first things a messenger would tell. Against: S2 speaks of each halt from the first day; the crown, by S10, came after Bhaguji's report. Left open: When he said what.
+* **Food eaten earlier in the day, for the meals** (plausible). Predicts: Rice of a common kind comes up; nobody knows what was served at Dharampur at that hour. For: S8 and S11 disagree on the dish; no one compared it with a menu. Against: Both say that he had refused food in the house. Left open: Whether he had been watched.
+* **Likely guesses** (plausible). Predicts: Meals, processions, gifts and a queen's devotion are named; surprises are not. For: She had invited him and was known as devoted; at Vadodara he had already ridden an elephant (S1 makes the comparison itself). Against: The offered kingdom and the crown are less ordinary. Left open: What he got wrong.
+* **Agreement made in the telling** (plausible). Predicts: The items he is said to have seen are the items the book has just told. For: In S1 the list repeats the author's own chapter on Dharampur, and the kingdom has just been mentioned by Swaminarayan. Against: They claim a dated note. Left open: The note.
+* **Knowledge without a channel** (not testable as it stands). Predicts: Unexpected, exact particulars in a note older than any messenger. For: The claim of a dated note; S6 has him speak before the news, to a doubter. Against: No particular in S1 or S2 is both surprising and shown to be earlier than the news. Left open: The note.
+* **He left the house by an ordinary way** (plausible). Predicts: He is found walking outside; no one sees him pass the door. For: S2: he was seen in the woods and brought back by hand; nobody on guard saw him leave. Against: The texts say that the locks were untouched. Left open: Roof, window, a sleepy guard, a friend with the key.
+
+**Strongest case for:** Here, for once, followers did what a careful observer should do. They heard a man in trance describe events several days' journey away, wrote them down with the weekday and the date, and told Swaminarayan of it when he came home. What he described is confirmed by a man who was at Dharampur and by a poem of 1830. Three other works tell of the same monk, at the same time, sharing in what was done there.
+
+**Strongest case against:** The note is mentioned in one sentence of a book finished sixty-four years later, by an author who does not say he saw it. Nobody opens it. He had already told them the story when they brought it up, a messenger had been back weeks before, and a letter had come ahead of him. The other works say nothing of any note. That he described true things is no help if they were common talk by then. The locked house has no place or occasion in 1830 and gains both in the later books.
+
+**Six conditions:** 1 occurrence: *undetermined* (Four later works; no one who was in the house left an account); 2 critical observation: *fail* (What he said, and when, is not recorded in any text we have. No one saw him pass the door); 3 observer: *fail* (The writers of the note are not named. Ladha Thakkar doubted the meals, not the telling, and left no account); 4 timing and provenance: *fail* (A dated note is claimed and not produced); 5 alternatives: *fail* (A messenger and a letter had brought news to the same house); 6 principle: *undetermined* (Would conflict with what is known if exact particulars were on paper before any news. That is not shown).
+
+**Would raise it:** The note itself, on paper of the time, with the crown or the days at Vansda in it and a date before the letter from Vadtal.
+
+**Would lower it:** A version that shows what he got wrong, or that he had spoken with Bhaguji.
+
+**Still open:** Whether any library lists notes of Sachchidanand's sayings; the same for the note on Motiram's death (S7), for which place, writer and date of news are all missing.
+
+# Part 4. Claim by claim
+
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,180 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+
+| Status | Claims |
+|---|---|
+| established fact | 7 |
+| probable event | 13 |
+| unexplained observation | 4 |
+| uncertain report | 15 |
+| contradicted | 3 |
+| demonstrated violation | 0 |
+| not demonstrated | 2 |
+
+### Persons, places, chronology
+
+| No. | Claim | Status | Evidence | What limits it |
+|---|---|---|---|---|
+| C01 | Swaminarayan lived, led a large following in Gujarat and met Bishop Heber on 26 March 1825. | **established fact** | EXT001, EXT007, EXT008 | Outside, independent, contemporary. |
+| C02 | He died at Gadhada on 1 June 1830, a Tuesday. | **established fact** | D18; EXT011; calendar check | Followers' works agree; his death was known in Bombay by the September 1830 issue of a hostile mission paper. |
+| C03 | By January 1822 an outsider had been told that his followers entered "Sumadhee", in which "no wound or infliction produces the slightest effect, or pain". | **established fact** | EXT001 (Bombay Courier, 24 August 1822) | Establishes the reputation. The writer reports what others said, not something seen. |
+| C04 | Ardeshar was Kotwal of the suburbs of Surat from 1820 and of the city from 1821. | **established fact** | D14; EXT030, EXT033, EXT034, EXT039 | Four accounts outside the movement's own books. The later ones may share a source. |
+| C05 | Memka and other villages of Wadhwan were ravaged in the wars of 1805-06. | **established fact** | EXT041, EXT042 | Confirms the war, not a warning given beforehand. |
+| C06 | Followers were beaten, robbed and expelled in several towns. | **probable event** | D09; works read | Many tellers; no outside record of a particular case found. |
+| C07 | He was seriously ill more than once, and in his last months was treated and weakened. | **probable event** | D18; VC, NG, HCS, LC | Told against interest by followers. |
+
+### Trance (samadhi)
+
+| No. | Claim | Status | Evidence | What limits it |
+|---|---|---|---|---|
+| C08 | Numbers of people around him fell into deep trances in the first years after 1802, some publicly. | **probable event** | D01, D02, D07, D19; SS 24 (1818 or 1819); EXT001, EXT018, EXT020 | The best-supported extraordinary element of the whole record. |
+| C09 | Ladkibai entered a trance and cried out that she was burning. | **probable event** | D03; Vachanamrut Gadhada I-25 | He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed. |
+| C10 | A trance could be induced at his look or word. | **probable event** | D01, D19 | Consistent with suggestion and expectation; also reported of others (EXT018, comparators). |
+| C11 | Some people in trance were examined and no pulse could be felt. | **probable event** | D01, D19; NG pp. 74-75 | At least eight works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner's own statement. |
+| C12 | In those people the circulation had stopped. | **unexplained observation** | D01, D19 | Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described. |
+| C13 | Pulse experts and hostile men at Ahmedabad tested people in trance by touch, fire and blade. | **uncertain report** | D01; SJ 2.44 | No name, no exact date, no statement from any of them. BC 49 does not describe this gathering. |
+| C14 | Sachchidanand was without breath for three days. | **uncertain report** | D07; BC 134 | One line, no observer. He had long trances: that is probable. |
+| C15 | Muktanand opposed the trances and was won over by the trance of Santdas. | **probable event** | D02 | Opposition and change of mind are told by many. His own book, the Dharmakhyan (1828 or 1829), praises the trances and mentions neither. |
+| C16 | Muktanand, the Satsangijivan, the Haridigvijay and Premanand write that he taught followers to withdraw pulse and breath at will. | **established fact** | DH 108-109 (1828 or 1829); SJ 2.8.36-44; HD 27.34-44; HK 37.44-63 (1854), page images read | That they write so is established. The first three texts depend on one another. All credit the trances to his grace. |
+| C17 | Hot coals were laid on people in trance who gave no sign. | **probable event** | D20 | At least one version has the limb burnt (HLK 8.32): insensibility, not immunity. |
+
+### Public and physical wonders
+
+| No. | Claim | Status | Evidence | What limits it |
+|---|---|---|---|---|
+| C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | Stated by one monk, who says that he wrote beside him. The Satsangijivan shares his verses here and has him go to one and then the other on the same day. One text was changed. The villages are about 2.8 km apart. |
+| C19 | Salt water became sweet for Lalji Suthar. | **unexplained observation** | D05; BC 55, 134 | First-person. The same water was not tasted by another person or at the same spot and time. |
+| C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India. |
+| C21 | The three lights were Brahma, Vishnu and Shiva. | **uncertain report** | D23 | His statement; nobody saw a figure in the dated discourse. |
+| C22 | Figures standing on the sea lifted and emptied Lakshmiram's ship. | **uncertain report** | D24; LC ch. 67 | First-person, one observer in fear of death. Storm, broken mast and safe arrival: probable. |
+| C23 | Pranvallabh revived on the pyre. | **uncertain report** | D08; BC 137 | Death was not established by any described test. |
+| C24 | Followers recovered after being poisoned. | **uncertain report** | D09; BC 135 | Dose, substance and interval unknown. |
+| C25 | Jivram was saved at sea and came back when foretold. | **uncertain report** | D10; BC 136 | Prediction told after the outcome. |
+| C26 | Kala held red-hot iron without injury. | **uncertain report** | D11; BC 137; EXT043, EXT044 | Such ordeals were in use, and leaves protected the hand. |
+| C27 | Objects came back with people from trance. | **uncertain report** | D15; BC 138, 147 | No one describes searching the person beforehand. |
+| C28 | An unlettered man recited the Vedas for days at Umreth. | **uncertain report** | D22 | The earliest account of the visit (BC 56) has no recital. |
+| C29 | Followers died on days they had announced. | **unexplained observation** | D21 | Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it. |
+| C30 | Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came. | **uncertain report** | D26; VC part 1 p. 338; HCS 16.28-29 | A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house. |
+| C31 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
+| C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
+| C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
+| C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
+
+### Foreknowledge and death
+
+| No. | Claim | Status | Evidence | What limits it |
+|---|---|---|---|---|
+| C35 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
+| C36 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
+| C37 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
+| C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
+
+### Sayings against
+
+| No. | Claim | Status | Evidence | What limits it |
+|---|---|---|---|---|
+| C39 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
+| C40 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
+| C41 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
+| C42 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
+
+### The central question
+
+| No. | Claim | Status | Evidence | What limits it |
+|---|---|---|---|---|
+| C43 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
+| C44 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |
+
+# Part 5. Reports by writers who say they were there, or saw a trace
+
+63 reports of hidden knowledge or of a public event (A2 to A4). These matter most, because everything else is hearsay to some degree. The last column gives the ordinary reading noted when the report was entered.
+
+| Report | Class | Work and place | What is told | Claimed wonder | Ordinary reading noted |
+|---|---|---|---|---|---|
+| AT.av_a.101 | A4 | AV p.120 (23)  | Janmashtami vision of Krishna with eight queens; 'I too had come there'. Selected followers are invited to Mangrol. All fast for Janmashtami and keep vigil at night. From the birth hour until four in the morning Swaminarayan gives his own divine darshan as Krishna with eight queens, then is again an ordinary celibate. In the morning he bathes in the sea and they break the fast. | He appeared as Krishna with eight queens for about four hours. | Fasting devotees, night vigil, expected festival hour. No individual description, no outsider, no statement of what a non-devotee saw. Told some 75 years later (coder's check), age then about twenty. |
+| AT.av_a.152 | A4 | AV p.157 (38)  | Weeping ghosts in Daryakhan's tomb released with sprinkled water. A hundred and fifty monks lodge in the ruined tomb of Daryakhan north of Ahmedabad. At night, as they chant aloud, thousands of ghosts come and weep that their lonely home has been taken. Moved, the Swami sprinkles water from his gourd and blesses them to live in Badrikashram; they go happily. | Crowds of ghosts spoke and departed. | Exhausted men chanting at night in a huge domed Muslim tomb with strong echo, expecting spirits. Adbhutanand gives no personal detail of what he himself heard or saw here, unlike in the snake episode. |
+| AT.avk_b.157 | A4 | AV p.292 (vat 139)  | Giant jujube cut up and eaten in assembly; teller ate of it. On the fourth day Vishnudas lays one and a half fruits, said to be of a maund each, before Swaminarayan. They are cut and shared out; the whole assembly eats, Adbhutanand too. | A jujube of a maund does not exist in nature. | The teller ate a share; he does not say he weighed the fruit, saw it whole or tasted jujube. A large pumpkin-like fruit cut in pieces would serve. Nothing was kept, no stone or rind. Written many decades later by a pupil. |
+| AT.bc_04.021 | A4 | BC 55.6-10  | Sea water turns sweet while crossing the Rann, then tastes salt again. In mid-Rann hunger and thirst come. A man asks for water; one 'pali' remains; Swaminarayan calls him to drink. Then sea water there became sweet; Swaminarayan and his servant drank and he walked on. The servant stayed behind to check, tasted, and found it salt. | Salt sea water became sweet and clear long enough to drink, then was salt when retested. | Both were thirsty and hungry. Whether the stranger drank the pali or the changed water is not stated. Retest was a taste by one man after he had drunk. No vessel; same spot not specified. Near-dusk start. A freshwater pool is met after the Rann (55.12). |
+| AT.bc_09.008 | A4 | BC 134.5-24  | Seawater becomes sweet for the thirst-stricken Lalji Suthar. At dusk by the sea, both parched and exhausted, the servant collapsed into the water near death. Told to drink, he objected it was salt; Hari said it was not. He drank; it was like Ganges water; thirst went. After they left, the water became as before. Next day he asked; Hari said he had sweetened it. | Undrinkable sea water became fresh for one man at Hari's word and afterwards returned to being salt. | Only taster was dying of thirst. He assumed the water salt beforehand; no tasting before is described. Who found it salt again is not said. Suggestion ('it is not salt') preceded drinking. Evening, by Rann shore; no sample, no second taster; Hari himself confirmed it. |
+| AT.bc_09.054 | A4 | BC 138.42-51  | Kushalbai revived at night and given two rosaries. On her way with a group, she halted at Dabhas; at night her longing grew until her pulse was gone and she was beyond recognition. Maharaj stood before her, smiling, calling her back; she revived. He said he came because she would have died, took from his neck a sandalwood rosary and a fine-beaded kanthi, gave them, and left. | A distant Maharaj appeared, revived her and left solid objects behind, one still in use when the author wrote. | The object proves a rosary existed, not how it came. Sandalwood rosaries were ordinary sect gifts. She travelled with companions; none is said to have seen Maharaj. Who examined her pulse is not stated. |
+| AT.hcs_12b.041 | A4 | HCS 28.91.8-12 p.0374 | Spring (Vasant) appears in bodily form bringing offerings; narrator says 'I saw it'. Vasant Panchami morning: as Muktanand sings the spring song, Vasant's presiding god appears bodily with a tray of garlands and saffron sandal, adorns Shri Hari, and brings pots of colour. | A deity of spring appears in bodily form and garlands Shri Hari; the narrator claims to have seen it | No other witness named as seeing the god; no one reacts or is astonished. Song personifies spring; garlands and colour could come from devotees. Verified on page image. Not said who else saw it. |
+| AT.hlk_04b.047 | A4 | HLK 10.46.41-55 p.315-316 | Death of Hari: seated in siddhasana, light fills palace and universe, leaves in a vimana. Bath, gifts to brahmins, tilak, garlands; ground smeared with cowdung; he sits in siddhasana meditating; light spreads through palace, town, universe; crores of vimanas; he goes in one; no one saw his going. | Light from the body; ascent in a celestial car | Says nobody saw his course (46.55), alongside vimana description. Townspeople's own report of the light not given. Body, pulse, cremation not described. No illness named. |
+| AT.lc_b.025 | A4 | LC p.430-432  | Sundariyana: author sent to test a rival's tree that 'rains milk'. Visaman's followers say he makes milk stream from a pipal tree. Swaminarayan says they lie and sends the author, Pragji Dave and students with big pots to ask for milk for rice pudding. The leaders grow angry: 'How can we fill such pots?' | A tree pouring milk at a holy man's will (rival claim) | Claim failed a simple public demand for a measurable amount. This shows Swaminarayan and the author knew how to test a wonder claim; no such test of his own reported wonders by the author appears here. |
+| AT.lc_b.039 | A4 | LC p.470-473  | Panchala full-moon dance: moon, stars and river stand still, devotees fall into trance. Monks dance in two rings, he turns and sings in the middle. Many devotees' 'pulse and breath are drawn in'; they fall into trance. Moon, stars and river stop; gods watch. Brahmanand ends it with a staged alarm of thieves. | Heavenly bodies and river stop; group trance | Stock poetic image from Krishna's dance; nobody else tested it. Trance: no names, number, length or check. The eyewitness says nothing of him taking many forms, one beside each monk, and places him alone in the centre. |
+| AT.lc_b.055 | A4 | LC p.517-519  | The author's ship lifted and emptied in a storm by Swaminarayan and giant muktas. Warned that ships sink in that month, Swaminarayan still sends the author with a sealed letter. A storm breaks the mast; praying, he sees Swaminarayan and huge muktas standing on the sea. They lift, empty and right the ship. Sailors are shown a great light. | A distant person and giant helpers stand on the sea and lift a sinking ship | Only the author, in terror and prayer, saw figures; the crew saw a light and tied the mast themselves. No ship, captain or year; no crew statement; where Swaminarayan was is not said and no talk of the storm on return is told. Damaged ships do reach port. |
+| AT.lc_b.110 | A4 | LC p.647-656  | Gajakarna's spells and conjured fire fail against him at Gadhada. Feared everywhere, he vows to burn the town. Before a crowd he throws spell-charged pulse, which monks pick up and eat; then he raises tall flames and drives them at Swaminarayan. They do not come near. By evening he and his Brahmins have achieved nothing. | Spells and magic fire turned aside | Raising a flame is a known conjuror's trick; the wonder lies with the rival as much as with him. How the fire was made, its distance and wind are not given. Spells failing is what an outsider expects. No year or outside record of a famous sorcerer. |
+| AT.av_a.155 | A3 | AV p.159 (38)  | A large snake crawls 'over my crossed legs' and over the seated monks. During a debate with funeral guests a big snake falls from a tamarind. The guests, who had claimed to be Brahman, flee. Forbidden to rise, the monks sit still. It crawls over his crossed legs, others' hands, feet and thighs, coils round Sachchidanand's neck with spread hood, sways to his chanting, frees itself and climbs the tree. | A snake passed over 150 men and bit nobody. | Snakes rarely bite people who stay motionless; species not given; the spread hood suggests a cobra, or embellishment. 'Divine' is his label. Hostile onlookers saw it from a distance, fed them and many joined. |
+| AT.avk_b.065 | A3 | AV p.194-195 (vat 81)  | Walks four days' road from Kanjbari to Sanghva in one day. He walks one gau with a pack train, then, thinking of Swaminarayan, covers forty gau by the time the gates shut. Two Brahmins say it is four days' road; their pack train left Kanjbari that day. His legs will not bend. | A four-day journey on foot in one day. | Coder's check: forty gau is roughly 60-80 miles, extreme but within what trained walkers have done. The Brahmins doubted him; the pack train could have confirmed the date, but he left next morning. He describes exhaustion, hunger and stiff legs. |
+| AT.bc_04.027 | A3 | BC 55.14  | Two women at a pool enter samadhi on seeing him. Walking on, they reach a pool where two women are sitting. On seeing him they go into samadhi. He leaves at once. | Strangers fall into trance on sight of him. | No description of signs, duration, or recovery; he left immediately, so the outcome was not observed. Women are not named or said to know him. |
+| AT.bh_b.048 | A3 | BH p.344-345  | Author's sick group fed from his plate and recovers. All monks of the group fall ill at Vadtal. He visits, lays his feet on their chests, sends food daily from his plate. In fifteen days all are well. Sent to Vaso they fall ill again, are called back, fed, and recover. | Recovery credited to food from his plate. | They said nobody was cooking for them. Fifteen days of good food and rest, then relapse and recovery, fits autumn malaria. The author himself does not call it a wonder. Missing: symptoms, those who were not fed. |
+| AT.bh_b.085 | A3 | BH p.421  | Author's scorpion sting eased by blessed ghee and sugar. A scorpion stings the author's foot at the evening gathering. Swaminarayan asks what happened, gives him ghee and sugar from the offering, and the pain stops at once. | Scorpion pain ends at once. | Pain from many scorpions fades within minutes to hours; care and expectation also dull pain. Missing: kind of scorpion, time between sting and dose. He had to ask what had happened. |
+| AT.by_a.017 | A3 | BY p.0045 (vat 3)  | Ladkibai draws up pulse and breath to die; Maharaj holds her at the throat. Ladkibai refuses marriage, says she will leave the body; Maharaj says that is in his hands; she draws up pulse-breath by hatha-yoga; he catches it at the throat; many efforts, she cannot die. | Woman attempts yogic death; Maharaj prevents it | She survived. Not said she lost pulse, how long, or who felt it; 'catching at the throat' not described physically. An announced death that did not happen. |
+| AT.by_a.051 | A3 | BY p.0096-0097 (vat 58)  | Maharaj says rain will come if we leave; rain after departure. Ruler's question relayed: will rain come or has it gone? Maharaj: it will if we go from here. Next day he leaves for Kalatalav; keeps looking at the sky; a small cloud, then heavy rain; he reminds them. | Foretold rain tied to departure | Season of awaited rain; he repeatedly watched the sky before it began; restless until then. Date and prior drought length not given. |
+| AT.by_a.052 | A3 | BY p.0098-0099 (vat 59)  | Ravji Sutar, who took people to Brahmamahol, loses their samadhi after Maharaj's gesture. A letter says carpenter Ravji, adept in trance, has made himself Lord; Maharaj tears it, makes two dismissive gestures, orders him to pull someone's nadi or be pulled; his trance ceases and he is humbled. | Trance ability removed at a distance | Ravji was summoned on pain of leaving the fellowship; timing of the loss versus the summons not established; his own account absent. |
+| AT.by_b.018 | A3 | BY p.218  | Spirit in a woman speaks and is expelled. A woman in the assembly is possessed; Swaminarayan bids the spirit come into the sadhus or women; it answers that it would burn there; it is removed and given liberation. | A spirit spoke through a woman and was driven out | The voice is the woman's; no later follow-up, no method described; the dialogue serves a sermon on lax observance. |
+| AT.by_b.048 | A3 | BY p.285  | Rider falls from a mare and is unhurt; credited to Swaminarayan. While disputing how much wheat had reached Dholera, a speaker (heading: Brahmanand) falls from a mare; all watch and fret; Swaminarayan's protection is credited for his escape. | A fall without harm attributed to Swaminarayan's protection | An ordinary fall; no injury described, no action by Swaminarayan described. Who fell is not explicit in the sentence; the editor's heading says Brahmanand. |
+| AT.lc_a.117 | A3 | LC p.256-258 (vat 27)  | Gadhada: Brahmanand brought back from the edge of death. Brahmanand is very ill and has eaten nothing for fifteen days; death seems near. Swaminarayan sits them up, joins eyes, calls loudly, restores 'pulse and breath', embraces them and feeds curd, sugar and rice. Brahmanand recovers. | Life was drawn back into a dying body by gaze and voice. | Not said to be dead. Recovery was slow: next day Brahmanand came in a litter (p.259) and feasts went on for a month. Serious illnesses often turn. Missing: the illness, any physician, who felt the pulse. |
+| AT.lc_a.123 | A3 | LC p.271-272 (vat 30)  | Swaminarayan 'takes on' an illness and gives it up on the fifth day. In a time of deadly disease Swaminarayan locks the door, drinks much water and vomits for a day and a night, and becomes very thin and weak-voiced. Followers plead; nursing follows. On the fifth day Swaminarayan says the illness is given up and eats. | The illness was made and ended by will, and signalled an epidemic. | Vomiting for a day, thirst, weakness and recovery by day five is the usual course of a gut illness. The willed cause is the followers' reading. Missing: what others in town had, a warning given before the disease spread. |
+| AT.ng_b.005 | A3 | NG p.0289-0290  | Nathubhai's ghost speaks through his brother Vitthal; the author hears it. Dead patel repeatedly speaks through Vitthalbhai; scandal reaches the court; on Nirgundas's monks' tour Lakshmiram urges the spirit to pray; it speaks through Vitthal and weeps. | dead man speaks through living brother | Possessed brother had a stake in the family land and headship; possession behaviour is observable, spirit identity is not; no test applied. |
+| AT.sv_b.021 | A3 | SV 3/53  | Gunatitanand kept alive beyond his horoscope age. He said that seekers have now taken birth, so Maharaj has kept him alive without remaining lifespan to give them his joy. His horoscope had written not more than fifty-eight years. He has lived beyond that because of Maharaj's love for the Sorath devotees. | He was kept alive past the lifespan written in his horoscope. | Living past 58 is ordinary; the wonder rests on the horoscope being true. It is not produced and nobody is named who saw it. coder's check: usual birth date 1785 gives about 1843; he died in 1867. Compare 5/67 ('22 years'). |
+| AT.sv_b.031 | A3 | SV 3/74 (b)  | Crop prices turn in farmers' favour after his complaint. He told Maharaj there was 'darkness in your house' because farmers work to death and starve while traders eat. From that day, he says, by Maharaj's gaze goods are dear in the farmer's house and cheap at the trader's, and farmers get food. He points to gold paid for cotton. | Market prices changed in farmers' favour because of his request to Swaminarayan. | The text itself names the cotton trade and money flowing in. coder's check: the American Civil War cotton boom (1861-65) raised cotton prices in western India. No date is given for the conversation. |
+| AT.sv_b.077 | A3 | SV 5/82  | Monk who scorned him goes mad and leaves. Swaminarayan had ordered that all rise when a monk returned from urinating. At Jetalpur one monk came back and the speaker could not rise. That monk scorned him. From that, the monk went mad and left. | The monk's madness followed from scorning Gunatitanand. | The interval, the kind of madness, earlier mental state and other causes are not stated. The monk is unnamed. The link between scorn and madness is the speaker's; the story is told to show that commands differ in weight. |
+| AT.sv_b.117 | A3 | SV 5/158  | 'We provided the grain for two rainless years and make it rain'. He says that through two years without rain 'we' supplied the grain in full. The clouds are not such as to rain, but 'we' make it rain for the sake of satsangis. | Grain was supplied through two rainless years, and rain is brought on by will. | Years, place, amount of rain or grain, and whether rain then fell are not stated; nobody else is cited. 'We' may mean himself or God. Compare 5/233 and 5/237, where the same claim recurs without details. |
+| AT.sv_c.009 | A3 | SV 5/296  | Speaker takes fever on seeing Vashram Bhakta's boil; eased when it burst. Vashram Bhakta had a very painful boil. The speaker saw it and got a fever. The boil then burst and there was relief (whose relief is not made explicit). | His fever is linked to another man's pain and ends when the other's boil bursts; the scribe calls it extraordinary compassion. | Boils commonly burst and give relief without treatment. No interval, treatment, or other witness is mentioned. No claim that he caused the bursting. Text explains it as compassion, not cure. |
+| AT.sv_c.010 | A3 | SV 5/297  | Foot caught in rock crevice in rapids; pulled free 'by Maharaj's protection'. While bathing in rapids his foot slipped into a rock hollow. He says it would have broken. It was drawn out at once, which he credits to Maharaj's protection. | Escape from a broken leg credited to the deceased Swaminarayan's protection. | Gujarati does not say who pulled the foot; it can be read as himself. No injury occurred. No vision or other witness mentioned. No date. |
+| AT.sv_c.011 | A3 | SV 5/297  | Falling on a rock in the orchard, held up 'as if someone caught me'. He was falling onto a stone in the orchard and stayed up as though someone held him. | A fall was stopped in mid-course as if by an unseen hand. | The speaker says 'as if'; no figure was seen. Duration of being held, companions and date are not given. Could describe regaining balance. |
+| AT.sv_c.013 | A3 | SV 5/299  | Fever, fallen wall and burnt grass on the day Raghuvirji Maharaj died. On the day Raghuvirji Maharaj died elsewhere, the speaker had a violent fever 'here', a wall fell, and stored grass burned. | Bodily and material mishaps coincided with a distant leader's death. | He does not say he knew of the death that day or said so to anyone; the link is made afterwards. A brazier was in use, so fire had an ordinary source. No date in the text, no other witness. |
+| AT.sv_c.065 | A3 | SV 6/58  | Speaker recovers from ascites 'which no one survives'. He had kathodar (belly swelling; ascites), which he says is never cured, yet it was cured. He has lived on about twenty-five years 'without lifespan'. All happens as God wills. | Recovery from a disease held to be always fatal, and life beyond the allotted span. | No diagnosis by a physician, treatment, duration, or description of symptoms. 'Kathodar' covers several causes, some self-limiting. No vision or prayer mentioned. 6/95 dates the illness to S.1896. |
+| AT.sv_c.066 | A3 | SV 6/58  | S.1918: 'death came and went back'. He says that two years before this talk, in S.1918, death came and turned back. | Death approached and withdrew by God's will. | No symptoms, remedy, or attendants described. 'Death came' may simply mean a dangerous illness. 6/95 names S.1919 for a grave illness, so either two illnesses or an inconsistent year. |
+| AT.sv_c.091 | A3 | SV 6/148  | Man planning to beat the kothari ill eighteen months; well when speaker pitied. A man meant to beat the storekeeper. He fell ill for a year and a half. He wept and humbled himself before the speaker, who felt pity, and he recovered. | Illness sent as punishment and ended by the speaker's compassion. | Disease, treatment, and interval between plea and recovery are not given. After eighteen months natural recovery is possible. Unnamed man; no statement that recovery was promised beforehand. |
+| AT.va_04.219 | A3 | VA J-5  | Ball of light in the sky splits into three above the mansion at Jetalpur during the discourse. While he was speaking, a large ball of light appeared in the sky, became three balls, was seen a little while above the mansion and vanished. All asked, 'What was that?' He said Brahma, Vishnu and Shiv come daily for darshan, and today were seen with their aerial cars by God's will. | Three gods in aerial cars made themselves visible as lights in the sky. | Not announced beforehand; the meaning is given only afterwards, by him. No direction, sound, size, exact duration or figures seen are stated. Others outside the assembly are not mentioned. coder's check: a bright meteor breaking up can look like this. |
+| AT.vc2_a.079 | A3 | VC p.199-200 (vat 69)  | Rain arrives on the ride back to Gadhada. A woman asked him for rain; at a halt he asked whether crops grow without rain, was told they were drying, looked at the sky and rode off; near Radhavav wind, thunder and rain came and soaked them. | Rain brought by his glance | Monsoon season (crops standing); no rain announced or promised; link drawn by chapter title and a song. Author saw it. |
+| AT.vc2_a.110 | A3 | VC p.286-288 (vat 76)  | Water-lift frames collapse just after monks leave the well. He left the well and mounted; Nityanand and Brahmanand told monks to come out as he was leaving; while they dressed, the beams broke and all six lift frames fell; clothes counted, none buried. | His rising saved the monks | No warning given beforehand; monks left because he was leaving. Heavy bullock lifts on wooden beams during deepening. Outcome lucky but natural. |
+| AT.vc2_b.002 | A3 | VC p.293 (vishram 77)  | Charging buffaloes driven off by a shout, called demons. Saints writing near his cot; buffaloes charge, leaping; saints move aside; he stands, frowns, shouts; buffaloes cry out and flee. He afterwards says they were demons Aghasur and Bakasur. | Two buffaloes were demons in animal form, repelled by his shout | Observable: buffaloes charging and fleeing at a shout, ordinary. Demon identity rests on his own statement; no one else identifies it. |
+| AT.av_a.139 | A2 | AV p.149 (33)  | Poor host at Dhrufi praised; ruler restores his six villages. Adbhutanand and Kanudanand spend a night in the village square at Dhrufi; the poor garasiya, knowing 'us' hungry, gives millet loaves and salt for lack of vegetables. At Kalatalav Swaminarayan asks where they stayed and what they ate, and says he will have great merit. By this blessing the Bhuj ruler releases his six seized villages. | A blessing brought back confiscated land. | Swaminarayan is quoted only as saying the man will gain merit, not land. Interval not given. He was then lodging with the tutor of the ruler's son, a possible channel. Biography p.56 says four villages. |
+| AT.avk_b.063 | A2 | AV p.190-191 (vat 78)  | Adbhutanand tells a royal guru what he is thinking. At Kanjbari the king's learned guru asks about the small book on his shoulder and hears it holds six shastras and eighteen puranas. The guru grows uneasy. Adbhutanand says, 'You are thinking of leaving; go if you wish.' The guru calls him divine. | Swaminarayan, far away, made another man's thoughts known to him. | A nervous visitor who wants to leave is easy to read from his manner. The only check is the guru's reaction. No third person is said to be present. How Swaminarayan 'made it known' is not described. |
+| AT.avk_b.140 | A2 | AV p.275-276 (vat 131)  | Answers a monk's unspoken fear of prison. Told to preach to kings, one monk thinks they will be jailed or tied to an elephant's foot. Swaminarayan says: 'Who is left among those who tie to elephants' feet and throw in prison? Preach freely.' | He answered a thought in its exact terms. | The fear is the obvious one after such an order. The monk is not named and no one is said to have asked them what they had thought. |
+| AT.by_a.019 | A2 | BY p.0046-0047 (vat 5)  | Maharaj perceives the author's unspoken question and leaves to let him ask Ramdas. Author sits with many questions but is shy; Maharaj goes to urinate; author asks Ramdas; Maharaj returns and asks what Atmanand was asking. | Knows the inner wish | The mind-reading is the author's gloss; visible behaviour is stepping out and asking afterwards what was said. Maharaj asks, rather than telling him. |
+| AT.by_a.069 | A2 | BY p.0125-0127 (vat 79)  | Maharaj answers the author's womb question under a banyan. Author asks a fellow monk how the soul enters the womb at five months; later Maharaj tells how the sky is packed with souls, so the soul enters with the seed; author says Maharaj answered his doubt inwardly. | Answers an unasked doubt | The same text shows the author had voiced the question aloud to Chidrupanand earlier that day (p.125), shortly before they joined Maharaj. |
+| AT.lc_a.063 | A2 | LC p.127-131 (vat 9-10)  | Anand: warning that the feast will be spoiled. Lakshmidatt presses Swaminarayan to eat at Anand. Swaminarayan warns there will be trouble and all will leave unfed. Opponents pelt the party with dust and bricks and it leaves unfed. | Trouble at Anand was foretold. | Swaminarayan gives the ordinary reason: many enemies live there. Mukund Brahmachari expected trouble too. A reasoned forecast. They still went and people were pelted. |
+| AT.lc_a.105 | A2 | LC p.233 (vat 26)  | Dharampur: 'Muktanand must be in trouble somewhere'. At Dharampur Swaminarayan asks why Muktanand's group has not come, feels uneasy and says they seem to be in trouble somewhere. The group had in fact been held by hostile ascetics; two armed riders freed them. | Distant trouble was sensed. | Worry about a late party in hostile country is ordinary; no place or cause was given. The text itself calls it human behaviour. On arrival Swaminarayan asks why they were late (p.236). |
+| AT.lc_a.134 | A2 | LC p.299, 302 (vat 33)  | 'Gebi will flee this very night'. After the armed show, Gebi's letter claiming British orders is judged false. Swaminarayan says it must be reported and that Gebi will flee this very night, without doubt. Gebi flees that night. | The enemy's flight that night was foretold. | Said before others, before the event, by a person near the source: well placed. But the text gives the cause: Gebi's friends warned that messengers had gone to get Gebi arrested for forgery. A sound inference. |
+| AT.lc_b.026 | A2 | LC p.432-434  | Foretells that a Brahmin will take his books and call himself God. He tells the assembly that after his departure someone turned away from the monks will put his own name in their books and songs, claim to be God, and perish. The author adds: 'a twice-born will say so'. | Foretelling a later false claimant | Date of writing not given; a known claimant may have been in mind. Said just after a rival's exposure and a talk on false Vasudevas; such claimants were common. No name or date. |
+| AT.moji.050 | A2 | MJ p.0095-096 (vat 42)  | Last night: Shriji refuses food; Monji present. Jeth sud 9 night, he says he will neither eat nor keep the body whatever remedies; Gopalanand says sleep in peace; Shriji says Gopalanand's wishes will be fulfilled and he is chief. | Foreknown death; boon to Gopalanand | Said while gravely ill and not eating; the boon favours Gopalanand, whose circle Monji followed. |
+| AT.ng_a.101 | A2 | NG p.0150 (vat 102)  | Gopalanand knows the author has just heard Nityanand. After the author hears Nityanand's talk, Gopalanand asks him whether Nityanand told him the matter. | Knows what passed. | Author had raised the question with Gopalanand the night before and been told Nityanand knew; the question is predictable. |
+| AT.ng_a.183 | A2 | NG p.0248-0249 (vat 224)  | Vignandas tells of being carried in a chariot to a shop. As he tells it: Maharaj took him in a chariot to fetch a dying woman and left him inside a closed shop at night, where Bechar collided with him in the dark. | Transport into a locked shop. | Bechar finds a man in the shop; no check how he got in; Vignandas then helps cremate. |
+| AT.ng_a.184 | A2 | NG p.0249 (vat 224)  | Dead boy seen on a golden chariot says he is not hungry. Fasted four days, he dies; the mother laments he died hungry; he speaks, shows himself on a gold chariot eating white sweets. | Dead speaks and is seen. | Who saw it is not listed; narrated after Gopalanand asked for it. |
+| AT.sj_1.008 | A2 | SJ 1.2.27-35; 1.3.15-23  | Shatanand sees Narayana at Badri and is told where he now lives. Arrives at Badri on Akshaya Tritiya and stays after the other pilgrims leave. Six months of roots and fruit and daily recitation of the Tenth Book. On Prabodhini Ekadashi he fasts and keeps vigil; that night Narayana appears, says he is born in North Kosala as Hari, now lives at Durgapur, and that Shatanand will write his deeds; vanishes. | The deity of Badri appears in bodily form, states the present birth, name and residence of Swaminarayan, and foretells that Shatanand will be his author. | Alone, after six months' restricted diet, on a night of fasting and vigil. The text does not say whether he had already heard of Sahajanand; about two months later in Shrinagar others already call him an avatara of Narayana (3.21-23). |
+| AT.sj_1.012 | A2 | SJ 1.3.38-41  | Hari gives Shatanand knowledge of all past, present and future. Hari makes known to him how he himself, Dharma, Bhakti and the sages came to be born, their earlier and present forms, the two forms of his devotees, their births and deeds, his own powers, and what was, is and will be. Shatanand then becomes omniscient and knows himself to be the sage Maitreya. | Complete knowledge of past, present and future, including other people's hidden identities and life histories, is transferred to the author. | This is the only general statement in canto 1 of how the author knows events that nobody else witnessed. No example, date or check of the knowledge is given. |
+| AT.sj_5b.026 | A2 | SJ M.8.29-32; M.9.1-45  | Shatanand tells the life of the unknown Brahmin. When the Brahmin has left, the king asks where they live and what their sorrow was. Shatanand, 'who had attained knowledge of the three times by Hari's grace', gives name, father, caste, lineage, city (Kahna in Antarveda, on the Ganges) and the whole story of the distress, the pilgrimages and the arrival. | He knows the name, home and inner life of a stranger by knowledge of past, present and future granted by Hari. | The text does not say that the Brahmin had not talked to Shatanand earlier (they had been staying through the readings), nor that anyone checked the facts; the Brahmin had already gone. |
+| AT.sv_b.030 | A2 | SV 3/74 (a)  | Swaminarayan asks whether to send famine or the 'tuntiyu' fever. One day Maharaj asked him, 'Shall I cause a famine or bring tuntiyu?' He answered not famine, bring tuntiyu. Raghuvirji asked whether both could not be refused. He said one can only speak according to Maharaj's wish. | Swaminarayan announced a coming calamity and let the speaker choose its form. | No date, no fulfilment and no other source given. Whether this was in Swaminarayan's lifetime or a later vision is not stated. The editors date outbreaks 1872-73 and 1913-14; coder's check: both after the speaker's death in 1867. |
+| AT.sv_b.047 | A2 | SV 4/72  | Food given to the one who had not wished for it. Maharaj was eating curd and rice. Everyone present formed a wish for it; the speaker did not. Maharaj called the speaker and gave him the blessed food. The speaker uses this to teach that Maharaj gives nothing to one who wishes for it. | Swaminarayan knew who had and who had not inwardly wished for the food. | The text does not say that Swaminarayan stated anyone's thoughts; the causal link is the speaker's. How he knew that everyone else had wished is not stated. Handing food to one person present is ordinary. |
+| AT.sv_b.068 | A2 | SV 5/67  | Gunatitanand says his lifespan ended 22 years ago and that he will not die. He says his own lifespan ran out twenty-two years ago and there is no thought of his body falling, since one who dies by lifespan has a limit but he is long-lived (chiranjivi). He adds that all his hearers' bodies will fall in five to ten years. | He lives on past his allotted span, will not die, and foretells his hearers' deaths within ten years. | No outcome is recorded for the hearers. Entry undated. coder's check: he died in 1867; if the talk is of 1865 like its neighbours, about two years later, so taken literally it failed. Compare the 58-year horoscope in 3/53. |
+| AT.sv_c.012 | A2 | SV 5/298  | Epidemic 'pushed' him down in the orchard; next day several died. The epidemic 'tuntiyu' came at Girnar. He suddenly fell in the orchard and says it pushed him as it passed. Next day several people died. | He felt the coming epidemic as a being that pushed him, a day before deaths began. | He does not say he warned anyone beforehand. A sudden fall may be ordinary or early illness. Number, names and date are absent. 'Tuntiyu' is rendered plague in English; coder's check: usually an influenza-like or cholera-like epidemic word. |
+| AT.sv_c.049 | A2 | SV 6/1  | Inner image matches Swaminarayan at first meeting, Alaiya Mod. From the night of the boil he constantly saw that form within. When he first met Maharaj at Alaiya Mod, the inner form and the man before him became one. He then held him supreme. | The figure seen beforehand proved to be the man he had never met. | He does not say he described the image to anyone before meeting, or whether he had seen pictures or heard descriptions. The match rests on his own later word. Date not stated. |
+| AT.sv_c.110 | A2 | SV 6/226  | Speaker tells Ghanshyamdas what was in his mind. The speaker told a man what he had in his mind. Everyone present said he knew the inner self. The man was Ghanshyamdasji. He hinted that he knows everyone's mind. | A private thought was stated correctly by another. | The Gujarati does not say what the thought was, or how it was confirmed. Only the modern English footnote gives it: in meditation he was stroking a cow at Gadhada. They had lived together long. No date. |
+| AT.vc1_b.114 | A2 | VC p.433-434, 442 (vishram 35-36)  | Warns that a bava will carry off a villager's sister; later news says so. At Kolavda old villagers ask to move horses from a bava's garden; he says this bava's eyes show he will take someone's sister or daughter; later at Meu news comes the speaker's sister was taken. | Foretelling an elopement or abduction | Warning was general and about a visible suspicious man; bringer of news and interval unstated; no check of the report. |
+
+# Part 6. Records from outside the movement
+
+49 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
+
+* **EXT001** Anonymous (dateline Dhundooka; probably a British officer there - inference), Memorandum respecting a Sect lately introduced by a person calling himself Swamee Naraen (Bombay Courier, 24 Aug 1822), 1822 (dated 9 Jan 1822). Confirms: In his lifetime (Jan 1822) outsiders had been told that followers entered "Sumadhee" with insensibility to wounds and visions afterwards; about 100,000 followers by native estimate; Muslims and Dhers admitted; mendicants beat his disciples; a visit to Ahmedabad with a reported 50,000 people to consecrate a Nar-Narayan temple Does not confirm: That the writer saw any trance; that insensibility was tested; that the visions were true; who induced the state [link](https://archive.org/details/india.history.resource.2576)
+* **EXT002** Bombay Courier (reprint), Reprint in the Calcutta Journal, vol. V no. 226, 20 Sept 1822, 1822. Confirms: circulation of the memorandum in Calcutta within a month Does not confirm: anything independent 
+* **EXT003** Bombay Courier (reprint, "Bom. Cour."), Asiatic Journal and Monthly Register, vol. XV, April 1823, "Sect of Swamee Naraen", 1822. Confirms: wide circulation in London; the editor calls him a "deluded innovator" Does not confirm: anything independent [link](https://archive.org/details/in.ernet.dli.2015.92419)
+* **EXT004** The Mirror of Literature (reprint), The Mirror of Literature, Amusement and Instruction, no. 26, 26 Apr 1823, 1822. Confirms: further circulation only Does not confirm: anything independent [link](https://archive.org/details/sim_mirror-monthly-magazine_1823-04-26_1_26)
+* **EXT005** Charles Coleman, The Mythology of the Hindus, 1832. Confirms: dependence on EXT001 (same wording) Does not confirm: anything independent [link](https://archive.org/details/b22011699)
+* **EXT006** Reginald Heber, Bishop of Calcutta, Narrative of a Journey through the Upper Provinces of India, vol. III - Mr Williamson's account, 1825 (journal, 25 Mar). Confirms: official opinion that his preaching reduced theft and violence among Kolis and others; six disciples of differing castes, one a Muslim sepoy, call each other brethren Does not confirm: any miracle, trance or vision: none is mentioned [link](https://archive.org/details/in.ernet.dli.2015.13356)
+* **EXT007** Reginald Heber, Bishop of Calcutta, Narrative of a Journey, vol. III - meeting with Swaminarayan at Nadiad, 1825 (journal, 26 Mar). Confirms: existence, appearance, armed escort, his own figures of 5,000 disciples nearby and nearly 50,000 in Gujarat, devoted followers, a hinted claim to be an avatar of Krishna; "a great power over a wild people" Does not confirm: any extraordinary act; Heber saw none and reports no claim of one. The rayed figure he describes is a painting, not a vision [link](https://archive.org/details/in.ernet.dli.2015.13356)
+* **EXT008** Reginald Heber, Bishop of Calcutta, Narrative of a Journey, vol. III - petition and Mr Ironside's opinion, 1825. Confirms: a Kaira judge had talked with him more than once and thought well of him; he defended images as an aid for ordinary people; petition concerning a Lakshmi-Narayan temple and almshouse Does not confirm: any extraordinary act [link](https://archive.org/details/in.ernet.dli.2015.13356)
+* **EXT009** Borradaile (reporter); parties Punjee Phoolchund v. Rutteechund Roopchund, Reports of Civil Causes adjudged by the Court of Sudur Udalut for the Presidency of Bombay, no. 117, 1820-1824 (suit filed 13 Aug 1820). Confirms: by 1820-24 Jains, Brahmins and Banias were joining the new sect without being expelled from caste, according to one side Does not confirm: any extraordinary act; none is mentioned [link](https://archive.org/details/india.history.resource.40463)
+* **EXT010** Walter Hamilton, East-India Gazetteer, 2nd ed., vol. I, art. Gujerat, 1828. Confirms: reputation as a reformer by 1824 Does not confirm: any extraordinary act [link](https://archive.org/details/b29329772_0001)
+* **EXT011** Editor and an unnamed "friend", Oriental Christian Spectator (Bombay missionary monthly), "Narayun Swamee", Oriental Christian Spectator, vol. I, Sept 1830, 1830. Confirms: his death was known in Bombay by the September 1830 issue; the presentation of a Shikshapatri to Governor Malcolm during the 1830 tour Does not confirm: the exact date or cause of death; the place or words of the meeting; any prediction of death, sign or miracle [link](https://archive.org/details/india.history.resource.73926)
+* **EXT012** Rev. George Pigott, Letter to the Bishop of Bombay, in CMS Missionary Register, Nov 1839 (also Asiatic Journal vol. XXXI, Jan 1840, p. 38), 1839. Confirms: state of the Ahmedabad temple nine years after his death; about sixty scribes copying texts Does not confirm: any extraordinary act; a sympathetic visitor was told of none that he reports [link](https://archive.org/details/1839CMSMissionaryRegister)
+* **EXT013** Capt. G. Le Grand Jacob, Report upon the General Condition in 1842 of the Province of Kattywar (Selections, Bombay Govt, no. XXXVII, 1856), 1842. Confirms: estimate of 30,000 followers in Kathiawar; poor repute among non-followers Does not confirm: why his character was not held in repute; any extraordinary act [link](https://archive.org/details/dli.bengal.10689.18959)
+* **EXT014** Durgaram Manchharam, Surat schoolmaster and reformer (b. 1809), Diary entry, 26 Feb 1843, in Mahipatram Rupram, Mehtaji Durgaram Manchharam Charitra: conversation with Dinanath Bhatt, shastri of Amod, 1843. Confirms: that Durgaram recorded the paid scholar Dinanath Bhatt as saying he did not believe the divinity claim he had argued for in works composed for the sect, and that he did it for gain Does not confirm: that Dinanath witnessed or denied any miracle; his exact words (one side's diary, printed 36 years later) [link](https://archive.org/details/mahetaji-durgaram-manchharam-charitra_202409)
+* **EXT015** Durgaram Manchharam, Minutes of the Manav Dharma Sabha, 10 Nov 1844, in the same volume, 1844. Confirms: an informed Surat outsider's history: early Vedantic, anti-image teaching, later image worship and claim to be an avatar; sadhus expelled from Surat Does not confirm: any trance or miracle report: he mentions none, although he was then publicly attacking magic. This silence carries moderate weight only [link](https://archive.org/details/mahetaji-durgaram-manchharam-charitra_202409)
+* **EXT016** Manohar Swami / Sachchidananda (Manohardas of Mahuva and Bhavnagar, d. VS 1901 / 1845), Manharpad, Hindustani pad 62, before 1845 (signed Sachchidananda, so probably after his renunciation, VS 1894 / 1837-38). Confirms: a contemporary hostile Vedantin mocked an unnamed sect of "paramhansas" whose guru moved from Vedanta to image worship, was called Krishna's avatar, had householder heads, and dealt in "jadu tona" (magic and charms) Does not confirm: that Swaminarayan is meant: he is NOT NAMED. The identification is my inference from the details, supported by Narmad's statement that Manohar refuted Swaminarayan's doctrine [link](https://archive.org/details/dli.ernet.254195)
+* **EXT017** Narmadashankar Lalshankar (Narmad), poet and historian of Surat, Narmagadya: "Gujarationi sthiti" and the notes on Gujarati poets, between about 1858 and 1870 (dating in the contents list is badly printed). Confirms: a second Surat critic gives the same history as Durgaram (early non-image teaching, later images and self-deification); robbers and Kathis reformed; death placed in Oct 1829 (wrong) Does not confirm: any trance or miracle: none is mentioned, not even to refute it [link](https://archive.org/details/the-narmagadya)
+* **EXT018** H. G. Briggs, The Cities of Gujarashtra, 1847-49. Confirms: that by 1849 trance induction from c.1804 was part of the story told to an outsider, and that a biography ascribing miracles circulated soon after his death; also imprisonment and release at Ahmedabad Does not confirm: that any trance was observed by an outsider; "mesmerism" is the author's 1840s interpretation. Death date given is wrong [link](https://archive.org/details/citiesgujarshtr00briggoog)
+* **EXT019** Karsandas Mulji, History of the Sect of Maharajas, or Vallabhacharyas, 1865. Confirms: reputation as an opponent of the Vallabhacharya Maharajas Does not confirm: any extraordinary act [link](https://archive.org/details/in.ernet.dli.2015.533262)
+* **EXT020** James Burgess (editor), "Narayan Swami", Indian Antiquary, vol. I, Nov 1872, 1872. Confirms: a hostile compiler accepted that a trance state was the reported basis of his early success, as retold from the sect's own books Does not confirm: any independent observation; the story is derived from devotional texts [link](https://archive.org/details/in.ernet.dli.2015.44339)
+* **EXT021** Dayananda Saraswati, Shikshapatri-dhvanta-nivaranam (Sanskrit tract against the Shikshapatri), January 1875 (VS 1931 Pausha vad 11 in the colophon). Confirms: followers in 1874-75 claimed that at death Sahajanand takes them by the hand to Vaikuntha in a celestial car Does not confirm: that anyone outside the group saw it; he gives no test or witness [link](https://archive.org/details/GCyf_shiksha-patri-dhvanta-nivaranam-by-dayananda-saraswati-2007-ajmer-vaidika-yantralay)
+* **EXT022** Dayananda Saraswati, Satyarth Prakash, ch. XI (2nd ed. text), 1882-83. Confirms: that stories of a four-armed vision given to Dada Khachar and of induced samadhi were in circulation, and that a hostile rival explained them as an accomplice with a lantern and pressure on the neck Does not confirm: the fraud itself: no witness, date or source is offered. It is no better evidenced than the miracle it attacks [link](https://archive.org/details/in.ernet.dli.2015.350353)
+* **EXT023** Monier Monier-Williams, Letter in The Athenaeum, no. 2541, 8 July 1876, 1876. Confirms: state of the sect in 1875 Does not confirm: any extraordinary act [link](https://archive.org/details/sim_athenaeum-uk_1876-07-08_2541)
+* **EXT024** Monier Monier-Williams, "The Vaishnava Religion, with special reference to the Siksha-patri of ... Svami-Narayana", JRAS n.s. XIV, 1882 (visits 1875, 1877). Confirms: trance induction was still alleged in 1875-82, by unnamed persons Does not confirm: what the surviving contemporaries said: he does not report a word of their testimony on this. Repeats a wrong death date (28 Oct 1829) [link](https://archive.org/details/journalofroyalas1418roya)
+* **EXT025** Bombay Gazetteer, vol. III (Kaira and Panch Mahals), Article "Vadtal", 1879. Confirms: that official compilers in 1879 repeated a reputation for supernatural powers Does not confirm: any specific act, witness or source [link](https://archive.org/details/in.gov.ignca.17319)
+* **EXT026** Bombay Gazetteer, vol. IV (Ahmedabad), Note on the Swaminarayan temple, Ahmedabad, 1879. Confirms: reputation for miracles, marked "supposed" by the compiler Does not confirm: any specific act or witness [link](https://archive.org/details/dli.ministry.08145)
+* **EXT027** W. C. Benett, Gazetteer of the Province of Oudh, vol. I, art. Chhipia, 1877. Confirms: birthplace cult and family connection known to an official in Oudh by 1877 Does not confirm: any childhood miracle: none is recorded, though the entry is about his birthplace [link](https://archive.org/details/cu31924024153987)
+* **EXT028** Behramji Malabari, Niti Vinod (1875), poem on John Wilson, with an editor's note, 1875. Confirms: reputation as a reformer and enemy of the Vallabh sect Does not confirm: any extraordinary act [link](https://archive.org/details/dli.ernet.249893)
+* **EXT029** Maganlal Narottamdas Patel (compiler), Mahajan Mandal, vol. I, entry on Swaminarayan, 1896. Confirms: what the tradition said in 1896: samadhi at Mangrol, Ardeshar Kotwal at Surat, Malcolm's invitation through Williamson and Blane Does not confirm: anything independently; too late and derivative [link](https://archive.org/details/in.ernet.dli.2015.399191)
+* **EXT030** Narmadashankar Lalshankar (Narmad), Surat ni Mukhtesar Hakikat (in Narmagadya): life of Ardeshar Dhanjishah, Kotwal of Surat, 1860s (exact year not verified). Confirms: born 1797; first deputy kotwal, then kotwal of the suburbs, amin, then kotwal of city and suburbs; honoured Nov 1825; made Bahadur by Governor Malcolm at Surat on 22 Dec 1829; medal dated 1 Jan 1830 calls him Kotwal of Surat Does not confirm: the year he became city kotwal; any link with Swaminarayan: the account mentions none [link](https://archive.org/details/the-narmagadya)
+* **EXT031** Oriental Christian Spectator (Bombay), COMPARATOR: Narayun Bawa, the snake-handling child of Pimpoordee, 1830. Confirms: in the same year and Presidency, healing and resurrection claims grew around a child within months, while visitors reported nothing remarkable; a day-by-day vow journal existed Does not confirm: anything about Swaminarayan [link](https://archive.org/details/india.history.resource.73926)
+* **EXT032** Brother of Monier Monier-Williams (not named in the pages read; preface says he is brother of the Boden Professor of Sanskrit), Letters written during a Trip to Southern India and Ceylon, 1876-77, 1876-77. Confirms: worship as an incarnation in 1876-77 Does not confirm: any extraordinary act [link](https://archive.org/details/letterswrittendu00willrich)
+* **EXT033** Dosabhai Framji Karaka, History of the Parsis, vol. II: life of Ardeshir Dhanjisha, 1884. Confirms: Ardeshir was honoured for flood rescue in 1822, made Bahadur by Governor Malcolm, and called Kotval of Surat on his medal Does not confirm: the year he became kotwal; any link with Swaminarayan: none is mentioned [link](https://archive.org/details/in.ernet.dli.2015.206978)
+* **EXT034** H. G. Briggs, The Cities of Gujarashtra: chapter on Surat, life of Ardasir (Ardeshar), Kotwal of Surat, 1847-49. Confirms: first post was Deputy Kotwal, by the patronage of Mr Crow, after his father's death (dated 1810 by Narmad); medal of 1 Jan 1830, handed over 14 Dec 1830, names him Kotwal of Surat Does not confirm: the year he became kotwal; any link with Swaminarayan, although the same book has a chapter on Swaminarayan [link](https://archive.org/details/citiesgujarshtr00briggoog)
+* **EXT035** Bombay Government appointments, reprinted in the Asiatic Journal, Asiatic Journal, n.s. vol. II (May-Aug 1830), Asiatic Intelligence, Bombay: civil appointments, Dec 1829. Confirms: a Mr Thomas Williamson was the Governor's secretary on the 1829-30 tour. This fits the devotional account, in which a secretary Williamson conveys the invitation to Swaminarayan Does not confirm: any meeting with Swaminarayan [link](https://archive.org/details/in.ernet.dli.2015.32576)
+* **EXT036** Asiatic Journal, using Dr James Burnes, Asiatic Journal, n.s. vol. IV (1831), article on Cutch, 1831. Confirms: Malcolm was at Bhuj in March 1830, so a stop at Rajkot in late February is geographically possible Does not confirm: that he was at Rajkot on 26 Feb 1830, or met Swaminarayan [link](https://archive.org/details/in.ernet.dli.2015.32578)
+* **EXT037** John William Kaye, Life and Correspondence of Sir John Malcolm, vol. II: the 1829-30 tour, letters 1830. Confirms: the route Baroda - Kathiawar - Cutch; a letter dated Kattywar 7 March; back in Bombay on 2 April 1830 Does not confirm: Rajkot, 26 February, or Swaminarayan: none is mentioned [link](https://archive.org/details/lifecorresponden02kaye)
+* **EXT038** Family of Ardeshar Kotwal (notes signed "Dh. B. Va."), quoting the newspaper Surat Akhbar (date read from OCR as 27 July 1914), Ahevale Ardeshar Kotwal Bahadur (Gujarati verse and notes on Ardeshar Kotwal), 1908 to c.1930 (internal dates). Confirms: a Parsi family tradition, outside the sect's own books, of the Surat visit, of help against opponents, of the gift of his turban, picture and coconut, and of a promise to come for Ardeshar at death Does not confirm: anything independently at the time: the text is a century later and draws on a newspaper piece in devotional style. The deathbed promise has no witness or date [link](https://archive.org/details/dli.ernet.521257)
+* **EXT039** Ratan Marshall, Amar Veer Ardeshar Kotwal (biography), 1946. Confirms: appointment dates: suburbs 1820, city 1821; Native Agent 1825. He was therefore Kotwal when Swaminarayan is said to have visited Surat in late 1824 Does not confirm: the primary order of appointment; the third digit of "1821" is damaged in the scan and is read from the sequence 1820 - 182? - 1825 [link](https://archive.org/details/in.ernet.dli.2015.305558)
+* **EXT040** Bombay Gazetteer, vol. III (Kaira), COMPARATOR: Govindas Ramdas, leader of an attack on Thasra, 1879. Confirms: another holy man in Kaira in the 1820s was also credited by followers with "supernatural powers" (the OCR reads "and believed turn endowed with supernatural powers") Does not confirm: anything about Swaminarayan [link](https://archive.org/details/in.gov.ignca.17319)
+* **EXT041** Ranchhodji Amarji, Diwan of Junagadh, Tarikh-i-Sorath (Persian, c.1825; English translation, Bombay 1882), c.1825. Confirms: The Gaekwad general Babaji's campaigns in the peninsula in S.1860 and his siege of Wadhwan in S.1862 Does not confirm: The burning of Memka by name, its day, or any warning [link](https://archive.org/details/history-of-sorath-halar-in-gujarat-ranchhodji-amarji)
+* **EXT042** J. W. Watson, quoting Col. Alexander Walker (1807-08), Gazetteer of the Bombay Presidency VIII, Kathiawar, article Wadhwan, 1807-08 report quoted in 1884. Confirms: Near-total destruction of the villages of Wadhwan in the war of 1805-06; repopulation of the villages afterwards Does not confirm: Memka by name, the day, or any warning [link](https://archive.org/details/in.ernet.dli.2015.281422)
+* **EXT043** A. K. Forbes (with a Gujarati author he quotes), Ras Mala, vol. II (London 1856), Tenures under the Mahrattas, before 1856. Confirms: Hot-iron ordeals over disputes were in use in Gujarat; leaves of the banyan were laid on the hand and usually prevented injury; a goldsmith with no stated link to the movement was said to have lifted a glowing ring unhurt while his opponent was blistered Does not confirm: Kala's ordeal [link](https://archive.org/details/in.ernet.dli.2015.56961)
+* **EXT044** Lieut. P. M. Melvill, Report on the Puranteej, Hursol, Morassa and Bayur Purgunnas of the Ahmedabad Collectorate, 1820s (to be fixed). Confirms: The red-hot ball carried a set distance as an ordeal among the Kolis of the Ahmedabad district Does not confirm: Kala's ordeal [link](https://archive.org/details/india.history.resource.92407)
+* **EXT045** Captain J. MacMurdo (d. 1820), Remarks on the Runn of Kutch, in Selections from the Records of the Bombay Government XXXVII (1856), before 1820. Confirms: The Mallia to Wandia crossing of the Runn (the route named in several versions) is about seven miles, is dry or flooded by season, floods from the Gulf at some spring tides, and can be flushed by fresh river water after a late rainy season Does not confirm: The water met by Lalji Suthar on his day; the season of his crossing [link](https://archive.org/details/india.history.resource.594)
+* **EXT046** J. W. Watson and others, Gazetteer of the Bombay Presidency VIII, Kathiawar, on the Little Ran, c.1880. Confirms: Fresh water emerging inside the salt waste at the head of the Gulf, near the Maliya crossing; drinkable water along the Kathiawar edge even in the hot weather with 'a little care' Does not confirm: The water met by Lalji Suthar [link](https://archive.org/details/in.ernet.dli.2015.281422)
+* **EXT047** R. P. Greg, A Catalogue of Meteorites and Fireballs, from A.D. 2 to A.D. 1860 (Report of the British Association for 1860, pp. 48-120), 1860. Confirms: Bright fireballs that divide or are made of several balls, some with trails lasting minutes, were reported in India in these years. For 14 April 1826 a fireball is listed at Glasgow only. Does not confirm: Any light over Jetalpur on 14 April 1826. The Glasgow entry is a same-day coincidence: with about 17 dated days listed for 1826 a chance match on a given day is roughly 1 in 20, and an object over Scotland could not be seen from Gujarat. [link](https://archive.org/details/reportofbritisha61brit)
+* **EXT048** James M. Campbell (ed.), Gazetteer of the Bombay Presidency, vol. VI: Rewa Kantha, Narukot, Cambay and Surat States, 1880. Confirms: The order of chiefs Rupdev, Vijaydev; that Vijaydev died in 1857 and was a debtor from 1831. This agrees with the family dates cited by the editors of the Haricharitramrut Sagar (EXT049). Does not confirm: Any visit by Swaminarayan; the queen Kushalkunvarba, who is not named here. [link](https://archive.org/details/dli.ernet.106192)
+* **EXT049** Family registers and memorials of the ruling house at Dharampur, cited by the modern editors of the Haricharitramrut Sagar, Dates of death of four members of the house, not known. Confirms: That the regent Kushalkunvarba died on Fagan sud 11 of Samvat 1872, Sunday 10 March 1816; her husband Somdev on 7 June 1784, her son Rupdev on 19 March 1807, her grandson Vijaydev on 17 May 1857. All four lunar days were recomputed here and fall on the civil dates given; 1857 agrees with EXT048. Does not confirm: That she foretold her death, or that he appeared at it. The interval is about five weeks after the festival of 3 February 1816, not the fifteen days of the memoir (BY talk 128). [link](https://archive.org/details/000-01_202605)
+
+**Searches that found nothing (25).** The kind of silence is given, because an unread archive is not the same as an empty one.
+
+* **EXTN01** John Kaye, Life and Correspondence of Sir John Malcolm, vol. II (1856). informative_absence. lifecorresponden02kaye Read the passage on the 1829-30 Gujarat, Kathiawar and Cutch tour (c. pp. 541-545) and regex search of the volume: no mention of Swaminarayan or Rajkot.
+* **EXTN02** Sir John Malcolm, The Government of India (1833), including his minutes on Kathiawar. informative_absence. governmentindia00malcgoog Regex search of the full OCR text: no mention of Swaminarayan. Confirms Malcolm was in Kathiawar and conferred with the acting political agent, Mr Blane.
+* **EXTN03** Ranchhodji Amarji (Diwan of Junagadh), Tarikh-i-Sorath, Persian, c.1825 (English translation 1882). informative_absence. history-of-sorath-halar-in-gujarat-ranchhodji-amarji Regex search of the OCR of the English translation (name variants, mendicants, miracles, new sects): no mention. He does record miracles of the older poet-saint Narsi Mehta.
+* **EXTN04** A. K. Forbes, Ras Mala (1856, 1878, 1924 editions). informative_absence. in.ernet.dli.2015.127434 Regex search: no mention in Forbes's own text. The 1878 memoir says he corresponded with the chief of the sect at Ahmedabad.
+* **EXTN05** H. H. Wilson, Sketch of the Religious Sects of the Hindus (1846, 1861 and later printings). searched_absent. sketchofreligiou00wils Regex search of three digitised printings: no mention.
+* **EXTN06** Asiatic Journal and Monthly Register, 1816-1845. searched_absent. 221 digitised volume files on archive.org Regex search of all 221 files: only the 1823 reprint (vol. XV) and the 1840 Pigott extract concern him.
+* **EXTN07** CMS Missionary Register, 1813-1855. searched_absent. 41 digitised volume files Regex search: only the Pigott letter of Nov 1839.
+* **EXTN08** Evangelical Magazine and Missionary Chronicle (LMS news, including Surat), 1816-1850. searched_absent. 41 digitised volume files Regex search: no mention. The LMS Surat missionaries Fyvie and Skinner were not found writing about him.
+* **EXTN09** Bombay Gazette, 5 May - 8 Dec 1830. searched_absent. 66 digitised issues Text search of all 66 issues: no notice of his death.
+* **EXTN10** Bombay Gazette, January - April 1830 (Governor's tour). missing_series. archive.org newspaper set No issues for these months in the digitised set.
+* **EXTN11** Bombay Courier, 1830. missing_series. archive.org newspaper set No 1830 issues in the digitised set (1822 is there).
+* **EXTN12** Oriental Christian Spectator, 1831-35 and 1839-49. missing_series. archive.org Volumes not found online; 1830, 1836-38 and 1850-53 were searched.
+* **EXTN13** Dnyanodaya, vol. VIII (1849), articles on Swaminarayan cited by Burgess. missing_series. archive.org Not found online.
+* **EXTN14** Marathi "Historical Selections from the Baroda State Records" and Peshwa/Gaekwad papers on Ahmedabad (Vitthalrao Devaji, Shelukar). inaccessible_archive. archive.org search; no copy found Not found online under these titles.
+* **EXTN15** The Gaikwads of Baroda: English Documents, vols VI-X, and Gupte, Selections from the Historical Records of the Hereditary Minister of Baroda. searched_absent. archive.org 63306, 63300, 283202, 63301, 63307, 283206; selectionsfromhi00guptuoft Regex search: no Swaminarayan, Sahajanand or Jetalpur entry. An affray at Vadtal on 28 June 1810 is recorded but concerns villagers and Girasias.
+* **EXTN16** Bombay Government Selections on Kathiawar and Gujarat (nos XXXVII and XXXIX, 1856; reports on Neriad, Dholka, Dhundooka; Talookdars of Ahmedabad; female infanticide). searched_absent. archive.org india.history.resource.594, 52605, 92502, 92407, 92415 Regex search: only Jacob's 1842 remarks (EXT013).
+* **EXTN17** James Burnes, Sketch of the History of Cutch (1831); Postans, Cutch (1839) and Western India (1838); Raikes, Memoir on Kutch (1854). searched_absent. archive.org dli.csl.7679, india.history.resource.313, 389, in.ernet.dli.2015.109974 Regex search: no mention.
+* **EXTN18** Malcolm's tour papers, Bombay Political and Public Consultations 1829-30, and the Rajkot Agency diary. inaccessible_archive. British Library (India Office Records); Maharashtra State Archives, Mumbai Manuscript records not online; not consulted. No shelf mark verified.
+* **EXTN19** Elphinstone, Dunlop, Carnac, Ballantyne and Ironside private papers. inaccessible_archive. archives No digitised papers of these officials mentioning him were found; Elphinstone's printed Life was not examined.
+* **EXTN20** Morris, Cases Disposed of by the Sudder Foujdaree Adawlut of Bombay (1854). inaccessible_archive. Google Books snippet only One snippet about a caste boycott of followers; full volume not reachable.
+* **EXTN21** Dalpatram, Bhut Nibandh (1849, English tr. by Forbes). inaccessible_archive. Google Books snippet only Snippet mentions a follower buying a haunted house; full text not reached. A quoted preface in the Gujarat Vernacular Society history says that contact with Swaminarayan sadhus ended the author's belief in mantras.
+* **EXTN22** Jain, Shaiva, Muslim and Vallabhite tracts or letters about him before 1880. unindexed_series. archive.org Gujarati full-text search No digitised pre-1880 tract by any of these groups was found; manuscripts are not indexed online.
+* **EXTN23** Chabuk (Bombay Gujarati newspaper), 1843, said to have printed the Dinanath Bhatt conversation. missing_series. archive.org No digitised issues found.
+* **EXTN24** Mirat-i-Ahmadi. not_applicable. archive.org Ends in 1761, twenty years before his birth.
+* **EXTN25** HathiTrust and Google Books page views. inaccessible_archive. hathitrust.org; books.google.com Blocked (HTTP 403/429); not bypassed.
+
+# Part 7. The same six conditions applied to other figures
+
+35 cases. None meets all six. The sample was chosen by a stated rule and is not a survey of the world, so it cannot support a ranking.
+
+| Case | Figure | Claim | Nearest source | Conditions not met | Main ordinary explanation or counter-evidence |
+|---|---|---|---|---|---|
+| CMP-RK1 | Ramakrishna | In samadhi pulse and heartbeat ceased; a doctor with a stethoscope found none and the eyeball did not react to touch. | Later disciple narratives: Saradananda, Lilaprasanga (serialised in Bengali in the early 20th c.; read in English translation) and Adbhutananda in Chetanananda (compilation). M.'s diary-based Gospel places Sarkar at the bedside but, in the passages read, records pulse-taking only. | 2, 4, 5 | Ramakrishna repeatedly disclaimed powers. Saradananda says another doctor touched the eyeball; Adbhutananda says Sarkar did. |
+| CMP-RK2 | Ramakrishna | After telling Mathur that God could make a red-flowering plant bear a white flower, he found both colours on one branch. | Saradananda, Lilaprasanga | 2, 4, 5, 6 | The same book describes the flowers once as on "the same twig" and once as on two twigs of one branch. |
+| CMP-SH1 | Shirdi Sai Baba | Refused oil by shopkeepers, he filled the mosque lamps with water and they burned through the night. | Dabholkar, Sai Satcharita ch. 5 (Marathi; read in Gunaji's English adaptation); signed first-person statements collected by Narasimhaswami, 1936 | 2, 4, 5 | Neither eyewitness statement says the liquid was tested, the lamps watched all night, or oil excluded. Khairikar gives one sentence. |
+| CMP-SH2 | Shirdi Sai Baba | Breathing and pulse stopped for three days while Mhalsapati guarded the body; he then revived. | Sai Satcharita chs. 43-44 | 2, 4, 5 | No medical examination; no police, inquest or village record found. |
+| CMP-SH3 | Shirdi Sai Baba | Two years before, he signalled Dasara as his day of death and told Ramachandra Patil that Tatya Patil would die then. | Sai Satcharita ch. 42 and a devotee statement collected in the 1930s; both after the outcome | 2, 4, 5 | As stated the prediction was wrong: Tatya, the person named, lived. The text itself resolves this as a hint "substituting Tatya's name for His". |
+| CMP-SH4 | Shirdi Sai Baba | A liveried man with a tonga met the messenger at Jalgaon at 3 a.m., drove him to Jamner and vanished. | Ramgir Bua's own statement, 1936; Satcharita ch. 33 | 2, 4, 5, 6 | The participant's own version is plainer than the book: the tonga "disappeared" while he was attending a call of nature. |
+| CMP-SS1 | Sathya Sai Baba | Sitting five or six feet away, Sai Baba told Osis to look at his ring; its enamel portrait stone had gone and the setting was undamaged. | Osis and Haraldsson's own reports (1970s); read here in Haraldsson's 2017 encyclopedia article |  | Controlled tests were refused on both visits. Against an easy dismissal: Haraldsson says he and two foreign visitors had seen the stone in place "moments before", and that nobody touched Osis. This is a retrospective summary; the original report was not opened. |
+| CMP-SS2 | Sathya Sai Baba | Cowan died in a Madras hotel, was certified dead at hospital with ears and nose plugged, then was revived. | Hislop (1973 article, later book) | 2, 3, 4, 5 | Three doctors deny the story. Judge Damodar Rao, named as having interviewed the doctor, denied to Haraldsson that he had investigated. |
+| CMP-SS3 | Sathya Sai Baba | A man dead for days, already decomposing, was restored. | Daughter's diary (Vijaya Hemchand), called contemporaneous in the source; later books | 2, 5 | The diary has him speaking incoherently the previous night. Dead time grows from about an hour, to 20 hours, to three days, to six days across versions. The Raja did not see him while "dead". |
+| CMP-SS4 | Sathya Sai Baba | He spent time with a family in Kerala on a day when he was a guest at Venkatagiri palace. | Osis and Haraldsson (1976), via Haraldsson 2017 | 2, 4, 5 | The two places were not timed by a common clock in the text read. |
+| CMP-SH5 | Shirdi Sai Baba | With ash in covered vessels, food cooked for the invited number fed three times as many, with plenty left. | Sai Satcharita ch. 35 | 2, 4, 5 | No count of guests, no weight of food, no informant named for the story. |
+| CMP-SS5 | Sathya Sai Baba | He was reported to have said several times that he would live to 96. | Deccan Herald, April 2011 (the earlier printed discourses were not opened) | 2, 5 | He died at 85. Some devotees re-counted in lunar years. |
+| CMP-JS1 | Joseph Smith | A woman who could not raise her arm to her head was told to be whole and at once lifted it. | A. S. Hayden, Early History of the Disciples (1875/76), a rival denomination | 2, 4, 5, 6 | Booth's own 1831 letters (in Howe 1834), written after he left, do not mention the healing in a keyword search, and describe failed healings. |
+| CMP-JS2 | Joseph Smith | After an exorcism, Knight's body rose until his shoulder and head pressed on the ceiling beams. | Smith's history, drafted 1839 (read in volume A-1), quoting Knight | 2, 3, 4, 5 | The narrative says the onlookers saw it but quotes none. No account within nine years found. |
+| CMP-JS3 | Joseph Smith | He commanded the sick to rise and they were healed, Elijah Fordham among them. | Wilford Woodruff's journal entry for the day; Smith's journal kept by Mulholland | 2, 5, 6 | Smith's own journal for the same weeks says some "were healed, others had not". The 1882 version adds that Fordham was speechless, with glazed eyes, "dying for an hour"; the 1839 entry says only that he rose from his bed. |
+| CMP-JS4 | Joseph Smith | Eight men saw and handled plates "which have the appearance of gold". (The separate vision of the Three is A1.) | Printed joint statement, 1830 | 2, 5, 6 | Stephen Burnett (15 April 1838) reports Martin Harris saying the eight "never saw them & hesitated to sign". That is hostile hearsay. |
+| CMP-BA1 | Bahá'u'lláh | Asked for a miracle, he agreed if the clergy chose one and bound themselves in writing; they never replied. | Mírzá Jawád's epitome (in Browne 1918); 'Abdu'l-Bahá, Some Answered Questions (1908) | 2, 4, 5, 6 | The tradition itself teaches that miracles do not prove a mission to those who were absent. |
+| CMP-BA2 | The Báb (forerunner; not Bahá'u'lláh) | A firing squad's first volleys missed; the Báb vanished in the smoke and was found unhurt. | Sir Justin Sheil to Palmerston, 22 July 1850 (FO 60/152/88), not an eyewitness | 2, 5, 6 | A comparative outline of the sources finds later accounts more miraculous: the companion dies or is wounded at the first volley in early versions and is unhurt in later ones. A hostile court account of his 1848 examination has him decline a requested miracle: "It is not in my power." |
+| CMP-JC1 | Joseph of Cupertino | The surgeon found him rapt, a palm above the seat, with a leg that could not be lowered, for about seven minutes; he knelt to check. | Surgeon Francesco Pierpaoli's deposition in the canonisation process (1660s), quoted by Bernino (1722) | 2, 5 | Pastrovicchi (1753) reports this surgeon's amazement at the insensibility and does not mention elevation in the passage read. |
+| CMP-JC2 | Joseph of Cupertino | With a Lutheran prince secretly watching, he flew backward, kneeling, five paces and returned; next day he hung a palm above the altar step. | Bernino 1722, citing the process | 2, 3, 4, 5 | No own account from the hostile witnesses was found: the outside corroboration covers the conversion only. Versions differ: Pastrovicchi and the Acta (via Thurston and Rickard) give the second-day elevation as about a quarter of an hour; the Bernino passage gives no duration. |
+| CMP-DH1 | D. D. Home | An accordion in a cage played without visible contact, and a board on a balance was pulled with no adequate visible force. | Crookes, Quarterly Journal of Science, July 1871, from notes made at the time |  | Huggins did not see the hand leave the accordion. Crookes reports a St Petersburg committee and some of his own sittings with negative results. |
+| CMP-DH2 | D. D. Home | Home floated between two third-floor windows about 85 ft up (Lindsay's figure). | Adare's account written soon after (printed privately, quoted by Podmore); Lindsay to the Dialectical Society, 1869 | 2, 5 | Lindsay had his back to the window and saw a shadow. He later wrote that the moon shone full into the room; my calculation gives a two-to-three-day-old moon that set at about 18:26 UT that evening. Adare says it was too dark to see how Home was supported. The ledges are an inch and a half wide in Lindsay's 1869 evidence, about a foot in his 1871 letter, and nineteen inches in Adare's account. |
+| CMP-SM1 | Convulsionnaires of Saint-Médard | She lay suspended over a violent fire, four times, 36 minutes in all, and the sheet round her did not burn. | Certificate signed the same evening by eleven people | 2, 5 | No distance, temperature or fabric examination. The certificate, which Montgeron signed, says she had no clothes under the sheet ("n'ayant pas d'habits"); his later reply says she always kept a corset, petticoat and stockings. |
+| CMP-SM2 | Convulsionnaires of Saint-Médard | A breast "cancer" of 15 years, with the nipple lost, healed within weeks and a new nipple formed. | Certificate of surgeon Br. Antoine Seguier, 7 October (1731 as I read the damaged date), printed by Montgeron 1737/39 | 2, 5 | All documents were gathered after the cure by an advocate of the cause. Figuier (1860) says relapses in the movement were concealed. |
+| CMP-HF1 | Haridas the fakir | He was buried alive for about six weeks under seal and guard, and revived. | Dr McGregor's account (appendix to a medical topography of Ludhiana, quoted by Osborne 1840); Wade's narrative (1845, in Braid 1850) | 2, 5 | Wade arrived hours after the burial. McGregor found him in "rude health". In June 1838 Osborne's party offered controlled conditions; the fakir insisted on duplicate keys and seals "where they would have been perfectly useless", and no trial took place. The duration grew from six weeks to ten months in Osborne's book. |
+| CMP-HF2 | Haridas the fakir | He was buried a month and taken out alive. | Boileau, Personal Narrative (1837) | 2, 5 | Boileau believed it genuine but did not see the removal; his munshi arrived for the opening of the shroud. |
+| CMP-EP1 | Eusapia Palladino | Tables rose clear of the floor while three experienced investigators controlled her hands and feet. | Dictated notes by Feilding, Baggally and Carrington; here from Carrington (1909) | 5 | Fraud was detected repeatedly at Cambridge in 1895, and in New York in 1910 observers hidden by Dickinson Miller reported tricks with feet and hands. Carrington admits attempted substitution at Naples when control was relaxed. |
+| CMP-PP1 | Padre Pio | Wounds in hands, feet and side persisted for decades without healing or infection. | Letters of 1918; medical reports 1919-20; Holy Office visitation 1921 (Rossi) | 2, 5, 6 | He told Rossi that he had used iodine and that the marks varied in visibility. Rossi leaned towards a supernatural cause; the Holy Office declined to affirm one. |
+| CMP-PP2 | Padre Pio | He was seen and spoken to in distant places while at San Giovanni Rotondo. | His own note, dated February 1905 (known from later publication); sworn answers, 1921 | 2, 3, 4, 5 | Under oath he did not claim bodily presence. In the 1941 Uruguay case Barbieri heard a knock and a voice at the door; in the version read nobody identifies the speaker by sight. |
+| CMP-TN1 | Therese Neumann | Four sworn nursing sisters under Dr Seidl saw no food or drink taken beyond the Host and about 45 cc of water; weight ended where it began. | Sisters' sworn records; Prof. Ewald's pamphlet (1927), quoted by Hynek (1932) | 5 | Her weight went 55, 51, 54, 52.5, 55 kg. A gain of 3 kg in four days with under 0.1 kg of recorded intake would break conservation of mass, so intake or scale error is more likely than fasting. Acetone in the urine suggests real food restriction. Ewald called for observation in a neutral clinic; it was not done. |
+| CMP-RF1 | Madras Brahmin ("sitting in the air") | He sat four feet up with one hand touching a crutch, for 12 minutes, and for 40 before the Governor. | Asiatic Journal, March 1829, from a Calcutta paper | 2, 3, 5 | The same journal, after his death, rejected that solution as not matching the drawing and called the feat "altogether inexplicable". Later stage versions used a hidden iron support. |
+| CMP-RF2 | Pieter De Rudder (Lourdes cure claimed at Oostakker) | An open fracture of eight years, with bone ends 3 cm apart, united at once. | Statement signed 25 April 1875 by neighbours | 2, 5 | Per the page read, the doctor's letters of 1875, lost during the canonical inquiry and found in 1956, say that he saw the leg once, more than three years before. In 1892 and 1907 he claimed recent and repeated examinations. |
+| CMP-RF3 | Fátima, 13 October 1917 | A crowd of tens of thousands saw the sun spin and move at a time announced in advance. | Avelino de Almeida, O Século, 15 October 1917, and a later article read here in translation | 2, 5 | Not everyone saw it, and witnesses disagree on what they saw (Schwebel, quoted). |
+| CMP-RF4 | Zeitoun, Cairo | Crowds of Muslims and Christians saw a luminous woman on the roof. | Press and church statements, April-May 1968 | 2, 5, 6 | Nelson went several times and saw nothing identifiable as Mary. |
+| CMP-RF5 | Sarah Jacob, "the Welsh fasting girl" | She lived many months without food. | Newspaper letters and Dr Fowler's book (1871), quoted by Thurston | 5 | After the first fortnight a sceptical watcher swore that nothing had been given. Under hospital nurses in December 1869 she died within about eight days. |
+
+# Part 8. The works read, and what their codes mean
+
+| Code | Work | Author | Knew him? | Written | How the date is known | Text used |
+|---|---|---|---|---|---|---|
+| BC | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) | Nishkulanand Swami (monk disciple) | yes | VS 1887 (1830) | colophon | modern web edition of a printed text |
+| DH | [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) | Muktanand Swami (monk disciple) | yes | VS 1885, Shravan sud 3 (13 Aug 1828 or 2 Aug 1829) | author's closing song (pad 33). The weekdays in his other colophons do not settle which: Satigita (VS 1880, Jeth sud 3, Thursday) fits 1823 within a day, Uddhavgita (VS 1880, Shravan vad 8, Wednesday) fits only 18 Aug 1824. HCS 7.48.30 has him still correcting the book before his death in 1830 | modern web edition of a printed text; earliest manuscript not seen |
+| SJ | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) | Shatanand Muni (monk disciple) | yes | by 1829-31 (text says it was finished within a year of the death) | text's own statement | English web translation read in full; Sanskrit web text read at recorded passages |
+| SS | [Satsang Shiromani](https://vedic.study/scriptures/muktanand-kavya/gu/satsang-shiromani/satsang-shiromani-adhyay-1) | Muktanand Swami (monk disciple) | yes | VS 1875, Monday, 4th of Ashadh (July 1818 or July 1819) | closing verses of chapter 24; no year reckoning gives an exact Monday, four give a day beside it | modern web edition of a printed text; earliest manuscript not seen |
+| MV | [Vivek Chintamani and Panchratna](https://vedic.study/scriptures/muktanand-kavya/gu/vivek-chintamani/vivek-chintamani-ang-1) | Muktanand Swami (monk disciple) | yes | Panchratna VS 1878, Shravan sud 2 (1821 or 1822); Vivek Chintamani VS 1882, Thursday, 11th of a dark half (probably 1 Jun 1826) | closing verses | modern web edition of a printed text; earliest manuscript not seen |
+| VA | [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) | talks of Swaminarayan set down by four monks (monk disciples) | yes | discourses dated 1819-1829; earliest dated copy reported 1832 | headings | English web translation read in full; Gujarati read at recorded passages |
+| HS | [Hari Smruti](https://www.anirdesh.com/) | Nishkulanand Swami (monk disciple) | yes | undated; within the author's lifetime | author's death | modern web edition |
+| HV | [Hari Vicharan](https://www.anirdesh.com/) | Nishkulanand Swami (monk disciple) | yes | undated; within the author's lifetime | author's death | modern web edition |
+| AC | [Avatar Chintamani](https://www.anirdesh.com/) | Nishkulanand Swami (monk disciple) | yes | undated; within the author's lifetime | author's death | modern web edition |
+| PP | [Purushottam Prakash](https://www.anirdesh.com/) | Nishkulanand Swami (monk disciple) | yes | 1831-46 | content and author's death | modern web edition |
+| HK | [Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) | Premanand Swami (monk disciple) | yes | VS 1911 (20 Nov 1854) | colophon | modern printed edition (decoded text layer) |
+| PM | [Premanand's minor works](https://archive.org/details/02_20260822_20260822_1134) | Premanand Swami (monk disciple) | yes | undated; within the author's lifetime | author's death | modern printed edition (decoded text layer) |
+| SV | [Swamini Vato](https://www.anirdesh.com/vato/index.php) | talks of Gunatitanand Swami set down by hearers (monk disciple through scribes) | yes | talks, 1840s-1860s | speaker's later life | English web translation read in full; Gujarati at recorded passages |
+| GV | [Gopalanand Swami's talks](https://archive.org/details/000-01_202605) | talks of Gopalanand set down by Chaitanyanand and others (monk disciple through scribes) | yes | talks before 1852; first printed 1904 | speaker's death; print history | modern printed edition rearranged by its editors |
+| GL | [Maharajni Lila](https://archive.org/details/000-01_202605) | ascribed to Gopalanand Swami; narrator unnamed (uncertain) | uncertain | undated; after about 1843 | internal references | modern printed edition |
+| LC | [Lilachintamani](https://archive.org/details/000-01_202605) | Lakshmiram Shambhuram (lay disciple (Brahmin scholar)) | yes | from VS 1882 on; finish date uncertain | colophons | modern printed edition altered by its editors |
+| HLK | [Harililakalpataru](https://archive.org/details/000-01_202605) | Achintyanand Brahmachari for Acharya Raghuvirji (second generation (author initiated later)) | uncertain | 28 Nov 1855 - 17 Nov 1858 | colophons | modern printed edition with Gujarati translation (read in full) |
+| HCS | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) | Adharanand (Siddhanand) Swami (monk disciple) | yes | begun VS 1914, 13 years or more | colophons and preface | modern Gujarati prose translation of the Braj verse with editors' insertions |
+| HC | [Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) | Vasudevcharandas (Gumanji of Kauka) (lay attendant then monk) | yes | about 1870 | editors' estimate | modern printed edition |
+| GP | [Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) | Paramchaitanyanand Swami (identity inferred by editors) (monk disciple) | yes | undated, mid 19th century | internal references | modern printed edition; damaged words filled by editors |
+| SK | [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) | Shukanand Swami and later hands (monk disciple and anonymous) | yes | undated; one work VS 1912 (1855) | editors; colophons | modern printed edition |
+| AV | [Adbhutanand Swami's talks](https://archive.org/details/000-01_202605) | talks of Adbhutanand set down by Ghanshyamcharandas and rewritten by Harijivandas (monk disciple through scribes) | yes | heard about 1878-83; printed 1970s | collector's life | printed edition rewritten by its editor |
+| BH | [Harililamrut (prose)](https://archive.org/details/000-01_202605) | Bhumanand Swami (monk disciple) | yes | before about 1883; copy dated 29 July 1885 | copy colophon | modern printed edition |
+| VC | [Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) | Prasadanand Swami (monk disciple) | yes | VS 1936 (May 1880); author about 80 | colophon | modern printed edition |
+| MJ | [Monji Bhagat's talks](https://archive.org/details/02_20260822_20260822_1134) | Monji Bhagat (lay attendant) | yes | by order of Acharya Viharilalji (held office about 1879-1899) | colophon; dates of office from general knowledge | modern printed edition |
+| NG | [Nirgundas Swami's talks](https://archive.org/details/02_20260822_20260822_1134) | talks of Nirgundas Swami (second generation) | uncertain | VS 1941 (1885) | colophon | modern printed edition |
+| PL | [Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) | Achyutdas Swami (second generation) | no | second half of the 19th century | author's life | modern printed edition |
+| KL | [Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) | Achyutdas Swami (second generation) | no | second half of the 19th century | author's life; its own preface | modern printed edition |
+| RJ | [Lilacharitra talks](https://archive.org/details/000-01_202605) | Ramji Sheth of Memka (lay disciple) | yes (saw him four times as a youth) | dictated in old age, one passage VS 1945 or later | internal reference | modern printed edition from one manuscript copy |
+| AK | [Aksharanand Swami's talks](https://archive.org/details/02_20260822_20260822_1134) | Aksharanand Brahmachari (second generation) | no | author VS 1901-1988 (1844-1931) | author's life | modern printed edition |
+| VD | [Vidhatranand's tracts](https://archive.org/details/02_20260822_20260822_1134) | Vidhatranand Swami (monk disciple) | yes | undated; tells the death in 1830; its author died, by the modern life sketch, in Samvat 1907 (1850-51) | content and life sketch | modern printed edition |
+| AN | [Achintyanand's works](https://archive.org/details/02_20260822_20260822_1134) | Achintyanand Brahmachari (second generation) | uncertain | undated | author's life | modern printed edition |
+| HD | [Haridigvijay](https://archive.org/details/shree-hari-digvijay) | Nityanand Swami (monk disciple) | yes | between February and June 1830 by its own account; between 1830 and 1851 by HCS 12.2.7-8 | tells the meeting with the governor at Rajkot (32.30-45); closing verses 49.63-69; HCS 12.2 places it after his death and shortly before the author died | machine reading of the Gujarati translation under the Sanskrit in a printed edition; Sanskrit read by eye at selected passages |
+| BY | [Bhayatmanand Swami-ni Vato](https://archive.org/details/000-01_202605) | Bhayatmanand (Bhai Atmanand) Swami (monk disciple) | yes | undated; after June 1830 (tells the death) and, by the editors, before the author died in Samvat 1914 (1857-58) | colophon (PDF p. 303): written by order of the acharya Raghuvirji; preface pp. 8-11 | modern print (2016) edited from several manuscripts, with bracketed additions and headings by the editors; own machine reading |
+
+**Copying between the works**
+
+**Finding.** Achyutdas of Bhuj copied long stretches of Bhayatmanand's memoir (BY) into his *Purushottam Lila* (PL). This gives a case in which the source, the copy and the changes can all be read.
+
+#### Is it a copy?
+
+Runs of six consecutive words that the memoir (scan pages 44–303, 62,281 words) shares with other books. The control reverses the word order. Made with `code/shared_wording.py`.
+
+| book | words | shared runs | control |
+|---|---|---|---|
+| Purushottam Lila (PL) | 188,026 | 3,496 | 0 |
+| Kutch Lila, another printing of PL (KL; damaged text layer) | 203,553 | 1,815 | 0 |
+| GP | 121,626 | 220 | 0 |
+| BH | 105,850 | 101 | 0 |
+| GL | 68,571 | 100 | 0 |
+| VC part 1 | 158,346 | 73 | 0 |
+| NG | 122,850 | 59 | 0 |
+| VC part 2 | 201,132 | 52 | 0 |
+| AV | 112,480 | 44 | 0 |
+| RJ | 75,035 | 28 | 0 |
+| MJ | 40,059 | 21 | 0 |
+| HCS vol. 5 | 247,784 | 1 | 0 |
+| HLK vol. 2 | 213,197 | 0 | 0 |
+
+Direction: where the memoir says "I" and "me", PL says "Atmanand Swami". The memoirist was present and Achyutdas belongs to the next generation. The reverse would need a man to turn another's third-person story into his own memory throughout. Work codes are explained in `03_database/src/work_codes.csv`.
+
+`code/copy_additions.py` follows the two texts side by side on scan pages 78–137 of the memoir, where most of the copying lies: 14,678 words, of which 7,630 stand in shared runs of five words or more; 24 places where the copy is longer by eight words or more, 30 where it is shorter. They are listed with their opening words in `memoir_vs_purushottam_lila.csv`. Most are chapter endings, headings and footnotes of the modern editors, or skipped sentences.
+
+#### What changed
+
+| scene | memoir (scan page) | copy (scan page) | change |
+|---|---|---|---|
+| rain at Kalatalav | 96–97 | 295–296 | the cot-sized cloud dropped; **the god Indra comes in bodily form, bows and praises him** |
+| sparrow stilled by his look | 78 | 314 | none in the text; a modern heading calls it a trance |
+| Pragji's failed trance | 94 | 462–463 | none that matters |
+| Ravji loses the power to entrance others | 98–99 | 702–703 | none; another wonder story follows in PL |
+| blind scholar: "this is not a man" | 137 | 314 | none |
+
+Both printings of Achyutdas's book have the sentence on Indra (PL scan p. 296, KL scan p. 203, both seen on the page image), and the chapter summary at the end of chapter 36 names it (PL p. 302). So it is not a modern editor's.
+
+#### What it shows, and what it does not
+
+- A wonder of the strongest kind can enter an honest eyewitness account in one act of copying.
+- It is one of five wonder scenes in this stretch. That is no rate, and the other four argue for generally faithful copying.
+- It says nothing on whether the rain itself was a wonder. That is dossier D25.
+- In the memoir some words stand in round brackets. The editors use these for additions, so nothing here rests on them.
+
+#### The two printings of Achyutdas's book
+
+The *Kutch Lila* (KL) has a damaged text layer, so its 619 pages were compared with PL by consonants only, ignoring spaces, in runs of 14 letters. 59% of its letters stand in runs shared with PL, and pages 53–555 match it nearly throughout. 127 pages, mostly the opening and pages 556–618, do not match and have to be read separately. Two unrelated books compared in the same way share 3% (Nirgundas) and 6% (Prasadanand, part 2). Made with `code/compare_printings.py`.
+
+#### Vidhatranand and Gopalanand's talks
+
+Vidhatranand's tract *Purushottam Nirupan Varta* (VD pp. 141–167) has mostly the same text as the talks of Gopalanand (GV pp. 43–63): on 20 of these pages 51% to 93% of the letters stand in shared runs. Unrelated books share 4%. The stories in it (Mulji's naming test, the child who answers the merchant of Diu, the jamadar of Bhuj, Vyapkanand's many forms, Santdas and Daluji) are therefore one testimony under two names, and are counted once. Vidhatranand himself says that he writes what he heard from Gopalanand and others (p. 109). Which text came first is not known.
+
+## The Haridigvijay and the Satsangijivan: shared verses
+
+**Question.** Are Nityanand's *Haridigvijay* (HD) and Shatanand's *Satsangijivan* (SJ) two independent witnesses where they tell the same event?
+
+**Answer.** No. They share whole verses. For the events below they count as one line of testimony.
+
+### Measurement
+
+`code/hd_sj_reuse.py` compares each half-verse of the SJ (33,086 of them, web text) with two machine readings of the 577 scanned pages of the HD (Tesseract, Hindi model at 400 dpi and Sanskrit model). Only consonants are compared. The control is the same half-verse with its words in reverse order.
+
+| match score at least | SJ half-verses found in HD | control |
+|---|---|---|
+| 80 | 263 | 26 |
+| 85 | 166 | 14 |
+| 90 | 74 | 4 |
+| 95 | 38 | 1 |
+
+These are lower bounds: the print is hard to read by machine and 16 pages gave no Hindi reading or a partial one. Verse numbers in the list are counted from the web text. The list is `text_reuse/hd_sj_shared_half_verses.csv` (score 80 and above; at 80–84 about one entry in eight is chance).
+
+Densest chapters: SJ 3.7, 2.47, 2.40, 3.58, 2.8, 2.9, 3.22.
+
+### What the shared verses surround
+
+| event | shared | only in HD | only in SJ |
+|---|---|---|---|
+| Akha and Piplana (HD 27.51–62; SJ 2.9.1–6) | the two hosts, the nine villagers, the heap of money | he enters both houses at once and leaves both at once | first Akha, "on that very day" Piplana |
+| Vadnagar and Visnagar (HD 33.14–23; SJ 2.41.1–13; HD scan p. 426 read by eye) | the men's and women's names, the dishes, two and a half months of feeding | "he went to Vatapura and Vishapura at the same time" (33.14) | people of both towns come out together to meet him |
+| Teaching of breath and pulse (HD 27.34–50; SJ 2.8) | the drawing-in, the gaze, the practice | | |
+
+On HD 33.14 the modern Gujarati translation printed below the verse says that he went first to Vadnagar and then to Visnagar. The editors' footnote says that he went to both at once, as at Akha and Piplana. The Sanskrit word is *yugapad*, "at the same time".
+
+### Which came first?
+
+Not proved. For the SJ, or its draft, being older: SJ chapters are reported by a later work (HCS 12.2) as made in Swaminarayan's presence, while Nityanand is said there to be about to write; HD 39.7 and 35.26–30 already speak of Shatanand's planned book, and the SJ never speaks of the HD. For the HD being older or equal: its closing verses say that it was composed beside him at his order. Its account reaches the governor's meeting at Rajkot of February 1830, so it was finished after that.
+
+### Consequence
+
+One of the two authors had the other's text, or both had a common draft. Where the texts part, one of them changed it. At both pairs of towns the point of parting is the doubling itself. The evidence for simultaneous presence is therefore one author's addition to, or the other's removal from, a shared text, and not the agreement of two monks.
+
+# Part 9. What is still unread (19 bodies of material)
+
+KW means searched by keyword only; CAT means known from a catalogue only.
+
+| No. | Material | Access from here | Size | Read so far | Why it matters | Chance of changing the findings |
+|---|---|---|---|---|---|---|
+| UN01 | Purushottam Lila (Achyutdas) | downloaded, decoded | 802 pp. | KW | second generation; copies Bhayatmanand's memoir with additions, so it shows how stories change | medium |
+| UN02 | Kutch Lila | downloaded; damaged text layer | 127 pp. that do not match UN01 (of 619) | KW | another printing of UN01 | low |
+| UN03 | Aksharanand Swamini Vato | downloaded, decoded | 1,034 pp. | KW | speaker born 1844; second generation | medium |
+| UN06 | Harililamrut (verse, Viharilalji) | downloaded web text | 332 vishram | KW and priority chapters | 1884-94; late but influential | low |
+| UN09 | Muktanand: Uddhavgita, Satigita, songs, and works not in the web edition | Uddhavgita and Satigita as web text; page images of one printed volume, text layer unusable | 245 stanzas and songs in the first two; perhaps 16-29 further works | Uddhavgita, Satigita: KW (28 Dec 2026: no trance, test, doubt or proof found); others NONE | a statement about his conversion could stand in a song or letter | medium |
+| UN10 | Brahmanand works | some volumes online | 6 or more works | NONE | contemporary court poet, trained outsider before joining | medium |
+| UN11 | Satsangibhushan (Vasudevanand) | part 1 as page images in the Rekhta Gujarati viewer, not opened; sound recordings at archive.org (1Shree-Mad-Satsangi-Bhusan); no text found | unknown | NONE | contemporary; undated | medium |
+| UN13 | Brahmanishth Santoni Vato | downloaded | 381 pp. | KW | mixed late speakers | low |
+| UN14 | Tadrupanand and Balmukund talks | downloaded scan | 320 pp. | NONE | later talks | low |
+| UN15 | Bhakt Akhyan, Sant Akhyan, Bhakta Charitam | downloaded | 2,013 pp. | KW | modern compilations | low |
+| UN16 | Durgpur Mahatmya, parts 1-2 | downloaded | 653 pp. | KW | place-glorification | low |
+| UN17 | Uttar Gujaratni Lila | downloaded | 680 pp. | KW | undated compilation | low |
+| UN18 | Brahmasamhita | downloaded OCR | unknown | KW | devotional poem | low |
+| UN19 | Haricharitramrita (Krishnananda), B.J. acc. 908; Sahajananda Svami Katha, B.J. acc. 1080 | catalogue entries only | 2 manuscripts | CAT | unedited, unprinted as far as found; not mentioned by any printed work read | high |
+| UN20 | Letters, drafts (khardas) and autograph notes at Dholera, Gadhada, Vadtal, Ahmedabad | physical access only | unknown | CAT | could hold dated notes made before an outcome | high |
+| UN21 | Kirtans of Premanand, Muktanand, Brahmanand, Nishkulanand and others | several collections online | several thousand poems | PM volume read; rest NONE | devotional verse; few events expected | low |
+| UN22 | Sanskrit of the Satsangijivan, continuous reading | text online; full open data set | 328 adhyay | read at recorded passages only | the English could soften or strengthen a claim | medium |
+| UN23 | Printed Harililakalpataru, Sanskrit verse | page images; Sanskrit not decoded | 2,182 pp. | NONE for the Sanskrit | the Gujarati rendering could differ | low |
+| UN24 | Braj original of the Haricharitramrut Sagar | manuscripts at Vadtal and Ahmedabad; 1908 print | 29 pur | NONE | the edition read is a modern prose translation with insertions | medium |
+
+**Papers to ask for, most useful first.** Draft letters exist. None has been sent.
+
+| Rank | What | Holder | Why | Online? |
+|---|---|---|---|---|
+| 1 | Any dated paper that states a prediction, a trance test or a double appearance before or soon after the event, written by a named participant or an outsider | Not known to exist. Most likely places: Vadtal, Gadhada, Bhuj and Dholera temple libraries, family papers | The record contains no such paper. It is the only kind of document that could pass gates 2 to 4 for a prediction or a meeting in two places. | no trace found |
+| 2 | Earliest dated copies of Bhaktachintamani (reported 1836) with chapters 49, 55, 130, 133-156, 160-161 | Shri Swaminarayan Mandir, Gadhada | Every case read here rests on modern printed text. An early copy shows whether the striking details were in the first version. | not online |
+| 3 | Satsangijivan manuscript reported as 1829, book 2 chapters 5, 9, 44-47 and book 5 chapters 66-70 | Akshar Bhuvan, Vadtal | The text says it was finished after June 1830. A copy dated 1829 would show which chapters existed before the death, and whether the tested mass trance was among them. | not online |
+| 4 | Shukanand's handwritten draft of the last days and any draft of Monji's talks | Sant Library, Vadtal | These two texts tell of a pulse that stopped and started days before the death. They may share one origin. The drafts would show the first wording, the hand and any date. | not online |
+| 5 | Letters of 1829-30 from Gadhada or Vadtal that describe the last illness, and letters on trance from the years about 1802-1812 | Temple and family collections | Letters are written before a story settles. One reported letter dated 1800 survives, so others may. | not online |
+| 6 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | The only two reports found that say a note was made before the news came (D26). If either exists on paper of the time it can be compared with independent accounts of the same days. | not online |
+| 7 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | Would settle whether and how Malcolm met him, what was said and what state of health he was in. An official might also record a reputation for trance. | catalogue only |
+| 8 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | May carry a death notice or an account of the Rajkot meeting. | not in the digitised set |
+| 9 | The original memorandum behind the Bombay Courier article of 24 August 1822, dated Dhandhuka 9 January 1822 | Maharashtra State Archives; British Library | It is the one outside record from his lifetime that mentions trance and insensibility. The author, and whether he saw a trance, are not known. The date conflicts with the usual date of the Ahmedabad consecration. | printed text only |
+| 10 | Vachanamrut copy reported as 1832 (Dharmaj), Gadhada I-25 and Jetalpur 5 | Nathji Mandal, Anand | Would show the first wording of the Ladkibai trance and of the light at Jetalpur. | not online |
+| 11 | Baroda state records in Marathi and Gujarati, about 1802-1830: Vitthalrao Devaji, the Ahmedabad governors, tribute expeditions, the Vadodara invitation | Gujarat State Archives, Vadodara and Gandhinagar; Maharashtra State Archives, Pune | Expected home of orders on the expulsion from Ahmedabad, the Jetalpur sacrifice, the Memka raid and the hosting by Sayajirao. | site only; no search tool reached |
+| 12 | Family, land and court records for Shobharam Shastri (Vadodara), Ardeshar Kotwal (Surat), Jivram (sea trade), and the village of the ordeal by hot iron | Gujarat State Archives; families; Surat municipal and court records | Would test whether the persons, illnesses, voyages and suits existed as told. | not online |
+| 13 | Manuscript of the original Braj text of Haricharitramrut Sagar for the passages marked by the editors as additions | Akshar Bhuvan, Vadtal; Akshardham, Gandhinagar | The edition read here is a modern Gujarati version with insertions in brackets. | not online |
+| 14 | Manuscript of the talks of Ramji Sheth of Memka (Muli copy) and any date for the deaths of Panbai and Santokbai | Muli; private holder named in the edition | The death of Panbai is among the best told foreknowledge cases and has no date. | not online |
+| 15 | Two catalogued lives not found in print: Haricharitamrita by Krishnananda and the anonymous Sahajananda Svami Katha | B.J. Institute of Learning and Research, Ahmedabad | Works from outside the usual list might preserve an independent route. | catalogue entry only |
+| 16 | Dated Shikshapatri copies of Samvat 1882 and 1886 | B.J. Institute; Gujarat Vidya Sabha collection | Bears on dates and handwriting, not on wonders. | catalogue entry only |
+| 17 | Oriental Christian Spectator 1831-35 and 1839-49, Dnyanodaya vol. VIII (1849), Chabuk (1843) | Mission and university libraries | Hostile writers were the most likely to print failures and exposures. | volumes not found online |
+| 18 | Tracts and letters by Jain, Shaiva, Muslim and Pushtimarg opponents before 1880 | Jain bhandars at Limbdi, Koba and Patan; private libraries | Opponents are named in many stories and none of their own accounts has been found. | not indexed |
+| 19 | Catalogue of Gujarati manuscripts by Vora (1987) and the National Mission for Manuscripts database | B.J. Institute; National Mission for Manuscripts | Would list more copies of known works. | site unreachable or print only |
+| 20 | High resolution images, ink and paper report and chain of custody for the letter of 1800 | BAPS Akshardham, Gandhinagar | The earliest dated paper connected with him. It shows a young ascetic asking for guidance. | one image online |
+| 21 | Holdings behind the closed doors of Raghuvir Vadi, and temple archives of other branches that publish no list | Vadtal and others | Contents unknown, so the effect cannot be judged. | no list |
+| 22 | Photographs and transcription of the memorial of queen Kushalkunvarba and of the family registers at Dharampur | Ruling family of Dharampur, Valsad district; memorial by the river in the town | Dates the death of a follower of whom a foretold death is told. It would be the first outside date for such a story. | not online |
+
+# Part 10. Errors found in this work, and what was done
+
+| No. | Error | How it was found | Effect | Correction |
+|---|---|---|---|---|
+| ERR01 | First build of the Satsangijivan Sanskrit files kept only commentary lines | own check of output | none on findings (caught before reading) | build_sj.py rewritten to take the verse line directly followed by its transliteration |
+| ERR02 | build_sj.py crashed after a patch while three readers were using its files | own monitoring | none found: all three readers report every file read | rebuilt within a minute; readers' coverage records checked |
+| ERR03 | The Sanskrit files lack the first half of verse 1 and some later verse halves in many chapters | reader reports | 'Not in the Sanskrit' cannot be claimed for those verses from the built files | full verses are in the raw pages; statements about the Sanskrit are checked there |
+| ERR04 | First two web searches found no online Haricharitramrut Sagar and this was recorded as 'not found online' | later search of the Internet Archive in Gujarati script | would have understated the accessible corpus by about 10,000 printed pages | complete 12-volume Gujarati translation found, decoded and added; note corrected |
+| ERR05 | Web text of Purushottam Prakash lost words that were glossary links | reader report | some verse lines incomplete | checked against the Kundal edition of the same poems |
+| ERR06 | Requests with a made-up browser name were refused by one site | HTTP 403 | none | plain curl used |
+| ERR07 | About 40 readers were started at once and used up the account's five-hour usage limit; about 30 stopped part-way (HTTP 429) | harness notices | No findings lost: records already written survived; delay of about an hour | Each output re-checked with check_extract.py and audit_read.py; unfinished readers resumed a few at a time |
+| ERR08 | durgpur1 and durgpur2 PDFs use a third font variant and decode wrongly | own check of output | Not used anywhere | Left undecoded; listed as unexamined |
+| ERR09 | Overpass API request for village coordinates failed (connection reset) | own monitoring | Akha-Piplana distance not yet from an open map source | Other sources tried; see case dossier |
+| ERR10 | Haricharitramrut Sagar volume 12 was treated as one work by Adharanand. Its preface (pp. 11, 20) says he wrote only to Pur 29, Tarang 4; Tarangs 5-108 were composed in 2010-11 by Gyanjivandas (completion dated 23 Sept 2011, p. 909) | coordinator reading of chunk 50 and the preface | 48 episode records (block hcs_12d), including that book's whole account of the 1830 illness, death and appearances after death, are not evidence from Adharanand | Records moved to 03_database/extract_excluded; block hcs_12c cut to p. 519; used only as an example of growth in retelling |
+| ERR11 | 19 HCS/GP note records had an empty or placeholder quotation because their reader was cut off | check_extract.py | None on findings | Quotations inserted from the page text by the coordinator and flagged in the record |
+| ERR12 | Draft dossiers D05, D08, D10, D11, D12, D15 and D17 contained statements without a source, or misread one: a science section on ordeals that did not exist (D11), MacMurdo misread (D05), unsourced piracy, cholera and epidemic dates (D10, D08, D12), a wrong name (D15), "at least eight" appearances where seven were found (D17) | coordinator re-check of every dossier statement against pages | None reached the paper; some stood in pushed drafts | Replaced by sourced statements or removed |
+| ERR13 | D01 referred to the science review for insensibility under mesmeric surgery, but the review text had no such section (the source stood only in science_sources.csv as A28) | coordinator | A reader could not have followed the reference | Section K written from the source itself and five rows added (K01-K05) |
+| ERR14 | work links for several books in works.json were guessed item names | coordinator | Broken or wrong links in draft dossiers | Replaced by the archive.org item actually used |
+| ERR15 | D01 draft said the Satsangijivan shows the entranced in named yoga postures; 2.44 says they stayed sitting or standing as they were | coordinator (check against the text before commit) | None: removed before publication | Sentence deleted; 2.44.37-39 (scholars amazed at trance in the untrained) added as evidence against the taught-skill explanation |
+| ERR16 | D20 summary said five works tell coal stories; the five named stories stand in four works. D18 cited kiran 49 for a passage in kiran 53 | coordinator | Wrong count and locator in two dossiers pushed earlier the same day | Corrected |
+| ERR17 | "We bring no dead person back to life" (HCS 28.99.30) was credited to Swaminarayan in notes and in the first draft of the paper and claims table. The text gives it to the monk Adharanand | coordinator, checking each quotation in the paper against its record | Would have strengthened the case against wonders wrongly. Removed before publication | Sentence removed; three verified sayings used instead |
+| ERR18 | The coarse check of T3 first compared the earliest version with the strongest of all later ones, which favours growth (66 up, 45 down) | coordinator, when a second program gave 52 up, 62 down | T3 would have been reported as held on two measures | Three comparisons are now reported (code/growth.py); T3 is reported as not settled |
+| ERR19 | Some logs and record files pushed earlier held local working paths | own search | None on findings | Replaced by WORK/ |
+| ERR20 | The first program that compared duplicate groups with hand labels used shifted sample numbers and showed 9 of 56 matches | own check | None: found before use | Matched on the saved printout |
+| ERR21 | Tags stored as text were split into single letters in the notes table | own count of tags | None on findings; tag counts would have been too low | build_db.py corrected and the database rebuilt |
+| ERR22 | First draft of the paper said that Satsangijivan 2.44 and Bhaktachintamani 49 might describe one gathering; dossier D01 had already shown that they do not | coordinator, reading the paper against the dossiers | None: corrected before publication | Text rewritten from the dossier |
+| ERR23 | Muktanand's Dharmakhyan was listed as not found online (UN08), though 99 of its pages had been downloaded that morning and never opened | own check of the download folder against the unread list | The paper and dossier D02 said that no testimony by Muktanand on the trances had been found | Work read in full and added as DH; D01, D02, paper, claims and unread list corrected |
+| ERR24 | The first download of the Dharmakhyan stopped after 99 of 165 pages; the missing 66 hold the whole account of the trances | comparison with the site map | A first reading of the 99 pages wrongly suggested that the book ends in the Himalayas | Remaining 66 pages fetched and read the same day |
+| ERR25 | The archive.org text of Muktanand Kavya, volume 1, was counted as searched by keyword. Its text layer is meaningless Latin letters, so no keyword could have matched | own check when repeating the search | A negative search result was worthless | Coverage note corrected; the web edition of six works was searched and read instead |
+| ERR26 | Dossiers D01 and D19 said that the repeated search for the pulse and the cutting of limbs at Ahmedabad first appear in the later poem (HLK). Both stand in Satsangijivan 2.44.30-31 | check of the verse on the page image of the printed Sanskrit | The case for growth of this story was overstated and the older scene understated | Both dossiers corrected; the paper now says that the pulse was searched for again and again |
+| ERR27 | The dossier on the light at Jetalpur (D23), the paper and the claims table called the Vachanamrut the "minutes" of the sitting and "a record of the very evening, not a memory". Satsangijivan 5.68.80 says the discourses were written down after recalling them, and its number, 262, leaves this discourse out | checking SJ 5.68 on the page image | The security of the date and wording was overstated | Gate 4 of D23 changed from pass to undetermined; dossier, paper, brief and claims table reworded |
+| ERR28 | The dossier on Akha and Piplana (D04), the paper, the brief and the claims table said that the earliest text has him go to one village after the other, and called the Haridigvijay, which has him in both at once, undated. Its closing verses (49.63-69) say it was written beside him by his order and presented to him, so it is no later than the Satsangijivan. The dossier also said that hosts are not named; it names two hosts and seven other men | reading the last chapter of the Haridigvijay on page images | The case for this wonder was understated, and "it grew in later books" was wrong for its first step | D04 rewritten; gates 3 and 4 changed from fail to undetermined; paper, brief and claims table corrected. Gate 2 and gate 5 still fail |
+| ERR29 | Dossier D02 listed two passages twice under different numbers (Bhumanand p. 56 as B2 and B12; Gopalanand p. 70 as B5 and B13) | rereading the dossier | Two repeats looked like extra witnesses in that list. The database counts were not affected, since they are made from the readers' records | Merged; all dossiers were then searched for the same fault and no other was found |
+| ERR30 | Dossier D01 treated Natthu Bhatt as an outside sceptic at the Ahmedabad test. SJ 2.44.15 and HD 34.2 list him among the devotees | reading the Haridigvijay | One outsider too many in the case | D01 corrected |
+| ERR31 | D04, the paper, the brief and the claims table treated the Satsangijivan and the Haridigvijay as two books that disagree, as if independent. They share whole verses around Akha and Piplana | comparing the verses by machine and by eye | The weight of the disagreement was misjudged: it is one text changed, not two testimonies | D04, paper, brief and claims table reworded; 05_analysis/hd_sj_parallels.md written |
+| ERR32 | The Kutch Lila was listed as an undated compilation by an unknown hand. Its preface says that it is the work of Achyutdas of Bhuj, already listed as Purushottam Lila | reading its preface while tracing copied passages | One work counted as two in the list of works; two dossiers (D05, D18) cited it beside its twin | works, editions and work codes corrected; both dossiers reworded |
+| ERR33 | Protocol rule A9 leaves modern prefaces, lives of the authors and bracketed insertions out of all counts. The paper said this was done. It had been done only for the modern completion of the Haricharitramrut Sagar; 139 other reports of this kind were still counted | checking how the 2014 life of Achintyanand should be entered | Counts of reports and episodes too high by about 4%; more disciples and more stories of unknown origin than the old texts have. The eleven reports that reach the last step of the test, and every judgement on a case, are the same | 03_database/src/excluded_reports.csv lists each excluded report with its reason; build_db.py applies it; all numbers rebuilt |
+
+# Part 11. Limits to keep in mind
+
+* No archive was visited and no authenticated manuscript of the main works was seen. The texts are modern printings and web editions, some of them read by machine from scans.
+* Several long works were read and coded by a smaller AI model under written rules. Samples were coded a second time by the same kind of system. That is an internal check.
+* The person who planned the coding also judged the cases, and wrote down beforehand that no decisive evidence was expected. That is a bias to test for.
+* The corpus is almost wholly by followers, who had no reason to record failures. Some are recorded even so.
