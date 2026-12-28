@@ -22,7 +22,7 @@ R=[
 ('Muktanand, the Satsangijivan and Premanand write that he taught followers to withdraw pulse and breath at will.',EF,'DH 108-109 (1828 or 1829); SJ 2.8.36-44; HK 37.44-63 (1854), page images read','That they write so is established. The first two texts depend on each other. All credit the trances to his grace.'),
 ('Hot coals were laid on people in trance who gave no sign.',PE,'D20','At least one version has the limb burnt (HLK 8.32): insensibility, not immunity.')]),
 ('Public and physical wonders',[
-('He was present at Akha and Piplana at the same time.',UR,'D04; HD 27.52-62; SJ 2.9','The Sanskrit of SJ 2.9 has him go to one and then the other on the same day; they are about 2.8 km apart.'),
+('He was present at Akha and Piplana at the same time.',UR,'D04; HD 27.52-62; SJ 2.9','Stated by a monk who says he wrote beside him and by his order (before June 1830). The Satsangijivan, of the same years, has him go to one and then the other on the same day; they are about 2.8 km apart.'),
 ('Salt water became sweet for Lalji Suthar.',UO,'D05; BC 55, 134','First-person. The same water was not tasted by another person or at the same spot and time.'),
 ('A ball of light became three over Jetalpur on 14 April 1826.',UO,'D23; Vachanamrut Jetalpur 5','Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India.'),
 ('The three lights were Brahma, Vishnu and Shiva.',UR,'D23','His statement; nobody saw a figure in the dated discourse.'),

@@ -43,7 +43,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | The Sanskrit of SJ 2.9 has him go to one and then the other on the same day; they are about 2.8 km apart. |
+| C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | Stated by a monk who says he wrote beside him and by his order (before June 1830). The Satsangijivan, of the same years, has him go to one and then the other on the same day; they are about 2.8 km apart. |
 | C19 | Salt water became sweet for Lalji Suthar. | **unexplained observation** | D05; BC 55, 134 | First-person. The same water was not tasted by another person or at the same spot and time. |
 | C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India. |
 | C21 | The three lights were Brahma, Vishnu and Shiva. | **uncertain report** | D23 | His statement; nobody saw a figure in the dated discourse. |
