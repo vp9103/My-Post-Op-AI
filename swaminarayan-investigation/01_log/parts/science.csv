@@ -353,3 +353,7 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T09:01:52Z,archive.org text,https://archive.org/download/b21456203,en,,"Corbyn, Treatise on epidemic cholera (1832): month list of places 1818",read_part,
 2026-12-28T09:01:52Z,archive.org text,tebb1896.txt / tebb1905.txt (Tebb & Vollum),en,,Premature Burial 1896 pp.133-135; 1905 p.160,read_part,
 2026-12-28T09:14:24Z,(deliverable),/tmp/claude-0/s/753093350823/scratchpad/work/science_review.md + science_sources.csv,en,,"review written: 3529 words, 130 source rows (topics A-J)",found,read levels recorded per source
+2026-12-28T15:03Z,archive.org advancedsearch,title:(mesmerism in india) AND mediatype:texts,en,archive.org,19 items,found,copy mesmerisminindia00esda used
+2026-12-28T15:04Z,PubMed,hypnosis experimental burn injury skin blister suggestion analgesia,en,PubMed,0,none,query too narrow
+2026-12-28T15:05Z,PubMed,firewalking burns,en,PubMed,5,found,"PMID 3282906 and 22115980 used; 4149856 has no abstract, not used as evidence"
+2026-12-28T15:05Z,PubMed,hypnosis sole anesthesia surgery case report,en,PubMed,4,found,PMID 34332655 and 32543265 used

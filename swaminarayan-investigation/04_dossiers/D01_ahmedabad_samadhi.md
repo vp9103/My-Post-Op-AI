@@ -27,6 +27,7 @@ People in trance had no palpable pulse and did not react to burning or cutting, 
 | A5 | [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1874 (pp. 213–215) | before c.1883 | P4 | mentions the setting but tells no wonder | Many days at Navavas; no trance or tests. A later stay than A1. |
 | A6 | [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 126 (p. 268) | about 1877–83 | P4 | narrator attributes speech to a participant | Junagadh scholars ask to see samadhi and are shown one monk, Sachchidanand, who was known for trances. |
 | A7 | [Outside record](../03_database/external_records.jsonl) Briggs 1849 (EXT018) | 1849 | P4 | independent source on an observable component | An outsider compares the state to 'mesmerism, or a species of trance very similar'. |
+| A8 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 4.48.1–49; 4.49 (vol. 2 pp. 415–419) | VS 1912–15 (1855–58) | P5 | crowd reported without individual accounts | The same scene retold a generation later: the charge of shamming, physicians who feel for pulses again and again, fire on feet and thighs, blades that cut limbs. Still no name, wound or time. The entranced then offer to tell the scholars their secret deeds, and the scholars beg them not to. |
 
 ### Original wording
 
@@ -42,10 +43,17 @@ People in trance had no palpable pulse and did not react to burning or cutting, 
 **A2** (Bhaktachintamani 49.78): આવે દર્શને કોઈ નરનાર, તેના હૃદયમાં દીસે મોરાર્ય; / થાય સમાધિ ન રહે નાડી, નાથ ઉઠાડે તેને જગાડી.  
 *Whatever man or woman comes for darshan sees Morari in the heart; samadhi comes, the pulse does not remain; the Lord rouses them.*
 
+**A8** (Harililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.48.1–49; 4.49): તે વૈદ્યો વારંવાર નાડી જોતા હતા. પણ નાડી હાથમાં ન આવવાથી પરમ વિસ્મય પામ્યા  
+*Those physicians felt for the pulse again and again, but as the pulse did not come to hand they were greatly amazed.*
+
+**A8** (Harililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.48.1–49; 4.49): કેટલાક પાપીઓ છરીથી તેમના અંગો કાપતા હતા  
+*Some sinners were cutting their limbs with a knife.*
+
 ## How the versions differ
 
 * **Are SJ 2.44 and BC 49 the same gathering?** No. BC 49.51–65 is at Meghpur with one subject and one examiner; 49.67–72 is at Kalvani; 49.77–78 is a general remark about Ahmedabad.
 * **Who examined:** unnamed "nāḍījñāḥ" and "cikitsakāḥ" in A1. No name is given in any version found.
+* **Growth:** A8 is stronger than A1 at three points: the pulse is felt repeatedly, limbs are cut, and thoughts are read. It adds no name and no aftermath.
 * **What was not reported in A1:** breath, eyes, warmth, blood, scars, number tested, minutes elapsed.
 
 ## Date, place and jurisdiction
@@ -62,12 +70,13 @@ Eleventh lunar day after Janmashtami, that is Shravana vad 11. The year is not i
 
 ## Source dependence
 
-The scene of fire and knives rests on one text, whose author arrived later. The newspaper is independent evidence that such claims were current.
+The scene of fire and knives rests on one text, whose author arrived later, and on a later poem that follows it (A8). The newspaper is independent evidence that such claims were current.
 
 ![Dependence diagram](diagrams/D01.svg)
 
 | From | To | State | Reason |
 |---|---|---|---|
+| A1 | A8 | partly dependent | Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds repetition, cutting and mind-reading. |
 | A1 | A2 | unknown | Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering. |
 | A1 | A3 | unknown | Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible. |
 | A3 | A7 | unknown | Later outsider; source not given. |
@@ -84,7 +93,7 @@ The scene of fire and knives rests on one text, whose author arrived later. The 
 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
-| Trance with catalepsy and reduced pain response | Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery | Every item is in A1; surgical series under mesmeric trance in Bengal in the 1840s; other sources in science_review.md | The number 'by thousands' | Whether burns or cuts were serious | positively supported |
+| Trance with catalepsy and reduced pain response | Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery | Every item is in A1; in Bengal in 1845 a prisoner under mesmeric passes did not react to pins or fire, before officials who signed a statement, and complained of the burned places the day after the second trial (science_review.md, section K) | The number 'by thousands' | Whether burns or cuts were serious | positively supported |
 | Pulse present but not felt | Weak radial pulse missed in a crowd, by touch only | Even trained responders miss pulses often; an instrumented case of 2025 in which a physician felt no pulse and heard no heart sounds, yet the ECG was normal (science_review.md) | Several examiners are said to have tried |  | positively supported |
 | Pretence by some | Accusations at the time; other passages warn against sham trance | The opponents' charge in A1; Swaminarayan himself speaks of sham trances in several works | Fire and blade would expose many |  | plausible for some |
 | Circulation really stopped | No breath, cooling, no bleeding | No palpable pulse | None of these signs was looked for |  | asserted |

@@ -23,3 +23,4 @@ Each page gives the original wording, the versions, the people, a dependence dia
 | [D17](D17_holi-at-dhuva.md) | The Holi at Dhuva and other public appearances | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · pass |
 | [D18](D18_departure-1830.md) | His death at Gadhada on 1 June 1830 | established fact | contradicted | pass · fail · undetermined · fail · fail · undetermined |
 | [D19](D19_pulse-tests-in-trance.md) | 'This man has no pulse': the examined trances | probable event | unexplained observation | pass · fail · undetermined · undetermined · fail · fail |
+| [D20](D20_coals-on-the-entranced.md) | Burning coals on people in trance | probable event | uncertain report | pass · fail · undetermined · fail · fail · fail |

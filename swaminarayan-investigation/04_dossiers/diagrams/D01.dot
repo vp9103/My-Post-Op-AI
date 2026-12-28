@@ -7,6 +7,8 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "A5" [label="A5\nBhumanand, Harililamrut (prose) S.1874\nbefore c.1883"];
 "A6" [label="A6\nAdbhutanand, talks talk 126\nabout 1877–83"];
 "A7" [label="A7\nOutside record Briggs 1849 (EXT018)\n1849"];
+"A8" [label="A8\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 4.48.1–49; 4.49\nVS 1912–15 (1855–58)"];
+"A1" -> "A8" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "A1" -> "A2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A1" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 "A3" -> "A7" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];

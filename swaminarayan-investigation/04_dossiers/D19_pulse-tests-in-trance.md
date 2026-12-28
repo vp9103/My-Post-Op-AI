@@ -112,17 +112,17 @@ Five or six separate story lines (Vadtal, Meghpur–Kalvani, Ahmedabad, Jetpur, 
 |---|---|---|---|
 | A physician's casebook or letter | Private medical papers at Vadodara | inaccessible archive | None known. |
 | Outside mention of such trances | Bombay Courier, 24 Aug 1822; Briggs 1849 | found in part | The 1822 memorandum (EXT001) reports as talk that votaries enter 'a Sumadhee' and that 'no wound or infliction produces the slightest effect, or pain'. It names no test and mentions no pulse. Briggs compares the practice to mesmerism (EXT018). |
-| Injuries after fire and blades | All works read | searched and absent | No wound, scar or healing is described anywhere. |
+| Injuries after fire and blades | All works read | searched and absent | No healing or scar is described. One poem has the limb burn and bleed (HLK 8.32.9–10; see D20). |
 
 ## Competing explanations
 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | Pulse present but not felt | Misses by examiners, more often when they are tense, rushed or not physicians | Trained rescuers missed a pulse in 45% of patients whose systolic pressure was 80 or more (science review, topic A) | C1 and T4 speak of repeated searching; Ramchandra was a physician | Several examiners over many years | plausible for single cases |
-| Pulse hidden by breath-holding and straining | Trained subjects; works awake; the wrist pulse goes while the heart continues; the subject recovers at once | C1, C2 and C4 show it done awake and call it a skill. Wenger and colleagues found that yogis who claimed to stop the heart made pulse and heart sounds vanish by pressure in the chest while the recorded heartbeat went on. In a 2025 study a physician felt no pulse and heard no heart sounds during samadhi while the electrocardiogram stayed normal | Those manoeuvres last seconds to minutes; some stories run to hours | How long the pulse was missing, which no text says | positively supported |
+| Pulse hidden by breath-holding and straining | Trained subjects; works awake; the wrist pulse goes while the heart continues; the subject recovers at once | C1 and C2 show it in people awake and talking; C4 counts it among yogic skills. Wenger and colleagues found that yogis who claimed to stop the heart made pulse and heart sounds vanish by pressure in the chest while the recorded heartbeat went on. In a 2025 study a physician felt no pulse and heard no heart sounds during samadhi while the electrocardiogram stayed normal | Those manoeuvres last seconds to minutes; some stories run to hours | How long the pulse was missing, which no text says | positively supported |
 | Deep faint or low blood pressure | Limp, pale, cool; found after fasting, crowding or strong feeling; gradual recovery | Trance at first sight of a revered figure; crowds | Waking at a finger sign, and people standing or sitting upright |  | plausible |
 | Agreement between subject and guide | Subjects wake only for him or for someone he sends | Exactly this is told: Muktanand cannot wake them, a boy sent by Swaminarayan can (AV p. 89) | Does not by itself explain a missing pulse |  | positively supported for the waking |
-| Circulation really stopped | Cold, mottled skin; fixed pupils; brain injury after a few minutes; no one waking to talk at a gesture | The examiners' words 'no pulse', 'dead' | Immediate, full recovery in every case; no sign of cooling | Would need proof that the heart had stopped | contradicted by the recovery |
+| Circulation really stopped | Cold, mottled skin; fixed pupils; brain injury after a few minutes; no one waking to talk at a gesture | The examiners' words 'no pulse', 'dead' | Immediate, full recovery in every case; no sign of cooling; in the one test where a wound is described, blood flows (HLK 8.32.10) | Would need proof that the heart had stopped | contradicted by the recovery |
 
 ## Strongest case for an anomaly
 

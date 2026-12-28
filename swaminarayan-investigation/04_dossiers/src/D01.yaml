@@ -17,13 +17,16 @@ attestations:
 - {ref: A5, work: BH, loc: "S.1874", page: "pp. 213–215", prox: P4, basis: none, says: "Many days at Navavas; no trance or tests. A later stay than A1."}
 - {ref: A6, work: AV, loc: "talk 126", page: "p. 268", prox: P4, basis: attrib, says: "Junagadh scholars ask to see samadhi and are shown one monk, Sachchidanand, who was known for trances."}
 - {ref: A7, work: EXT, loc: "Briggs 1849 (EXT018)", written: "1849", prox: P4, basis: external, says: "An outsider compares the state to 'mesmerism, or a species of trance very similar'."}
+- {ref: A8, work: HLK, loc: "4.48.1–49; 4.49", page: "vol. 2 pp. 415–419", prox: P5, basis: crowd, says: "The same scene retold a generation later: the charge of shamming, physicians who feel for pulses again and again, fire on feet and thighs, blades that cut limbs. Still no name, wound or time. The entranced then offer to tell the scholars their secret deeds, and the scholars beg them not to.", q: ["તે વૈદ્યો વારંવાર નાડી જોતા હતા. પણ નાડી હાથમાં ન આવવાથી પરમ વિસ્મય પામ્યા", "કેટલાક પાપીઓ છરીથી તેમના અંગો કાપતા હતા"], tr: ["Those physicians felt for the pulse again and again, but as the pulse did not come to hand they were greatly amazed.", "Some sinners were cutting their limbs with a knife."]}
 edges:
+- {from: A1, to: A8, state: PD, why: "Same city, day of the lunar month, assembly, order of tests and spokesman (Nathu Bhatt). The later poem adds repetition, cutting and mind-reading."}
 - {from: A1, to: A2, state: U, why: "Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering."}
 - {from: A1, to: A3, state: U, why: "Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible."}
 - {from: A3, to: A7, state: U, why: "Later outsider; source not given."}
 variants: |
   * **Are SJ 2.44 and BC 49 the same gathering?** No. BC 49.51–65 is at Meghpur with one subject and one examiner; 49.67–72 is at Kalvani; 49.77–78 is a general remark about Ahmedabad.
   * **Who examined:** unnamed "nāḍījñāḥ" and "cikitsakāḥ" in A1. No name is given in any version found.
+  * **Growth:** A8 is stronger than A1 at three points: the pulse is felt repeatedly, limbs are cut, and thoughts are read. It adds no name and no aftermath.
   * **What was not reported in A1:** breath, eyes, warmth, blood, scars, number tested, minutes elapsed.
 setting: |
   Eleventh lunar day after Janmashtami, that is Shravana vad 11. The year is not in the Sanskrit; the modern Gujarati heading adds VS 1866 (1809 or 1810 by reckoning). The city was then under divided Peshwa and Gaekwad rule. No city record was available online.
@@ -31,13 +34,13 @@ people:
 - {name: "pulse experts, unnamed", role: "felt for pulse", affiliation: outsiders, sceptical: "yes, as a group", skill: "traditional pulse reading", own: "none found"}
 - {name: "Natthu Bhatt and other Brahmin scholars", role: "charged trickery, then questioned the subjects", affiliation: "outside, then converted in the story", sceptical: yes, skill: "Sanskrit learning", own: "none found"}
 - {name: "Shatanand Muni", role: "author", affiliation: "joined later; 2.48.27 says he first saw Swaminarayan afterwards at Dabhan", own: "not an eyewitness"}
-dependence_note: "The scene of fire and knives rests on one text, whose author arrived later. The newspaper is independent evidence that such claims were current."
+dependence_note: "The scene of fire and knives rests on one text, whose author arrived later, and on a later poem that follows it (A8). The newspaper is independent evidence that such claims were current."
 traces:
 - {expect: "Statement by a named physician of Ahmedabad", where: "39 text sets by keyword; all works in the coverage table", type: searched and absent, found: "None."}
 - {expect: "Mention in the British press or memoirs", where: "Bombay Courier, Calcutta Journal, Asiatic Journal, Heber, Gazetteers", type: searched and found, found: "The claim, not the test."}
 - {expect: "Peshwa or Gaekwad city papers of 1809–10", where: "Pune and Baroda archives", type: inaccessible archive, found: "Not online."}
 alternatives:
-- {name: "Trance with catalepsy and reduced pain response", predicts: "Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery", supports: "Every item is in A1; surgical series under mesmeric trance in Bengal in the 1840s; other sources in science_review.md", against: "The number 'by thousands'", left: "Whether burns or cuts were serious", standing: positively supported}
+- {name: "Trance with catalepsy and reduced pain response", predicts: "Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery", supports: "Every item is in A1; in Bengal in 1845 a prisoner under mesmeric passes did not react to pins or fire, before officials who signed a statement, and complained of the burned places the day after the second trial (science_review.md, section K)", against: "The number 'by thousands'", left: "Whether burns or cuts were serious", standing: positively supported}
 - {name: "Pulse present but not felt", predicts: "Weak radial pulse missed in a crowd, by touch only", supports: "Even trained responders miss pulses often; an instrumented case of 2025 in which a physician felt no pulse and heard no heart sounds, yet the ECG was normal (science_review.md)", against: "Several examiners are said to have tried", left: "", standing: positively supported}
 - {name: "Pretence by some", predicts: "Accusations at the time; other passages warn against sham trance", supports: "The opponents' charge in A1; Swaminarayan himself speaks of sham trances in several works", against: "Fire and blade would expose many", left: "", standing: plausible for some}
 - {name: "Circulation really stopped", predicts: "No breath, cooling, no bleeding", supports: "No palpable pulse", against: "None of these signs was looked for", left: "", standing: asserted}

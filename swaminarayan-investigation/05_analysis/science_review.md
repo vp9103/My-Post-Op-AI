@@ -150,3 +150,19 @@ I computed this myself from NOAA GHCN-Daily for 21 Gujarat stations (1901–1969
 
 ### Overall limits of this review
 Not obtained: Adolph 1947 itself (lending-only), Anand & Chhina 1961 and Satyanarayanamurthi 1958 full texts, Kothari 1973, any oxygen-assisted apnoea record, Osis & Haraldsson's Indian deathbed survey, Grant 2015 full text, and 1817–21 cholera data specific to Kathiawar/Kutch districts (the 1819 Bombay report is Presidency-wide, not village-level). Eleven fetches were blocked by publisher bot challenges (logged `blocked`); none were retried by evasion.
+
+## K. Insensibility to fire and blade in trance; burning coals on skin
+
+Added 2026-12-28, after the reading showed five separate stories of coals placed on entranced people. PubMed queries of that date are in `01_log/parts/science.csv`.
+
+**The nearest medical parallel.** James Esdaile, a surgeon at Hooghly in Bengal, tried passes and breathing on a prisoner, Madhab Kaura, while treating him for hydrocele (4 April 1845; copy used printed 1847, pp. 61–71, [P] archive.org mesmerisminindia00esda). The man had never heard of mesmerism, and Esdaile had never seen it. Pins and loud shouting had no effect. The judge and the collector were fetched, and "Fire was then applied to his knee, without his shrinking in the least". Two days later fire was put on his hand by visitors, again without response. The two officials and the sub-assistant surgeon signed a statement that there was "a complete suspension of sensibility to external impressions of the most painful kind". On 7 April "He now complains, for the first time, of pain in the places where he was pricked and burned." Esdaile adds elsewhere that circulation in the trance was "usually quite natural".
+
+**Later work.** Tooth extraction and other oral surgery have been done with hypnosis as the only anaesthetic in selected patients, with stable circulation (Facco 2021, three patients, six procedures, [AB] doi:10.1016/j.adaj.2021.04.017; Cozzolino 2020, one patient, [AB] doi:10.1080/00207144.2020.1762494).
+
+**Coals and skin.** Glowing charcoal has low heat capacity and conducts heat poorly, and no trance is needed for brief contact without injury (Leikind & McCarthy 1988, review, [AB] doi:10.1007/BF01961268). Longer or firmer contact does burn believers: one Taiwanese ceremony produced twelve patients with contact burns, some second to third degree (Chang 2012, [AB] doi:10.1016/j.burns.2011.11.001).
+
+**Can explain:** no flinch or sound while a coal burns the skin or a blade cuts; a coal that dims and goes out after short contact with moist skin; pain noticed only after waking.
+
+**Cannot explain:** skin that stays whole under a coal held glowing for a measured time long enough to burn other skin.
+
+**Critical observation:** the same coal, contact time and pressure on an entranced and an ordinary person, with the skin examined the next day by someone who wished to find a burn.

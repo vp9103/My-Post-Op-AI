@@ -76,3 +76,5 @@ utc,url,http_status,bytes,sha256,local_file,note
 2026-12-28T09:16:15Z,"https://vedabase.io/en/library/sb/10/86/25/",200,80530,b51d66fc55120d944d3274f7dd283f734d3f1f6fab5586202d2118c0a544213b,sb_10_86_25.html,"BhP 10.86.25 Krishna enters two houses at once"
 2026-12-28T09:16:15Z,"https://vedabase.io/en/library/sb/10/86/26/",200,85828,b0a01d48bea48e67c0ad96b9e35e247bba663de7b50b2a650402c7b6c65b9795,sb_10_86_26.html,"BhP 10.86.26 Krishna enters two houses at once"
 2026-12-28T09:16:15Z,"https://vedabase.io/en/library/sb/10/86/27/",404,33326,85de5fb757cc43c4679f506b7a82e3b5752cd5d3b6729652a1629fab8256df33,sb_10_86_27.html,"BhP 10.86.27 Krishna enters two houses at once"
+2026-12-28T15:04:05Z,https://archive.org/download/mesmerisminindia00esda/mesmerisminindia00esda_djvu.txt,200,464453,0286f42b4e218b832eaf17384df202639f19aaf4277c638eb75268d8afd56246,esdaile.txt,"Esdaile, first experiment and pulse passages"
+2026-12-28T14:45Z,https://archive.org/download/s6id13658330/s6id13658330_djvu.txt,200,1049455,,s6id13658330_djvu.txt,"MacMurdo volume, second download"

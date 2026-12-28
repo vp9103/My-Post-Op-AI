@@ -1,0 +1,15 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"B1" [label="B1\nHaricharitramrut Sagar 3.28.31–40\nVS 1914–c.1927 (1858–c.1870)"];
+"B2" [label="B2\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 8.32.1–20\nVS 1912–15 (1855–58)"];
+"B3" [label="B3\nAdbhutanand, talks vat 25\nabout 1877–83"];
+"B4" [label="B4\nParamchaitanyanand, Gadhpur Lila charitra 113\nundated, 19th c."];
+"B5" [label="B5\nHaricharitramrut Sagar 5.59.31–32\nVS 1914–c.1927 (1858–c.1870)"];
+"B6" [label="B6\nSatsangijivan 2.44\nby 1829–31"];
+"B7" [label="B7\nOutside record Bombay Courier, 24 Aug 1822 (EXT001)\ndated 9 Jan 1822"];
+"B8" [label="B8\nHaricharitramrut Sagar 6.68\nVS 1914–c.1927 (1858–c.1870)"];
+"B1" -> "B2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"B1" -> "B3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"B6" -> "B2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"B8" -> "B1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}
