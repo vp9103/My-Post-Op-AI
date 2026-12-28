@@ -106,3 +106,9 @@ D25,K5,K6,partly dependent,"Same place, host, request, answer, chant and falling
 D25,K1,K3,dependent,"Runs of up to thirty identical words before and after; 'I' turned into the monk's name. 7,630 of the 14,678 words on pp. 78–137 of the memoir stand in shared runs with Achyutdas's book (05_analysis/copying)."
 D25,K1,K2,partly dependent,"The same rare particulars in the same order: the cot-sized cloud, the monk by name, the ploughing question. Little shared wording, so perhaps by word of mouth."
 D25,K3,K4,dependent,Two printings of one work.
+D26,S1,S2,unknown,"The same monk, journey and content in two works, one begun in 1857 and one finished in 1880. S1 has the note and not the locked house; S2 has the locked house and not the note. The two passages share no sentence."
+D26,S3,S4,dependent,One author.
+D26,S4,S5,partly dependent,"Same details in the same order, nearly the same closing words."
+D26,S3,S2,partly dependent,"Shut in, locked, guarded, out all the same. S2 is some decades later. S3 gives no place or occasion; S2 and S8 give Gadhada or Radhavav in 1816."
+D26,S2,S8,unknown,"The same occasion, the locks, the being caught and brought back, and the meals. S8 has the ploughing, the shackles and the doubter; S2 has the telling of the doings. They may share a tradition of the monks, or S8 may draw on S2."
+D26,S9,S10,unknown,The same events in much the same order. S10 has details of its own.

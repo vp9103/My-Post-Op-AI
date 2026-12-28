@@ -18,13 +18,14 @@ None of these letters has been sent. They need a sender, a purpose statement and
 >
 > [Name, address, purpose]
 
-## L2. Gadhada, Dholera, Muli and Anand (G02, G05, G09, G13)
+## L2. Gadhada, Dholera, Muli and Anand (G02, G05, G09, G13, G22)
 
 > Respected sir or madam,
 >
 > I am comparing the oldest copies of a few passages. Could you tell me whether you hold the following, and whether images may be made?
 >
 > * Gadhada: Bhaktachintamani, copy reported as 1836: chapters 49, 55, 130, 133 to 156, 160 and 161, and the colophon.
+> * Gadhada: any note, letter or daybook of Samvat 1872 (1816) that records what Sachchidanand Swami said during the journey to Dharampur. The Vicharan Lilamrut says that it was written down with weekday and date.
 > * Dholera: Bhaktachintamani, copy reported as 1844: the same chapters.
 > * Anand (Nathji Mandal): Vachanamrut, copy reported as 1832 from Dharmaj: Gadhada I-25, Jetalpur 5 and the colophon.
 > * Muli: the manuscript copy of Ramji Sheth's talks: talks 26, 58 and 59 and the colophon.

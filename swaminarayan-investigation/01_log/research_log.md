@@ -60,3 +60,10 @@
 - Vidhatranand writes that Gopalanand, Nityanand, Shukanand and others saw the heavenly cars and the flowers at the death (D18, E15). He took the scene from a known line of telling and gives no words of theirs. The judgement on D18 stays.
 - Most of his third tract has the same text as the talks of Gopalanand, so its stories are counted once (`05_analysis/copying/README.md`).
 - Found while entering the 2014 life of Achintyanand: rule A9 had not been applied to the modern prefaces of the other books (ERR33). 139 reports counted until now were taken out, and 26 from the two new books were never counted. Reports fell from 3,166 to 3,071 and episodes from 2,239 to 2,180 (strict rule), with the new books added. The eleven strongest reports and all judgements are unchanged.
+
+### 17:15-17:30 UTC
+
+- New case D26: Sachchidanand at Gadhada tells the visit to Dharampur (early 1816), with a note "with weekday and date" claimed in a book of 1880. Original passages read in five works; BC 72 and LC ch. 25-27 read for the visit itself. What he is said to have told did happen. The time of telling is not given anywhere, and a messenger had been back.
+- The two reports that claim a note made before the news are now in the acquisition list (G22) and in draft letter L2 (not sent).
+- The first draft of D26 left out the talk of Nirgundas (433), which has the same occasion with a doubter. The table of duplicates showed it, and the case was rewritten before it entered the paper.
+- Log rows added for searches and a download that had not been entered (meteor catalogue, two place lookups, the Dharampur web search).

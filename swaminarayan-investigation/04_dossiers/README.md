@@ -29,3 +29,4 @@ Each page gives the original wording, the versions, the people, a dependence dia
 | [D23](D23_light-over-jetalpur.md) | The ball of light over Jetalpur, 14 April 1826 | probable event | unexplained observation | pass · undetermined · undetermined · undetermined · fail · fail |
 | [D24](D24_lakshmiram-ship-to-surat.md) | Lakshmiram's ship: 'that Shastri saw it' | probable event | uncertain report | pass · undetermined · fail · undetermined · fail · undetermined |
 | [D25](D25_rain-at-kalatalav.md) | Rain at Kalatalav and Sarangpur: one memoir, two retellings | probable event (Kalatalav) | uncertain report | pass · pass · undetermined · fail · fail · fail |
+| [D26](D26_sachchidanand-tells-the-journey.md) | Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date' | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · undetermined |

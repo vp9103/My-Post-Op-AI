@@ -10,7 +10,7 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1822 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-five cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-six cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,071 reports of 2,180 to 2,316 distinct episodes. About half (1,108) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -197,8 +197,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D23 The ball of light over Jetalpur, 14 April 1826 | probable event | unexplained observation | A second place of observation |
 | D24 Lakshmiram's ship: 'that Shastri saw it' | probable event | uncertain report | Another witness on board |
 | D25 Rain at Kalatalav and Sarangpur: one memoir, two retellings | probable event | uncertain report | Date, season, length of the dry spell, and the times it did not rain |
+| D26 Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date' | uncertain report | uncertain report | The dated note itself, and when the messenger spoke |
 
-All 25 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 26 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -220,6 +221,8 @@ All 25 cases fail the fifth condition or leave it open, because at least one ord
 
 **Announced deaths (D21).** More than twenty followers are said to have named the day of their death. The best case is Panbai of Memka, told by her son, who heard her say it three days before. In the three cases told most fully, fever or illness is mentioned too. The corpus also keeps misses: one advertised death did not come, and one man named noon and died at dawn. No announcement was found in a paper written before a death.
 
+**A note said to be older than the news (D26).** While Swaminarayan was at Dharampur early in 1816, the monk Sachchidanand is said to have described the visit from Gadhada, some 230 km away. A book finished in 1880 has the household say, "we have written it with weekday and date". The poem of 1830 and an eyewitness of the visit confirm the things he is said to have told: the elephant, the crown and the offered kingdom. So he told true things; the question is when. The note has not been found, and nobody in the story opens it. A messenger had come back to the same house before the festival, and a letter came ahead of the travellers. This is one of only two reports in the corpus that claim a note made before the news. Either note, if it survives, would be worth more than any further retelling.
+
 **Trances examined (D19) and coals (D20).** At least eight works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. The memoirist has Jain laymen at Jetalpur feel a monk's pulse, look for his breath and find neither. He adds elsewhere that countless people lost their breath at the sight of Swaminarayan, "but seeing it, nobody became a follower". Three disciples write that Swaminarayan taught followers to draw in pulse and breath at will: Muktanand (*Dharmakhyan* 108–109), the Satsangijivan (2.8.36–44) and Premanand in 1854 (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). The *Haridigvijay* (27.34–44) has it too. The first two and the *Haridigvijay* depend on one another. All credit the trances to grace. These are still statements, from within, that the state could be taught and practised, and that in it a cut or a burn was not felt. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
 
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
@@ -233,7 +236,7 @@ All 25 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 64 traces that a case should have left, 27 were searched for and not found, 19 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 68 traces that a case should have left, 27 were searched for and not found, 19 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -253,7 +256,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.6% of all reports. 1,821 of 2,180 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 53 of 107 links between accounts are unknown, 53 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.6% of all reports. 1,821 of 2,180 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 56 of 113 links between accounts are unknown, 56 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 
@@ -333,9 +336,9 @@ The second argument is stronger on the present evidence. It rests partly on sile
 | 3 | Satsangijivan manuscript reported as 1829, book 2 chapters 5, 9, 44-47 and book 5 chapters 66-70 | Akshar Bhuvan, Vadtal | moderate |
 | 4 | Shukanand's handwritten draft of the last days and any draft of Monji's talks | Sant Library, Vadtal | moderate |
 | 5 | Letters of 1829-30 from Gadhada or Vadtal that describe the last illness, and letters on trance from the years about 1802-1812 | Temple and family collections | high |
-| 6 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
-| 7 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | low |
-| 8 | The original memorandum behind the Bombay Courier article of 24 August 1822, dated Dhandhuka 9 January 1822 | Maharashtra State Archives; British Library | moderate |
+| 6 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | high if found |
+| 7 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
+| 8 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | low |
 
 The full list of twenty, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
 

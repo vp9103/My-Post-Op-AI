@@ -34,6 +34,7 @@ R=[
 ('Objects came back with people from trance.',UR,'D15; BC 138, 147','No one describes searching the person beforehand.'),
 ('An unlettered man recited the Vedas for days at Umreth.',UR,'D22','The earliest account of the visit (BC 56) has no recital.'),
 ('Followers died on days they had announced.',UO,'D21','Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it.'),
+('Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came.',UR,'D26; VC part 1 p. 338; HCS 16.28-29','A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house.'),
 ('It rained at Kalatalav after he had said that it would if he left Tera.',PE,'D25; BY talk 58','First-person, by the monk beside him. He was watching the sky; no date or season is given.'),
 ('The god Indra came in person at Kalatalav and bowed to him.',CO,'D25; PL ch. 36 against BY talk 58','Added in a copy of an eyewitness account that does not have it.'),
 ('Umaiyabai\'s promise brought rain to Vadodara.',UR,'D13','Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain).'),

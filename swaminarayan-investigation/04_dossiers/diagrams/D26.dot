@@ -1,0 +1,19 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"S1" [label="S1\nPrasadanand, Vicharan Lilamrut part 1, vishram 28\nVS 1936 (1880)"];
+"S2" [label="S2\nHaricharitramrut Sagar 16.28.40–16.29.8\nVS 1914–c.1927 (1858–c.1870)"];
+"S8" [label="S8\nNirgundas, talks talk 433\nVS 1941 (1885)"];
+"S9" [label="S9\nBhaktachintamani 72.29–51\nVS 1887 (1830)"];
+"S10" [label="S10\nLakshmiram, Lilachintamani ch. 25–27\nfrom VS 1882 on (colophon)"];
+"S3" [label="S3\nBhaktachintamani 134.42–45\nVS 1887 (1830)"];
+"S4" [label="S4\nNishkulanand, Hari Smruti 7.16–17\nc.1828–32"];
+"S5" [label="S5\nVasudevcharandas, Haricharitra Chintamani kiran 89.13–15\nc.1870"];
+"S6" [label="S6\nMaharajni Lila (ascribed to Gopalanand) lila 38\nundated, 19th c."];
+"S7" [label="S7\nNirgundas, talks after talk 299\nVS 1941 (1885)"];
+"S1" -> "S2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"S3" -> "S4" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"S4" -> "S5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"S3" -> "S2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"S2" -> "S8" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"S9" -> "S10" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

@@ -7,7 +7,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | established fact | 7 |
 | probable event | 13 |
 | unexplained observation | 4 |
-| uncertain report | 14 |
+| uncertain report | 15 |
 | contradicted | 3 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -55,32 +55,33 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C27 | Objects came back with people from trance. | **uncertain report** | D15; BC 138, 147 | No one describes searching the person beforehand. |
 | C28 | An unlettered man recited the Vedas for days at Umreth. | **uncertain report** | D22 | The earliest account of the visit (BC 56) has no recital. |
 | C29 | Followers died on days they had announced. | **unexplained observation** | D21 | Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it. |
-| C30 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
-| C31 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
-| C32 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
-| C33 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
+| C30 | Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came. | **uncertain report** | D26; VC part 1 p. 338; HCS 16.28-29 | A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house. |
+| C31 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
+| C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
+| C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
+| C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
 
 ## Foreknowledge and death
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C34 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
-| C35 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
-| C36 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
-| C37 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
+| C35 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
+| C36 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
+| C37 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
+| C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ## Sayings against
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C38 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
-| C39 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
-| C40 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
-| C41 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
+| C39 | Works by followers have him say that he does not cure bodily disease, gives no one wealth or sons, and gives no wonders. | **established fact** | HCS 28.103.17; VC part 2 p. 520; NG pp. 292-293 | That the works say so is established; the words themselves rest on them. |
+| C40 | He turned down requests for a wonder, one of them from a British officer. | **probable event** | HCS 17.75; NG pp. 292-293; VC part 1 p. 165 | Told by followers against the grain of their books. |
+| C41 | He said that he had shown many wonders and had now given them up, because they left no lasting conviction. | **probable event** | HCS 6.68.22-33 | Told by a contemporary disciple writing from 1857, against the grain of the book. It is also a claim that wonders had been shown and could still be. |
+| C42 | On some occasions he did not know what was hidden or to come, and learned news by asking. | **probable event** | HCS 18.18-19; RJ pp. 221-222; LC pp. 205-206, 519-520 | Told by followers. |
 
 ## The central question
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
-| C42 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
-| C43 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |
+| C43 | At least one act of his has been shown to conflict with a known physical or biological principle. | **not demonstrated** | All dossiers; 05_analysis/cumulative/filters.csv | No case passes all six gates. |
+| C44 | It has been shown that no such act occurred. | **not demonstrated** | 02_census/unread_material.csv; D05, D24 | Silence of the record leaves cases undetermined. It does not refute them. |

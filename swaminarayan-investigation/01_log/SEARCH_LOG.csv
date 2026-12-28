@@ -1844,3 +1844,7 @@ utc,strand,tool,query_or_url,language,location,result,status,note
 2026-12-28T15:33Z,science,Consensus,"sensed presence of another person in shipwreck, extreme and unusual environments, survivors",English,world,3 papers,found,"L01, L02"
 2026-12-28T15:33Z,science,PubMed,hallucinations shipwreck survivors OR solo sailors sensed presence,English,world,0,no result,
 2026-12-28T15:33Z,science,WebSearch,St. Elmo's fire ship mast storm 19th century Arabian Sea observation light on masts electrical discharge,English,world,10 links,found,L03; no Arabian Sea case
+2026-12-28,external_records,WebSearch,Dharampur state Gujarat Raja Vijayadev II mother regent Kushalkunvarba rani death 1822 OR 1823 OR 1824 OR 1825 Swaminarayan visit Dharampur history genealogy,English,Dharampur,dynasty lists; dates disagree,no use,"D21; time of day not kept to the minute, after 16:50 UTC"
+2026-12-28,cases,Nominatim,https://nominatim.openstreetmap.org/search (Vadnagar; Visnagar),English,Gujarat,2 places,found,distance about 13 km; used for D03
+2026-12-28T17:12Z,cases,own machine text,"Dharampur or Vansda with Sachchidanand, in 12 of the books read",Gujarati,corpus,"2 passages (HCS, VC)",found,D26
+2026-12-28T17:13Z,cases,own machine text,"Sachchidanand with locks, shackles or a closed house, in Nirgundas",Gujarati,corpus,1 passage (talk 433),found,"D26; had been missed when the case was first drafted, found through the duplicate table"
