@@ -31,3 +31,8 @@
 - Bhaktachintamani: printing of 1924 fetched from archive.org, read by machine (tesseract, Hindi model, 480 dpi) and compared with the web text. Same couplets, same order. The two sweet-water passages checked on the page images.
 - A private reading page was made from the paper and the database (`code/build_page.py`). It is not shared.
 - Haridigvijay: the scan has a Gujarati translation under the Sanskrit. New machine reading started, one pass for each script. The earlier entry "poor OCR" applied to the text layer of the archive, not to the scan.
+
+### 16:16-16:30 UTC
+
+- Satsangijivan 5.68 (the death) checked on the page images. The vanishing scene follows Bhagavata Purana 11.31, in verse 67 almost word for word. D18 changed.
+- The same chapter says that the discourses were written down from memory and numbers them 262. Jetalpur 5, with the ball of light, is outside that number. D23 had overstated how secure its record is (ERR27).

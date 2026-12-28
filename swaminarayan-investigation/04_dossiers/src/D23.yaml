@@ -1,11 +1,11 @@
 id: D23
 slug: light-over-jetalpur
 title: "The ball of light over Jetalpur, 14 April 1826"
-priority: "Expansion beyond §7: the only reported marvel written into the minutes of a dated discourse as it happened"
+priority: "Expansion beyond §7: the only reported marvel placed inside a dated discourse as happening there and then"
 occasion_status: probable event
 anomaly_status: unexplained observation
 summary: |
-  At the close of the discourse numbered Jetalpur 5, dated Chaitra sud 7 of Samvat 1882 (Friday 14 April 1826) at about half past ten at night, the text says that a large ball of light appeared in the sky, became three, was seen over the mansion for a little while and vanished. Everyone asked what it was. He answered that Brahma, Vishnu and Shiva come daily and had this time been made visible. It is the best-recorded marvel in the corpus: dated to the hour, seen by a whole assembly, and written in a record of the sitting. It is also what a bright meteor that breaks up looks like. What was seen is probably real; that it was three gods rests on his word alone. The later versions show what a story can become in thirty years: three flying chariots with crowned gods who bow and scatter flowers.
+  At the close of the discourse numbered Jetalpur 5, dated Chaitra sud 7 of Samvat 1882 (Friday 14 April 1826) at about half past ten at night, the text says that a large ball of light appeared in the sky, became three, was seen over the mansion for a little while and vanished. Everyone asked what it was. He answered that Brahma, Vishnu and Shiva come daily and had this time been made visible. It is dated to the hour, seen by a whole assembly, and told inside the discourse itself. Two limits apply. The Satsangijivan (5.68.79–80) says that the discourses were written down by Muktanand and other monks after recalling them, so this is not a note made on the spot. And it counts 262 of them, which is the number of the common collection; this discourse is one of the twelve outside that collection, and when it was written down is not known. It is also what a bright meteor that breaks up looks like. What was seen is probably real; that it was three gods rests on his word alone. The later versions show what a story can become in thirty years: three flying chariots with crowned gods who bow and scatter flowers.
 claim: |
   Three gods in flying chariots came to see him and were made visible as lights by his will.
 principle: None in the observation itself. Lights that appear, divide and vanish in the night sky are a known natural event.
@@ -25,9 +25,9 @@ variants: |
   Where he was: speaking to the assembly (L1), present (L2), upstairs awake (L3), asleep upstairs (L4), inside the mansion (L5). Who asked: all at once (L1), Adbhutanand (L2), Bhai Ramdas next morning (L4), Gangama the cook next day (L5). What was seen: lights only (L1, L4, L5); flying cars with unrecognisable riders (L3); crowned gods who bow and throw flowers (L2). Year: 1826 (L1); 1810–11 (L5).
 setting: "Jetalpur, south of Ahmedabad, inner court of the mansion. One and a half watches after sunset on 14 April 1826 is about 22:35 local time by computation; the half-lit moon then stood about 19 degrees up in the west. Discourses called Jetalpur 1 to 5 are not in every edition of the Vachanamrut."
 people:
-- {name: "The assembly at Jetalpur", role: "observers", affiliation: "monks and lay followers", own: "yes, in effect: the minutes of the sitting; the recorder is not named here"}
+- {name: "The assembly at Jetalpur", role: "observers", affiliation: "monks and lay followers", own: "in effect, through the discourse; the recorder is not named, and wrote from memory if SJ 5.68.80 covers this discourse too"}
 - {name: "Mahanubhavanand and Govind Swami", role: "first observers in L5", affiliation: "monks", own: "no; Mahanubhavanand wrote a life of Swaminarayan that is not online"}
-dependence_note: "L1 is the only version from the time. The others were written 30 to 60 years later and differ in setting so much that they cannot be independent checks on it."
+dependence_note: "L1 is the only version in the form of a dated record. The others were written 30 to 60 years later and differ in setting so much that they cannot be independent checks on it."
 traces:
 - {expect: "A bright fireball seen across Gujarat", where: "Greg's catalogue, 1861; Bombay papers for April 1826", type: searched and absent, found: "Not in the catalogue, which for India depends on what English residents reported. The April 1826 Bombay newspapers were not found online."}
 - {expect: "The same light in another follower's dated letter or notes", where: "Vadtal, Ahmedabad and Gadhada collections", type: inaccessible archive, found: "Not catalogued."}
@@ -35,15 +35,15 @@ alternatives:
 - {name: "A bright meteor that broke up", predicts: "Sudden large light, division into pieces, a short time over one spot of the skyline, disappearance, puzzled onlookers, no sound needed", supports: "Matches L1 at every point. Dividing fireballs, and trails that lasted minutes, stand in the catalogue for these same years", against: "'For a little while' is longer than most meteors last; no direction is given", left: "A second observer elsewhere would settle it", standing: positively supported}
 - {name: "Burning straw, torches or a sky lantern", predicts: "Flame colour, slow rise, drift with the wind", supports: "In L5 the first thought was a threshing floor, and the light rose", against: "L1 has it appear in the sky", left: "", standing: plausible for L5}
 - {name: "A shared vision in a charged moment", predicts: "Not all would see it, or not the same thing", supports: "He had just been promising protection", against: "All are said to ask the same question; the wording is matter-of-fact", left: "", standing: possible}
-- {name: "Three gods made visible", predicts: "Something in the sight itself that marks persons", supports: "His statement; the later versions", against: "In the record from the time nobody saw any person", left: "", standing: asserted}
-affirmative: "This is a record of the very evening, not a memory. A hall full of people saw something they could not name, and said so. It began as he was speaking of his divine power."
-sceptical: "The minutes describe lights and then an interpretation. Take the interpretation away and a meteor is left. The chariots and crowns come in only a generation later."
+- {name: "Three gods made visible", predicts: "Something in the sight itself that marks persons", supports: "His statement; the later versions", against: "In the dated discourse nobody saw any person", left: "", standing: asserted}
+affirmative: "The report stands inside the discourse of that very evening, with the hour. A hall full of people saw something they could not name, and said so. It began as he was speaking of his divine power."
+sceptical: "The discourse describes lights and then an interpretation. Take the interpretation away and a meteor is left. The chariots and crowns come in only a generation later."
 gates:
-  1: [pass, "A dated record from the time, seen by many."]
+  1: [pass, "A dated discourse; seen by many; told in sober words."]
   2: [undetermined, "Clear on one light becoming three; silent on direction, height and duration."]
   3: [undetermined, "Many observers with a plain view; none is named."]
-  4: [pass, "Inside the minutes of a dated sitting, though that discourse is not in every edition."]
+  4: [undetermined, "Inside a dated discourse, but one outside the common collection of 262, written down from memory at a time not known."]
   5: [fail, "A fragmenting fireball fits."]
   6: [fail, "No principle is touched by lights in the sky."]
-raise: "A second dated note describing figures, or a light that answered a request made aloud beforehand."
+raise: "An early manuscript of the Jetalpur discourses with its date; a second dated note describing figures, or a light that answered a request made aloud beforehand."
 lower: "A report of a fireball over western India on the night of 14 April 1826."

@@ -26,5 +26,5 @@ Each page gives the original wording, the versions, the people, a dependence dia
 | [D20](D20_coals-on-the-entranced.md) | Burning coals on people in trance | probable event | uncertain report | pass · fail · undetermined · fail · fail · fail |
 | [D21](D21_announced-deaths.md) | Followers who announced the day of their death | probable event | unexplained observation | pass · undetermined · undetermined · fail · fail · undetermined |
 | [D22](D22_umreth-veda-recital.md) | The unlettered Brahmin of Umreth recites the Vedas | probable event | uncertain report | undetermined · fail · undetermined · fail · fail · undetermined |
-| [D23](D23_light-over-jetalpur.md) | The ball of light over Jetalpur, 14 April 1826 | probable event | unexplained observation | pass · undetermined · undetermined · pass · fail · fail |
+| [D23](D23_light-over-jetalpur.md) | The ball of light over Jetalpur, 14 April 1826 | probable event | unexplained observation | pass · undetermined · undetermined · undetermined · fail · fail |
 | [D24](D24_lakshmiram-ship-to-surat.md) | Lakshmiram's ship: 'that Shastri saw it' | probable event | uncertain report | pass · undetermined · fail · undetermined · fail · undetermined |

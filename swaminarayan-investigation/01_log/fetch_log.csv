@@ -485,3 +485,6 @@ utc,url,http_status,bytes,sha256,local_file,note
 2026-12-28T15:47:57+00:00,https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-pad-33,200,460807,c0057d311785702c1d91bb54a6e0efb8ca73f9b9e1c4dcf00471700b2fdf3b0a,mukt/raw/dharmakhyanam__dharmakhyanam-pad-33.html.gz,"Muktanand Kavya, web edition"
 2026-12-28T15:40Z,https://vedic.study/sitemaps/scriptures~muktanand-kavya~gu.xml,200,,,mukt/sitemap.xml,"site map, 504 addresses"
 2026-12-28T16:03Z,https://archive.org/download/in.ernet.dli.2015.304789/2015.304789.Bhaktchintamani.pdf,200,17062325,dba40f85919811dc6e930bbc13329d537ef8456ab4783ce910859efced94a586,raw/bc1924/,"Bhaktachintamani, printing of 1924 (scan)"
+2026-12-28T16:18Z,https://archive.org/download/satsangi-jivan-part-5/Satsangi%20Jivan%20Part%205%281%29.pdf,200,45790510,f4cbf7c1478f68e70a16d4662f1bc8e752e9407f96a89c199f6808040d6a0a8a,raw/sj5/,Satsangijivan canto 5 scan
+2026-12-28T16:18Z,https://vedabase.io/en/library/sb/11/31/9/,200,83102,a0e7926b3a0f6996e2f9517589adbdcb370b4387821c2b2361182b71237364b6,raw/bhp/,"Bhagavata Purana 11.31, compared with SJ 5.68"
+2026-12-28T16:18Z,https://vedabase.io/en/library/sb/11/31/11/,200,105079,6eba8caf2604bb8ebc1dc2961615c0564de7d85e7d7bcee66731aa14dc44d565,raw/bhp/,"Bhagavata Purana 11.31, compared with SJ 5.68"

@@ -45,8 +45,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 |---|---|---|---|---|
 | C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | The Sanskrit of SJ 2.9 has him go to one and then the other on the same day; they are about 2.8 km apart. |
 | C19 | Salt water became sweet for Lalji Suthar. | **unexplained observation** | D05; BC 55, 134 | First-person. The same water was not tasted by another person or at the same spot and time. |
-| C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Minutes of the sitting. Fits a dividing fireball; none was found reported for that night in India. |
-| C21 | The three lights were Brahma, Vishnu and Shiva. | **uncertain report** | D23 | His statement; nobody saw a figure in the record of the time. |
+| C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India. |
+| C21 | The three lights were Brahma, Vishnu and Shiva. | **uncertain report** | D23 | His statement; nobody saw a figure in the dated discourse. |
 | C22 | Figures standing on the sea lifted and emptied Lakshmiram's ship. | **uncertain report** | D24; LC ch. 67 | First-person, one observer in fear of death. Storm, broken mast and safe arrival: probable. |
 | C23 | Pranvallabh revived on the pyre. | **uncertain report** | D08; BC 137 | Death was not established by any described test. |
 | C24 | Followers recovered after being poisoned. | **uncertain report** | D09; BC 135 | Dose, substance and interval unknown. |
@@ -63,7 +63,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
 | C32 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
-| C33 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. |
+| C33 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
 | C34 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
 | C35 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 

@@ -97,7 +97,7 @@ He chose the time of his death, announced it, and left his body by an act of wil
 
 ## How the versions differ
 
-Illness: five months in E1; days without food, a boil and collapse in E3–E5; bowel trouble in E8; unmentioned in E2 and E7. Body: washed and burned in E1, E4 and E5; vanished in E2 and E10. The pulse episode is on the tenth in E3 and E4, on the ninth in E5. Those beside him at the end: Gopalanand, Nityanand and Shukanand in E1; Bhajananand as well in E2; the two nephews, Gopalanand and Nityanand in E5. The Satsangijivan compares the disappearance to an actor's trick that fools unbelievers (5.68.72–74), which reads as an answer to people who asked how a god can die.
+Illness: five months in E1; days without food, a boil and collapse in E3–E5; bowel trouble in E8; unmentioned in E2 and E7. Body: washed and burned in E1, E4 and E5; vanished in E2 and E10. The pulse episode is on the tenth in E3 and E4, on the ninth in E5. Those beside him at the end: Gopalanand, Nityanand and Shukanand in E1; Bhajananand as well in E2; the two nephews, Gopalanand and Nityanand in E5. The Satsangijivan compares the disappearance to an actor's trick that fools unbelievers (5.68.72–74), which reads as an answer to people who asked how a god can die. The Bhagavata Purana makes the same comparison about Krishna (11.31.11), and the discourse Ahmedabad 4 applies it to God's leaving a body.
 
 ## Date, place and jurisdiction
 
@@ -122,6 +122,7 @@ At most three lines of testimony reach the sickroom: the poets' circle (E1, E2),
 
 | From | To | State | Reason |
 |---|---|---|---|
+| BHP | E2 | dependent | Same scene in the same order: sky filled with cars, flowers falling, eyes fixed and mind turned inward, departure that even gods cannot follow, birth and death as an actor's show. The lightning comparison shares its words: सौदामन्या ... गतिर्न लक्ष्यते मर्त्यैः (11.31.9) and सौदामन्यास्तिरोधानं ... मर्त्यैर्न लक्ष्यते तद्वद्गतिः (SJ 5.68.67). |
 | E3 | E4 | dependent | Nearly identical wording from beginning to end. One text goes under two names; which came first is not known. Either way it is one testimony, not two. |
 | E3 | E5 | partly dependent | Same events, speech and order; a date moved and a second farewell added. |
 | E5 | E6 | dependent | Long verbatim runs in chapters 99–100. |
@@ -147,7 +148,7 @@ At most three lines of testimony reach the sickroom: the poets' circle (E1, E2),
 | Refusing food and medicine | A statement that he will not eat, then decline | E3: 'I will eat no more and do not mean to keep this body, whatever you try' | He ate the next morning | How far it hastened death | supported by one account |
 | Pulse not felt because the circulation was failing | Cold skin, a wrist pulse found and then lost, speech kept for a time | Exactly this order is told in E3 and E4, and he was given stimulants for it; 1819 cholera reports describe patients whose pulse could not be felt at the wrist | The text says he withdrew it himself | Whether he also held his breath or strained, which can hide a wrist pulse | positively supported |
 | Voluntary control of the moment of death | Good health until the hour; a day fixed in writing beforehand; a watched, sudden end with no other cause | The posture, gaze and calm; the poets' word | Illness, collapse and medicine in the same tradition; no advance record |  | asserted; the predicted evidence is missing or contrary |
-| The body vanished | No body, no funeral | The Sanskrit of SJ 5.68.66–68 | BC 161.36–40 describes the washing, procession and burning; E4 and E5 also speak of the funeral rites for his body |  | contradicted |
+| The body vanished | No body, no funeral | The Sanskrit of SJ 5.68.66–68 | BC 161.36–40 describes the washing, procession and burning; E4 and E5 also speak of the funeral rites for his body. The scene follows Bhagavata Purana 11.31, in part word for word, so it can be explained without any report of a missing body | What the four monks named in E2 would themselves have said | contradicted |
 
 ## Strongest case for an anomaly
 

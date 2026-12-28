@@ -24,8 +24,8 @@ R=[
 ('Public and physical wonders',[
 ('He was present at Akha and Piplana at the same time.',UR,'D04; HD 27.52-62; SJ 2.9','The Sanskrit of SJ 2.9 has him go to one and then the other on the same day; they are about 2.8 km apart.'),
 ('Salt water became sweet for Lalji Suthar.',UO,'D05; BC 55, 134','First-person. The same water was not tasted by another person or at the same spot and time.'),
-('A ball of light became three over Jetalpur on 14 April 1826.',UO,'D23; Vachanamrut Jetalpur 5','Minutes of the sitting. Fits a dividing fireball; none was found reported for that night in India.'),
-('The three lights were Brahma, Vishnu and Shiva.',UR,'D23','His statement; nobody saw a figure in the record of the time.'),
+('A ball of light became three over Jetalpur on 14 April 1826.',UO,'D23; Vachanamrut Jetalpur 5','Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India.'),
+('The three lights were Brahma, Vishnu and Shiva.',UR,'D23','His statement; nobody saw a figure in the dated discourse.'),
 ('Figures standing on the sea lifted and emptied Lakshmiram\'s ship.',UR,'D24; LC ch. 67','First-person, one observer in fear of death. Storm, broken mast and safe arrival: probable.'),
 ('Pranvallabh revived on the pyre.',UR,'D08; BC 137','Death was not established by any described test.'),
 ('Followers recovered after being poisoned.',UR,'D09; BC 135','Dose, substance and interval unknown.'),
@@ -38,7 +38,7 @@ R=[
 ('Food multiplied at feasts.',UR,'reports typed food-multiplication','No quantity before and after is recorded by anyone present.')]),
 ('Foreknowledge and death',[
 ('He foretold his own death to followers in the last days.',PE,'D18; BC 160, SJ 5.68','He was gravely ill and said so.'),
-('His body vanished in light and left no corpse.',CO,'D18; SJ 5.68.66-68 against BC 161.36-40','The Bhaktachintamani describes the washing, the procession and the burning of the body.'),
+('His body vanished in light and left no corpse.',CO,'D18; SJ 5.68.66-68 against BC 161.36-40','The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31.'),
 ('He chose the hour of his death and died by control over his body.',UR,'D18; BC 160-161, SJ 5.68','Claimed by followers. Months of illness are told in the same body of texts.'),
 ('Any prediction is preserved in a document written before its outcome.',CO,'T7; D10, D13, D21; 05_analysis/case_search','Not one was found in what was read. Unread archives could change this.')]),
 ('Sayings against',[
