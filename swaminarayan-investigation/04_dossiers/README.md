@@ -24,3 +24,4 @@ Each page gives the original wording, the versions, the people, a dependence dia
 | [D18](D18_departure-1830.md) | His death at Gadhada on 1 June 1830 | established fact | contradicted | pass · fail · undetermined · fail · fail · undetermined |
 | [D19](D19_pulse-tests-in-trance.md) | 'This man has no pulse': the examined trances | probable event | unexplained observation | pass · fail · undetermined · undetermined · fail · fail |
 | [D20](D20_coals-on-the-entranced.md) | Burning coals on people in trance | probable event | uncertain report | pass · fail · undetermined · fail · fail · fail |
+| [D21](D21_announced-deaths.md) | Followers who announced the day of their death | probable event | unexplained observation | pass · undetermined · undetermined · fail · fail · undetermined |
