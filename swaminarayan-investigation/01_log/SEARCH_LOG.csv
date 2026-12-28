@@ -1855,3 +1855,7 @@ utc,strand,tool,query_or_url,language,location,result,status,note
 2026-12-28T17:20Z,external,archive.org advanced search,title:(cutch earthquake 1819),English,archive.org,0 items,nothing found,
 2026-12-28T17:22Z,external,machine text of EXT050-EXT051,"Swam, Sahaj, Narrain, Narayan, Sadho, prophe, foretold, predict",English,archive.org,no mention of him; one passage on prophets,searched and absent,EXTN26
 2026-12-28T17:30Z,census,own machine text,"letters listed in the Kutch Lila, Appendix K",Gujarati,corpus,15 letters described,found,census M091-M105
+2026-12-28T17:33Z,external,web search,Gondal State rulers list 1800-1812,English,web,Devaji 1800-1812 in modern lists,found (secondhand),used in D28 only as secondhand
+2026-12-28T17:36Z,textual,code/shared_wording.py,Bhumanand against Purushottam Lila in runs of six words,Gujarati,corpus,2416 shared runs; control 0,found,05_analysis/copying
+2026-12-28T17:38Z,textual,code/copy_additions.py and reading,additions of the Purushottam Lila to Bhumanand,Gujarati,corpus,3 added wonders confirmed by reading; 1 false alarm (Machhiyav),found,05_analysis/copying
+2026-12-28T17:30Z,textual,own machine text,six or four months with trance; fodder; Tera; Santdas; Hamirsar; Badrikashram,Gujarati,corpus,12 passages for D29 and 9 for D28,found,D28 D29

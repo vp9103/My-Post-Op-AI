@@ -75,3 +75,9 @@
 - A first draft explained the date in the *Haricharitramrut Sagar* (Ashadh sud 9 for Jeth vad 9) by the northern calendar. The author's own colophons (Thursday 10 May 1860; Saturday 5 September 1863) follow the Gujarat calendar, so the explanation was taken back before the case entered the paper.
 - The 127 pages of the *Kutch Lila* that do not match the *Purushottam Lila* were read in full by a smaller model. Chapters 1-21 tell the same things in other words, so "another printing" (ERR32) is too narrow: it is another edition of the text. 11 reports count; 11 from the modern life of the author and the temple's appendices do not (rule A9).
 - Appendix K of that book lists original letters at the Bhuj temple one by one. Fifteen were added to the census (M091-M105), with gap G23 and draft letter L8 (not sent). It also lists bones kept as relics (D18).
+
+### 17:40-17:55 UTC
+
+- New case D28 (six months under the fodder at Tera; the chest offered at Gondal) and D29 (Santdas's dives and journeys). Originals read side by side in PL, KL, BH, BY, BC, HS, HC, NG, VC, AV, HCS and DH.
+- The copying note now covers a second source of Achyutdas, Bhumanand's year-book. The program first reported the aerial cars at Machhiyav as an addition. Reading both pages showed that Bhumanand has them. The line was corrected before it entered any file, and every row of the new table was read by eye.
+- The name and years of the ruler of Gondal come from modern lists found by a web search. The Kathiawar Gazetteer has not been opened for this.

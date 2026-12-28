@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 27 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 29 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -51,7 +51,7 @@
 
 **Weaker than usually told.** Akha and Piplana at once (D04): two books by monks near him share whole verses here and part only on this point. One has him in both houses at the same moment, the other has him go to one and then the other on the same day. So one author changed the text. The villages are about 2.8 km apart, and nobody present is quoted. Ardeshar's dream (D14): British records put his appointment three years before the visit after which the dream is placed. The death (D18): prepared for with composure, but followers also describe months of illness, and the washing and burning of a body that one text says vanished in light. A disciple writes that three monks at the bedside saw heavenly cars; none of them is known to say so himself.
 
-**How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed.
+**How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 
 **In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
 
@@ -67,7 +67,7 @@
 
 **Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-seven cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-nine cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -257,8 +257,10 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D25 Rain at Kalatalav and Sarangpur: one memoir, two retellings | probable event | uncertain report | Date, season, length of the dry spell, and the times it did not rain |
 | D26 Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date' | uncertain report | uncertain report | The dated note itself, and when the messenger spoke |
 | D27 The earthquake of 16 June 1819: felt, foretold, stilled or caused? | established fact | uncertain report | The warning, on paper older than the shock |
+| D28 Six months in trance under the fodder at Tera, and the chest offered at Gondal | probable event | contradicted as told: older source and calendar are against it | Anyone who saw him go in; his state on waking; a possible date |
+| D29 Santdas dives, vanishes and comes back from Badrikashram | probable event | uncertain report | A witness at the northern end; the hour at both places |
 
-All 27 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 29 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -286,6 +288,10 @@ All 27 cases fail the fifth condition or leave it open, because at least one ord
 
 **Trances examined (D19) and coals (D20).** At least eight works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. The memoirist has Jain laymen at Jetalpur feel a monk's pulse, look for his breath and find neither. He adds elsewhere that countless people lost their breath at the sight of Swaminarayan, "but seeing it, nobody became a follower". Three disciples write that Swaminarayan taught followers to draw in pulse and breath at will: Muktanand (*Dharmakhyan* 108–109), the Satsangijivan (2.8.36–44) and Premanand in 1854 (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). The *Haridigvijay* (27.34–44) has it too. The first two and the *Haridigvijay* depend on one another. All credit the trances to grace. These are still statements, from within, that the state could be taught and practised, and that in it a cut or a burn was not felt. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
 
+**Six months under the fodder (D28).** Achyutdas tells that the monk Santdas sat down to meditate in a barn at Tera, in Kutch, was buried unseen under the winter fodder, and was woken after six months. Taken as it stands, this would be the strongest claim in the corpus, because nobody lives half a year without water. It fails as a report. The chapter follows Bhumanand's year-book stage by stage. At this point Bhumanand has only "he stayed there a few days and went back to Bhuj". In both books the stores for the rite at Dabhan are ordered at Tera, and that rite ended on the full moon of Posh, two months after the month in which the trance is said to begin. A different passage deserves more notice. The memoirist tells that the ruler of Gondal asked to be shown a trance, and that Swaminarayan offered one of a month, six months or longer: "keep him nailed up in a chest", if the ruler would forbid the killing of daughters, the gelding of bullocks and hunting. The ruler was advised that he could not keep his side, and let it drop. It is the only sealed test offered anywhere in the corpus, and it was not carried out.
+
+**Santdas and the Himalaya (D29).** Several books say that this monk went to Badrikashram in his own body and came back, in some by diving into a lake. That he was away for months, returned naked to Jetalpur and visited Kariyana is told by several lines. The longest account, of 1830, has him bathe in a freezing lake and be beaten as a spy on the way home, which describes a pilgrim's walk. The dive is placed at Bhuj, at Kadi and nowhere in particular; nobody saw him come up in the north. In one version the monks notice that he has not surfaced and are told not to search. His last departure is told in two ways that exclude each other.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
@@ -297,7 +303,7 @@ All 27 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 74 traces that a case should have left, 29 were searched for and not found, 20 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 82 traces that a case should have left, 34 were searched for and not found, 22 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -317,7 +323,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 61 of 122 links between accounts are unknown, 59 are partly or wholly dependent, and 2 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 66 of 133 links between accounts are unknown, 64 are partly or wholly dependent, and 3 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -325,7 +331,7 @@ For the 161 episodes told by three or more works, versions contradict one anothe
 
 This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 338 episodes, 52 move up, 63 move down and 223 stay. Only when the strongest of all later versions is taken do more go up (62) than down (47). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
-**One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. It shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
+**One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. The same author used a second source, Bhumanand's year-book, and three more wonders stand only in his version: a meeting with the dead teacher Ramanand, the six months at Tera (D28), and a promise of distant sight to the women of Adhoi. Three others he copied as they were, among them the aerial cars that thousands saw at Machhiyav. He may have had tellers of his own for the additions; he names none. This shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
 
 The same memoirist says near his end why he tells so few wonders: "we have not written of wonders"; a human body made from a drop is wonder enough (scan p. 302). Several stories that he tells plainly are wonders elsewhere. At Jetalpur the ghee runs to half a jar and carts arrive with more; in later books empty skins give ghee. In the raid at Gadhada one gun misfires and burns one man's beard; in another book thousands die.
 
@@ -430,7 +436,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 27 cases
+# Part 3. The 29 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -2353,6 +2359,191 @@ The dates of writing do not make a clean ladder, because Lakshmiram's book was b
 
 **Still open:** The Braj text of Haricharitramrut Sagar 19.26.9 (sud or vad?). The manuscripts of the Gadhpur Lila. Letters sent from Gadhada in the summer of 1819.
 
+## D28. Six months in trance under the fodder at Tera, and the chest offered at Gondal
+
+**The occasion:** probable event (the stay at Tera before the Dabhan rite); uncertain report (Santdas left behind). **The wonder:** contradicted as told: older source and calendar are against it.
+
+Achyutdas of Bhuj tells that the monk Santdas sat down to meditate beside a pillar in a carpenter's barn at Tera, in Kutch, on the night before Swaminarayan left. It was the month of Kartik. Before dawn the followers stacked the barn with fodder and never saw him. Six months later Swaminarayan came back, said that he had left a monk there, had the fodder cleared, and woke him.
+
+If that happened, it would be the strongest thing in the whole corpus: half a year without water, and nobody disturbing the hiding place. It does not hold up as a report. Achyutdas's chapter follows the year-book of Bhumanand, a monk who had known Swaminarayan, village by village and often word for word. Where Bhumanand writes "saying this, he stayed there a few days more and then went back to Bhuj", Achyutdas has the whole story of the fodder, and then goes on with Bhumanand's next stage. The six months do not fit. In both books the stores for the great rite at Dabhan are ordered at Tera before he leaves, and he goes to that rite straight afterwards. It was completed on the full moon of Posh, two months after Kartik. No other work that was read has the story. Two books tell that Santdas had to be fed and guided when he was absorbed, which does not suggest that he could be left alone for half a year.
+
+The memoirist Bhayatmanand tells something of a different kind. The ruler of Gondal asks to be shown samadhi. Swaminarayan offers a trance of a month, six months, twelve months or twelve years, as the ruler likes: "nail him up in a chest". In return the ruler is to forbid the killing of daughters, the gelding of bullocks and the hunting of deer. A Brahmin warns the ruler that he will not be able to keep his side, and he lets the matter drop. This is the only proper test that any of the books has him offer. It was not carried out, and the reason given lies with the ruler.
+
+**Claim:** Santdas lived for six months without food, water or care, shut in under stacked fodder, and was woken alive.
+
+**Principle at stake:** Survival without water beyond about two to three weeks. Living tissue at body temperature keeps losing water; no human state is known in which this stops.
+
+**Sources**
+
+* **T1** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 56 (pp. 418–420); written second generation (monk from VS 1890); P6, crowd only. The scene in full. The barn faces west and has two stone pillars. Santdas sits by one of them, facing north, in the dark. The followers see Swaminarayan off to the river, wake their farm hands and bring two cartloads each before sunrise. At Bhuj they complain that they have had no monk to look at. He: 'I left one with you.' He spends five days at Mankuva, then comes to Tera. He has the fodder taken out and wakes him 'after six months'. The author adds that he had such trances of six months each done at Tera.
+  * સંતદાસજી તે પીલોર પાસે ઉતરાદે મોઢે ધ્યાન કરવા બેઠા હતા = "Santdas had sat down by that pillar, facing north, to meditate."
+  * સંતદાસજીને સમાધિમાંથી છ માસે પાછા જગાડ્યા = "He woke Santdas from samadhi again after six months."
+* **T2** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 56 (pp. 292–293); written second generation (monk from VS 1890); P6, repeats another work. The same, in the Bhuj temple's edition of the same work.
+* **T3** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) modern appendix on holy places (p. 583); written second generation (monk from VS 1890); P7, author saw an aftermath. The barn at Tera is still shown, with a platform and footprints. This is evidence of a tradition at Tera, not of the event.
+* **T4** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S. 1866 (pp. 98–100); written before c.1883; P4, tells the setting, no wonder. The same journey, stage by stage: Bhuj, Mankuva, Rampar, Mandvi, Kalatalav, Tera, Bhuj, Bandhara, Anjar, Bhachau, Adhoi, Dabhan. At Tera: the ghee for the rite, the sick monks of Surat, Muktanand and Brahmanand sent ahead. Then a few days more, and back to Bhuj. No Santdas, no fodder, no six months.
+  * ત્યાં થોડાક દિવસ રહીને પોતે પાછા ભુજનગર = "Having stayed there a few days, he went back to Bhuj."
+* **T5** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 42 (scan pp. 75–76); written after June 1830, before 1858; P4, how the author knew is not stated. Gondal. The ruler, Devoji: 'Maharaj, show us samadhi.' The offer, the conditions, the Brahmin's advice. The ruler ends: 'For now leave Muktanand Swami here, we shall listen to his talks; let the samadhi be.'
+  * તમે કહો તેટલા દિવસની કરાવીએ ને તેને પટારામાં જડી રાખો = "We shall have it done for as many days as you say; and keep him nailed up in a chest."
+* **T6** [Dharmakhyan](https://vedic.study/scriptures/muktanand-kavya/gu/dharmakhyanam/dharmakhyanam-kadvu-1) 105; written finished Aug 1828 or Aug 1829; P5, crowd only. Muktanand, in Swaminarayan's lifetime: some are drawn out of meditation 'at the end of four months'. No name, no place, and not whether they were fed.
+  * કોઈને ચાર માસને અંતજી = "Some, at the end of four months."
+* **T7** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S. 1868 (pp. 132–133); written before c.1883; P4, crowd only. Santdas at Kariyana: he does not know his own body, sits down on the tray of sweets, cannot find his mouth and is fed by Swaminarayan's hand, two ser of them.
+  * એને દેહનું ભાન નથી = "He has no awareness of his body."
+* **T8** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 10 (p. 123); written second generation (monk from VS 1890); P6, how the author knew is not stated. Santdas at Bhuj did not know night from day; Swaminarayan had him fed, raised and seated.
+  * જેને રાત્રી-દિવસની પણ ખબર રહે નહિ = "who had no knowledge even of night and day"
+* **T9** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 3.22.58; 3.31.27 (vol. 1, pp. 753 and 801); written VS 1914–c.1927 (1858–c.1870); P5, crowd only. Some lay in trance for a day, others up to one, three or six months. He had them stacked one on another.
+
+**Who depends on whom:** One route for the fodder story: Achyutdas, who names no informant and joined about 1834. The five hosts and 'all the followers' are his cast, not his sources. For Gondal the only route is the memoirist, who does not say that he was present.
+
+* T4 and T1: copied or same author. On these pages about a third of Bhumanand's words stand in runs of four or more words shared with Achyutdas, in the same order, before and after the story; over the whole books 2,416 runs of six words are shared, none in the control. Achyutdas's chapter is 633 words longer at exactly this point, where Bhumanand has 87 words of other matter (05_analysis/copying).
+* T1 and T2: copied or same author. Two editions of one work.
+* T1 and T3: connection unknown. The place may be shown because of the book, or the book may have taken up what was told at the place.
+* T6 and T9: connection unknown. The same stock list of durations; compare D02.
+
+**How the versions differ**
+
+| | Bhumanand (T4) | Achyutdas (T1) |
+|---|---|---|
+| arrival at Tera, hosts | Mavji, Nathu, Nogha, Nagji and Sanghji, carpenters | the same five |
+| ghee for the Dabhan rite | ordered from Tera | ordered from Tera |
+| sick monks from Surat | yes | yes |
+| Muktanand and Brahmanand sent to Dabhan: "we shall come there" | yes | yes |
+| next | "stayed there a few days and went back to Bhuj"; a letter to the heads of the Vairagis | talk in the barn; Santdas; the fodder; **a tour of Gujarat for six months; back to Bhuj; Mankuva five days; Tera; the waking**; Bhuj |
+| then | Bandhara, Anjar, Bhachau, the barefoot Brahmin, Adhoi and Karniba's clothes | the same, with the same details |
+| then | "let us go to perform the great rite at Dabhan" | the same words |
+
+The rite is dated to the full moon of Posh, Samvat 1866 (January 1810), by Nishkulanand (HV 8.9; BC 59.40). If Kartik is that of 1866, he was at Dabhan two months later and not on a six-month tour. If it is that of the year before, Bhumanand has him in Kathiawar and Gujarat, and at the rite of Jetalpur in January 1809, and the ghee for Dabhan would have been collected fourteen months ahead.
+
+**Date and place:** Tera, a small walled town in Abdasa, western Kutch, under its own Thakor. The barn of a family of carpenters who farmed. Millet or sorghum stalks (kadab) are carted home after the harvest, in Kartik or a little later, so that detail is right. Achyutdas came from Dhufi, in the same district, and will have known what was told there. Gondal: Devaji (Devoji) ruled from 1800 to 1812 according to modern lists of its rulers (secondhand), so the memoirist has the right man for the period.
+
+**People:** Santdas (subject; sceptical: not stated; own account: none); Mavji, Nathu, Nogha, Nagji, Sanghji (hosts; stacked the fodder; sceptical: not stated; own account: none; the book does not quote them as informants); Devoji of Gondal (asked for a demonstration; sceptical: curious; own account: none found); a Brahmin at Gondal (advised against it; sceptical: yes; own account: none)
+
+**Outside traces**
+
+* Expected: The story in Bhumanand's own year-book, which covers these weeks. Looked in: BH pp. 98–100, 113–115 and 129–131 (three stays at Tera). Result (searched and absent): Not there in any of the three.
+* Expected: The story in other works that praise the trances or Santdas. Looked in: All text folders, for six or four months together with trance, for fodder and for Tera. Result (searched and absent): Only PL and KL. A king who used to sit in trance for six months, whom Santdas met, is another story (BC 129.53; GV p. 305; HLK 11.30).
+* Expected: The memoirist, who was at Tera more than once and lists what he saw there. Looked in: BY talks 58 and 64 to 66. Result (searched and absent): Nothing of it. The machine text of the memoir does not name Santdas at all.
+* Expected: A dated note at Tera or in the estate papers. Looked in: Tera estate; Bhuj temple. Result (inaccessible archive): Not online.
+
+**Competing explanations**
+
+* **A local story put into a copied book** (positively supported). Predicts: The frame matches the source on both sides; the wonder stands alone at the joint; the calendar breaks there and nowhere else; no older work has it. For: All four are the case. Against: The scene has homely particulars (two pillars, the west door, two loads before sunrise) that a pure invention need not have. Left open: What was told at Tera before Achyutdas wrote.
+* **He was in the barn for a short time only** (plausible). Predicts: Santdas is overlooked, missed, and found hours or days later; the length grows. For: He was known to lose touch with his surroundings; fodder was stacked in the dark. Against: The text says six months and builds the plot on it. Left open: nothing.
+* **He came out and went back in** (speculative). Predicts: An unwatched barn; nobody looked in for months. For: Nobody checked or sealed anything. Against: Nobody in the story suspects it. Left open: nothing.
+* **He lived six months without water** (asserted). Predicts: Someone who saw him go in and come out, an undisturbed stack, a changed body. For: The words of T1. Against: Nobody saw him go in; no word on his condition; the time is impossible in the book's own calendar. Left open: nothing.
+
+**Strongest case for:** The place, the hosts, the farm work and the season are right. The tradition at Tera still shows the barn. The oldest writers agree that Santdas lost all awareness of his body. The memoirist, who writes that he leaves wonders out, has Swaminarayan offer a ruler a trance of any length in a nailed chest: a man who feared exposure would not propose that.
+
+**Strongest case against:** The one author who tells it was copying a book that does not have it, and it wrecks the calendar of the book he was copying. As for the chest, it was offered at a price that the ruler could not be expected to pay, and nothing was shown. Thirty years later the fakir Haridas also spoke of long burials, and drew back when others were to hold the keys (05_analysis/comparators_working_note.md).
+
+**Six conditions:** 1 occurrence: *fail* (One second-generation author, against the older account that he follows); 2 critical observation: *fail* (Nobody is said to have seen him go in, and nothing is said of his state when he came out); 3 observer: *fail* (No informant named); 4 timing and provenance: *fail* (Second half of the nineteenth century; no earlier trace); 5 alternatives: *fail* (An inserted story explains the text better than an event does); 6 principle: *pass* (Six months without water would break the principle beyond question).
+
+**Would raise it:** A Kutch source older than Achyutdas with the same story and a possible date; for Gondal, any sign that a ruler, or anybody else, took up the offer.
+
+**Would lower it:** A manuscript of Achyutdas's book without the passage.
+
+**Still open:** The Bhuj library's manuscript of Achyutdas's work (its preface says that the printed text rests on it); what is told at Tera, and since when.
+
+## D29. Santdas dives, vanishes and comes back from Badrikashram
+
+**The occasion:** probable event (long absences in the north, a return to Jetalpur and a visit to Kariyana). **The wonder:** uncertain report.
+
+Santdas was the most famous trance subject among the monks (D02). Nishkulanand (1830) says that he went beyond the Himalaya in his own body and came back twice, "and no one else can go there". Several books make the journey itself a wonder. He closes his eyes and flies. Or he dives into a pond and comes up beside the god Nar-Narayan.
+
+The oldest accounts hold together well on one plain point: he went away northwards, was gone for months, came back and told of holy places. A naked ascetic turned up at the Jetalpur tank and was recognised by a man who had known him. He visited Swaminarayan at Kariyana in the monsoon of Samvat 1868 (probably 1811) and left again on foot across the river. The *Haricharitramrut Sagar* adds that he did not come back from this third journey.
+
+The dive is less steady. Three books put it in three places: the Hamirsar lake at Bhuj, a tank at Kadi, or no place at all. In one the monks say that he has not come up, and Swaminarayan says that he has gone to Badrikashram and forbids them to search. Nobody in any version sees him come up elsewhere at a time that can be compared. A man who dives and is not looked for may have swum out of sight, or drowned. That he appears alive in later scenes of the same book speaks against drowning at Bhuj. Of his end nothing is known.
+
+**Claim:** He dived into a lake in Gujarat or Kutch and surfaced in the Himalaya, some 1,100 to 1,300 km away; he crossed snow passes and a river that turns things to stone by closing his eyes.
+
+**Principle at stake:** Continuity of motion: a body passes through the places between. For the winter journeys, the limits of a naked body in the cold.
+
+**Sources**
+
+* **J1** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 62.27–30; written VS 1887 (1830); P4, crowd only. Kariyana. Santdas has gone beyond the Himalaya in his own body and come back, twice, as he pleases. Asked for news, he tells everything. Swaminarayan first says: stay in the fellowship; then he makes a sign, and the monk takes the road to the Himalaya.
+  * સદેહે જાય હિમાલા પાર, પોતે ગયા આવ્યા દોયવાર; / આપ ઇચ્છાએ આવે ને જાય, બીજા કોઈ થકી ન જવાય. = "In his own body he goes beyond the Himalaya; he has gone and come two times. He comes and goes by his own wish; nobody else can go."
+  * એમ કહીને સમસ્યા કીધી, સંતે વાટ હિમાલાની લીધી; / પછી તેડાવિયા સર્વે સંત, દેવા દાસને સુખ અત્યંત. = "Having said this he made a sign; the monk took the road to the Himalaya."
+* **J2** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 129.5–57; written VS 1887 (1830); P4, narrator says what people said and did. The long version. First to Daluji in a far land: he closes his eyes, his body flies up 'as if it had wings', and in a moment he is there; he stays six months. Then to Badrikashram: over the mountains to the river of stones; four seers tell him to shut his eyes and he is across. He bathes in Manasarovar against advice, goes stiff with cold, is carried back and warmed. He stays about a month and a half. On the way home he is tied up and beaten as a spy.
+  * તિયાં ચાલ્યા સંતદાસ જન, માની મહાપ્રભુનું વચન; / કરી ઇચ્છા ને મીંચી છે આંખ્યો, ઊડ્યું પંડ આવી જાણે પાંખો. = "He made the wish and shut his eyes; the body flew up as if wings had come to it."
+  * જોઈ પાછા વળ્યા ઋષિરાય, નાહ્યા સંતદાસજી તે માંય; / વ્યાપી શીત ને ઠર્યું શરીર, લાવ્યા ઉપાડી જ્યાં નરવીર. = "… Santdas bathed in it; the cold took hold and the body froze; they carried him to where Nar-Narayan was."
+  * ઝાલ્યા તસ્કર કરીને તેણે, અતિ પ્રહાર કરી બાંધ્યા એણે; / હેરુ જાણી દિયે દુઃખ બહુ, કરે મારવા મનસૂબો સહુ. = "They seized him as a thief, beat him hard and bound him, taking him for a spy …"
+* **J3** [Nishkulanand, Hari Smruti](https://archive.org/details/000-01_202605) 7.12–15; written c.1828–32; P4, how the author knew is not stated. Santdas went to bathe, dived and came up beside Nar-Narayan. He stayed a month and a half and brought back all the news. Sent again, he crossed the mountains. No place is named for the dive; the lake at Bhuj is only in the modern gloss.
+  * દીધી જળમાં ડૂબકી દાસે = "The servant took a dip in the water."
+* **J4** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) 89.9–12 (p. 358); written c.1870; P5, repeats another work. J3 almost word for word in another metre. No place is named.
+  * દીધી જળમાં ડૂબકી દાસે, નીસર્યા નરનારાયણ પાસે = "The servant took a dip in the water; he came out beside Nar-Narayan."
+* **J5** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 380 (p. 360); written VS 1941 (1885); P4, narrator says what people said and did. Bhuj, the Hamir tank, with senior monks and followers. After a long bathe all come out and dress. The monks: 'Santdas has not come out yet.' He: 'Santdas has reached Badrikashram, and from there he is coming back to Jetalpur.'
+  * સંતદાસજી તો બદરિકાશ્રમમાં પહોંચ્યા = "Santdas has reached Badrikashram."
+* **J6** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 10 (p. 123); written second generation (monk from VS 1890); P6, how the author knew is not stated. The same place: the west side of the lake, by a banyan. Swaminarayan dresses and goes back to the town. Told there that Santdas has not come up: 'He has reached Badrikashram, so nobody is to go and search.' Nothing on his return at this place.
+  * માટે કોઈ ખોળવા જાશો નહીં = "so none of you shall go to search"
+* **J7** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 10 (p. 82); written second generation (monk from VS 1890); P6, repeats another work. As J6, in the Bhuj edition.
+* **J8** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1, vishram 13 (pp. 169–171); written VS 1936 (1880); P4, narrator says what people said and did. Monks bathing at Jetalpur see a naked ascetic come out of the tank. He asks for Ramgalolaji. Anand Swami recognises him: 'he went to Badrikashram long ago'. They go to Kariyana. He stays three days and leaves by Methan. At Kadi he goes to bathe in the tank north of the village, dives 'and did not come out again; just so he went to Badrikashram'.
+  * ડૂબકી મારી તે પાછા નીકળ્યા નહીં = "He dived and did not come out again."
+  * સંતદાસજીને દિગંબર વેશે જળમાંથી નીકળતા દેખ્યા = "They saw Santdas coming out of the water, naked."
+* **J9** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 169 (p. 346); written about 1877–83; P3, narrator says what people said and did. The return to Jetalpur, told to Muktanand in the presence of Adbhutanand, who was there: he came from Badrikashram 'clad in the directions' and asked for Muktanand by his old name. They clothed, washed and fed him. No water.
+  * બદરિકાશ્રમમાંથી દિશાઓરૂપી જેને વસ્ત્ર છે એવા થકા અહીં આવીને = "coming here from Badrikashram with the directions for his clothes"
+* **J10** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S. 1868 (pp. 132–133); written before c.1883; P4, crowd only. Santdas is brought from Dabhan to Kariyana by Swarupanand and others. He does not know his own body. Surekhachar asks why he keeps going to Badrikashram. 'This form of Shriji takes me there; what am I to do?' He leaves, reaches the far bank of the river, and is called back by a sign because Jiva Khachar has missed him.
+  * તે નદીને સામે કાંઠે ગયા = "He went to the other bank of the river."
+* **J11** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.34.13–21 (vol. 5, p. 753); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. He stayed through Shravan. 'Twice he went to Badrikashram and came back. The third time he went from Kariyana and did not return.' All go to see him off in the rain. The river is in flood; he drops into it and crosses like an arrow, 'walking in the water as on land'. He walks north, and they watch until he is out of sight.
+  * ત્રીજી વાર કરિયાણાથી ગયા, તે પાછા ન આવ્યા = "The third time he went from Kariyana; he did not come back."
+* **J12** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1 (p. 132); written VS 1936 (1880); P4, crowd only. Manavadar, where Swaminarayan and Santdas stayed for two months: they went daily to bathe in a well, 'staying under for a long time before coming out'.
+  * ઝાઝીવાર ડૂબકી મારીને નીસરતા = "They used to dive for a long while and come out."
+
+**Who depends on whom:** For the absences and the visits several lines of telling agree. For the dive there are at most two: Nishkulanand (no place, no witness) and whoever stands behind the stories of Bhuj and Kadi.
+
+* J3 and J4: copied or same author. The same half-lines.
+* J1 and J2: independent. Same author.
+* J5 and J6: probably connected. Same lake, the same exchange between monks and master. J5 adds the return, J6 the ban on searching.
+* J3 and J5: connection unknown. J3 has the dive but no place.
+* J8 and J9: probably connected. The same arrival at Jetalpur and the same question for Muktanand by his nickname. The tank is only in J8.
+* J10 and J11: connection unknown. The same visit and river; the flood and the walking on it are only in J11.
+* J8 and J11: connection unknown. They contradict each other on how he left for the last time.
+
+**How the versions differ**
+
+How he left Gujarat, by work:
+
+| Work | Written | Way out |
+|---|---|---|
+| BC 62 | 1830 | takes the road to the Himalaya at a sign |
+| BC 129 | 1830 | to Daluji by flight with closed eyes; to Badrikashram over the mountains |
+| HS 7 | by Nishkulanand too | first time by a dive, second time over the mountains |
+| BH | before 1883 | leaves Kariyana on foot, across the river |
+| HCS 14.34 | from 1858 on | leaves Kariyana across the river in flood, walks north until out of sight; does not return |
+| VC | 1880 | dives at Kadi on the way from Kariyana; does not come up |
+| NG | 1885 | dives at Bhuj; "is coming back to Jetalpur" |
+| PL, KL | second half of the century | dives at Bhuj; nobody may search |
+
+So one author has both kinds of journey, and the last departure is told in two ways that exclude each other. Whoever saw him walk north out of sight in Kathiawar did not see him go under at Kadi.
+
+**Date and place:** Bhuj, Hamirsar lake: a large tank beside the walled town, shallow for part of the year. Kariyana in Kathiawar, on a river that floods in the monsoon; the visit is put before Janmashtami of Samvat 1868 (BC, BH) and through Shravan (HCS), so August 1811, if the year is counted from Ashadh as Bhumanand does. Badrinath lies about 1,280 km from Bhuj and 1,090 km from Kadi in a straight line, on a pilgrim road travelled every summer; from Gujarat the round trip on foot took the better part of a year. For Lake Manasarovar, beyond the passes in Tibet, a pilgrim traffic existed as well.
+
+**People:** Santdas (traveller; sceptical: not stated; own account: words quoted only; the books of travel are other men's); Anand Swami (recognised him at Jetalpur; sceptical: not stated; own account: none); Adbhutanand (present at Jetalpur in J9; sceptical: not stated; own account: only through a writer of about 1877–83); Surekhachar and Jiva Khachar (questioned him or met him at Kariyana; sceptical: not stated; own account: none)
+
+**Outside traces**
+
+* Expected: Someone who saw him in the north. Looked in: Any work. Result (searched and absent): None. All that is known of the north comes from his own mouth.
+* Expected: The dates of a dive and of an arrival in the north. Looked in: Any work. Result (searched and absent): No work gives either.
+* Expected: A search or a body at Bhuj or Kadi. Looked in: J5 to J8. Result (informative silence): J6 says that a search was forbidden. J8 says nothing of one.
+* Expected: Pilgrim registers of Badrinath. Looked in: Family priests at Badrinath and Devprayag. Result (inaccessible archive): Such registers exist and go back to this period; monks without family would seldom be in them.
+
+**Competing explanations**
+
+* **He walked, as pilgrims do** (positively supported). Predicts: Months of absence; talk of cold, hunger, robbers and holy lakes; a naked man at the end of it. For: BC 129 has the snow bath, the month and a half, the arrest as a spy; the absences are long; a traffic of pilgrims existed. Against: The texts say that nobody can go there in the body. Left open: nothing.
+* **He swam under water and slipped away** (plausible). Predicts: A practised diver who does not care for company; bystanders busy with their own bathing; nobody searches. For: He and Swaminarayan practised long dives (J12); he was given to leaving at a sign; in J5 the others notice only after dressing. Against: No text hints at it. Left open: nothing.
+* **He drowned** (open for the last departure). Predicts: A man who does not notice his own body goes under; no search; no later sighting. For: BH and PL say that he had no awareness of his body; J6 forbids the search; J8 and J11 say that he was never seen again. Against: PL and NG have him alive after Bhuj. For Kadi nothing speaks against it but the better story of the walk north (J11). Left open: How he died: no work says.
+* **He passed from one water to the other** (asserted). Predicts: Someone who sees him come out at the other end at the same hour. For: The words of J3 to J8. Against: No such person exists in any text. Left open: nothing.
+
+**Strongest case for:** Nishkulanand, who lived among the monks concerned and wrote in 1830, says flatly that Santdas went in his own body. Men who had known him met him again when he came back, naked and unaware of himself. The stories of his travels are full of things that did not flatter anybody: he nearly froze, and he was beaten as a thief.
+
+**Strongest case against:** Those very details describe a walk. The only witness to the north is the traveller. The dive wanders from one tank to another, and when the monks missed him they were told not to look.
+
+**Six conditions:** 1 occurrence: *pass* (That he travelled, returned and was met is told by several lines); 2 critical observation: *fail* (Nobody watched both ends); 3 observer: *fail* (The traveller himself is the only source for the north); 4 timing and provenance: *undetermined* (Nishkulanand wrote about twenty years after, without dates; the places come later still); 5 alternatives: *fail* (A pilgrim's walk fits, and so does an unnoticed exit from a lake); 6 principle: *pass* (Going from one lake to another without the way between would break the principle).
+
+**Would raise it:** A letter from the north, or a dated meeting there within days of his being seen in Gujarat.
+
+**Would lower it:** A text that tells of his death or of a body found.
+
+**Still open:** When and where Santdas died; the talks of Aksharanand and the songs of Muktanand (being read); Shatanand's own account of him.
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
@@ -2362,8 +2553,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | established fact | 7 |
 | probable event | 14 |
 | unexplained observation | 4 |
-| uncertain report | 16 |
-| contradicted | 3 |
+| uncertain report | 18 |
+| contradicted | 4 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -2386,6 +2577,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 |---|---|---|---|---|
 | C08 | Numbers of people around him fell into deep trances in the first years after 1802, some publicly. | **probable event** | D01, D02, D07, D19; SS 24 (1818 or 1819); EXT001, EXT018, EXT020 | The best-supported extraordinary element of the whole record. |
 | C09 | Ladkibai entered a trance and cried out that she was burning. | **probable event** | D03; Vachanamrut Gadhada I-25 | He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed. |
+| C47 | He offered the ruler of Gondal a trance of any length in a nailed chest, and the ruler let it drop. | **uncertain report** | D28; BY talk 42 | One memoir; the author does not say that he was present. It is the only sealed test offered in the corpus, and it did not take place. |
 | C10 | A trance could be induced at his look or word. | **probable event** | D01, D19 | Consistent with suggestion and expectation; also reported of others (EXT018, comparators). |
 | C11 | Some people in trance were examined and no pulse could be felt. | **probable event** | D01, D19; NG pp. 74-75 | At least eight works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner's own statement. |
 | C12 | In those people the circulation had stopped. | **unexplained observation** | D01, D19 | Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described. |
@@ -2414,6 +2606,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C30 | Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came. | **uncertain report** | D26; VC part 1 p. 338; HCS 16.28-29 | A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house. |
 | C31 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
 | C46 | He foretold the earthquake of 1819, stopped it by a word, or set earthquakes off by striking the ground. | **uncertain report** | D27; GP story 5; HCS 19.26; RJ talk 11; AV talk 41 | Each version is in one line of telling and they exclude each other. The two plainest accounts have none of it. An outsider wrote in January 1820 that men of all sects were claiming to have foretold it. |
+| C48 | Santdas lived for six months in trance under stacked fodder at Tera. | **contradicted** | D28; PL ch. 56 against BH pp. 98-101 | Inserted into a passage that follows an older account without it; six months do not fit before the rite at Dabhan. |
+| C49 | Santdas dived into a lake and came up at Badrikashram. | **uncertain report** | D29; HS 7.12, HC 89, NG 380, PL ch. 10, VC part 1 | No one saw both ends. The place of the dive differs between the books; the fullest account describes a journey on foot. |
 | C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
 | C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
 | C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
@@ -2719,6 +2913,24 @@ Direction: where the memoir says "I" and "me", PL says "Atmanand Swami". The mem
 | blind scholar: "this is not a man" | 137 | 314 | none |
 
 Both printings of Achyutdas's book have the sentence on Indra (PL scan p. 296, KL scan p. 203, both seen on the page image), and the chapter summary at the end of chapter 36 names it (PL p. 302). So it is not a modern editor's.
+
+#### A second source of the same author: Bhumanand's year-book (BH)
+
+Achyutdas also follows Bhumanand's account by years. The two books share 2,416 runs of six consecutive words (control: 0). On the journey through Kutch before the rite of Dabhan the shared text runs on both sides of the added story. Found with `code/copy_additions.py`; every line of this table was then checked by reading both books, because the program can skip over a passage that both have (it reported Machhiyav as an addition; Bhumanand has it).
+
+| scene | Bhumanand (scan page) | Achyutdas (scan page) | change |
+|---|---|---|---|
+| brackish water sweet in the Rann | 73 | 243–244 | thirst given to Lalji as well; "the streams of Ganga and Jamuna mix here" |
+| after the crossing | 73: arrives at Vandhiya | 244 | **added:** the dead teacher Ramanand meets them in a divine body; two women fall into trance at sight of him; two children say "the one in front is God" |
+| Tera, in Kutch | 100: "stayed there a few days and went back to Bhuj" | 418–420 | **added:** Santdas six months in trance under the fodder (D28) |
+| women at Adhoi | 101 | 422–423 | **added:** they may not travel to Dabhan and are promised that they will see him at home in the clothes he wears there |
+| riders from Adhoi | 101: five hundred | 422: five | smaller, perhaps a slip |
+| a maund of sweets eaten at Halvad | 101 | 423 | none that matters |
+| Ebhal Khachar's death: aerial cars in the sky | 158 | 507 | none |
+| Dajibhai's death at Machhiyav: thousands see him come with aerial cars | 158 | 507 | none |
+| Brahmanand kept alive | 176: the monks give him years of their own lives | 510 | shorter: "give him life, then he will stay" |
+
+So this author added wonders at least four times to texts that he otherwise copied (Kalatalav, and the three in bold). He may have had other informants for them: he came from Dhufi, near Tera, and had met Santdas as a boy. He also passed on the wonders of his sources unchanged, and left one of them weaker. This table comes from the closely matching stretches only. A full count has to wait until the *Purushottam Lila* has been read from end to end.
 
 #### What it shows, and what it does not
 

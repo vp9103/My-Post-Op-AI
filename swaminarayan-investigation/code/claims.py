@@ -14,6 +14,7 @@ R=[
 ('Trance (samadhi)',[
 ('Numbers of people around him fell into deep trances in the first years after 1802, some publicly.',PE,'D01, D02, D07, D19; SS 24 (1818 or 1819); EXT001, EXT018, EXT020','The best-supported extraordinary element of the whole record.'),
 ('Ladkibai entered a trance and cried out that she was burning.',PE,'D03; Vachanamrut Gadhada I-25','He himself speaks of it in a dated discourse. Nothing physically anomalous is claimed.'),
+('He offered the ruler of Gondal a trance of any length in a nailed chest, and the ruler let it drop.',UR,'D28; BY talk 42','One memoir; the author does not say that he was present. It is the only sealed test offered in the corpus, and it did not take place.','C47'),
 ('A trance could be induced at his look or word.',PE,'D01, D19','Consistent with suggestion and expectation; also reported of others (EXT018, comparators).'),
 ('Some people in trance were examined and no pulse could be felt.',PE,'D01, D19; NG pp. 74-75','At least eight works tell of it. One names the examiner, the physician Ramchandra; none preserves an examiner\'s own statement.'),
 ('In those people the circulation had stopped.',UO,'D01, D19','Not shown. In recorded samadhi an examiner has felt no pulse while the heart beat normally (Dutt 2025). The reports remain unexplained as described.'),
@@ -38,6 +39,8 @@ R=[
 ('Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came.',UR,'D26; VC part 1 p. 338; HCS 16.28-29','A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house.'),
 ('It rained at Kalatalav after he had said that it would if he left Tera.',PE,'D25; BY talk 58','First-person, by the monk beside him. He was watching the sky; no date or season is given.'),
 ('He foretold the earthquake of 1819, stopped it by a word, or set earthquakes off by striking the ground.',UR,'D27; GP story 5; HCS 19.26; RJ talk 11; AV talk 41','Each version is in one line of telling and they exclude each other. The two plainest accounts have none of it. An outsider wrote in January 1820 that men of all sects were claiming to have foretold it.','C46'),
+('Santdas lived for six months in trance under stacked fodder at Tera.',CO,'D28; PL ch. 56 against BH pp. 98-101','Inserted into a passage that follows an older account without it; six months do not fit before the rite at Dabhan.','C48'),
+('Santdas dived into a lake and came up at Badrikashram.',UR,'D29; HS 7.12, HC 89, NG 380, PL ch. 10, VC part 1','No one saw both ends. The place of the dive differs between the books; the fullest account describes a journey on foot.','C49'),
 ('The god Indra came in person at Kalatalav and bowed to him.',CO,'D25; PL ch. 36 against BY talk 58','Added in a copy of an eyewitness account that does not have it.'),
 ('Umaiyabai\'s promise brought rain to Vadodara.',UR,'D13','Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain).'),
 ('Food multiplied at feasts.',UR,'reports typed food-multiplication','No quantity before and after is recorded by anyone present.')]),

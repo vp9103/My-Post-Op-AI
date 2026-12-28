@@ -1,0 +1,79 @@
+id: D29
+slug: santdas-and-badrikashram
+title: "Santdas dives, vanishes and comes back from Badrikashram"
+priority: "Expansion beyond §7: a man goes under water before company and is said to come up in the Himalaya"
+occasion_status: "probable event (long absences in the north, a return to Jetalpur and a visit to Kariyana)"
+anomaly_status: uncertain report
+summary: |
+  Santdas was the most famous trance subject among the monks (D02). Nishkulanand (1830) says that he went beyond the Himalaya in his own body and came back twice, "and no one else can go there". Several books make the journey itself a wonder. He closes his eyes and flies. Or he dives into a pond and comes up beside the god Nar-Narayan.
+
+  The oldest accounts hold together well on one plain point: he went away northwards, was gone for months, came back and told of holy places. A naked ascetic turned up at the Jetalpur tank and was recognised by a man who had known him. He visited Swaminarayan at Kariyana in the monsoon of Samvat 1868 (probably 1811) and left again on foot across the river. The *Haricharitramrut Sagar* adds that he did not come back from this third journey.
+
+  The dive is less steady. Three books put it in three places: the Hamirsar lake at Bhuj, a tank at Kadi, or no place at all. In one the monks say that he has not come up, and Swaminarayan says that he has gone to Badrikashram and forbids them to search. Nobody in any version sees him come up elsewhere at a time that can be compared. A man who dives and is not looked for may have swum out of sight, or drowned. That he appears alive in later scenes of the same book speaks against drowning at Bhuj. Of his end nothing is known.
+claim: "He dived into a lake in Gujarat or Kutch and surfaced in the Himalaya, some 1,100 to 1,300 km away; he crossed snow passes and a river that turns things to stone by closing his eyes."
+principle: "Continuity of motion: a body passes through the places between. For the winter journeys, the limits of a naked body in the cold."
+attestations:
+- {ref: J1, work: BC, loc: "62.27–30", prox: P4, basis: crowd, says: "Kariyana. Santdas has gone beyond the Himalaya in his own body and come back, twice, as he pleases. Asked for news, he tells everything. Swaminarayan first says: stay in the fellowship; then he makes a sign, and the monk takes the road to the Himalaya.", q: ["@BC 62.28", "@BC 62.30"], tr: ["In his own body he goes beyond the Himalaya; he has gone and come two times. He comes and goes by his own wish; nobody else can go.", "Having said this he made a sign; the monk took the road to the Himalaya."]}
+- {ref: J2, work: BC, loc: "129.5–57", prox: P4, basis: attrib, says: "The long version. First to Daluji in a far land: he closes his eyes, his body flies up 'as if it had wings', and in a moment he is there; he stays six months. Then to Badrikashram: over the mountains to the river of stones; four seers tell him to shut his eyes and he is across. He bathes in Manasarovar against advice, goes stiff with cold, is carried back and warmed. He stays about a month and a half. On the way home he is tied up and beaten as a spy.", q: ["@BC 129.10", "@BC 129.48", "@BC 129.56"], tr: ["He made the wish and shut his eyes; the body flew up as if wings had come to it.", "… Santdas bathed in it; the cold took hold and the body froze; they carried him to where Nar-Narayan was.", "They seized him as a thief, beat him hard and bound him, taking him for a spy …"]}
+- {ref: J3, work: HS, loc: "7.12–15", unchecked: "a line break and the refrain mark stand inside the half-line; read by the coder", prox: P4, basis: unknown, says: "Santdas went to bathe, dived and came up beside Nar-Narayan. He stayed a month and a half and brought back all the news. Sent again, he crossed the mountains. No place is named for the dive; the lake at Bhuj is only in the modern gloss.", q: "દીધી જળમાં ડૂબકી દાસે", tr: "The servant took a dip in the water."}
+- {ref: J4, work: HC, loc: "89.9–12", page: "p. 358", prox: P5, basis: repeat, says: "J3 almost word for word in another metre. No place is named.", q: "દીધી જળમાં ડૂબકી દાસે, નીસર્યા નરનારાયણ પાસે", tr: "The servant took a dip in the water; he came out beside Nar-Narayan."}
+- {ref: J5, work: NG, loc: "talk 380", page: "p. 360", prox: P4, basis: attrib, says: "Bhuj, the Hamir tank, with senior monks and followers. After a long bathe all come out and dress. The monks: 'Santdas has not come out yet.' He: 'Santdas has reached Badrikashram, and from there he is coming back to Jetalpur.'", q: "સંતદાસજી તો બદરિકાશ્રમમાં પહોંચ્યા", tr: "Santdas has reached Badrikashram."}
+- {ref: J6, work: PL, loc: "ch. 10", page: "p. 123", prox: P6, basis: unknown, says: "The same place: the west side of the lake, by a banyan. Swaminarayan dresses and goes back to the town. Told there that Santdas has not come up: 'He has reached Badrikashram, so nobody is to go and search.' Nothing on his return at this place.", q: "માટે કોઈ ખોળવા જાશો નહીં", tr: "so none of you shall go to search"}
+- {ref: J7, work: KL, loc: "ch. 10", page: "p. 82", unchecked: "damaged text layer; read against J6", prox: P6, basis: repeat, says: "As J6, in the Bhuj edition."}
+- {ref: J8, work: VC, loc: "part 1, vishram 13", page: "pp. 169–171", prox: P4, basis: attrib, says: "Monks bathing at Jetalpur see a naked ascetic come out of the tank. He asks for Ramgalolaji. Anand Swami recognises him: 'he went to Badrikashram long ago'. They go to Kariyana. He stays three days and leaves by Methan. At Kadi he goes to bathe in the tank north of the village, dives 'and did not come out again; just so he went to Badrikashram'.", q: ["ડૂબકી મારી તે પાછા નીકળ્યા નહીં", "સંતદાસજીને દિગંબર વેશે જળમાંથી નીકળતા દેખ્યા"], tr: ["He dived and did not come out again.", "They saw Santdas coming out of the water, naked."]}
+- {ref: J9, work: AV, loc: "talk 169", page: "p. 346", prox: P3, basis: attrib, says: "The return to Jetalpur, told to Muktanand in the presence of Adbhutanand, who was there: he came from Badrikashram 'clad in the directions' and asked for Muktanand by his old name. They clothed, washed and fed him. No water.", q: "બદરિકાશ્રમમાંથી દિશાઓરૂપી જેને વસ્ત્ર છે એવા થકા અહીં આવીને", tr: "coming here from Badrikashram with the directions for his clothes"}
+- {ref: J10, work: BH, loc: "S. 1868", page: "pp. 132–133", prox: P4, basis: crowd, says: "Santdas is brought from Dabhan to Kariyana by Swarupanand and others. He does not know his own body. Surekhachar asks why he keeps going to Badrikashram. 'This form of Shriji takes me there; what am I to do?' He leaves, reaches the far bank of the river, and is called back by a sign because Jiva Khachar has missed him.", q: "તે નદીને સામે કાંઠે ગયા", tr: "He went to the other bank of the river."}
+- {ref: J11, work: HCS, loc: "14.34.13–21", page: "vol. 5, p. 753", prox: P4, basis: crowd, says: "He stayed through Shravan. 'Twice he went to Badrikashram and came back. The third time he went from Kariyana and did not return.' All go to see him off in the rain. The river is in flood; he drops into it and crosses like an arrow, 'walking in the water as on land'. He walks north, and they watch until he is out of sight.", q: "ત્રીજી વાર કરિયાણાથી ગયા, તે પાછા ન આવ્યા", tr: "The third time he went from Kariyana; he did not come back."}
+- {ref: J12, work: VC, loc: "part 1", page: "p. 132", prox: P4, basis: crowd, says: "Manavadar, where Swaminarayan and Santdas stayed for two months: they went daily to bathe in a well, 'staying under for a long time before coming out'.", q: "ઝાઝીવાર ડૂબકી મારીને નીસરતા", tr: "They used to dive for a long while and come out."}
+edges:
+- {from: J3, to: J4, state: D, why: "The same half-lines."}
+- {from: J1, to: J2, state: I, why: "Same author."}
+- {from: J5, to: J6, state: PD, why: "Same lake, the same exchange between monks and master. J5 adds the return, J6 the ban on searching."}
+- {from: J3, to: J5, state: U, why: "J3 has the dive but no place."}
+- {from: J8, to: J9, state: PD, why: "The same arrival at Jetalpur and the same question for Muktanand by his nickname. The tank is only in J8."}
+- {from: J10, to: J11, state: U, why: "The same visit and river; the flood and the walking on it are only in J11."}
+- {from: J8, to: J11, state: U, why: "They contradict each other on how he left for the last time."}
+variants: |
+  How he left Gujarat, by work:
+
+  | Work | Written | Way out |
+  |---|---|---|
+  | BC 62 | 1830 | takes the road to the Himalaya at a sign |
+  | BC 129 | 1830 | to Daluji by flight with closed eyes; to Badrikashram over the mountains |
+  | HS 7 | by Nishkulanand too | first time by a dive, second time over the mountains |
+  | BH | before 1883 | leaves Kariyana on foot, across the river |
+  | HCS 14.34 | from 1858 on | leaves Kariyana across the river in flood, walks north until out of sight; does not return |
+  | VC | 1880 | dives at Kadi on the way from Kariyana; does not come up |
+  | NG | 1885 | dives at Bhuj; "is coming back to Jetalpur" |
+  | PL, KL | second half of the century | dives at Bhuj; nobody may search |
+
+  So one author has both kinds of journey, and the last departure is told in two ways that exclude each other. Whoever saw him walk north out of sight in Kathiawar did not see him go under at Kadi.
+setting: "Bhuj, Hamirsar lake: a large tank beside the walled town, shallow for part of the year. Kariyana in Kathiawar, on a river that floods in the monsoon; the visit is put before Janmashtami of Samvat 1868 (BC, BH) and through Shravan (HCS), so August 1811, if the year is counted from Ashadh as Bhumanand does. Badrinath lies about 1,280 km from Bhuj and 1,090 km from Kadi in a straight line, on a pilgrim road travelled every summer; from Gujarat the round trip on foot took the better part of a year. For Lake Manasarovar, beyond the passes in Tibet, a pilgrim traffic existed as well."
+people:
+- {name: Santdas, role: traveller, affiliation: monk, own: "words quoted only; the books of travel are other men's"}
+- {name: "Anand Swami", role: "recognised him at Jetalpur", affiliation: monk, own: "none"}
+- {name: Adbhutanand, role: "present at Jetalpur in J9", affiliation: monk, own: "only through a writer of about 1877–83"}
+- {name: "Surekhachar and Jiva Khachar", role: "questioned him or met him at Kariyana", affiliation: "followers, Kathi chiefs", own: "none"}
+dependence_note: "For the absences and the visits several lines of telling agree. For the dive there are at most two: Nishkulanand (no place, no witness) and whoever stands behind the stories of Bhuj and Kadi."
+traces:
+- {expect: "Someone who saw him in the north", where: "Any work", type: searched and absent, found: "None. All that is known of the north comes from his own mouth."}
+- {expect: "The dates of a dive and of an arrival in the north", where: "Any work", type: searched and absent, found: "No work gives either."}
+- {expect: "A search or a body at Bhuj or Kadi", where: "J5 to J8", type: "informative silence", found: "J6 says that a search was forbidden. J8 says nothing of one."}
+- {expect: "Pilgrim registers of Badrinath", where: "Family priests at Badrinath and Devprayag", type: inaccessible archive, found: "Such registers exist and go back to this period; monks without family would seldom be in them."}
+alternatives:
+- {name: "He walked, as pilgrims do", predicts: "Months of absence; talk of cold, hunger, robbers and holy lakes; a naked man at the end of it", supports: "BC 129 has the snow bath, the month and a half, the arrest as a spy; the absences are long; a traffic of pilgrims existed", against: "The texts say that nobody can go there in the body", left: "", standing: positively supported}
+- {name: "He swam under water and slipped away", predicts: "A practised diver who does not care for company; bystanders busy with their own bathing; nobody searches", supports: "He and Swaminarayan practised long dives (J12); he was given to leaving at a sign; in J5 the others notice only after dressing", against: "No text hints at it", left: "", standing: plausible}
+- {name: "He drowned", predicts: "A man who does not notice his own body goes under; no search; no later sighting", supports: "BH and PL say that he had no awareness of his body; J6 forbids the search; J8 and J11 say that he was never seen again", against: "PL and NG have him alive after Bhuj. For Kadi nothing speaks against it but the better story of the walk north (J11)", left: "How he died: no work says", standing: "open for the last departure"}
+- {name: "He passed from one water to the other", predicts: "Someone who sees him come out at the other end at the same hour", supports: "The words of J3 to J8", against: "No such person exists in any text", left: "", standing: asserted}
+affirmative: "Nishkulanand, who lived among the monks concerned and wrote in 1830, says flatly that Santdas went in his own body. Men who had known him met him again when he came back, naked and unaware of himself. The stories of his travels are full of things that did not flatter anybody: he nearly froze, and he was beaten as a thief."
+sceptical: "Those very details describe a walk. The only witness to the north is the traveller. The dive wanders from one tank to another, and when the monks missed him they were told not to look."
+gates:
+  1: [pass, "That he travelled, returned and was met is told by several lines."]
+  2: [fail, "Nobody watched both ends."]
+  3: [fail, "The traveller himself is the only source for the north."]
+  4: [undetermined, "Nishkulanand wrote about twenty years after, without dates; the places come later still."]
+  5: [fail, "A pilgrim's walk fits, and so does an unnoticed exit from a lake."]
+  6: [pass, "Going from one lake to another without the way between would break the principle."]
+raise: "A letter from the north, or a dated meeting there within days of his being seen in Gujarat."
+lower: "A text that tells of his death or of a body found."
+open: "When and where Santdas died; the talks of Aksharanand and the songs of Muktanand (being read); Shatanand's own account of him."

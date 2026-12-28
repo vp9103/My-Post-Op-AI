@@ -1,0 +1,16 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"T1" [label="T1\nAchyutdas, Purushottam Lila ch. 56\nsecond generation (monk from VS 1890)"];
+"T2" [label="T2\nAchyutdas, Kutch Lila (another edition of the Purushottam Lila) ch. 56\nsecond generation (monk from VS 1890)"];
+"T3" [label="T3\nAchyutdas, Kutch Lila (another edition of the Purushottam Lila) modern appendix on holy places\nsecond generation (monk from VS 1890)"];
+"T4" [label="T4\nBhumanand, Harililamrut (prose) S. 1866\nbefore c.1883"];
+"T5" [label="T5\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 42\nafter June 1830, before 1858"];
+"T6" [label="T6\nDharmakhyan 105\nfinished Aug 1828 or Aug 1829"];
+"T7" [label="T7\nBhumanand, Harililamrut (prose) S. 1868\nbefore c.1883"];
+"T8" [label="T8\nAchyutdas, Purushottam Lila ch. 10\nsecond generation (monk from VS 1890)"];
+"T9" [label="T9\nHaricharitramrut Sagar 3.22.58; 3.31.27\nVS 1914–c.1927 (1858–c.1870)"];
+"T4" -> "T1" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"T1" -> "T2" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"T1" -> "T3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"T6" -> "T9" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

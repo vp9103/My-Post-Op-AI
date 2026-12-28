@@ -38,6 +38,24 @@ Direction: where the memoir says "I" and "me", PL says "Atmanand Swami". The mem
 
 Both printings of Achyutdas's book have the sentence on Indra (PL scan p. 296, KL scan p. 203, both seen on the page image), and the chapter summary at the end of chapter 36 names it (PL p. 302). So it is not a modern editor's.
 
+## A second source of the same author: Bhumanand's year-book (BH)
+
+Achyutdas also follows Bhumanand's account by years. The two books share 2,416 runs of six consecutive words (control: 0). On the journey through Kutch before the rite of Dabhan the shared text runs on both sides of the added story. Found with `code/copy_additions.py`; every line of this table was then checked by reading both books, because the program can skip over a passage that both have (it reported Machhiyav as an addition; Bhumanand has it).
+
+| scene | Bhumanand (scan page) | Achyutdas (scan page) | change |
+|---|---|---|---|
+| brackish water sweet in the Rann | 73 | 243–244 | thirst given to Lalji as well; "the streams of Ganga and Jamuna mix here" |
+| after the crossing | 73: arrives at Vandhiya | 244 | **added:** the dead teacher Ramanand meets them in a divine body; two women fall into trance at sight of him; two children say "the one in front is God" |
+| Tera, in Kutch | 100: "stayed there a few days and went back to Bhuj" | 418–420 | **added:** Santdas six months in trance under the fodder (D28) |
+| women at Adhoi | 101 | 422–423 | **added:** they may not travel to Dabhan and are promised that they will see him at home in the clothes he wears there |
+| riders from Adhoi | 101: five hundred | 422: five | smaller, perhaps a slip |
+| a maund of sweets eaten at Halvad | 101 | 423 | none that matters |
+| Ebhal Khachar's death: aerial cars in the sky | 158 | 507 | none |
+| Dajibhai's death at Machhiyav: thousands see him come with aerial cars | 158 | 507 | none |
+| Brahmanand kept alive | 176: the monks give him years of their own lives | 510 | shorter: "give him life, then he will stay" |
+
+So this author added wonders at least four times to texts that he otherwise copied (Kalatalav, and the three in bold). He may have had other informants for them: he came from Dhufi, near Tera, and had met Santdas as a boy. He also passed on the wonders of his sources unchanged, and left one of them weaker. This table comes from the closely matching stretches only. A full count has to wait until the *Purushottam Lila* has been read from end to end.
+
 ## What it shows, and what it does not
 
 - A wonder of the strongest kind can enter an honest eyewitness account in one act of copying.

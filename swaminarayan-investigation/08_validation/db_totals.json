@@ -21,12 +21,12 @@
  "generic_claims": 698,
  "external_records": 78,
  "comparators": 35,
- "case_attestations": 206,
- "source_dependencies": 122,
- "case_people": 95,
- "case_traces": 74,
- "case_alternatives": 110,
- "adjudications": 27,
+ "case_attestations": 227,
+ "source_dependencies": 133,
+ "case_people": 103,
+ "case_traces": 82,
+ "case_alternatives": 118,
+ "adjudications": 29,
  "science_sources": 141,
  "events_permissive": 2322
 }
