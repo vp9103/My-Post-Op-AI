@@ -103,3 +103,10 @@
 - One converted date was a month late (ERR34). The other seven records with both a full Samvat date and a converted one were compared and stand.
 - Muktanand's Uddhavgita and Satigita were read in full by a smaller model (245 stanzas and songs, work code MK). They hold no report of anything extraordinary and nothing about his change of mind.
 - Readers are at work on the Purushottam Lila and on the talks of Aksharanand.
+
+### 19:30-20:05 UTC
+
+- New case D34, the death of the Nawab of Junagadh. Two outside records give the day, 26 February 1811 (EXT056, EXT057; both read on the page image). Two itineraries put Swaminarayan at Kariyana before and at Holi of that year.
+- The first draft said that nobody who was in the room stands behind any version. That was wrong: by its editors' account Ramji's book goes back to Mulji Sheth, who is named as present. The draft was corrected before it was entered, and the point was then tested: the Haricharitramrut Sagar has Mulji Sheth in his service in just those weeks.
+- Mulji Sheth's own book is said to survive in part. It was not found online (G24, W066).
+- The readers have finished the Purushottam Lila (802 pages) and the talks of Aksharanand (1,034 pages). Their records are being checked and paired.

@@ -1,5 +1,5 @@
 {
- "works": 65,
+ "works": 66,
  "work_codes": 35,
  "excluded_reports": 176,
  "repositories": 57,
@@ -19,14 +19,14 @@
  "places": 333,
  "notes": 6430,
  "generic_claims": 698,
- "external_records": 81,
+ "external_records": 83,
  "comparators": 35,
- "case_attestations": 291,
- "source_dependencies": 159,
- "case_people": 129,
- "case_traces": 104,
- "case_alternatives": 137,
- "adjudications": 33,
+ "case_attestations": 300,
+ "source_dependencies": 164,
+ "case_people": 133,
+ "case_traces": 110,
+ "case_alternatives": 141,
+ "adjudications": 34,
  "science_sources": 144,
  "events_permissive": 2322
 }

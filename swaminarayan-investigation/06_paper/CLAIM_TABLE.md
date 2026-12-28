@@ -4,10 +4,10 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 | Status | Claims |
 |---|---|
-| established fact | 7 |
-| probable event | 16 |
+| established fact | 8 |
+| probable event | 17 |
 | unexplained observation | 4 |
-| uncertain report | 24 |
+| uncertain report | 25 |
 | contradicted | 6 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -83,6 +83,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C37 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
 | C57 | Before the famine of 1812-13 he urged followers in several places to store grain. | **probable event** | D33; BH pp. 146 and 149, HCS 14.38 and 14.46, LC ch. 34, RJ talk 137, NG talks 54, 382 and 479, VC part 1 pp. 265 and 270, AK talk 93, GP 4 and 213 | Eight books with different places and people. The letters that two of them mention have not been found. |
 | C58 | He knew of that famine by means other than the signs open to all. | **uncertain report** | D33; EXT053, EXT054, EXT055 | Scanty rain, refugees, locusts and a comet came first. In one book he gives the comet as the rule and says that it can fail. |
+| C60 | Hamid Khan, Nawab of Junagadh, died on 26 February 1811. | **established fact** | EXT056 (dispatch of 9 March 1811), EXT057 (Tarikh-i-Sorath) | The Indian date in the one gives the same day as the other. |
+| C61 | Swaminarayan was at Kariyana about that day and spoke there of the nawab as having come to him. | **probable event** | D34; VC part 1 p. 171, AK talk 274, RJ talk 15, NG talk 456; BH p. 128 and HCS 14.26 for the stay | Two books that do not tell the story have him there. The words differ. |
+| C62 | He knew of the death of the nawab before news of it could reach him. | **uncertain report** | D34; RJ talk 15 against VC part 1 p. 171 and AK talk 274 | One telling says that the hour was compared and agreed. It comes from a man who was there, through his nephew, some 75 years later or more. The oldest telling has only: it seemed to us that the nawab came to us. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ## Sayings against

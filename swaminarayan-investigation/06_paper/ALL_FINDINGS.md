@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 33 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 34 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -55,6 +55,8 @@
 
 **The foretold famine (D33).** Eight books say that he urged followers to store grain before the famine of 1812–13, and he probably did. The ordinary grounds are in the sources: poor rains in 1811, starving people from Marwar, locusts, and the great comet. One of his monks has him say so himself: a comet towards the south-west means store grain, "it may perhaps not happen as we suppose". No warning on paper from before the famine has been found; two books mention letters.
 
+**A death told from afar (D34).** Four books say that at night he spoke of the death of the Nawab of Junagadh, a hundred kilometres away, in the very hour. This is the best placed story of its kind. Outsiders date the death to 26 February 1811, and two books that do not tell the story have him in the right village in those weeks. But no source shows that he spoke before the news came. The oldest version has only "it seemed to us that the nawab came to us". One version says that a companion compared the hour and found that it agreed; it was told by that man's nephew in old age.
+
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 
 **In his favour.** A newspaper of 1822 shows that the trances were known in his lifetime. Followers recorded his illnesses, refusals and failures. One disciple's book has him say that he has "given up miracles" because they left no lasting conviction (HCS 6.68).
@@ -71,7 +73,7 @@
 
 **Material.** 32 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-three cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-four cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -268,8 +270,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
 | D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
 | D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
+| D34 The death of the Nawab of Junagadh, told a hundred kilometres away | established fact | uncertain report | Words about the death on paper before a messenger came; the hour of death |
 
-All 33 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 34 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -309,18 +312,20 @@ All 33 cases fail the fifth condition or leave it open, because at least one ord
 
 **The famine of 1812–13 (D33).** Eight books say that he told followers beforehand to store grain, in different places and to different people. That he gave such advice is therefore probable. The famine itself is well recorded outside. How he knew is told in ways that exclude each other: nobody told him ("the coming year is not certain"), Shiva did, or three gods in a ball of light asked his leave. One of his own monks lets him explain the method. Asked how a great famine can be known in advance, he answers: when a comet rises towards the south-west, store grain for two years; and it may not turn out as we think. The great comet of 1811 had been in the sky since spring. The rains had been poor, starving people had come from Marwar, and locusts had eaten the crop. In the same book the Brahmins of Visnagar read the comet in the same way, and Ranchhodji Amarji, minister of Junagadh and no follower, sets it beside the famine in his history. During the famine jars are said not to have run out. He had them sealed at the top and emptied from a hole below, so that nobody saw the level. Only one is said to have been opened and found full. For the household that fed the most people, two books name the chiefs who were asked for grain and money.
 
+**The death of the Nawab of Junagadh (D34).** Four books tell that he made a sudden sign one night and explained it: the Nawab of Junagadh had died in that hour, some hundred kilometres away, and he had gone to fetch him. No teller gives a date. A British dispatch and the Persian history of a minister of Junagadh do: the nawab died on 26 February 1811. Two books that do not know the story have Swaminarayan at Kariyana in those weeks, and two of the four tellers name Kariyana. A third book has the man who is said to have compared the hour, Mulji Sheth, in his service as book-keeper in January 1811. The story therefore has a sound setting, better than any other of its kind in this corpus. What it lacks is the deciding point. News took two or three days, and nothing shows that he spoke before it came. In the oldest version he says only "it seemed to us that the nawab came to us"; in another he explains himself the next morning; the comparison is in one version alone, told by Mulji Sheth's nephew in old age. A writing by Mulji Sheth himself is said to survive in part. It has not been seen and could move this case either way.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
 
-55 outside records were entered, and 26 searches that found nothing are listed with their kind.
+57 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 104 traces that a case should have left, 43 were searched for and not found, 25 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 110 traces that a case should have left, 46 were searched for and not found, 26 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -340,7 +345,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 83 of 159 links between accounts are unknown, 72 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 86 of 164 links between accounts are unknown, 73 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -424,7 +429,7 @@ The second argument is stronger on the present evidence. It rests partly on sile
 | 7 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | high if found |
 | 8 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
 
-The full list of 23, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
+The full list of 24, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
 
 Any of these would lower it further: an early manuscript of Bhaktachintamani 55 without the sweet water, a fireball reported over western India on 14 April 1826, or a trance subject's own account of learning the state.
 
@@ -453,7 +458,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 33 cases
+# Part 3. The 34 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -3004,16 +3009,108 @@ So a warning before the famine is probable, and the sources themselves give the 
 
 **Still open:** Letters from Gadhada in Samvat 1867–68. Panchala's accounts. The Braj verses of Sagar 14.38 and 14.45, read here in the Gujarati translation. The Sanskrit line on the comet in Ranchhodji's book, garbled in print.
 
+## D34. The death of the Nawab of Junagadh, told a hundred kilometres away
+
+**The occasion:** established fact (the nawab's death on 26 February 1811); probable event (Swaminarayan was then at Kariyana). **The wonder:** uncertain report.
+
+Four books tell that Swaminarayan, lying down at night, made a sudden sign and explained it by the death of the Nawab of Junagadh, who had once taken his side. He had gone to fetch him. The nawab had drunk liquor, and so he had covered his mouth or turned his face away.
+
+Of all the stories in which he knows of a distant event, this one can best be set against outside records. None of the four gives a date. The day is known from two outsiders who did not know each other's papers: a Persian history by a minister of Junagadh, and a British dispatch of 9 March 1811. **Nawab Hamid Khan died on Tuesday 26 February 1811.**
+
+Two books that do not tell the story follow Swaminarayan's journeys of that winter. Both bring him from Dabhan to **Kariyana** and keep him there until the Holi festival of 10 March. One names every halt on the way, and by its count he was there from about the third week of February. Two of the four tellers of the story have it happen at Kariyana. The other two say Kariyani, a village with nearly the same name. So the place in the story fits a date that no teller gives. One telling has a second such fit. It names Mulji Sheth as present and as the man who afterwards compared the hour. The Haricharitramrut Sagar, which does not tell the story, has the same man in his company in just those weeks: chief book-keeper of the sacrifice of January 1811, writer of his letters, and at Dabhan on 29 January. The story therefore very probably has a real core: he was at Kariyana, with these companions, about the time when the nawab died, and he spoke of it there.
+
+What cannot be shown is the one thing that matters, **that he spoke before the news came**. News from Junagadh could reach Kariyana in two or three days. The four versions were all first written down about seventy years later. The one with the comparison comes, by its editors' account, from Mulji Sheth himself through his nephew Ramji, who told it to his son in old age. They differ on the hour, on who asked, on when he explained the sign, and on whether anybody checked. The oldest has him say only: "It seemed to us that the nawab came to us."
+
+**Claim:** He knew of the nawab's death at Junagadh, some 100 km off, in the hour in which it happened.
+
+**Principle at stake:** No information without a carrier: a man cannot know at once of an event a hundred kilometres away that he could not foresee.
+
+**Sources**
+
+* **V1** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 13 (scan p. 171, checked on the page image); written VS 1936 (1880); P4, crowd only. Kariyana. He wakes with a start. Ladha Thakkar asks why. 'It seemed to us that the nawab came to us.' The author adds that the nawab had taken his side at Junagadh and that he therefore saved him. The nawab's death is not mentioned as something he said. No check.
+  * અમારી પાસે નવાબ આવ્યો એમ અમને જણાણું. = "It seemed to us that the nawab came to us."
+* **K1** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 274 (scan pp. 277–278, first page checked on the page image); written second generation (b. VS 1901); P6, crowd only. Kariyana, a building on the river bank, midnight. He gets up, embraces somebody and turns his face away. Sura Khachar is awake. In the morning he asks. 'At that time the Nawab of Junagadh had left his body. We had gone to fetch him, but he had been given liquor to drink.' No check.
+  * તે વખતે જૂનાગઢના નવાબે દેહ મેલ્યો હતો = "at that time the Nawab of Junagadh had left the body"
+* **R1** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 15 (pp. 66–67, first page checked on the page image); written VS 1945 (1888-89) or later; one undated manuscript copy; P3, narrator says what people said and did. By the editors' account the stories of this book were told to Ramji by his uncle Mulji Sheth (p. 7); this story does not say so itself. Kariyani, ten at night, eight or ten followers in the room, among them Mulji Sheth and Sura Khachar. He sits up, looks upwards, holds a cloth to his mouth, shakes his head and lies down again. Asked by Sura Khachar he explains it at once. Afterwards Mulji Sheth compares the hour of the death and it agrees.
+  * મૂળજી શેઠે એ નવાબને દેહ મૂકવાના ટાણાની મેળવણી કરી તે બરોબર મળી. = "Mulji Sheth compared the time at which that nawab left the body, and it agreed exactly."
+* **N1** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 456 (p. 403, checked on the page image); written VS 1941 (1885); P4, crowd only. The same as in Ramji, in Vasta Khachar's court at Kariyani, ten ghadi after nightfall, Mulji Sheth and Sura Khachar present. 'In this time the Nawab of Junagadh has left the body.' Nothing about a comparison.
+  * આ સમયમાં જૂનાગઢના નવાબે દેહ મૂક્યો. = "At this time the Nawab of Junagadh has left the body."
+* **B1** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1867 (p. 128, checked on the page image); written before c.1883; P4, tells the setting, no wonder. Journey only. From Dabhan to Budhej, one night, to Gadhada, to Kariyana, 'and there held the festival of Holi'. Then to Kutch. No word of the nawab.
+  * કરિયાણે પધાર્યા ને ત્યાં હુતાશણીનો સમૈયો કર્યો = "went to Kariyana and there held the festival of Holi"
+* **H1** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.26.13–39 and 14.28 (vol. 5, scan pp. 723–735; p. 724 checked on the page image); written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. Journey only. After the spring festival at Dabhan (29 January 1811) he goes by some fifteen named villages, with halts of one to four days, to Kariyana, stays 'many days' in the house of Deha Khachar, and keeps Holi there. No word of the nawab.
+  * સુખદાયક શ્રીહરિ ત્યાં પ્રસન્નપણે ઘણા દિવસ રહ્યા. = "Shri Hari stayed there gladly for many days."
+* **H2** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.2.21–23, 14.12.18–20, 14.23.7–13 (vol. 5, scan pp. 635, 672, 711–712; pp. 635 and 711 checked on the page images); written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. Mulji Sheth in his company in January 1811: he heads the book-keepers of the sacrifice that began on Posh vad 5, Samvat 1867, writes a letter for Swaminarayan on the road, and at Dabhan on the day of the spring festival shows him a shield.
+  * નામું લખનારામાં મૂળજી શેઠ મુખ્ય હતા. = "Among those who wrote the accounts Mulji Sheth was the chief."
+* **C1** [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) canto 36, verses 16–17 (scan p. 152); written c.1870; P4, tells the setting, no wonder. In a list of the places where he kept Holi: Kariyana, with the bath in the river Kalubhar. No year. The meeting with Santdas is put there too.
+  * રહે કરિયાણે ગામ તે જાણો = "know that they live in the village of Kariyana"
+* **B2** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1863 (pp. 68–69); written before c.1883; P4, crowd only. What the story refers back to: the visit to Junagadh, where the nawab receives him with honour and sides with his monk against a pandit.
+  * નવાબ સાહેબના દરબારમાં વાજતેગાજતે પધાર્યા = "he went with music into the court of the nawab"
+
+**Who depends on whom:** Two lines at least, Kariyana (V1) and Kariyani (R1 and N1); K1 stands between them. R1 has the best pedigree: a named man in the room, his nephew, the nephew's son. For the place and the season there are two journey accounts that know nothing of the story, and for the day two outsiders who know nothing of Swaminarayan's stay.
+
+* N1 and R1: probably connected. Same place, gesture, order and reason, in part the same words. Nirgundas and Ramji share many stories. The comparison of the hour is only in Ramji.
+* K1 and R1: connection unknown. Same questioner, the liquor, the face turned away. Another village, another hour, and the explanation comes the next morning.
+* V1 and R1: independent. Another village and another questioner; no liquor, no gesture, no hour, no statement that the nawab has died.
+* V1 and K1: connection unknown. Same village, little else in common.
+* H1 and B1: connection unknown. Both have Dabhan, Kariyana, Holi, Kutch. The Sagar's halts on the way are different and far more numerous. Its author knew the older books.
+
+**How the versions differ**
+
+| | Vicharan Lilamrut (1880) | Aksharanand (after 1870) | Ramji (about 1880–95) | Nirgundas (1885) |
+|---|---|---|---|---|
+| village | Kariyana | Kariyana | Kariyani | Kariyani |
+| hour | in his sleep | midnight | ten o'clock | ten ghadi of the night |
+| sign | wakes with a start | embraces, turns his face away | cloth to the mouth | cloth to the mouth |
+| who asks | Ladha Thakkar | Sura Khachar | Sura Khachar | those present |
+| when he explains | at once | next morning | at once | at once |
+| what he says | "the nawab came to us" | the nawab died then | the nawab has just died | the nawab has just died |
+| liquor | no | he had been given some | yes | yes |
+| comparison | no | no | by Mulji Sheth | no |
+
+The four agree on the nawab, on the night, on his having taken Swaminarayan's side and on his being saved. The more a version says about knowledge at a distance, the less its place fits the itineraries.
+
+**Date and place:** Kariyana lies on the river Kalubhar in the Babra district, about 100 km in a straight line from Junagadh; Kariyani, near Botad, is about 150 km from it (OpenStreetMap). Phalgun sud 4, Samvat 1867, was Tuesday 26 February 1811, and Holi (sud 15) was Sunday 10 March. The Gaekwad's army under Vithalrao was in Kathiawar and passed the news on; by 9 March it had been written up at Baroda, some 300 km away.
+
+**People:** Hamid Khan, Nawab of Junagadh (died 26 February 1811 after a reign of 36 years; sceptical: not stated; own account: none); Ladha Thakkar (asks in the oldest version; sceptical: not stated; own account: none found); Sura Khachar of Loya (asks in two or three versions; sceptical: not stated; own account: none found); Mulji Sheth of Limbli (present in two versions; compared the hour in one; sceptical: not stated; own account: none found. He is the reported source of Ramji's whole book. Poems and a book by him are said to survive)
+
+**Outside traces**
+
+* Expected: The day of the nawab's death. Looked in: Tarikh-i-Sorath; Baroda residency records. Result (found): EXT056 and EXT057. The Persian history has the 4th of Phalgun and the accession of the son on the 9th of Phalgun sud, Samvat 1867. The dispatch has 26 February 1811. The two agree when the Indian date is converted.
+* Expected: Swaminarayan's whereabouts that night. Looked in: Books that follow his journeys. Result (found): B1 and H1: at Kariyana before and at Holi, 10 March 1811. By H1's halts, which add up to roughly two to three weeks from the start of February, he had arrived by about the third week of February. No book gives the day of arrival.
+* Expected: The cause of death, or anything on drink. Looked in: The same two records; Watson's Statistical Account of Junagadh. Result (searched and absent): No cause is given and nothing is said of illness or of liquor. Ranchhodji praises him.
+* Expected: Rumours of illness before the death. Looked in: Baroda correspondence printed by Gense and Banaji. Result (searched and absent): None found by keyword in the volume for 1809–1814. The selection is the editors'.
+* Expected: A note of the night and hour, or Mulji Sheth's own account. Looked in: Papers at Limbli, Muli or Gadhada; letters of the fellowship. Result (inaccessible archive): None is mentioned by any teller. Mulji Sheth kept accounts and wrote letters in those weeks, so papers may have existed.
+* Expected: The story in books written nearer to the event. Looked in: Bhaktachintamani, Satsangijivan, Bhumanand, Haricharitramrut Sagar, Harililakalpataru, Lilachintamani. Result (searched and absent): None has it, although Bhumanand and the Sagar tell of his stay at Kariyana in those very weeks. The first datable telling is of 1880.
+
+**Competing explanations**
+
+* **The news came, and the night was fitted to it afterwards** (positively supported). Predicts: Right place and season; late sources; versions that differ on when he explained himself; nothing in the books that tell of the stay. For: All of this is the case. In the oldest version he names no death. In one he explains only the next morning. Against: Two versions have him say it on the spot, and one of them is said to come from a man who was there. Left open: Whether that man's own telling had the words on the spot.
+* **A dream or a fancy that later proved apt** (plausible). Predicts: He wakes and says that the nawab came to him; the death becomes known later. For: That is exactly what the oldest version has. Against: Nothing is known of how often he had such dreams without a sequel. Left open: nothing.
+* **Knowledge that the nawab was dying** (asserted). Predicts: News of an illness. For: He had many followers at Junagadh. Against: No illness is recorded. Left open: nothing.
+* **Knowledge at a distance** (asserted). Predicts: A statement naming the death, fixed by a witness before the messenger came. For: Ramji's version claims this. Against: It was written down at least 74 years later, names the other village, and stands alone in having the check. Left open: nothing.
+
+**Strongest case for:** The setting is hard to invent. No teller gives a date, yet the place that two of them name is where he was, by two journey accounts, when the nawab died, by two outside records; and the man named as witness was, by a third book, his book-keeper in those weeks. In three of four versions he says that the nawab died in that very hour, in two of them on the spot and before companions. The version with the comparison goes back by one step to the man who made it, a merchant of some learning who was used to figures and dates.
+
+**Strongest case against:** The setting would be just as right if he spoke of the death when the news came. Every version is some seventy years old when it is first written down. The two books that follow his steps through those weeks tell of colour, sweets and horses and not of this. The one check is in one version, which names the wrong village, and its parallel does not have it. Mulji Sheth believed in him, and what he compared with what is not told: an hour of death would have had to be asked for at Junagadh. He often stayed at Kariyana, so that the fit of place and time is a weaker sign than it looks.
+
+**Six conditions:** 1 occurrence: *pass* (The death is certain to the day. That he was then at Kariyana and spoke of it there is probable); 2 critical observation: *undetermined* (One version describes the deciding observation, a statement on the spot and a comparison of the hour. The oldest does not, and in a third he explains it the next morning); 3 observer: *undetermined* (One named man, said to have been in the room and to have made the check, is the reported source of one version. We have it from his nephew, in old age; he was a believer and left no account of his own that is known); 4 timing and provenance: *fail* (First written down in 1880, the version with the check about 1889 or later. No note of the night is claimed); 5 alternatives: *fail* (News that travelled in two or three days, or a dream that proved apt, explains everything on which the versions agree); 6 principle: *undetermined* (Knowing at once would conflict with what is known. It is not shown that he spoke before news came).
+
+**Would raise it:** A letter or account-book from Kariyana or Limbli, or a writing of Mulji Sheth, with the night of 26 February 1811 and his words, or a version from before 1830 with the comparison.
+
+**Would lower it:** A telling in which a messenger comes first.
+
+**Still open:** Mulji Sheth's papers and his Purushottamcharitragita, said by the editors of Ramji's book to survive in part. The day of arrival at Kariyana. Other dated deaths of rulers in his time, as further tests of the same kind.
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
-| established fact | 7 |
-| probable event | 16 |
+| established fact | 8 |
+| probable event | 17 |
 | unexplained observation | 4 |
-| uncertain report | 24 |
+| uncertain report | 25 |
 | contradicted | 6 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -3089,6 +3186,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C37 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
 | C57 | Before the famine of 1812-13 he urged followers in several places to store grain. | **probable event** | D33; BH pp. 146 and 149, HCS 14.38 and 14.46, LC ch. 34, RJ talk 137, NG talks 54, 382 and 479, VC part 1 pp. 265 and 270, AK talk 93, GP 4 and 213 | Eight books with different places and people. The letters that two of them mention have not been found. |
 | C58 | He knew of that famine by means other than the signs open to all. | **uncertain report** | D33; EXT053, EXT054, EXT055 | Scanty rain, refugees, locusts and a comet came first. In one book he gives the comet as the rule and says that it can fail. |
+| C60 | Hamid Khan, Nawab of Junagadh, died on 26 February 1811. | **established fact** | EXT056 (dispatch of 9 March 1811), EXT057 (Tarikh-i-Sorath) | The Indian date in the one gives the same day as the other. |
+| C61 | Swaminarayan was at Kariyana about that day and spoke there of the nawab as having come to him. | **probable event** | D34; VC part 1 p. 171, AK talk 274, RJ talk 15, NG talk 456; BH p. 128 and HCS 14.26 for the stay | Two books that do not tell the story have him there. The words differ. |
+| C62 | He knew of the death of the nawab before news of it could reach him. | **uncertain report** | D34; RJ talk 15 against VC part 1 p. 171 and AK talk 274 | One telling says that the hour was compared and agreed. It comes from a man who was there, through his nephew, some 75 years later or more. The oldest telling has only: it seemed to us that the nawab came to us. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ### Sayings against
@@ -3179,7 +3279,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 # Part 6. Records from outside the movement
 
-55 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
+57 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
 
 * **EXT001** Anonymous (dateline Dhundooka; probably a British officer there - inference), Memorandum respecting a Sect lately introduced by a person calling himself Swamee Naraen (Bombay Courier, 24 Aug 1822), 1822 (dated 9 Jan 1822). Confirms: In his lifetime (Jan 1822) outsiders had been told that followers entered "Sumadhee" with insensibility to wounds and visions afterwards; about 100,000 followers by native estimate; Muslims and Dhers admitted; mendicants beat his disciples; a visit to Ahmedabad with a reported 50,000 people to consecrate a Nar-Narayan temple Does not confirm: That the writer saw any trance; that insensibility was tested; that the visions were true; who induced the state [link](https://archive.org/details/india.history.resource.2576)
 * **EXT002** Bombay Courier (reprint), Reprint in the Calcutta Journal, vol. V no. 226, 20 Sept 1822, 1822. Confirms: circulation of the memorandum in Calcutta within a month Does not confirm: anything independent 
@@ -3236,6 +3336,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 * **EXT053** Ranchhodji Amarji, Diwan of Junagadh, Tarikh-i-Sorath (Persian, c.1825; English translation, Bombay 1882), c.1825. Confirms: Failure of the rains and severe famine in Samvat 1869, pestilence in Samvat 1870, and a comet seen for four months in the year before the famine. Does not confirm: Any warning by anyone. The printed page sets the comet beside the famine; it does not say in so many words that one caused the other. [link](https://archive.org/details/history-of-sorath-halar-in-gujarat-ranchhodji-amarji)
 * **EXT054** A. T. Etheridge (compiler); Col. W. W. Anderson and Capt. LaTouche (Kattyawar), Lt-Col. Arthur (Pahlunpoor), an old resident of Kutch, the Collector of Ahmedabad, Report on past famines in the Bombay Presidency, 1867-68. Confirms: The famine; bad harvests and locusts before it; crops that grew two or three feet high and then withered; lowering clouds without rain; about 10,000 people fed daily by the Bhavnagar court. Two relief reports from Dholka are dated 5 and 8 October 1812. Does not confirm: Any warning. The years are given with an uncertainty of about one, being converted from Samvat years by memory. [link](https://archive.org/details/cu31924091209449)
 * **EXT055** Col. J. W. Watson, Gazetteer of the Bombay Presidency, vol. VIII, Kathiawar: famines, before 1884. Confirms: Scarcity and refugees in 1811, locusts in Jhalavad and want of rain in 1812, famine in 1812-13, pestilence, floods and rats after it. That the calamities were put down to the comet (from the Tarikh-i-Sorath). Does not confirm: Any warning. The Samvat year 1869 is equated with 1814 on p. 195, which is a slip: it ran from late 1812 to late 1813. [link](https://archive.org/details/in.ernet.dli.2015.281422)
+* **EXT056** F. D. Ballantine, at Baroda, to Francis Warden, Chief Secretary, Bombay, Letter of 9 March 1811, Political Department diary 371 of 1811; printed in J. H. Gense and D. R. Banaji (eds.), The Gaikwads of Baroda: English Documents, vol. VIII, Anandrao Gaikwad (1809-1814), 1811. Confirms: The day of the nawab's death, eleven days after it. That news of it travelled through the Gaekwad's army in Kathiawar and was written up at Baroda by 9 March. Does not confirm: Anything about Swaminarayan. No hour, no cause of death. [link](https://archive.org/details/in.ernet.dli.2015.283202)
+* **EXT057** Ranchhodji Amarji, Diwan of Junagadh, Tarikh-i-Sorath (Persian, c.1825; English translation, Bombay 1882), c.1825. Confirms: The day of the death, by the Indian calendar: Phalgun sud 4, Samvat 1867 = Tuesday 26 February 1811 by calculation, the same day as in the dispatch (EXT056). Does not confirm: Anything about Swaminarayan. No hour, no cause of death. [link](https://archive.org/details/history-of-sorath-halar-in-gujarat-ranchhodji-amarji)
 
 **Searches that found nothing (26).** The kind of silence is given, because an unread archive is not the same as an empty one.
 
@@ -3512,6 +3614,7 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | 21 | High resolution images, ink and paper report and chain of custody for the letter of 1800 | BAPS Akshardham, Gandhinagar | The earliest dated paper connected with him. It shows a young ascetic asking for guidance. | one image online |
 | 22 | Holdings behind the closed doors of Raghuvir Vadi, and temple archives of other branches that publish no list | Vadtal and others | Contents unknown, so the effect cannot be judged. | no list |
 | 23 | Photographs and transcription of the memorial of queen Kushalkunvarba and of the family registers at Dharampur | Ruling family of Dharampur, Valsad district; memorial by the river in the town | Dates the death of a follower of whom a foretold death is told. It would be the first outside date for such a story. | not online |
+| 24 | Writings and papers of Mulji Sheth of Limbli and Wadhwan: the Purushottamcharitragita, songs, accounts or letters of early 1811 | Family of Ramji Sheth of Memka; temples at Muli and Wadhwan; the editors of the Lilacharitra talks (Kundal and Karelibag) | He is said to have been in the room when the death of the Nawab of Junagadh was told and to have compared the hour (D34). He is the reported source of Ramji's whole book. | not found on archive.org or by web search |
 
 # Part 10. Errors found in this work, and what was done
 

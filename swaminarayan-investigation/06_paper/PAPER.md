@@ -10,7 +10,7 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Material.** 32 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-three cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-four cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -207,8 +207,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
 | D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
 | D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
+| D34 The death of the Nawab of Junagadh, told a hundred kilometres away | established fact | uncertain report | Words about the death on paper before a messenger came; the hour of death |
 
-All 33 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 34 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -248,18 +249,20 @@ All 33 cases fail the fifth condition or leave it open, because at least one ord
 
 **The famine of 1812–13 (D33).** Eight books say that he told followers beforehand to store grain, in different places and to different people. That he gave such advice is therefore probable. The famine itself is well recorded outside. How he knew is told in ways that exclude each other: nobody told him ("the coming year is not certain"), Shiva did, or three gods in a ball of light asked his leave. One of his own monks lets him explain the method. Asked how a great famine can be known in advance, he answers: when a comet rises towards the south-west, store grain for two years; and it may not turn out as we think. The great comet of 1811 had been in the sky since spring. The rains had been poor, starving people had come from Marwar, and locusts had eaten the crop. In the same book the Brahmins of Visnagar read the comet in the same way, and Ranchhodji Amarji, minister of Junagadh and no follower, sets it beside the famine in his history. During the famine jars are said not to have run out. He had them sealed at the top and emptied from a hole below, so that nobody saw the level. Only one is said to have been opened and found full. For the household that fed the most people, two books name the chiefs who were asked for grain and money.
 
+**The death of the Nawab of Junagadh (D34).** Four books tell that he made a sudden sign one night and explained it: the Nawab of Junagadh had died in that hour, some hundred kilometres away, and he had gone to fetch him. No teller gives a date. A British dispatch and the Persian history of a minister of Junagadh do: the nawab died on 26 February 1811. Two books that do not know the story have Swaminarayan at Kariyana in those weeks, and two of the four tellers name Kariyana. A third book has the man who is said to have compared the hour, Mulji Sheth, in his service as book-keeper in January 1811. The story therefore has a sound setting, better than any other of its kind in this corpus. What it lacks is the deciding point. News took two or three days, and nothing shows that he spoke before it came. In the oldest version he says only "it seemed to us that the nawab came to us"; in another he explains himself the next morning; the comparison is in one version alone, told by Mulji Sheth's nephew in old age. A writing by Mulji Sheth himself is said to survive in part. It has not been seen and could move this case either way.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 ### 4.4 What outside records confirm (Q5)
 
-55 outside records were entered, and 26 searches that found nothing are listed with their kind.
+57 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 104 traces that a case should have left, 43 were searched for and not found, 25 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 110 traces that a case should have left, 46 were searched for and not found, 26 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -279,7 +282,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 83 of 159 links between accounts are unknown, 72 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 86 of 164 links between accounts are unknown, 73 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 
@@ -363,7 +366,7 @@ The second argument is stronger on the present evidence. It rests partly on sile
 | 7 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | high if found |
 | 8 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
 
-The full list of 23, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
+The full list of 24, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
 
 Any of these would lower it further: an early manuscript of Bhaktachintamani 55 without the sweet water, a fireball reported over western India on 14 April 1826, or a trance subject's own account of learning the state.
 

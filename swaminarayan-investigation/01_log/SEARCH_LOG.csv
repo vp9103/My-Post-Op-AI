@@ -1874,3 +1874,10 @@ utc,strand,tool,query_or_url,language,location,result,status,note
 2026-12-28T18:01Z,works,all decoded books,ketu; dhumketu; punchhadiyo (comet),Gujarati,43 book folders,"HCS 14.38, 14.45, 14.63 only; the other hits are names",found,D33
 2026-12-28T18:01Z,science,ssd-api.jpl.nasa.gov/sbdb.api,C/1811 F1,English,-,orbit SAO_2008,found,M02
 2026-12-28T18:02Z,works,Sanskrit text of the Satsangijivan,"durbhiksha, anavrishti, dushkala, avarshana",Sanskrit,328 adhyay,only rules for kings and general passages; the famine of Samvat 1869 is not told,searched and absent,D33
+2026-12-28T19:20Z,external,machine text of the Tarikh-i-Sorath (English),Hamed Khan; departed this life; Phalgun,English,Junagadh,pp. 204-205,found,D34; EXT057
+2026-12-28T19:35Z,external,machine text of 40 downloaded English books on Kathiawar and Gujarat,"Hamid Khan with death, demise, died; 1811",English,Junagadh,The Gaikwads of Baroda vol. VIII pp. 329 ff.; Statistical Account of Junagadh (year only),found,D34; EXT056
+2026-12-28T19:38Z,external,the same two books,"indisposed, illness, sickness, liquor, intoxicated",English,"Junagadh, January to May 1811",nothing on the cause of the death or on an illness before it,searched and absent,D34
+2026-12-28T19:40Z,works,all decoded books,"nawab (two spellings) within 250 letters of leaving the body, death, liquor, fetching, salvation",Gujarati,43 book folders,"the story only in VC, AK, RJ and NG; every other hit was read and concerns something else",found,D34
+2026-12-28T19:45Z,works,Haricharitramrut Sagar and 12 other decoded books,Mulji Sheth; Limbli,Gujarati,-,"HCS 11.53, 14.2, 14.12, 14.23 and later",found,D34
+2026-12-28T19:50Z,works,archive.org advanced search,purushottam charitra gita; purushottamcharitra; mulji sheth (Latin and Gujarati),"English, Gujarati",India,0 items in each of six searches,searched and absent,D34; G24
+2026-12-28T19:50Z,works,web search,"Purushottam Charitra Gita, Mulji Sheth, Vadhvan, Memka","English, Gujarati",-,no catalogue entry and no text,searched and absent,D34; G24

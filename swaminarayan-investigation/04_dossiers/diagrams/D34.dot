@@ -1,0 +1,17 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"V1" [label="V1\nPrasadanand, Vicharan Lilamrut vishram 13\nVS 1936 (1880)"];
+"K1" [label="K1\nAksharanand, talks talk 274\nsecond generation (b. VS 1901)"];
+"R1" [label="R1\nRamji Sheth, Lilacharitra talks talk 15\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"N1" [label="N1\nNirgundas, talks talk 456\nVS 1941 (1885)"];
+"B1" [label="B1\nBhumanand, Harililamrut (prose) Samvat 1867\nbefore c.1883"];
+"H1" [label="H1\nHaricharitramrut Sagar 14.26.13–39 and 14.28\nVS 1914–c.1927 (1858–c.1870)"];
+"H2" [label="H2\nHaricharitramrut Sagar 14.2.21–23, 14.12.18–20, 14.23.7–13\nVS 1914–c.1927 (1858–c.1870)"];
+"C1" [label="C1\nVasudevcharandas, Haricharitra Chintamani canto 36, verses 16–17\nc.1870"];
+"B2" [label="B2\nBhumanand, Harililamrut (prose) Samvat 1863\nbefore c.1883"];
+"N1" -> "R1" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"K1" -> "R1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"V1" -> "R1" [color="#2b7a3d",fontcolor="#2b7a3d",style=solid,label="independent"];
+"V1" -> "K1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"H1" -> "B1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}
