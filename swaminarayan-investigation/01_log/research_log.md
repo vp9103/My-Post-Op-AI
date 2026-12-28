@@ -37,3 +37,5 @@
 - Satsangijivan 5.68 (the death) checked on the page images. The vanishing scene follows Bhagavata Purana 11.31, in verse 67 almost word for word. D18 changed.
 - The same chapter says that the discourses were written down from memory and numbers them 262. Jetalpur 5, with the ball of light, is outside that number. D23 had overstated how secure its record is (ERR27).
 - *Haridigvijay*, last chapter read on page images: by its own closing verses it was written at Gadhada beside Swaminarayan, by his order, and presented to him. The order "first the plain account, then the doubling" can no longer be claimed for Akha and Piplana (ERR28). This moves the case towards the affirmative side, though not past the conditions that fail.
+- Vachanamrut printed at Bombay in 1877: Gadhada I-25 agrees with the modern text; the closing note names the four writers and counts 262 discourses, none from Jetalpur.
+- PubMed searches "felt presence solitary exploration OR presence hallucination review" (1 result) and "bereavement hallucinations deceased prevalence sensory experiences" (2 results, one retracted) for section L of the science review.
