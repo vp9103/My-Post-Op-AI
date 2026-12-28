@@ -18,7 +18,7 @@ for f in sorted(glob.glob('04_dossiers/src/D*.yaml')):
     cs.append(dict(id=d['id'],title=d['title'],gates=[a[g] for g in G],summary=t('summary'),occ=t('occasion_status'),anom=t('anomaly_status'),aff=t('affirmative'),scep=t('sceptical'),**{'raise':t('raise')},lower=t('lower'),url=REPO+f'04_dossiers/{d["id"]}_{d["slug"]}.md'))
 X=[r for r in R('03_database/csv/external_records.csv') if r['record_type']=='source']
 ext=[dict(id=r['id'],what=(r['author']+', ' if r['author'] else '')+r['title'],year=r['year_written'] or r['year_printed'],yes=r['confirms'],no=r['does_not_confirm'],url=r['url']) for r in X]
-un=[dict(m=r['material'],e=r['extent'],c=r['coverage_so_far'].replace('KW','searched by keyword').replace('NONE','nothing').replace('CAT','catalogue entry only'),r=r['chance_of_changing_findings']) for r in R('02_census/unread_material.csv') if not r['coverage_so_far'].startswith('READ in full')]
+un=[dict(m=r['material'],e=r['extent'],c=r['coverage_so_far'].replace('KW','searched by keyword').replace('NONE','nothing').replace('CAT','catalogue entry only'),r=r['chance_of_changing_findings']) for r in R('02_census/unread_material.csv') if not r['coverage_so_far'].startswith(('READ in full','READ-OCR'))]
 un.sort(key=lambda r:['high','medium','low'].index(r['r'].split()[0]) if r['r'].split()[0] in('high','medium','low') else 3)
 dump('summary.json',[dict(k=k,v=x) for k,x in dict(funnel=fun,gates=['Occasion','Deciding observation','Observer','Date and text','Ordinary explanations','Principle'],cases=cs,ext=ext,unread=un).items()])
 ppl={}
