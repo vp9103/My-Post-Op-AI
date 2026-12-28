@@ -1,0 +1,11 @@
+clash_id,date_ce,samvat_date,place_a,source_a,place_b,source_b,told_as_a_wonder,reading
+X1,1824-11-22,1881 Magshar sud 2,Surat,HCS 27.92.24-27 (vol. 11 p. 639),Gadhada,"VA Gadhada II-62, heading",yes: HL 8.35.15-23,a lost digit in the heading would explain it (conjecture)
+X2,1826-02-12,1882 Maha sud 5,Vadtal,"Shikshapatri vv. 2 and 211 in SJ 4.44; VA Vadtal, headings of that week; HL 8.49.1",Sundariyana,HV 8.29; LC pp. 427-438; undated in BC 98 and BH p. 335,no,open; HCS 28.82 puts the Sundariyana festival one year earlier
+X3,1826-03-24,1882 Phagan vad 1 (day of colour after sud 15),Ahmedabad,VA headings before and after; BC 98.21-34; BH pp. 337-340,Machhiyav,HL 8.49.2-10,yes: HL 8.49.2-10,the older books know Ahmedabad alone
+X4,1820-02-28,1876 Phagan sud 15,Gadhada,"VA Gadhada I-59 and I-60, headings",Machhiyav,HV 8.19; PL p. 546; LC p. 439,no,the order of BC 84-86 puts Machhiyav one year earlier
+X5,1821-03-18,1877 Phagan sud 15,Panchala,"VA Panchala 3 and 4, headings; BC 88",Gadhada,HV 8.20,no,same poet on both sides; one entry is wrong
+X6,1828-11-17,1885 Kartik sud 11,Gadhada,"VA Gadhada III-25 to III-28, headings",Vadtal,BH p. 447; LC pp. 344-372,no,HL 9.1-9.2 puts what looks like the same journey in March and April 1829
+X7,1824-12-09,1881 Magshar vad 3,Gadhada,"VA Gadhada II-63, heading of the day before; BC 95.61",Surat,HV 8.27,no,same poet on both sides; one entry is wrong
+X8,1819-03-11,1875 Phagan sud 15,Gadhada,HV 8.17,Botad,HV 8.18,no,about 25 km apart; both on one day is possible
+X9,1823-04-19,1879 Chaitra sud 9,Panchala,HCS vol. 7 p. 400,Gadhada,"VA serial 163, heading",no,dissolved: the year had two months of Chaitra and the heading says second
+X10,,,,"SJ 4.1, year supplied by modern translators",,,no,dissolved: the weekday and lunar mansion in the Sanskrit rule the supplied year out

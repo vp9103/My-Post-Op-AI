@@ -1,0 +1,128 @@
+book,page,samvat_year,month_from_kartik,half,day,year_read_from,heading_no,heading_place,same_place_word_nearby
+achintyanand,0032,1885,1,vad,15,last year named before it,251,Gadhada,no
+bhumanand,0328,1882,1,sud,11,last year named before it,201,Vadtal,yes
+bhumanand,0447,1885,1,sud,11,last year named before it,249,Gadhada,no
+gadhpur_lila,0042,1876,5,vad,7,near the date,063,Gadhada,no
+gadhpur_lila,0196,1876,8,sud,11,near the date,076 (first Jeth),Gadhada,yes
+hcs_01,0024,1876,2,sud,4,near the date,001,Gadhada,no
+hcs_01,0062,1882,2,vad,4,last year named before it,205,Vadtal,yes
+hcs_03,0982,1885,6,sud,9,last year named before it,258,Gadhada,no
+hcs_07,0400,1877,5,sud,8,near the date,129 162,Gadhada Panchala,yes
+hcs_07,0400,1879,6,sud,9,near the date,163 (second Chaitra),Gadhada,no
+hcs_08,0302,1876,4,sud,6,near the date,042,Gadhada,no
+hcs_08,0538,1877,2,sud,5,last year named before it,116,Loya,no
+hcs_08,0540,1877,2,sud,6,last year named before it,117,Loya,no
+hcs_08,0543,1877,2,sud,8,last year named before it,118,Loya,no
+hcs_08,0581,1877,3,sud,1,last year named before it,126,Loya,no
+hcs_09,0230,1878,2,vad,6,last year named before it,151,Gadhada,yes
+hcs_09,0233,1878,2,vad,14,last year named before it,152,Gadhada,yes
+hcs_09,0237,1878,2,vad,14,near the date,152,Gadhada,no
+hcs_09,0237,1878,3,vad,14,last year named before it,153,Gadhada,yes
+hcs_09,0384,1878,5,sud,15,last year named before it,154,Gadhada,yes
+hcs_09,0395,1878,5,vad,10,last year named before it,155,Gadhada,yes
+hcs_09,0426,1878,8,sud,11,last year named before it,156,Gadhada,no
+hcs_09,0443,1878,10,vad,5,last year named before it,144,Gadhada,yes
+hcs_09,0446,1877,10,vad,5,near the date,079,Sarangpur,yes
+hcs_09,0449,1877,10,vad,6,near the date,080,Sarangpur,yes
+hcs_09,0459,1877,10,vad,7,near the date,081,Sarangpur,yes
+hcs_09,0483,1877,10,vad,9,last year named before it,083,Sarangpur,yes
+hcs_09,0487,1877,10,vad,10,near the date,084,Sarangpur,yes
+hcs_09,0492,1877,10,vad,11,near the date,085,Sarangpur,yes
+hcs_09,0493,1877,10,vad,12,near the date,086,Sarangpur,yes
+hcs_09,0496,1877,10,vad,13,near the date,087,Sarangpur,no
+hcs_09,0497,1877,10,vad,13,near the date,087,Sarangpur,yes
+hcs_09,0512,1877,10,vad,14,near the date,088,?,no
+hcs_09,0518,1877,11,sud,1,near the date,090,Sarangpur,yes
+hcs_09,0522,1877,11,sud,2,near the date,091,Sarangpur,yes
+hcs_09,0524,1877,11,sud,3,near the date,092,Sarangpur,yes
+hcs_09,0531,1877,11,sud,4,near the date,093,Sarangpur,yes
+hcs_09,0536,1877,11,sud,5,near the date,094,Sarangpur,yes
+hcs_09,0538,1877,11,sud,6,near the date,095,Sarangpur,yes
+hcs_09,0541,1877,11,sud,8,near the date,096,Sarangpur,yes
+hcs_09,0585,1877,11,sud,12,near the date,097,Kariyani,yes
+hcs_09,0593,1877,12,sud,2,near the date,098,Kariyani,yes
+hcs_09,0641,1877,12,vad,7,near the date,099,Kariyani,yes
+hcs_09,0646,1877,12,vad,8,near the date,100,Kariyani,yes
+hcs_09,0648,1877,12,vad,14,near the date,101,Kariyani,yes
+hcs_09,0650,1877,12,vad,15,near the date,102,Kariyani,yes
+hcs_09,0678,1877,1,sud,4,near the date,104,Kariyani,yes
+hcs_09,0682,1877,1,sud,5,near the date,105,Kariyani,yes
+hcs_09,0685,1877,1,sud,10,near the date,106,Kariyani,yes
+hcs_09,0690,1877,1,sud,11,near the date,107,Kariyani,yes
+hcs_09,0698,1877,1,sud,15,near the date,108,Kariyani,yes
+hcs_10,0045,1877,1,vad,10,near the date,109,Loya,yes
+hcs_10,0054,1877,1,vad,11,near the date,110,Loya,yes
+hcs_10,0060,1877,1,vad,13,near the date,111,Loya,yes
+hcs_10,0065,1877,1,vad,14,near the date,112,Loya,yes
+hcs_10,0073,1877,1,vad,15,near the date,113,Loya,yes
+hcs_10,0080,1877,2,sud,1,near the date,114,Loya,yes
+hcs_10,0099,1877,2,sud,3,near the date,115,Loya,yes
+hcs_10,0109,1877,2,sud,5,near the date,116,Loya,yes
+hcs_10,0123,1877,2,sud,6,near the date,117,Loya,yes
+hcs_10,0125,1877,2,sud,8,near the date,118,Loya,yes
+hcs_10,0139,1877,2,vad,8,near the date,119,Loya,yes
+hcs_10,0142,1877,2,vad,9,near the date,120,Loya,yes
+hcs_10,0145,1877,2,vad,10,near the date,121,Loya,yes
+hcs_10,0151,1877,2,vad,11,near the date,122,Loya,yes
+hcs_10,0156,1877,2,vad,13,near the date,123,Loya,yes
+hcs_10,0163,1877,2,vad,14,near the date,124,Loya,yes
+hcs_10,0168,1877,2,vad,15,near the date,125,Loya,yes
+hcs_10,0175,1877,3,sud,1,near the date,126,Loya,yes
+hcs_10,0325,1877,5,sud,4,near the date,127,Panchala,yes
+hcs_10,0332,1877,5,sud,7,near the date,128,Panchala,yes
+hcs_10,0340,1877,5,sud,8,near the date,129,Panchala,yes
+hcs_10,0482,1877,5,vad,3,near the date,130,Panchala,yes
+hcs_10,0495,1877,5,vad,8,near the date,131,Panchala,yes
+hcs_10,0498,1877,5,vad,9,near the date,132,Panchala,yes
+hcs_10,0505,1877,5,vad,11,near the date,133,Panchala,yes
+hcs_10,0576,1877,8,sud,15,near the date,134,Gadhada,yes
+hcs_11,0047,1880,10,sud,4,near the date,164,Gadhada,yes
+hcs_11,0052,1880,10,sud,5,near the date,165,Gadhada,yes
+hcs_11,0055,1879,10,sud,8,near the date,157,Gadhada,yes
+hcs_11,0057,1879,10,vad,6,near the date,158,Gadhada,yes
+hcs_11,0084,1880,10,vad,13,near the date,166,Gadhada,yes
+hcs_11,0091,1880,11,sud,1,near the date,167,Gadhada,yes
+hcs_11,0095,1880,11,sud,11,near the date,168,Gadhada,yes
+hcs_11,0101,1880,11,sud,15,near the date,169,Gadhada,yes
+hcs_11,0104,1880,11,vad,1,near the date,170,Gadhada,yes
+hcs_11,0105,1880,11,vad,6,near the date,171,Gadhada,yes
+hcs_11,0107,1880,11,vad,10,near the date,172,Gadhada,yes
+hcs_11,0113,1879,11,sud,11,near the date,159,Gadhada,yes
+hcs_11,0136,1880,12,vad,3,near the date,173,Gadhada,yes
+hcs_11,0214,1880,2,vad,12,near the date,175,Gadhada,yes
+hcs_11,0240,1880,3,sud,4,near the date,176,Gadhada,yes
+hcs_11,0241,1880,3,sud,8,near the date,177,Gadhada,yes
+hcs_11,0243,1880,3,vad,1,near the date,178,Gadhada,yes
+hcs_11,0247,1880,3,vad,11,near the date,179,Gadhada,yes
+hcs_11,0277,1880,4,vad,10,near the date,180,Gadhada,yes
+hcs_11,0280,1880,4,vad,14,near the date,181,Gadhada,yes
+hcs_11,0284,1880,5,sud,2,near the date,182,Gadhada,yes
+hcs_11,0310,1880,6,vad,2,near the date,183,Gadhada,yes
+hcs_11,0312,1880,6,vad,9,near the date,184,Gadhada,yes
+hcs_11,0314,1880,6,vad,11,near the date,185,Gadhada,yes
+hcs_11,0317,1880,7,sud,5,near the date,186,Gadhada,yes
+hcs_11,0318,1880,8,sud,7,near the date,187,Gadhada,yes
+hcs_11,0320,1880,8,sud,11,near the date,188,Gadhada,yes
+hcs_11,0326,1881,9,sud,5,near the date,189,Gadhada,yes
+hcs_11,0329,1881,9,sud,6,near the date,190,Gadhada,yes
+hcs_11,0333,1881,10,sud,4,near the date,191,Gadhada,yes
+hcs_11,0336,1881,10,sud,12,near the date,192,Gadhada,yes
+hcs_11,0339,1881,10,vad,4,near the date,193,Gadhada,yes
+hcs_11,0343,1881,10,vad,7,near the date,194,Gadhada,yes
+hcs_12,0320,1881,2,sud,2,near the date,195,Gadhada,yes
+hcs_12,0330,1881,2,vad,2,near the date,196,Gadhada,yes
+hcs_12,0333,1881,3,sud,7,near the date,197,Gadhada,yes
+hcs_12,0337,1881,3,sud,11,near the date,198,Gadhada,yes
+hcs_12,0339,1881,3,vad,1,near the date,199,Gadhada,yes
+hcs_12,0387,1881,4,vad,3,near the date,200,Gadhada,yes
+hcs_12,0560,1882,1,sud,11,last year named before it,201,Vadtal,no
+hcs_12,0607,1882,6,sud,2,last year named before it,269,Ahmedabad,yes
+hcs_12,0724,1885,12,sud,15,last year named before it,246,Gadhada,yes
+hcs_12,0756,1885,5,sud,11,near the date,256,Gadhada,yes
+hcs_12,0775,1885,1,sud,10,last year named before it,248,Gadhada,no
+hknc,0035,1880,4,vad,14,near the date,181,Gadhada,no
+kutch_lila,0568,1879,5,sud,2,last year named before it,161,Gadhada,no
+lakshmiram,0197,1877,10,vad,8,near the date,082,Sarangpur,yes
+lakshmiram,0199,1877,10,vad,6,last year named before it,080,Sarangpur,yes
+lakshmiram,0434,1882,4,sud,2,last year named before it,219,Vadtal,no
+premanand,0022,1880,4,vad,14,near the date,181,Gadhada,no

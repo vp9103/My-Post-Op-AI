@@ -1159,6 +1159,338 @@ PS.hk_c.043,HK,p.0785-0805,READ,,"Five nights in Ahmedabad end; highwaymen seize
 PS.hk_c.051,HK,p.0806-0826,READ,,"Botad: Jains converted or hostile, samadhis claimed, feast and worship; armed gorgeous departure; Dada Khachar's letter; Gadhada reception names.",1,no
 PS.hk_c.056,HK,p.0827-0847,READ,,"Gadhada devotee rolls, elephant procession, dazzling light, feast; epilogue summarising life, travels, sacrifices, temples; 49 years.",2,no
 PS.hk_c.065,HK,p.0848-0870,READ,,"Epilogue: temples, successors, Rajkot visit, Shriji's departure, colophon dated 1911, note on author's death; appended theology treatise.",2,no
+PS.hl_a.001,HL,1.1,READ,43,"Invocations to Swaminarayan, acharya line and senior sadhus; lists rescues the author prays to have repeated.",1,no
+PS.hl_a.003,HL,1.2,READ,70,Devotee Vaghji asks Bhumanand how the book arose; Acharya Viharilal lists earlier books and is asked for a Gujarati work.,0,yes
+PS.hl_a.007,HL,1.3,READ,66,Author consults nine sadhus on writing in Gujarati; then family history of chief steward Gordhandas and father Dayaldas.,0,yes
+PS.hl_a.010,HL,1.4,READ,41,Author consults five stewards; they urge collecting stories from old devotees; how the book was begun.,0,yes
+PS.hl_a.013,HL,1.5,READ,72,"Description of Vartal temple, ponds, gardens and sacred spots.",0,yes
+PS.hl_a.015,HL,1.6,READ,79,Gondal ruling line; Swaminarayan's early visits; Devaji meets him at a potter's house; author cites Gunatitanand.,0,yes
+PS.hl_a.019,HL,1.7,READ,64,"Gondal: vegetable festival, a rival sect leader, blessing of a simple brahmin with eloquence, advice against female infanticide.",4,no
+PS.hl_a.024,HL,1.8,READ,55,"Later Gondal visits: foretold famine of 1869 VS, meal at Devram's house, Moti raja's devotion and later temple links.",2,no
+PS.hl_a.028,HL,1.9,READ,62,"Gondal king Sangramji marries, loses a son; Gunatitanand consoles him with a discourse on impermanence.",0,yes
+PS.hl_a.029,HL,1.10,READ,60,Son born after Gunatitanand's blessing; Gondal temple requested; Gunatitanand speaks of coming death and dies (VS 1923).,2,no
+PS.hl_a.032,HL,1.11,READ,62,Sangramji dies; widow completes Gondal temple; acharya's procession from Vartal to install images (VS 1928).,0,yes
+PS.hl_a.034,HL,1.12,READ,68,"Procession and image installation at Gondal temple, VS 1928, under Acharya Bhagvatprasad.",0,yes
+PS.hl_a.036,HL,1.13,READ,64,Author turns to the Achintyanand–Abhesinh dialogue; Ganod ruler's lineage and pilgrimage to Vartal.,0,yes
+PS.hl_a.039,HL,1.14,READ,61,"Achintyanand lists sacred spots in Vartal temple: brick carrying, Narayan Mahel, advice to students, boon of a son to Avalbai.",1,no
+PS.hl_a.043,HL,1.15,READ,62,Vartal sites; Raghuvir saved from Mahi flood by vanishing boatman; stone figures come alive and dance.,2,no
+PS.hl_a.047,HL,1.16,READ,62,"More Vartal sites: converts, water draining into a hole, sick sadhus' rooms, dharmashala feasts.",1,no
+PS.hl_a.051,HL,1.17,READ,68,Houses in Vartal visited; Shavdas taken by Yama's messengers and returned to life with twelve more years.,1,no
+PS.hl_a.055,HL,1.18,READ,61,"Sacred spots outside Vartal: tanks, gardens; wormy rayan fruit turns sweet; reads cooks' wish; a goddess turns vegetarian.",3,no
+PS.hl_a.059,HL,1.19,READ,58,"Fields, wells and tanks around Vartal; Gomti water brought; duties of pilgrims.",0,yes
+PS.hl_a.061,HL,1.20,READ,61,Which images Swaminarayan installed or gave devotees; Khambhat devotees at the time of his last illness (VS 1886).,0,yes
+PS.hl_a.065,HL,2.1,READ,67,"Opening of childhood kalash: sources, Dharma and Bhakti's families, marriage, birth of Ghanshyam VS 1837.",0,yes
+PS.hl_a.069,HL,2.2,READ,55,"Spring described; gods come at the birth, see a mass of light and the divine form, and praise.",1,no
+PS.hl_a.071,HL,2.3,READ,69,"Parents' prayer, divine form changes to infant; birth festival songs.",0,yes
+PS.hl_a.072,HL,2.4,READ,82,Kalidatta sends Krutya witches who carry off the infant; mother's lament; father's consolation.,1,no
+PS.hl_a.075,HL,2.5,READ,65,Hanuman hymn and battle with witches; child returned; Kalidatta rebuked.,0,yes
+PS.hl_a.076,HL,2.6,READ,57,"Childhood rites; two forms of the child; women entranced when Brahma, Vishnu, Rudra visit at Narayan lake.",2,no
+PS.hl_a.079,HL,2.7,READ,62,The jewelled cradle; telling the real child from reflections; the moon comes down to the child.,2,no
+PS.hl_a.082,HL,2.8,READ,66,Tonsure; Kalidatta attacks the child with a storm and dies; twelve mothers nurse twelve forms; villagers search.,2,no
+PS.hl_a.085,HL,2.9,READ,61,Family leaves Chhapaiya for Ayodhya; lament of villagers; boatman; Sarju flood subsides.,1,no
+PS.hl_a.087,HL,2.10,READ,64,King asks about a village legend; speaker rejects part of it; Ghanshyam's studies; mother's tour of heavens in trance.,1,no
+PS.hl_a.090,HL,2.11,READ,61,Akshardham described as seen by Bhakti; she wakes and tells Dharma.,0,yes
+PS.hl_a.091,HL,2.12,READ,66,Age five and six: town fascinated; Rampratap finds Ghanshyam seated at twenty temples at once.,1,no
+PS.hl_a.093,HL,2.13,READ,57,"Takes sister-in-law's ring for sweets, passes a shut door; boys put into trance in play; marks on his feet.",2,no
+PS.hl_a.097,HL,2.14,READ,47,Visit to Targam; uprooted melon vines found restored; village flocks to see him.,1,no
+PS.hl_a.099,HL,2.15,READ,69,Water play at Targam; a kinsman of Kalidatta wounds the child's thigh; village visits.,0,yes
+PS.hl_a.102,HL,2.16,READ,71,Betrothal of the infant younger brother Ichharam at Ambaliya.,0,yes
+PS.hl_a.103,HL,2.17,READ,72,List and description of the sixty-four arts he mastered.,0,yes
+PS.hl_a.104,HL,2.18,READ,59,Investiture at eight; advice to study; parents die; he leaves home in S.1849 at eleven; Garuda saves him from the river.,1,no
+PS.hl_a.108,HL,3.1,READ,94,Ayodhya family's lament after he leaves; Hanuman brings his message and consoles them.,0,yes
+PS.hl_a.109,HL,3.2,READ,60,He walks north through the monsoon; village women at a lake question the boy ascetic.,0,yes
+PS.hl_a.111,HL,3.3,READ,63,"Via Naimisharanya to Shripur, where a lion sits by him; refuses a monastery; reaches Badrinath.",2,no
+PS.hl_a.115,HL,3.4,READ,60,"At Badrinath the yugas ask boons; he crosses mountains without food, guided by Himalaya in human form.",2,no
+PS.hl_a.119,HL,3.5,READ,61,"Meets a yogi band and a siddha-king, does penance at Pulhashram; exposes a Nepal king's cave guru; reaches Butol.",2,no
+PS.hl_a.123,HL,3.6,READ,65,Releases the yogi Gopal from his body; cures a king's illness and frees jailed ascetics; goes to Bengal.,2,no
+PS.hl_a.128,HL,3.7,READ,61,"Bengal: sits through a flood, defeats a tantric magician, takes nine lakh forms for siddhas, stays with Kapil.",3,no
+PS.hl_b.001,HL,3.8,READ,,"Varni teaches at a village; light vision; lotus lake, tame bear; Jayramdas follows him towards Puri.",2,no
+PS.hl_b.004,HL,3.9,READ,,Animals drink together and enter trance; Puri; demons destroy each other; salagrams fly away; 2000 ascetics attack.,4,no
+PS.hl_b.010,HL,3.10,READ,,"Praise of hearing katha; Jayramdas goes home, has smallpox, returns, becomes Jignasanand.",0,yes
+PS.hl_b.013,HL,3.11,READ,,"King Satradharma's trance; a rakshasa freed and reborn as Rata Basiya of Jetpur, who recalls it.",2,no
+PS.hl_b.016,HL,3.12,READ,,"Ungrateful Sevakram; six-day fast, salagram drinks water, Shiva brings food; a fraudulent ascetic described.",2,no
+PS.hl_b.021,HL,3.13,READ,,The fraud baba's thefts exposed and punished; essay on true and false sadhus.,0,yes
+PS.hl_b.023,HL,3.14,READ,,South and west India pilgrimage; fasting three days at Surat; walks on Tapi water; Gujarat stops.,2,no
+PS.hl_b.027,HL,3.15,READ,,Kashiyabhai of Navli born after the Varni wished it at his father's feast; converted from Vedanta.,1,no
+PS.hl_b.029,HL,3.16,READ,,VS 1916 at Navli: silk bindings burnt by order; Kashiyabhai's deathbed escort.,1,no
+PS.hl_b.032,HL,3.17,READ,,Bamangam to Budhej; narrator cites Joban Pagi; Nanibai sees footprints; thoughts read at Devan and Kukad area.,2,no
+PS.hl_b.036,HL,3.18,READ,,Gorad well water rises; Kol's fish revived; walks across the Mahi-Sabarmati estuary; reaches Dholera.,5,no
+PS.hl_b.044,HL,3.19,READ,,Gorase to Kukad; refuses headship of a place; minister recognises him.,0,yes
+PS.hl_b.045,HL,3.20,READ,,Raja Bhagvansinh of Kukad: dream with stick; three private tests of mind-reading at Gadhada; declines giving charan vows.,3,no
+PS.hl_b.049,HL,3.21,READ,,Diyor: Bhavsar mother and son feed him; son Mulji later sees lights in a cloth he gifted.,1,no
+PS.hl_b.051,HL,3.22,READ,,"Lakadiya to Piprala, Talaja, Gopnath, Mahuva; universe seen in mouth; refused food at Kalsar; Pitambar told to stay in Mahuva.",2,no
+PS.hl_b.055,HL,3.23,READ,,Mahuva to Somnath coast; greedy merchant of Shimar asks wealth and gets a qualified blessing.,0,yes
+PS.hl_b.058,HL,3.24,READ,,"Gupta Prayag, Una, Dolasa, Lodhva (Lakhubai), Prabhas, Junagadh; water promise; visions of Ram, Krishna forms.",5,no
+PS.hl_b.065,HL,3.25,READ,,"Girnar: tiger sits all night; forms of Vaman, Dattatreya, Shiva; Junagadh riddle test; Mehta Narsi of Piplana.",4,no
+PS.hl_b.071,HL,3.26,READ,,Jethamer sees gods worshipping at night; Govardhan in trance rescues aunt from hell. Narrator heard Jethamer's story from Shriji.,2,no
+PS.hl_b.075,HL,3.27,READ,,Explains the aunt's sin: kept gold entrusted by Ramanand; sermon on stealing religious funds.,0,yes
+PS.hl_b.077,HL,4.1,READ,,Arrival at Loj VS 1856; Sukhanand meets him; five questions to Muktanand.,0,yes
+PS.hl_b.080,HL,4.2,READ,,Praises Muktanand's order; Janmashtami cradle shows the Varni; stops mixed-sex hearing; long rules on women.,1,no
+PS.hl_b.082,HL,4.3,READ,,Ramanand's awaited return; letters via Mayaram Bhatt; light from letter gives trance; Lalji Suthar; senna and austerity.,1,no
+PS.hl_b.087,HL,4.4,READ,,Sixteen-maund cucumber bundle hovers; Deva underwater sees Akshardham; thought-reading; cow-dung cosmos; trait comparison.,5,no
+PS.hl_b.094,HL,4.5,READ,,"Teaching of eightfold yoga, postures and cleansing practices; no events.",0,yes
+PS.hl_b.095,HL,4.6,READ,,Crosses flooded Ozat; meets Ramanand at Piplana; jamadar's trance; diksha; light from him at Ganesh puja.,3,no
+PS.hl_b.103,HL,4.7,READ,,Origin of the Uddhav sect; Earth's complaint; source named: Nityanand's Harigidvijay.,0,yes
+PS.hl_b.105,HL,4.8,READ,,Durvasa's curse and divine descent; Ramsharma's birth VS 1795; puranic frame only.,0,yes
+PS.hl_b.107,HL,4.9,READ,,Ramanand leaves Atmanand; vision of Ramanuja; Vrindavan vision of Krishna.,3,no
+PS.hl_b.112,HL,4.10,READ,,Ramanand in Saurashtra; boons removing lust for Mayaram Bhatt and Mohanram.,2,no
+PS.hl_b.116,HL,4.11,READ,,"Muktanand's earlier life: feigned madness, search for guru, Ramanand; lust removed.",0,yes
+PS.hl_b.119,HL,4.12,READ,,"Alms houses; Lakshmandas and Mulji join; rival ascetics attack, alms closed; strict diet rule withdrawn.",0,yes
+PS.hl_b.122,HL,4.13,READ,,Atmanand's lineage: cow's milk reveals Shiva stone; Vishvambhar's scorpions turn to gold.,2,no
+PS.hl_b.125,HL,4.14,READ,,"Atmanand's trance by toe; Valbai, Harbai; maggots in feast at Gokul; disciples gained.",2,no
+PS.hl_b.128,HL,4.15,READ,,Atmanand disguised at the Dhrapha fair is abused; dust storm; sugarcane juice stops until owner apologises.,2,no
+PS.hl_b.131,HL,4.16,READ,,Atmanand's end: Ramanand takes his disciples; Rana's dream call; deaths; source named: Paramanand.,1,no
+PS.hl_b.135,HL,4.17,READ,,Departure from Piplana; Jasul Memon's trance; travels with Ramanand; Varni ill; Raghunathdas objects.,2,no
+PS.hl_b.141,HL,4.18,READ,,Ramanand's rounds 1857-58; Nawab's men; trances; Kabirpanthi attack; hints of his end; praise of Zinabhai.,5,no
+PS.hl_b.147,HL,4.19,READ,,Raghunathdas rebuked; Unnad sees Sheshshayi; Ramanand asks who should succeed; 55 qualities listed.,1,no
+PS.hl_b.150,HL,4.20,READ,,Ramanand chooses his successor; invitation letter dated VS 1858; consults seven devotees.,1,no
+PS.hl_b.154,HL,4.21,READ,,"Seven devotees advise on arrangements, supplies and helpers for the festival.",0,yes
+PS.hl_b.156,HL,4.22,READ,,"Names of helpers, cooks and craftsmen; Gangaba cooks; pavilion built.",0,yes
+PS.hl_b.157,HL,4.23,READ,,"Pavilion, kitchens and lodgings prepared at Jetpur; crowds arrive for the enthronement.",0,yes
+PS.hl_b.158,HL,4.24,READ,,"Enthronement of the young Varni at Jetpur, VS 1858 Kartik; gods and released souls attend.",1,no
+PS.hl_b.160,HL,4.25,READ,,Songs and hymns of sages and gods praising the new head.,0,yes
+PS.hl_b.161,HL,4.26,READ,,"Further hymns and gifts from gods, described in puranic manner; nothing factual.",0,yes
+PS.hl_b.162,HL,4.27,READ,,Saints' and devotees' hymns and named gifts after the enthronement.,1,no
+PS.hl_b.165,HL,4.28,READ,,Gifts listed; story of Sachchidanand going to Indra in trance to bring rain at Gadhada; rebuke.,1,no
+PS.hl_b.170,HL,4.29,READ,,"Punja of Moda's feast at Gadhada: Nrisinh appears from Shriji, Prahlad, Bali, Vaman come; brahmins' feast.",2,no
+PS.hl_b.173,HL,4.30,READ,,Feasting of monks and whole town at Jetpur; Ramanand's procession.,1,no
+PS.hl_c.001,HL,4.31,READ,67,"Ramanand praises Jetpur, hands followers to Nilkanth, falls ill at Faneni and dies; cremated on the Bhadra bank.",0,yes
+PS.hl_c.003,HL,5.1,READ,67,"After mourning rites Swaminarayan, enthroned, preaches caste duties and life-cycle sacraments.",0,yes
+PS.hl_c.004,HL,5.2,READ,66,"Sermon on duties of the four life stages, women, mixed castes, ascetics.",0,yes
+PS.hl_c.005,HL,5.3,READ,61,Vairagi Shitaldas sees Ramanand serving Swaminarayan in trance; assembly too; he becomes Vyapkanand; new mantra begins.,2,no
+PS.hl_c.010,HL,5.4,READ,75,"Muktanand warns about Raghunathdas; Dhoraji trances; debate with materialists, who then see hells and heavens in trance.",2,no
+PS.hl_c.014,HL,5.5,READ,63,"Raghunathdas claims the seat; trances at Pipalana, ghosts released, boy set adrift in trance, trance-wand; vairagi and jamadar episodes.",4,no
+PS.hl_c.024,HL,5.6,READ,63,Bhimbhai's ants go to Vaikunth; Vyapkanand and Swarupanand tour heavens and hells in trance; mass trance and flower rain at Mangrol.,3,no
+PS.hl_c.029,HL,5.7,READ,63,"Vasant festival at Manavadar, Raghunathdas sent to Ahmedabad, communal digging of a Mangrol stepwell, sectarians see own deity.",1,no
+PS.hl_c.033,HL,5.8,READ,63,"Festivals at Mangrol; Raghunathdas's revolt at Ahmedabad; the Devi-worshipper Magniram arrives, demands money, is refused.",0,yes
+PS.hl_c.036,HL,5.9,READ,70,"Goddess Sharada, invoked by Magniram, tells him Swaminarayan is supreme; he shaves matted hair and becomes Advaitanand.",1,no
+PS.hl_c.040,HL,5.10,READ,60,Mangrol almshouse; a flying washing stone; Meghji's trance taken away; Kalvani trances of long duration and breath drawing.,3,no
+PS.hl_c.046,HL,5.11,READ,61,Annakut at Loj; a child reads a ship merchant's mind; a dead vairagi's snake-bound coin in a book is released.,3,no
+PS.hl_c.050,HL,5.12,READ,60,Kalvani Prabodhini; women preachers Valbai and Harbai refuse the rule of separation and are expelled; sermon on disloyal disciples.,0,yes
+PS.hl_c.053,HL,5.13,READ,61,"Double presence at Akha and Pipalana, both cooking for him; six-month Vishnuyag on the Ozat bank at Pipalana.",2,no
+PS.hl_c.057,HL,5.14,READ,73,"Almshouses reopened; vairagis call him a sorcerer and attack monks; sermon on forbearance; debtor relieved; Janmashtami, shraddha, Annakut.",1,no
+PS.hl_c.062,HL,5.15,READ,73,"Ambaram's trance; Raghunathdas claims to be Ramanand; harassment letter; Dosa and Sundarji told to walk to Kashi, then recalled.",2,no
+PS.hl_c.067,HL,5.16,READ,49,"Sardhar almshouse troubles; at Kariyani Minbai, who saw his wanderings in trance and announced him, brings her kin to him.",1,no
+PS.hl_c.070,HL,5.17,READ,82,"Minbai's life and willed death; cow circles pyre; at Gadhada a dozen children in trance are stacked, one pulled out, others stay aloft.",3,no
+PS.hl_c.075,HL,5.18,READ,64,"Kariyani and Kundal; trances; Bochasan recognition; a visiting sannyasi at Vartal heals a blind man, praises a jujube tree, foretells Hari.",3,no
+PS.hl_c.080,HL,5.19,READ,66,"Kuberdas and son go to Bochasan, see the signs and Akshardham; Vartal welcomes him; thief Joban plans to test him by stealing his mare.",1,no
+PS.hl_c.084,HL,5.20,READ,70,Legend of the Vartal jujube; Ahmedabad: Raghunathdas rebuffs him; vairagis beat Raghunathdas by mistake after Hari has left.,1,no
+PS.hl_c.086,HL,5.21,READ,61,"Sermon on pride; Raghunathdas expelled by letter; road to Kutch with Lalji Suthar; food given away, robbers find Lalji's hidden coins.",1,no
+PS.hl_c.089,HL,5.22,READ,69,"Rann crossing with Lalji: flying saint, sweet water from salt; Lalji made Nishkulanand; Kutch tour; Kandorda Brahmin feast without loss.",4,no
+PS.hl_c.096,HL,5.23,READ,61,Tour of Sorath; monks report beatings by vairagis; he orders all almshouses closed; stays at Ganod.,0,yes
+PS.hl_c.100,HL,5.24,READ,63,Tour to Sardhar; fish in the lake float motionless in trance; debates; Janmashtami appearance as Radha-Krishna.,2,no
+PS.hl_c.103,HL,5.25,READ,65,"At Sardhar Mancha Khachar invites him; Mancha argues his divinity to King Abhay, rebutting sorcery rumours; Kariyani reception.",0,yes
+PS.hl_c.106,HL,5.26,READ,61,Blaze of divine light over the Kariyani assembly; he says Jivuba sees his deeds from home; Abhay's household share one dream.,4,no
+PS.hl_c.111,HL,5.27,READ,66,"Abhay goes to Kariyani, sees him as in the dream, invites him; a lake is dug at Kariyani with devotees.",1,no
+PS.hl_c.114,HL,5.28,READ,60,"Lake finished with fresh water, feeding of Brahmins, ghee cart from nowhere, a fasting woman, Vasant, move to Gadhada.",2,no
+PS.hl_c.118,HL,6.1,READ,63,"Entry into Gadhada, festivals of V.S.1861-62, Kariyana yoga hut, monks housed with Jiva Khachar; author refers to other books.",1,no
+PS.hl_c.121,HL,6.2,READ,60,Abhay's family keep him at Gadhada; he plans a Vasudev image; a sculptor leaves two images and never returns; consecration rites begin.,1,no
+PS.hl_c.124,HL,6.3,READ,52,Vasudev image installed; all see light and Shriji in it; sermon on offences against images and their karmic punishments.,1,no
+PS.hl_c.126,HL,6.4,READ,61,"Rules of image service and stewardship; Narsinhanand tells of a feast served by ghosts of corrupt temple staff, then joining.",2,no
+PS.hl_c.129,HL,6.5,READ,41,"Rules for fixing festival and fast days (Hari Navami, Janmashtami, Ekadashi and others).",0,yes
+PS.hl_c.130,HL,6.6,READ,28,Praise of the Vasudev image; all hear a promise he will stay at Gadhada; later temple history and the author's preserving the sacrificial pit.,1,no
+PS.hl_c.133,HL,6.7,READ,66,"V.S.1862 Hari Navami; tour through Charotar villages (Boch, Sinjiwada, Vadtal way); Bhatt falls from a mare.",1,no
+PS.hl_c.135,HL,6.8,READ,61,"Vaso, Matar, Pij, Dabhan, Bamanoli and Vadtal; a jealous bava; gods seen by a rayan tree.",1,no
+PS.hl_c.139,HL,6.9,READ,69,"Vadtal: twin dream at Budhej confirmed; visits to Changa, Umreth, Budhej; recalls his wandering-year visits; Haritalav pond dug.",1,no
+PS.hl_c.143,HL,6.10,READ,63,Gorad and return to Gadhada; villagers recall a well feat from his wandering years; parable of a disguised king; festivals of V.S.1862-63.,1,no
+PS.hl_c.146,HL,6.11,READ,330,Sends instructive letters; dictates a description of the cosmos and Bharatkhand to Shukanand.,0,yes
+PS.hl_c.148,HL,6.12,READ,46,Cosmic time reckoning and a letter urging human beings to seek release; many such letters sent.,0,yes
+PS.hl_c.150,HL,6.13,READ,33,Prabodhini gathering; saints report attacks by vairagis; he foretells a strong ruler and has them drop outward marks; goes to Pipardi.,1,no
+PS.hl_c.154,HL,6.14,READ,61,"Pipardi, Sardhar and Bandhiya; recalls an old stay; bedbug incident and a Jain woman's trance; Boda's copied remedy kills a patient; a question on falling away.",1,no
+PS.hl_c.159,HL,6.15,READ,61,Mevasa and Jetpur: dialogue with Brahmanand on his divinity; sacred-thread rite for Jiva Joshi's sons boycotted by Brahmins; Phuldol at Dhoraji.,0,yes
+PS.hl_c.162,HL,6.16,READ,60,Junagadh: the Nawab Hamid Khan permits the visit despite the diwan's doubt; Hari Navami festival; a Gandharva singer enters samadhi and becomes Devanand.,1,no
+PS.hl_c.167,HL,6.17,READ,54,"At the Junagadh court, hostile Nagars set the pandit Narsinh Pandya against him; Nityanand answers and the Nawab judges him the winner.",0,yes
+PS.hl_c.170,HL,6.18,READ,62,Junagadh: Baubai's unspoken wish met; debates; Jiva Joshi's outcasting; Jemal Mer accepts him; departure.,1,no
+PS.hl_d.001,HL,6.19,READ,73,Tour from Junagadh through Sorath villages to Gadhada; ascetic's trance at Narsinh Mehta's seat; Bindu-sarovar named from tears.,1,no
+PS.hl_d.003,HL,6.20,READ,72,"Flute at Vansavad: rain clears, companions in trance; dead ancestors' wooden effigies freed at Kalubhar river.",2,no
+PS.hl_d.007,HL,6.21,READ,58,Fish gather and go still; letters send well-to-do men to Jetalpur to renounce; many later sent home.,1,no
+PS.hl_d.010,HL,6.22,READ,75,"Khaiya Khatri, a Vedanta teacher of Mandvi, debates, sees intolerable light from Swaminarayan's foot, converts.",1,no
+PS.hl_d.013,HL,6.23,READ,59,"Saints to live outside Ahmedabad; Jetalpur yajna; tour to Jamnagar, Panchala, Junagadh, Gadhada.",0,yes
+PS.hl_d.016,HL,6.24,READ,91,Rajkot visit; vegetables taken without money until donors arrive; Muktanand honoured; Gadhada festival stillness.,1,no
+PS.hl_d.019,HL,6.25,READ,57,Fake naked ascetic exposed with rupees; a Delhi Pathan's trance at Zinzavadar; bathing sport.,1,no
+PS.hl_d.022,HL,6.26,READ,66,Kariyani well; many forms dine at every Sarangpur house; old woman told of her death; village tour.,2,no
+PS.hl_d.025,HL,6.27,READ,60,"Four friends' conversion; Halvad brahmins read foot marks; generic trances, flowers and coloured powder at Sarangpur.",0,yes
+PS.hl_d.027,HL,6.28,READ,58,"Kundal: cooking, wrist contest with Alaiyo, Shiva linga installed, offer to leap into deep water as love test.",0,yes
+PS.hl_d.030,HL,6.29,READ,51,Amra Patgar's incurable illness and release; herdswomen's jewels tested and returned; village visits; kalash 6 closes.,1,no
+PS.hl_d.032,HL,7.1,READ,62,Gujarat tour: Europeans receive him at Nadiad; illiterate brahmin recites Veda at Umreth; opium renounced at Morja.,1,no
+PS.hl_d.035,HL,7.2,READ,62,Jetalpur yajna prepared by letters; eight siddhis told to keep supplies full; hostile brahmins waste food.,1,no
+PS.hl_d.039,HL,7.3,READ,51,Ahimsa debate at Jetalpur; vamamargis silenced; hostile brahmin's taunt; leftover sweets thrown to fish.,0,yes
+PS.hl_d.041,HL,7.4,READ,69,Vamamargis complain to Ahmedabad governor Vithoba; oil-tank trap exposed; banned from city till Peshwa rule ends.,1,no
+PS.hl_d.044,HL,7.5,READ,49,Velal river prophecy; Holi at Sarangpur; a sweeper woman falls into trance; past-life explanation.,2,no
+PS.hl_d.047,HL,7.6,READ,70,Jhampada woman's death; horse play explained as slaying invisible demons and as restiveness; tour to Khokhra.,1,no
+PS.hl_d.050,HL,7.7,READ,65,Saints beaten by vairagis at Khokhra; sent to Surat; Lolangar's armed attack; yajna declined; Lakroda dhoti; Kutch.,1,no
+PS.hl_d.055,HL,7.8,READ,58,Thorns removed at Adhoi; heavy eating at Halvad; incognito arrival at Ghodasar; Dabhan yajna gathering; austerity sermons.,2,no
+PS.hl_d.060,HL,7.9,READ,69,"Austerity forbidden; armed escort of Bhils, Kathis and Kshatriyas gathered at Ghodasar against vairagis; sanghs arrive.",0,yes
+PS.hl_d.062,HL,7.10,READ,59,Gifts of ornaments and clothes at Ghodasar; horse display; Surat-made umbrella; march to Dabhan.,0,yes
+PS.hl_d.063,HL,7.11,READ,64,"Dabhan yajna: vanishing merchant; Kathi horses guarded by his form; appearances at Adhoi, homes and on the road.",5,no
+PS.hl_d.070,HL,7.12,READ,63,Vartal visit: form at Joban's window; gifts to a singer; accountant's money claim and forced sannyas.,1,no
+PS.hl_d.073,HL,7.13,READ,61,Mancha Khachar returns to sadhu life; Gadhada festival; brahmins' comic play of false vairagis.,0,yes
+PS.hl_d.074,HL,7.14,READ,76,"Tour: tiger-guard doubt, old-cot test, Junagadh woman haunted by his form, Abhay Khachar's illness, austerity test.",3,no
+PS.hl_d.080,HL,7.15,READ,61,Multiple appearances in one day; author cannot fix dates; Gadhada sittings; Bhakti and Dharma appear in light.,4,no
+PS.hl_d.087,HL,7.16,READ,57,Idols bought from a stonecutter; Janmashtami at the river; Visnagar subah persecutes devotees.,0,yes
+PS.hl_d.090,HL,7.17,READ,83,Secret night departure toward Visnagar; goddess-idol ruse at Kantharia; Vajiba's test at Vijapur.,3,no
+PS.hl_d.096,HL,7.18,READ,88,Visnagar governor and Arab jamadar entranced; flooded Bhogavo crossed; Kathi Najo Jogiyo's story.,3,no
+PS.hl_d.101,HL,7.19,READ,82,Night ride to Bhoyra to save Najo's knees; raja's hell trance; Sahasradhara; warning to leave Rampara.,4,no
+PS.hl_d.107,HL,7.20,READ,79,Premji's sweet-eating wager; Jodiya raja releases jailed devotees; a frozen monk revived in moong straw.,1,no
+PS.hl_d.110,HL,7.21,READ,96,Kutch tour: well at Khokhra; foot boil; Bhuj diwan sends Arabs; ascetic food test; long breath-trance at Panchala.,3,no
+PS.hl_d.116,HL,7.22,READ,79,Jetalpur yajna abandoned as Peshwa troops come; British at Kheda; return to Gadhada; neem tree worshipped.,3,no
+PS.hl_d.122,HL,7.23,READ,62,Vartal festivals; Santdas's ecstasy and divine-form walk at Kariyani; invitation to Sarangpur despite weak houses.,2,no
+PS.hl_d.126,HL,7.24,READ,93,"Rain for drought at Sarangpur; Indra's storm, fallen houses, beam held; begging round; Shiva as naked yogi; cucumbers; abusive speech.",5,no
+PS.hl_d.132,HL,7.25,READ,69,"Dressing play, cooking in the garden, great brahmin feast, money from Haja's hearth; march to Bhimnath fair.",1,no
+PS.hl_d.134,HL,7.26,READ,66,Bhimnath fair: Shiva's homage; Vihlo pir's challenge; feeding the hungry; merchant bringing four bags.,3,no
+PS.hl_d.138,HL,7.27,READ,69,Mamaiya Patgar's longing at Kundal answered by a visit; Budhej annakut; to Vautha fair.,1,no
+PS.hl_d.140,HL,7.28,READ,61,Vautha fair display with armed horsemen; rivals dare not debate; Goswami boy asks where his money comes from.,0,yes
+PS.hl_d.143,HL,7.29,READ,59,Vartal: test of passing thoughts; saints placed under Atmanand's discipline; tour to the Mahi ford.,1,no
+PS.hl_d.146,HL,7.30,READ,71,Mahi-side tour and devotee roll; Kanoba summons him; debate; plot to seize him; he leaves alone.,1,no
+PS.hl_d.149,HL,7.31,READ,88,Flight from Kanoba; Jamnabai of Umreth's meal; tour; famine foretold after Shiva's appearance; rudraksha beads.,2,no
+PS.hl_d.155,HL,7.32,READ,87,Holi and Fuldol at Sarangpur; mock siege; colour play; saints' devotion tested; famine warnings sent out.,0,yes
+PS.hl_d.157,HL,7.33,READ,41,Grain warnings; Mulji's discouragement and Kaku's dream; Jesang's jar; change of plan to Sorath.,2,no
+PS.hl_d.162,HL,7.34,READ,79,Rudra and the great famine of '69; secret alms in disguise; Muktanand fed; Jiva Khachar's grain replenished.,2,no
+PS.hl_e.001,HL,7.35,READ,78,"Famine foretold at Methan; night walk there, hidden food known, Shiva's visit, two boys' futures; Gadhada women's lament.",4,no
+PS.hl_e.008,HL,7.36,READ,49,Nathu Jogi traces him to Methan; grain sought in famine; stored millet from Jetalpur never runs out.,3,no
+PS.hl_e.013,HL,7.37,READ,46,"Holi gathering at Kundal; saints' taste-renunciation vows, night blindness cured by greens; he drops ascetic dress.",0,yes
+PS.hl_e.016,HL,7.38,READ,63,"Kundal praised; festivals; he undertakes a month at Jaliya with fever, fasting eleven days, carried to bathe.",0,yes
+PS.hl_e.020,HL,7.39,READ,97,Fever eases after twelve days; Nago's cosmic-form vision; delirium-like test; tax force sees fifty thousand guards at Kariyana.,2,no
+PS.hl_e.026,HL,7.40,READ,82,King Abhay and Daji of Machhiyav die with celestial signs; Vyapkanand's painted women; festivals; Umreth and Dakor.,3,no
+PS.hl_e.031,HL,7.41,READ,61,Mango feasts at Umreth and Vartal; Dakor visit with theological dispute.,0,yes
+PS.hl_e.033,HL,7.42,READ,55,Tour of villages; Janmashtami at Karjisan; sermon on unity.,0,yes
+PS.hl_e.034,HL,7.43,READ,34,Short tour of many villages and return to Gadhada.,0,yes
+PS.hl_e.036,HL,7.44,READ,51,"Kapila Chhath, Adibai's feast, Diwali at Vartal; seen at Gadhada even while away.",0,yes
+PS.hl_e.038,HL,7.45,READ,64,Dada Khachar's reluctant marriage; Ekadashi fast imposed and relaxed after a man faints.,0,yes
+PS.hl_e.040,HL,7.46,READ,46,Fuldol festival at Machhiyav; a barber's mock-ascetic skit; sermon; wrestlers.,0,yes
+PS.hl_e.041,HL,7.47,READ,68,Brahmanand's illness cured by donated lifespan days; his quarrel with Muktanand; touring; small swing at Vartal.,2,no
+PS.hl_e.045,HL,7.48,READ,69,"Midnight swing with light and falling flowers at Vartal; festivals, processions, tours.",1,no
+PS.hl_e.047,HL,7.49,READ,68,Kushalkunvarba of Dharmapur drawn to faith; secret month at Vartal; Nathu Jogi volunteers to find him.,1,no
+PS.hl_e.050,HL,7.50,READ,61,Nathu Jogi finds him hidden at Vartal by watching; letter sent; Vartal land deeded; departure for Dharmapur.,0,yes
+PS.hl_e.052,HL,7.51,READ,59,Road to Dharmapur; Mahi river swell subsides at his feet; blessed pulses; travels incognito to Surat side.,1,no
+PS.hl_e.056,HL,7.52,READ,51,"Udhna and Surat devotees; travel advice; omens of jackal and owl, a tiger wounds an ox; arrival at Dharmapur area.",0,yes
+PS.hl_e.058,HL,7.53,READ,59,Royal welcome at Dharmapur; saints fall ill; he teaches food rules and on modesty.,0,yes
+PS.hl_e.061,HL,7.54,READ,67,Processions at Dharmapur; Gadhada devotees arrive and describe longing; Sachchidanand eats with him across distance.,2,no
+PS.hl_e.064,HL,7.55,READ,43,Second procession; singer Devanand; Vansda visit and footprints given; spring festival at Dharmapur.,0,yes
+PS.hl_e.065,HL,7.56,READ,61,Farewell honours at Dharmapur; money to a poor Brahmin; footprints given; journey back to Vartal.,0,yes
+PS.hl_e.067,HL,7.57,READ,80,Return via Vartal and Vaso to Gadhada; promise of Fuldol at Vartal; queen Kushalkunvar's death.,1,no
+PS.hl_e.070,HL,7.58,READ,61,Preparations for Fuldol at Vartal; brothers Ichharam and Rampratap arrive from Ayodhya; great crowds.,0,yes
+PS.hl_e.074,HL,7.59,READ,62,Great twelve-door swing festival at Vartal; gods attend; arati; poem on the two mango trees.,2,no
+PS.hl_e.078,HL,7.60,READ,62,"Night kirtans, waking song, preparations and crowds for the Vartal colour festival.",0,yes
+PS.hl_e.080,HL,7.61,READ,69,Colour play at Vartal between saints' and Hari's sides; bathing; feast; dispersal.,0,yes
+PS.hl_e.081,HL,7.62,READ,61,Journey to Bamanoli; lessons against breaking fences and theft; threads for three boys; tours and invitations.,0,yes
+PS.hl_e.083,HL,7.63,READ,55,Dhandhuka to Vartal; boy at Pachhim foretold a celibate; author consulted the man himself; mango festival.,1,no
+PS.hl_e.087,HL,7.64,READ,47,Mango-juice feasts in villages around Vartal at devotees' invitations.,0,yes
+PS.hl_e.088,HL,7.65,READ,62,More feasts; millet promised at Gana; rain stops for a straggler at Budhej.,2,no
+PS.hl_e.093,HL,7.66,READ,58,Diwali and Annakut at Vartal; summons; ghosts at an old battlefield near Moraj.,1,no
+PS.hl_e.095,HL,7.67,READ,51,Fuldol at Vartal; Rajbai's two sons become sadhus; he leaves at night by Khodo's cart.,0,yes
+PS.hl_e.098,HL,7.68,READ,51,"Tour to Jetalpur, Khambhat; Vartal; debate with a Vedanta teacher who later slanders and apologises.",0,yes
+PS.hl_e.100,HL,7.69,READ,92,Ahmedabad return under British rule; meets Dulap saheb; big laddoos; mango test at Vanthvali; tour to Umreth.,2,no
+PS.hl_e.106,HL,7.70,READ,69,Devotees invite him to Anand despite hostility; townsmen pelt the party; he forbids retaliation and withdraws.,1,no
+PS.hl_e.111,HL,7.71,READ,54,Explanation of the Anand insult (demons entered); townsmen later seek pardon; return to Gadhada.,0,yes
+PS.hl_e.114,HL,7.72,READ,41,Gadhada festivals and austerities; Vedanta teacher's accusations; Muktanand wins debate at Baroda.,1,no
+PS.hl_e.119,HL,7.73,READ,64,"He grows despondent over sadhus' pride, threatens to live in the forest; Annakut at Adraj where many forms are shown.",1,no
+PS.hl_e.122,HL,7.74,READ,106,Saints and devotees plead; four sadgurus installed; tour to Visnagar and Langhnaj; a rival ascetic; return to Ahmedabad.,2,no
+PS.hl_e.127,HL,7.75,READ,56,Twelve sadgurus; Narnarayan image set up at Vartal and temple site laid out; return to Gadhada.,1,no
+PS.hl_e.130,HL,7.76,READ,90,Story of Hemraj Shah of Sundariyana: Gopal Swami's wandering pulse converts him; boycott; his death.,2,no
+PS.hl_e.135,HL,7.77,READ,71,Boycott of Hemraj's funeral feast; Swaminarayan holds the spring festival at Sundariyana and gathers the guests.,1,no
+PS.hl_e.139,HL,7.78,READ,88,"Hemraj's sons ask boons; persecutors later suffer; Botad devotees invite the Holi festival, preparations.",0,yes
+PS.hl_e.143,HL,7.79,READ,68,Holi procession and sermon at Botad; he tells a farmhand and a Raval their private conduct.,1,no
+PS.hl_e.145,HL,7.80,READ,85,"Holi at Botad: colour, gods' flowers, tirthas in the well, wrestling, boons, departure.",2,no
+PS.hl_e.148,HL,7.81,READ,22,Back at Gadhada and Jetalpur; a brahmarakshas is driven from a Brahmin; teaching on ghosts.,1,no
+PS.hl_e.151,HL,7.82,READ,38,Story of Karshandas of Palana: Shriji's words over the infant; his later renunciation.,1,no
+PS.hl_e.153,HL,7.83,READ,81,"Further visits: Vaso, Vartal, Gudel, Loya vegetable festival, Panchala, Junagadh, Vartal gardens, Dholera; Kalash 7 ends.",5,no
+PS.hl_f.001,HL,8.1,READ,70,"Ahmedabad temple planned at sahib's invitation, money raised, built; invitation sent; Swaminarayan travels to Ahmedabad.",0,yes
+PS.hl_f.005,HL,8.2,READ,69,"Ahmedabad Nar-Narayan installation; two sahibs attend; procession, feasts, return to Gadhada. No wonder.",0,yes
+PS.hl_f.007,HL,8.3,READ,31,Night visit of a jewelled being said to be the moon; mango and ornament lesson; a devotee confesses taking a toothbrush stick.,1,no
+PS.hl_f.009,HL,8.4,READ,47,"Journey to Vartal: child hides his shoes, sugarcane gift, horse used as parable. No wonder.",0,yes
+PS.hl_f.010,HL,8.5,READ,42,"At Dharu lake a monkey obeys, chants and grows huge; naga ascetics; Ratno's pulseless trance.",2,no
+PS.hl_f.014,HL,8.6,READ,74,"Vartal temple design contest and ground-breaking, Chaitra Samvat 1878.",0,yes
+PS.hl_f.016,HL,8.7,READ,50,"Temple tasks assigned; pagis, artisans and merchants pledge help.",0,yes
+PS.hl_f.018,HL,8.8,READ,31,Committee for Vartal temple works and materials; work begins; return to Gadhada.,0,yes
+PS.hl_f.019,HL,8.9,READ,42,Mahabharata reading at Gadhada; gold coins hidden in sesame sweets as gifts; visit to temple works.,0,yes
+PS.hl_f.021,HL,8.10,READ,29,Bhuj Nar-Narayan installation (Vaishakh Samvat 1879) and return journey.,0,yes
+PS.hl_f.023,HL,8.11,READ,51,"Holi play at Vartal, temple brick work, idol carving; sends saints to Vadodara for idols. No wonder.",0,yes
+PS.hl_f.024,HL,8.12,READ,55,Saints search Vadodara for idols; night darshan names a merchant who has old idols; idols obtained.,1,no
+PS.hl_f.028,HL,8.13,READ,59,Vartal spires finished; muhurat (Kartik sud 12) set; invitations and preparations ordered.,0,yes
+PS.hl_f.030,HL,8.14,READ,68,"Invitations sent, goods gathered, ritual pavilion built at Vartal.",0,yes
+PS.hl_f.033,HL,8.15,READ,61,"Preparations at Gadhada for the Vartal journey; tasks assigned, including a physician for the column.",0,yes
+PS.hl_f.034,HL,8.16,READ,61,Devotees equip themselves; list of contingents arriving at Gadhada.,0,yes
+PS.hl_f.036,HL,8.17,READ,82,"Description of the procession, his mare Manaki and the attendants leaving Gadhada.",0,yes
+PS.hl_f.037,HL,8.18,READ,71,Poetic description of Gadhada and roll of Gadhada households in the column. No occurrence.,0,yes
+PS.hl_f.038,HL,8.19,READ,64,Journey to the Sabarmati; rival gurus' accusations and persecution of converts.,0,yes
+PS.hl_f.041,HL,8.20,READ,61,Procession through Charotar; Vadodara minister Narupant arrives with Gaekwad's elephant and troops.,0,yes
+PS.hl_f.043,HL,8.21,READ,68,Elephant-borne procession toward Vartal; poetic description only.,0,yes
+PS.hl_f.044,HL,8.22,READ,72,Poetic seasons; procession reaches Vartal; he picks a brahmin out of the crowd; elephant bows.,1,no
+PS.hl_f.046,HL,8.23,READ,72,Arrival at Vartal; temple and ritual pavilion inspected; idol's weapons found corrected.,1,no
+PS.hl_f.048,HL,8.24,READ,73,Meal and assembly; a farmer's thought is known; samadhi in assembly; brahmins appointed for the rite on Kartik sud 8.,2,no
+PS.hl_f.053,HL,8.25,READ,72,Roll of brahmins appointed to recitations at the Vartal installation; narrator's own pupils noted.,0,yes
+PS.hl_f.055,HL,8.26,READ,60,Installation rites; he is seen in many places at once and in each viewer's own deity form.,2,no
+PS.hl_f.058,HL,8.27,READ,74,Spire pot and flags raised; Surat and Vadodara parties quarrel over the south flag; Surat yields for a promised visit.,0,yes
+PS.hl_f.061,HL,8.28,READ,66,"Lakshmi-Narayan installation, Kartik sud 12, 1881; he takes a form at each idol; hymns.",1,no
+PS.hl_f.065,HL,8.29,READ,30,Saints see divine light at his bed; idols' deities praise him; he darts off and vanishes into an idol.,2,no
+PS.hl_f.068,HL,8.30,READ,63,Rules for temple worshippers; feasts; Vadodara devotees ask for a scholar; sends Muktanand.,0,yes
+PS.hl_f.070,HL,8.31,READ,63,Journey from Vartal to Surat by way of Amod and Bharuch; debate with Vaishnavas; crossing the Tapi.,0,yes
+PS.hl_f.072,HL,8.32,READ,68,"Rustam Bag at Surat; local devotees, rules on harmony and requests; Ardeshar Kotwal comes with troops to escort him in.",0,yes
+PS.hl_f.074,HL,8.33,READ,55,"Procession into Surat; feasts, debate with shastris, visit to the Nawab, to Ardeshar and Pirusha.",0,yes
+PS.hl_f.078,HL,8.34,READ,67,Visits from District Judge Anderson and two other sahibs; house visits; Ardeshar's questions; departure.,0,yes
+PS.hl_f.082,HL,8.35,READ,68,Turban given to Ardeshar; simultaneous Gadhada darshan; journey home; dream at Dholera foretells visit.,3,no
+PS.hl_f.089,HL,8.36,READ,51,Nine printed images made; Vartal lake dug with gods helping in disguise; he recalls Dwarkadhish and sends nephews to Dwarka.,1,no
+PS.hl_f.093,HL,8.37,READ,58,"Nephews' Dwarka pilgrimage; Sachchidanand's trance, starvation and vision of Dwarkadhish, who asks to move to Vartal.",2,no
+PS.hl_f.097,HL,8.38,READ,77,Dada Khachar's second marriage arranged; wedding procession; a farmer gives his sugarcane in a hard year.,1,no
+PS.hl_f.100,HL,8.39,READ,61,Wedding procession through villages to Pithvadi; lists of devotees who come out to meet it.,0,yes
+PS.hl_f.101,HL,8.40,READ,63,Wedding party welcomed at Pithvadi; light seen at sermon; widow's hidden money asked for; on to Rajula.,2,no
+PS.hl_f.105,HL,8.41,READ,68,Tells a boy his grandfather was saved from the sea; wedding at Bhatvadar; gifts; the man arrives and confirms.,2,no
+PS.hl_f.108,HL,8.42,READ,80,Return from the wedding through villages; dream brings a disciple; old woman's vow coins; gifts and money offered.,2,no
+PS.hl_f.112,HL,8.43,READ,47,Announces Dwarkadhish's coming; light seen at arati; letters sent; journey to Vartal; missing Lalji box; meal seen.,6,no
+PS.hl_f.119,HL,8.44,READ,69,"Return to Vartal; Muktanand brings the Vadodara king's wish to meet; Gomti lake deepened, water bursts out, the river goddess appears and turns to water.",3,no
+PS.hl_f.124,HL,8.45,READ,53,Lakshmi-Narayan and Ranchhod; thread ceremony; Junagadh and Dholera temples begun; plan to appoint acharyas; return to Vartal.,1,no
+PS.hl_f.127,HL,8.46,READ,76,Two adopted nephews made acharyas of north and south; lots cast; ceremony.,1,no
+PS.hl_f.131,HL,8.47,READ,64,"Instructions to the two acharyas on conduct, money, disputes and tithes; feast next day.",0,yes
+PS.hl_g.001,HL,8.48,READ,64,"Vadodara visit to Sayajirao; kitchen arrangements at Vartal; writing of the Shikshapatri, finished Vasant Panchami S.1882.",0,yes
+PS.hl_g.004,HL,8.49,READ,43,"Phuldol S.1882: two forms keep promises at Shripur and Machhiyav; Kamiyala Ramnavami; Dholera temple, idols sent for.",1,no
+PS.hl_g.007,HL,8.50,READ,45,Dholera Madanmohan installation; Brahmins listed; idol showed a wondrous light; temple left to Adbhutanand and Nishkulanand.,1,no
+PS.hl_g.009,HL,8.51,READ,46,Dholera to Gadhada and Vartal; Somla sees dead child spirits by night; brinjal supper; Gomti digging; mare circles a khijado tree.,1,no
+PS.hl_g.013,HL,8.52,READ,62,Gopalji gets sandals; family yajnopavit; reads Arjun's homesick thought; horse chooses Barvala; Vartal; Sarvar relatives sent to marry sons.,1,no
+PS.hl_g.016,HL,8.53,READ,40,"Vartal temple building; he carries mortar and bricks; says devotion by body matters; Holi, Ramnavami; back to Gadhada.",0,yes
+PS.hl_g.019,HL,8.54,READ,64,Karmad Annakut at Fuliba's request; horse's choice of village; women pierce a wall for darshan.,0,yes
+PS.hl_g.021,HL,8.55,READ,76,Journey to Ahmedabad and Vartal; painful shave; family arrives from the north; two Barvala women follow him.,1,no
+PS.hl_g.024,HL,8.56,READ,37,"Festival promised to Vartal, not Gadhada, despite printed invitations; Sachchidanand holds back the couriers; Dalpatram, aged eight, present.",1,no
+PS.hl_g.027,HL,8.57,READ,44,Sugar shared with all yet as much remains; monks ordered to wear leather footwear; Vartal Ramnavami; growth of Satsang.,1,no
+PS.hl_g.031,HL,8.58,READ,71,"Junagadh temple prepared and consecrated (S.1884, Vaishakh Vad 2); Nawab Bahadurkhan visits; Gopinath image carved to his measure.",0,yes
+PS.hl_g.035,HL,8.59,READ,58,"Kathi chiefs ask for a temple; he chooses Gadhada, has his portrait painted as model, and agrees to tour villages for sites.",0,yes
+PS.hl_g.038,HL,8.60,READ,62,Tour of Kathi villages for a temple site; Sarangpur meeting with named householders; the Barwala Jain official to be approached.,0,yes
+PS.hl_g.040,HL,8.61,READ,67,Gadhada temple site won from Dada Khachar's darbar; stone images from Dungarpur; foundation laid S.1881 Jyeshtha; design shown in trance.,2,no
+PS.hl_g.045,HL,8.62,READ,64,"Temple work, Gopinath image carved to his measure; sculptor sees him when absent; unseen gods help; preparations and crowds for installation.",2,no
+PS.hl_g.049,HL,8.63,READ,85,"Gopinath installed (S.1885 Ashvin sud 12); light, gods and liberated beings at the temple; Satsangijivan presented by Shatananda.",1,no
+PS.hl_g.053,HL,9.1,READ,61,"Vartal Phuldol; cows circle him; Bhatt robbed on road; to Barvala, Kariyani; Kathi riders called for Bhavnagar; monks' food ethics.",1,no
+PS.hl_g.057,HL,9.2,READ,69,Lakshmiram's sacrifice known; Vala and Bhavnagar rulers; Vajesinh's written order against hindering the temple; Surat tailor's coat.,1,no
+PS.hl_g.061,HL,9.3,READ,38,Ramnavami at Gadhada; Sitaram's shloka; a thousand laddus feed five hundred monks several times with many left.,1,no
+PS.hl_g.064,HL,9.4,READ,61,Gadhada monsoon; tiger driven off; sculptor's thought read; Gopalji's son born; hints of departure; looks ill leaving Vartal for last time.,3,no
+PS.hl_g.072,HL,9.5,READ,39,Burhanpur and Dhargam idols; he is unwell and sends monks; visitors at Gadhada see no illness; narrator on his puzzling sickness.,0,yes
+PS.hl_g.077,HL,9.6,READ,51,Return to Gadhada with signs of illness; names Krishnaprasad and foretells his learning; Gaekwad subah Mirsaheb apologises.,1,no
+PS.hl_g.081,HL,9.7,READ,58,"Governor Malcolm's interest; letters from his staff; Shriji declines as unwell, then sets out after a second letter.",1,no
+PS.hl_g.087,HL,9.8,READ,60,Journey to Rajkot: third letter arrives as said; story of a hill shrine; herdsmen; he hurries past villages.,0,yes
+PS.hl_g.090,HL,9.9,READ,40,Grand escort into Rajkot; camp; declines the Governor's supplies and guard; arranges to meet him privately.,0,yes
+PS.hl_g.093,HL,9.10,READ,47,"Meeting with Governor Malcolm: biography told, Shikshapatri given, horse declined; he says British rule will last while just.",1,no
+PS.hl_g.097,HL,9.11,READ,50,Return from Rajkot by villages; critics say he bewitched the Governor; tailor's perfect fit; monks report Vadodara's distress at his illness.,1,no
+PS.hl_g.101,HL,9.12,READ,66,"Ranchhod image brought; he is weak and ill, calls Phuldol the last; lays down rules for acharyas, monks, brahmacharis, attendants.",1,no
+PS.hl_g.105,HL,9.13,READ,67,Ranchhod installed at Vartal by Raghuvirji while Shriji lies ill; some see him or enter trance; seals made and given.,2,no
+PS.hl_g.109,HL,10.1,READ,66,Vartal news; he reviews his work; released souls invite him to Akshardham; he says he has been ill since Kartik but must console devotees first.,1,no
+PS.hl_g.112,HL,10.2,READ,55,Farewell announced; devotees collapse; he has Muktanand feel his pulse to calm them; then austere fasting.,2,no
+PS.hl_g.116,HL,10.3,READ,54,Goes to Rozka to dying Kakabhai; instructs acharyas on images; devotees flock to see him.,1,no
+PS.hl_g.120,HL,10.4,READ,54,"Last night's counsel, gifts, portents, death on Jeth sud 10 at midday; light from body; gods' car; hymn.",3,no
+PS.hl_g.127,HL,10.5,READ,69,"Body bathed, carried and cremated at Lakshmiwadi; Dada Khachar then sees him alive; he appears to mourners and leaves padukas.",2,no
+PS.hl_g.132,HL,10.6,READ,51,"King asks how a burnt body reappeared (juggler analogy); appearances that day to Vadodara party, two Dholera women, Ladubai of Akha.",3,no
+PS.hl_g.138,HL,10.7,READ,52,"Gopinath image seen as Shriji; many visions; rites, gifts and 13th-day feast with thousands of maunds; acharyas and monks console.",2,no
+PS.hl_g.144,HL,10.8,READ,91,Muktanand dies Ashadh sud 10; memorial temple built and padukas installed with Dalpatram present; long lament and collective vision.,2,no
+PS.hl_g.149,HL,10.9,READ,58,"Raghuvirji holds a four-month scripture reading at Vartal (S.1912); arrangements, pilgrims, daily order; no wonders.",0,yes
+PS.hl_g.151,HL,10.10,READ,90,The reading at Vartal; author aged three present; flowers from unknown source; a British visitor asks why no police are needed.,1,no
+PS.hl_g.157,HL,10.11,READ,55,"Narration shifts to Bhumanand and Vaghjibhai; Vadodara devotees (physician Ramchandra among them) pay for a temple, installed S.1887.",0,yes
+PS.hl_g.160,HL,10.12,READ,50,Khambhat temple installations; Muli temple begun: Brahmanand cannot find good stone and prays in grief.,0,yes
+PS.hl_g.162,HL,10.13,READ,77,"Brahmanand sings all night asking for help with Muli temple stone, listing earlier rescues; at dawn Shriji stands before them.",1,no
+PS.hl_g.165,HL,10.14,READ,50,"Shriji shows Brahmanand a stone quarry and, as an old shepherd, a buried stepwell; Muli and Dholera installations S.1888.",2,no
+PS.hl_g.169,HL,10.15,READ,71,"List of temple consecrations by later acharyas, S.1891 to 1928, including Surat (author installed images S.1939).",0,yes
+PS.hl_g.172,HL,10.16,READ,59,"Rameshwarbhai of Vadodara and devotees build a spired temple, installed S.1932 with the author seated in the rite.",0,yes
+PS.hl_g.176,HL,10.17,READ,115,"Gopalanand has a Hanuman image made and installed at Sarangpur (S.1905); samadhi consultation, trembling image, later cures and exorcisms.",2,no
+PS.hl_g.180,HL,10.18,READ,60,Mulji Patidar of Manaj sponsors 108 readings and a Vishnu sacrifice (S.1942) under the author; another donor builds a platform.,0,yes
+PS.hl_g.182,HL,10.19,READ,53,Viharilal builds a mansion on the site of the carpenter Vasan's room; treasurer Govardhandas tells the story of the carpenter Vallabh.,2,no
+PS.hl_g.185,HL,10.20,READ,35,"Colophon: how the book was made, the author's named informants, haste, closing prayer; completed Posh full moon S.1945 at Vartal.",0,yes
 PS.hlk_01a.001,HLK,p.0001-0016,READ,,"Table of contents, then a 14-chapter praise of the Harililakalpataru written by Pavitranand Muni: Shriji is said to have had Raghuvir compose it; Shukanand reads it at Junagadh.",0,yes
 PS.hlk_01a.007,HLK,p.0017-0029,READ,,"Rules for hearing and reciting the book, rewards, and penalties: not to be told to the cunning; critics of reciter or story threatened with animal births.",0,yes
 PS.hlk_01a.010,HLK,p.0030-0043,READ,,More praise; after a reading the king and assembly see celestial chariots and two brahmins are taken to Akshardham; story of Devavrat's cursed son Prabuddha who dies and revives.,2,no

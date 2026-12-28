@@ -1,0 +1,18 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"S1" [label="S1\nVachanamrut Gadhada II-62 (serial 195), heading\ndiscourses 1819–29"];
+"S2" [label="S2\nHaricharitramrut Sagar 27.92.24–27\nVS 1914–c.1927 (1858–c.1870)"];
+"S3" [label="S3\nHaricharitramrut Sagar 28.74.2–4\nVS 1914–c.1927 (1858–c.1870)"];
+"S4" [label="S4\nBhaktachintamani 95.53–62\nVS 1887 (1830)"];
+"S5" [label="S5\nBhumanand, Harililamrut (prose) Samvat 1881 section\nbefore c.1883"];
+"S6" [label="S6\nPrasadanand, Vicharan Lilamrut vishram 80–81\nVS 1936 (1880)"];
+"S7" [label="S7\nHarililamrut (verse) 8.35.15–23\nfinished January 1889"];
+"S8" [label="S8\nHari Vicharan 8.27\nundated; author died 1848"];
+"S9" [label="S9\nHarililamrut (verse) 8.49.2–10\nfinished January 1889"];
+"S1" -> "S3" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"S1" -> "S7" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"S4" -> "S5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"S5" -> "S6" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"S2" -> "S7" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"S4" -> "S8" [color="#2b7a3d",fontcolor="#2b7a3d",style=solid,label="independent"];
+}

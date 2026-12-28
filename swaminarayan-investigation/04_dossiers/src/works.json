@@ -36,7 +36,7 @@
  },
  "HL": {
   "short": "Harililamrut (verse)",
-  "written": "c.1884–94",
+  "written": "finished January 1889",
   "url": "https://www.anirdesh.com/harililamrut/index.php"
  },
  "BH": {
@@ -158,5 +158,10 @@
   "short": "Vidhatranand, tracts",
   "written": "after June 1830, before 1851",
   "url": "https://archive.org/details/02_20260822_20260822_1134"
+ },
+ "HV": {
+  "short": "Hari Vicharan",
+  "written": "undated; author died 1848",
+  "url": "https://www.anirdesh.com/"
  }
 }

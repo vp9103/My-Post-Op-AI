@@ -123,3 +123,10 @@
 - D32 extended by Lalji of Shekhpat (HCS 10.26; page image IMG72). The man himself, as Nishkulanand, tells of the same visit without the accident (BC 54.34).
 - `05_analysis/own_voice/README.md` says why the count of 5 in 62 is not used as evidence.
 - Claims C66 to C68 added. The reading of the Harililamrut (332 vishram, seven blocks) is under way.
+
+### 28 December 2026, 20:15-20:24 UTC. Harililamrut entered; a test of dates (D37)
+
+- The Harililamrut (332 vishram, finished January 1889) is read in full and entered: 380 reports. Five smaller-model readers paired them with the earlier works; the lead model read all pairs judged the same and a sample of the doubtful ones, changed 13 and dropped 14 whose partner is not counted.
+- Amendment A15 set out the test of dates before its results were read. Result: one clash of dates was made into a double presence, in 1889; seven others were left alone by their authors.
+- A caution on the test: about 100 of its 106 agreements are the chronicle repeating talks under their own headings. They show that the method reads dates rightly. They are not independent agreement.
+- Pages 519 and following of the last volume of the Haricharitramrut Sagar are a modern completion and are not used as evidence (ERR37).

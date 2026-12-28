@@ -1,13 +1,13 @@
 # Claim-by-claim table
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,513 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,709 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
-| established fact | 9 |
+| established fact | 10 |
 | probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 28 |
+| uncertain report | 30 |
 | contradicted | 7 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -45,6 +45,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
+| C69 | He was at Surat and at Gadhada on 22 November 1824. | **uncertain report** | D37; HL 8.35.15-23; VA Gadhada II-62; HCS 27.92.24 (IMG79) | Two dates clash. Only a poem of 1889 makes a double presence of it, and its proof is the heading of the talk. One lost digit (12 written as 2) would remove the clash; that reading is a conjecture. |
+| C70 | Dates in the works of his own monks contradict one another, and no author before 1889 calls such a clash a wonder. | **established fact** | D37; 05_analysis/date_test/clashes.csv | Holds for the works read. Seven clashes besides Surat and Gadhada were found; two more dissolved on reading. |
 | C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | Stated by one monk, who says that he wrote beside him. The Satsangijivan shares his verses here and has him go to one and then the other on the same day. One text was changed. The villages are about 2.8 km apart. |
 | C19 | Salt water became sweet for Lalji Suthar. | **unexplained observation** | D05; BC 55, 134 | First-person. The same water was not tasted by another person or at the same spot and time. |
 | C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India. |
@@ -91,6 +93,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C65 | A traveller recognised him in the helper while he was there. | **contradicted** | D35 | In none of the stories with a later meeting; in several he asks why he was not recognised. |
 | C66 | He, or a person he put into trance, told of hidden money or goods that nobody present was said to know of, and they were found. | **uncertain report** | D36; RJ talk 4, NG talk 122, AK talks 468 and 554, LC ch. 51, AV talk 67 | All in late collections. Nobody is said to have asked the family first. The three books that tell the best one put the pot on two different sides of the tree. |
 | C67 | On the way from Burhanpur a pilgrim threw a ring away, and he produced it at Gadhada or Vadtal. | **uncertain report** | D36; RJ talk 37, NG p. 404, AK talk 621 against BC 153, HLK 11.15 | The two oldest books tell the same robbery and rescue without a ring and say that all goods were returned. |
+| C71 | He told at Rajula that the goldsmith Nagdan had fallen into the sea and been saved, before Nagdan came home. | **uncertain report** | HL 8.41 (1889) against HLK 11.7.1-26 (1855-58) | The older book has the fall and the rescue and says that Nagdan told it himself after he came home. The foretelling stands only in the later one. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ## Sayings against

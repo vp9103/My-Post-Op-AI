@@ -2,20 +2,20 @@ check,result,detail
 SQLite integrity check,ok,
 CSV and SQLite hold the same number of rows in every table,ok,19 tables
 works: every work_id present and used once,ok,66 rows
-attestations: every attestation_id present and used once,ok,3602 rows
-events: every event_id present and used once,ok,2513 rows
-passages: every passage_id present and used once,ok,2382 rows
-people: every person_id present and used once,ok,1183 rows
-places: every place_id present and used once,ok,393 rows
+attestations: every attestation_id present and used once,ok,3982 rows
+events: every event_id present and used once,ok,2709 rows
+passages: every passage_id present and used once,ok,2714 rows
+people: every person_id present and used once,ok,1264 rows
+places: every place_id present and used once,ok,424 rows
 external_records: every id present and used once,ok,83 rows
 repositories: every repo_id present and used once,ok,57 rows
 manuscripts: every ms_id present and used once,ok,105 rows
-editions: every edition_id present and used once,ok,53 rows
-notes: every note_id present and used once,ok,6749 rows
-generic_claims: every generic_id present and used once,ok,718 rows
-claims: every claim_id present and used once,ok,3601 rows
-witnesses: every witness_id present and used once,ok,3838 rows
-adjudications: every case_id present and used once,ok,36 rows
+editions: every edition_id present and used once,ok,54 rows
+notes: every note_id present and used once,ok,7133 rows
+generic_claims: every generic_id present and used once,ok,749 rows
+claims: every claim_id present and used once,ok,3981 rows
+witnesses: every witness_id present and used once,ok,4157 rows
+adjudications: every case_id present and used once,ok,37 rows
 attestations.event_id points to an existing row of events,ok,
 claims.attestation_id points to an existing row of attestations,ok,
 claims.event_id points to an existing row of events,ok,
@@ -35,10 +35,10 @@ generic_claims: work code known,ok,
 classes are A0 to A4 and proximity P1 to P7,ok,
 events: number of reports and works agrees with the reports table,ok,
 events: best proximity agrees with the reports table,ok,
-strict count is not larger than permissive count,ok,"2513 strict, 2718 permissive"
-every report carries a quotation and a locator,ok,3602 reports
+strict count is not larger than permissive count,ok,"2709 strict, 2985 permissive"
+every report carries a quotation and a locator,ok,3982 reports
 passages marked with no finding hold no episode,ok,
-"paper: number of reports, strict and permissive episodes equal the database",ok,"3,602, 2,513, 2,718"
+"paper: number of reports, strict and permissive episodes equal the database",ok,"3,982, 2,709, 2,985"
 paper: agent counts add up to all episodes,ok,
 paper: classes add up to all episodes,ok,
 paper: proximity rows add up to all episodes,ok,
@@ -48,5 +48,5 @@ paper: no placeholder left,ok,
 "paper, claims and dossiers: every D number exists",ok,
 brief and README carry the current numbers,ok,
 no excluded modern report is counted,ok,186 excluded
-no local path and no private e-mail address in text files,ok,402 files; two published temple addresses allowed
-files named in the documents exist,ok,193 mentions
+no local path and no private e-mail address in text files,ok,417 files; two published temple addresses allowed
+files named in the documents exist,ok,204 mentions

@@ -4,7 +4,7 @@
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 34 works by followers read in full, and British, Indian and Parsi records: 3,602 reports of 2,513 to 2,718 episodes. In 38 of the 1,291 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 35 works by followers read in full, and British, Indian and Parsi records: 3,982 reports of 2,709 to 2,985 episodes. In 38 of the 1,375 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -23,6 +23,8 @@
 
 **"That was I" (D35).** In 22 stories a stranger helps a follower on the road and vanishes, and in many of them he says later that it was he. In the older books the traveller tells the tale first and he then says so. In later books he knows it all unasked. The monk who is the hero of two of the later stories left a memoir. It has neither, and it shows him asking that same monk how a long journey had gone.
 
+**Surat and Gadhada on one day (D37).** A chronicle and the heading of a talk put him in two towns, 157 km apart, on 22 November 1824. A poem of 1889 made a double presence of it. The older books give the road home day by day, and one lost digit in the heading would explain the clash. Seven more clashes of dates turned up in the same search, and no older author calls any of them a wonder.
+
 **Hidden money (D36).** Seven finds are told, among them a pot of 900 rupees under a tree, named by a man in trance and dug up at once. All stand in late books, and none says that the family was asked first. One lost deed is found by the same five steps in two different villages.
 
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
@@ -31,4 +33,4 @@
 
 **Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
 
-**Limits.** Printed and online editions, no manuscripts, no archive visited. 16 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 15 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.

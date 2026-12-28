@@ -1,0 +1,91 @@
+id: D37
+slug: surat_gadhada
+title: "Two places on one day: Surat and Gadhada, 22 November 1824"
+priority: "§7 (simultaneous presence) and §6 (cross-check); added 28 Dec 2026 after a test of dates (protocol amendment A15)"
+occasion_status: probable event (the journey to Surat); the day of the Gadhada talk is contradicted by the itineraries
+anomaly_status: uncertain report; the clash of dates is real, the doubling is told only in a book of 1889
+summary: |
+  Two records put him on the same day in two towns 157 km apart. The day-by-day chronicle has him at Surat at sunrise on the 2nd of the bright half of Magshar, Samvat 1881 (22 November 1824). A talk in the Vachanamrut is headed with the same date and set at Gadhada. The poet of 1889 saw this and concluded that he had been in both. Three older books give the road home stage by stage, about a week long, and the poem of 1830 gives the day he arrived: the 11th. If the heading once read 12 and lost a digit, it falls on the day after his arrival, and nothing is left to explain. That reading is a conjecture; an early manuscript could test it.
+  Seven other clashes of this kind were found by comparing every dated sentence. None of the older books calls any of them a wonder.
+claim: |
+  On the day he left Surat he also sat in Dada Khachar's court at Gadhada "in a second form, with his company", answered his nephews' questions for a day and then vanished.
+principle: One human body occupies one place at one time.
+attestations:
+- {ref: S1, work: VA, loc: "Gadhada II-62 (serial 195), heading", prox: P7, basis: none, says: "Dates the talk Samvat 1881, Magshar sud 2, in Dada Khachar's court at Gadhada. His nephews Ayodhyaprasad and Raghuvir ask the first questions; Muktanand takes part. No remark on Surat.", q: "સંવત ૧૮૮૧ના માગશર સુદિ ૨ બીજને દિવસ", tr: "In Samvat 1881, on the 2nd, Bij, of the bright half of Magshar"}
+- {ref: S2, work: HCS, loc: "27.92.24–27", page: "vol. 11 p. 639, image checked", prox: P4, basis: none, says: "At sunrise on Magshar sud 2 the painter Duleram, a pupil of the Parsi Munibava, is brought to him in the bungalow at Surat and shows him a portrait. In the late afternoon he leaves the city (p. 652).", q: "માગશર સુદિ બીજને દિવસ જ્યારે સૂર્યોદય થયો", tr: "When the sun rose on the day of Magshar sud 2"}
+- {ref: S3, work: HCS, loc: "28.74.2–4", page: "vol. 12 p. 320, image checked", prox: P6, basis: repeat, says: "The same chronicle retells the Vachanamrut talk with the same heading, Samvat 1881, Magshar sud 2, at Gadhada, long after its Surat chapters. It does not notice that the two dates are the same.", q: "1881ના માગશર સુદિ બીજને દિવસ", tr: "on the day of Magshar sud 2 of 1881"}
+- {ref: S4, work: BC, loc: "95.53–62", prox: P4, basis: none, says: "Leaves Surat, sleeps at Kosad, goes on by Ankleshwar, Kelod, Amod, Kareli, Badalpur, Gudel, Dholera and Kariyani, and reaches Gadhada on Magshar sud 11 (2 December 1824).", q: ["@BC 95.61", "@BC 95.62"], tr: ["So, having done good to many, the wise Shyam came to Gadhada; in a good year, a treasury of joy, on the eleventh of the bright half of Magshar.", "On that day he came back from Surat, having given many people freedom from fear."]}
+- {ref: S5, work: BH, loc: "Samvat 1881 section", page: "pp. 301–311", prox: P4, basis: none, says: "Nine days of feasts at Surat and the same road home; no dates and no doubling."}
+- {ref: S6, work: VC, loc: "vishram 80–81", page: "part 2 pp. 340–347", prox: P1, basis: part, says: "The author was on this journey: at Kosad, the first halt, Swaminarayan sends him and another monk ahead to Bharuch to order three boats. He gives the same road and the entry into Gadhada with music. No doubling.", q: "એ બે સંતને ભરૂચ મોકલો", tr: "send these two monks to Bharuch (the author is one of them; the name in brackets in the print is the editors')"}
+- {ref: S7, work: HL, loc: "8.35.15–23", prox: P7, basis: unknown, says: "The only telling as a wonder. The people of Gadhada stop eating for longing; he goes there 'in a second form, with his company', sits in the assembly on Magshar sud 2, answers his nephews, gives them his sight for one day and vanishes. As proof the poet points to the written Vachanamrut, 'unknown to no one', and says that some of those who saw him off at Surat are still alive.", q: ["માગશર શુદિ બીજે ત્યાં હરી", "વચનામૃત તેનું લખાણું", "કોઈ જીવતા છે અહો રાજ"], tr: ["there Hari on the 2nd of the bright half of Magshar", "its Vachanamrut was written down", "some are living, O king"]}
+- {ref: S8, work: HV, loc: "8.27", prox: P4, basis: none, says: "Nishkulanand's list of dated festivals puts a gathering at Surat on Magshar vad 3 of the same year (9 December 1824), a week after the arrival at Gadhada that he gives in his own poem (S4)."}
+- {ref: S9, work: HL, loc: "8.49.2–10", prox: P7, basis: unknown, says: "A second pair in the same book: at the spring festival of 1826 he keeps a promise to two parties and goes to Ahmedabad and to Machhiyav at once, 'as he had done at Akha and Piplana'.", q: "એક રૂપે શ્રીપુર ગયા માવ", tr: "in one form the Lord went to Shripur (Ahmedabad)"}
+edges:
+- {from: S1, to: S3, state: D, why: "S3 retells the talk under its heading."}
+- {from: S1, to: S7, state: D, why: "The poet names the written talk as his proof; the nephews and the court come from it."}
+- {from: S4, to: S5, state: U, why: "Same stages in nearly the same order; both authors belonged to the community that travelled."}
+- {from: S5, to: S6, state: U, why: "Same road; S6 adds what the author did himself."}
+- {from: S2, to: S7, state: U, why: "The poem's Surat chapters tell the same visit; whether it used the chronicle was not tested."}
+- {from: S4, to: S8, state: I, why: "Same author, two dates a week or more apart for one journey: he did not copy one from the other."}
+variants: |
+  **Where he was, day by day** (converted with `code/samvat.py`)
+
+  | Day | Itineraries | Vachanamrut |
+  |---|---|---|
+  | 11 Nov 1824, Kartik vad 5 | crosses the Tapi into Surat (HCS vol. 11 p. 443) | |
+  | 22 Nov, Magshar sud 2 | Surat at sunrise, leaves late in the day (HCS) | Gadhada II-62 |
+  | about 29 Nov, sud 8 | home, if the stages of HCS are counted | |
+  | 2 Dec, sud 11 | home (Bhaktachintamani) | |
+  | **3 Dec, sud 12** | | the day a lost digit would give for II-62 |
+  | 8 Dec, Magshar vad 2 | | Gadhada II-63 |
+
+  * **The conjecture.** In Gujarati figures 12 is ૧૨ and 2 is ૨. If the first figure dropped out, the talk moves to the day after his return, and its place in the book, before the talk of 8 December, stays right. The heading also has the word *bij* (second), which would have been written after the slip. No early manuscript or edition has been seen.
+  * **Who was where.** Muktanand is with him at Surat (HCS vol. 11 pp. 443–454, 622; VC part 2 pp. 338–345) and also takes part in the Gadhada talk. The poem of 1889 has Raghuvir on the road home from Surat (8.35.45), and he is one of the questioners at Gadhada. A doubling would have to include at least these two.
+
+  **Other clashes of date and place found in the same search**
+
+  | Day | Here | There | Told as a wonder? | Reading |
+  |---|---|---|---|---|
+  | 12 Feb 1826, spring festival | Vadtal: the Shikshapatri says it was written there on this day (its verses 2 and 211, read in Satsangijivan 4.44) | Sundariyana: Hari Vicharan 8.29, Lila Chintamani pp. 430–438; undated in Bhaktachintamani 98 and Bhumanand p. 335 | no | open. The chronicle tells the Sundariyana festival between talks of January and February 1825 (28.82), one year earlier |
+  | 24 Mar 1826, colour festival | Ahmedabad: Vachanamrut headings a few days before and after; Bhaktachintamani 98; Bhumanand pp. 337–340 | Machhiyav: only Harililamrut 8.49 | **yes, only there** | the older books know Ahmedabad alone |
+  | 28 Feb 1820, colour festival | Gadhada: headings of the day before and the day after | Machhiyav: Hari Vicharan 8.19, Purushottam Lila p. 546, Lila Chintamani p. 439 | no | the order of Bhaktachintamani 84–86 puts Machhiyav one year earlier |
+  | 18 Mar 1821, colour festival | Panchala: headings before and after; Bhaktachintamani 88 | Gadhada: Hari Vicharan 8.20 | no | the same poet gives both; one entry is wrong |
+  | 17 Nov 1828 | Gadhada: headings from Kartik sud 10 to vad 1 | Vadtal: Bhumanand p. 447, Lila Chintamani pp. 344–372 | no | Harililamrut 9.1–9.2 puts what looks like the same journey in March and April 1829, where the headings leave room |
+  | 9 Dec 1824 | Gadhada: heading of 8 December; Bhaktachintamani 95.61 | Surat: Hari Vicharan 8.27 | no | the same poet gives both; one entry is wrong |
+  | 11 Mar 1819 | Gadhada: Hari Vicharan 8.17 | Botad: Hari Vicharan 8.18 | no | about 25 km apart; both on one day is possible |
+
+  Two further clashes dissolved on reading. A near-fatal illness at Panchala on Chaitra sud 9 of 1879 seems to meet a talk at Gadhada, but that year had two months of Chaitra and the heading says "second". The other is a year supplied by modern translators at Satsangijivan 4.1, which the Sanskrit's own weekday and lunar mansion rule out.
+setting: |
+  Surat 21.17 N, 72.83 E; Gadhada 21.97 N, 71.58 E (OpenStreetMap). Great-circle distance **157 km** across the Gulf of Khambhat; by the road described, round the head of the gulf, much more. The books count about a week for it. Surat was under the East India Company, Gadhada in Kathiawar.
+people:
+- {name: Swaminarayan, role: alleged agent, affiliation: founder, own: "none on this"}
+- {name: Muktanand, role: "at Surat (HCS, VC) and in the Gadhada talk (Vachanamrut)", affiliation: senior monk, own: "nothing found on this day"}
+- {name: "Ayodhyaprasad and Raghuvir", role: "his nephews; questioners at Gadhada", affiliation: later the two acharyas, own: "none found"}
+- {name: Prasadanand, role: "on the journey; author of S6", affiliation: monk, own: "yes, S6: a journey without a doubling"}
+- {name: "unnamed devotees of Surat", role: "said in 1889 to be still alive", affiliation: devotees, own: "no; none is named or quoted"}
+dependence_note: |
+  The wonder has one source, S7, written 64 years later by a poet who had not known him. He says what he built it on: a heading. The day at Surat rests on S2 alone; S4 and S6 give the road and S4 the arrival, and both fit S2. So the clash is between one chronicle's day and one heading's day.
+traces:
+- {expect: "A person at Gadhada who says that he came and went that day", where: "all books read; text search for Surat with 'second form', 'same day', Gadhada", type: searched and absent, found: "Only S7."}
+- {expect: "The monks who wrote the talk remark on it", where: "Vachanamrut Gadhada II-62 and II-63", type: informative absence, found: "The talk opens like any other; no word on Surat, though he had been away for weeks."}
+- {expect: "An early manuscript or the first print of II-62", where: "not online; draft request letters exist", type: inaccessible archive, found: "Would show whether the date reads 2 or 12."}
+- {expect: "Surat papers or police orders for his stay with a day", where: "see D14", type: searched and absent, found: "None found that give the day he left."}
+alternatives:
+- {name: "The heading's date is wrong", predicts: "A nearby date that fits both the itineraries and the order of the talks", supports: "12 for 2 gives the day after the arrival in the poem of 1830, and stays before the next talk; dates in these books slip elsewhere (table)", against: "The heading writes the day in a figure and in a word, and no variant has been seen", left: "Which date the first copy had", standing: plausible}
+- {name: "The chronicle's day at Surat is wrong", predicts: "Other books putting the departure earlier", supports: "Only one book gives the day, and it was finished years later", against: "The arrival on the 11th in the poem of 1830 fits a departure on the 2nd, and he could not be at Gadhada on the 2nd unless he had left Surat in the middle of November", left: "", standing: plausible}
+- {name: "A later poet reconciled two dates by a wonder", predicts: "The wonder appears late, only in one book, and leans on the texts instead of on people", supports: "Exactly this is found, twice in the same book", against: "He also says that some who were at Surat were alive; he may have asked them", left: "Nothing", standing: positively supported}
+- {name: "Real double presence", predicts: "People in both towns who compare notes; the monks who wrote the talk amazed", supports: "S7 asserts it", against: "No one in either town is quoted; two or more companions would have been doubled as well; the older books are silent", left: "", standing: asserted}
+affirmative: |
+  Two written records, made for different purposes, do put him in two distant towns on one day, and neither seems to know of the other. That is the pattern a real double presence would leave. The poet adds that eyewitnesses from Surat were alive when he wrote.
+sceptical: |
+  It is also the pattern that one wrong figure leaves. The same search turned up seven more clashes; the poet of 1830 contradicts his own dates three times. Nobody who made the journey, and nobody at Gadhada, says that anything strange took place. The one man who does wrote 64 years later and gives the heading as his evidence.
+gates:
+  1: [undetermined, "The journey is probable. Whether the talk took place on that day is the question."]
+  2: [fail, "Nobody reports having seen him in one town while others saw him in the other."]
+  3: [fail, "No observer is named; the evidence is two dates."]
+  4: [undetermined, "The dates stand in works of his disciples, but no dated manuscript of either passage was seen."]
+  5: [fail, "One wrong figure in one heading explains everything, and errors of this kind are shown in the same books."]
+  6: [pass, "One body, one place."]
+raise: "Letters or notes from both towns written that day. Next best: early manuscripts of the talk that all read 2, and a Surat paper that dates his departure to 22 November."
+lower: "An early manuscript or the first edition of Gadhada II-62 with the date sud 12."
+open: "The Vachanamrut manuscripts at Vadtal and Ahmedabad for this heading. For 12 February 1826: which year the Sundariyana festival belongs to, and whether the day in the Shikshapatri is the day of writing or a chosen festival date."

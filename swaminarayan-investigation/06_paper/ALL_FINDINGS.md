@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 36 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 37 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -23,7 +23,7 @@
 | Attack the strongest cases: D05 sweet water, D19 trances with a physician, D23 light at Jetalpur, D21 announced deaths | They carry the answer |
 | Check the translations of the quoted Gujarati and Sanskrit | The machine check proves that the words are in the text, not that they were understood rightly |
 | Test the independence claims in D04, D18 and D25 | The conclusions there rest on who copied whom |
-| Read works nobody has read yet (Part 9) | Purushottam Lila and Aksharanand's talks are now read in full. I read Harililamrut next. Free: Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
+| Read works nobody has read yet (Part 9) | Purushottam Lila, Aksharanand's talks and Harililamrut are now read in full. Free: Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
 | Look for reports that failed, or that a participant told without the wonder | They weigh as much as successes |
 
 **A form that can be merged back:** `case or report id | your finding | exact quotation in the original | translation | link and page | opened by you: yes/no | does it raise, lower or not change the judgment | why`.
@@ -34,13 +34,13 @@
 * **How the author knew:** P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 * **Six conditions for a demonstrated act:** 1 occurrence; 2 critical observation; 3 observer; 4 timing and provenance; 5 alternatives; 6 principle. All six must be met. *Undetermined* means that the record is silent.
 * **Dates:** V.S. is the Vikram Samvat year. Work codes such as BC or HCS are explained in Part 8.
-* **Numbers:** 34 works read in full; 30 of them hold reports that count. 3,602 reports; 2,513 episodes if doubtful duplicates are joined, 2,718 if they are kept apart.
+* **Numbers:** 35 works read in full; 31 of them hold reports that count. 3,982 reports; 2,709 episodes if doubtful duplicates are joined, 2,985 if they are kept apart.
 
 # Part 1. The short answer
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 34 works by followers read in full, and British, Indian and Parsi records: 3,602 reports of 2,513 to 2,718 episodes. In 38 of the 1,291 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 35 works by followers read in full, and British, Indian and Parsi records: 3,982 reports of 2,709 to 2,985 episodes. In 38 of the 1,375 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -59,6 +59,8 @@
 
 **"That was I" (D35).** In 22 stories a stranger helps a follower on the road and vanishes, and in many of them he says later that it was he. In the older books the traveller tells the tale first and he then says so. In later books he knows it all unasked. The monk who is the hero of two of the later stories left a memoir. It has neither, and it shows him asking that same monk how a long journey had gone.
 
+**Surat and Gadhada on one day (D37).** A chronicle and the heading of a talk put him in two towns, 157 km apart, on 22 November 1824. A poem of 1889 made a double presence of it. The older books give the road home day by day, and one lost digit in the heading would explain the clash. Seven more clashes of dates turned up in the same search, and no older author calls any of them a wonder.
+
 **Hidden money (D36).** Seven finds are told, among them a pot of 900 rupees under a tree, named by a man in trance and dug up at once. All stand in late books, and none says that the family was asked first. One lost deed is found by the same five steps in two different villages.
 
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
@@ -67,7 +69,7 @@
 
 **Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
 
-**Limits.** Printed and online editions, no manuscripts, no archive visited. 16 bodies of material remain unread or partly read; see Part 9.
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 15 bodies of material remain unread or partly read; see Part 9.
 
 # Part 2. The paper
 
@@ -75,13 +77,13 @@
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 34 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 35 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-six cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-seven cases were examined against six conditions fixed beforehand.
 
-**Results.** The works contain 3,602 reports of 2,513 to 2,718 distinct episodes. About half (1,291) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+**Results.** The works contain 3,982 reports of 2,709 to 2,985 distinct episodes. About half (1,375) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
-**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 16 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 15 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
 
 ### 1. The question, and what would answer it
 
@@ -108,7 +110,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 2,382 chapters, discourses or page blocks has an entry, including 1,348 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 11,069 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,714 chapters, discourses or page blocks has an entry, including 1,471 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 11,864 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -169,15 +171,16 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Monji Bhagat's talks (MJ) | Monji Bhagat | by order of Acharya Viharilalji (held office about 1879-1899) | 9 page blocks | 2 | 38 |
 | Lilacharitra talks (RJ) | Ramji Sheth of Memka | dictated in old age, one passage VS 1945 or later | 16 page blocks | 2 | 196 |
 | Vicharan Lilamrut (VC) | Prasadanand Swami | VS 1936 (May 1880); author about 80 | 77 page blocks | 9 | 233 |
+| Harililamrut (verse) (HL) | Acharya Viharilalji | finished on the full moon of Posh, Samvat 1945 (January 1889) | 332 page blocks | 123 | 380 |
 | Nirgundas Swami's talks (NG) | talks of Nirgundas Swami | VS 1941 (1885) | 27 page blocks | 2 | 299 |
 
 Each work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters.
 
-Not read, or searched by keyword only: 16 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+Not read, or searched by keyword only: 15 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
 
 #### 3.3 Limits of the texts
 
-- **Most of what was read comes through one publisher.** 2,003 of 3,602 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,324 of 2,513 episodes are known here only from these editions.
+- **Most of what was read comes through one publisher.** 2,003 of 3,982 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,265 of 2,709 episodes are known here only from these editions.
 - **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 186 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
 - **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
 - **The discourses were written down from memory.** The Satsangijivan says that Muktanand and other monks wrote them "after recalling them", 262 in number (5.68.79–80). The printed edition of 1877 closes with a note that four monks, Muktanand, Gopalanand, Nityanand and Shukanand, wrote them down "as they heard them and according to their understanding", and it counts the same 262, place by place. Both were checked on page images. Neither says how soon the writing followed. The twelve texts outside that number, among them the one with the light at Jetalpur, are less securely dated than the rest.
@@ -190,33 +193,33 @@ Not read, or searched by keyword only: 16 bodies of material in `02_census/unrea
 
 | | Strict rule (lower bound) | Permissive rule (upper bound) |
 |---|---|---|
-| Distinct episodes | 2,513 | 2,718 |
-| Acts credited to Swaminarayan | 1,925 | 2,085 |
-| Acts credited to disciples | 288 | 311 |
+| Distinct episodes | 2,709 | 2,985 |
+| Acts credited to Swaminarayan | 2,096 | 2,313 |
+| Acts credited to disciples | 296 | 326 |
 | Experiences credited to his influence | 142 | 148 |
-| Other beings or persons | 158 | 174 |
+| Other beings or persons | 175 | 198 |
 
-These are episodes tied to a person or an occasion. A further 718 general statements ("thousands went into trance") are kept apart. 2,020 episodes (80%) are told by one work only, 493 by two or more, and 196 by three or more.
+These are episodes tied to a person or an occasion. A further 749 general statements ("thousands went into trance") are kept apart. 2,162 episodes (80%) are told by one work only, 547 by two or more, and 225 by three or more.
 
-In the earliest work that tells each episode, 799 are private experiences, 443 claims of knowledge, 584 public events within natural variation, 644 claims that would conflict with known limits, and 43 no wonder at all.
+In the earliest work that tells each episode, 871 are private experiences, 490 claims of knowledge, 621 public events within natural variation, 682 claims that would conflict with known limits, and 45 no wonder at all.
 
 #### 4.2 Who saw it (Q4)
 
 | Best connection between author and event | Episodes |
 |---|---|
-| Author took part or was present | 92 |
+| Author took part or was present | 91 |
 | Author saw an object or trace | 1 |
-| Author names an informant | 167 |
-| Speech and acts told, source not said | 2,050 |
-| Crowd | 159 |
-| Repeats an older work, or unknown | 44 |
+| Author names an informant | 168 |
+| Speech and acts told, source not said | 2,226 |
+| Crowd | 185 |
+| Repeats an older work, or unknown | 38 |
 
-1,815 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+1,951 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
 
 | Demand | Episodes left |
 |---|---|
-| All episodes, strict rule | 2,513 |
-| Something public or physical is claimed (A3 or A4) | 1,291 |
+| All episodes, strict rule | 2,709 |
+| Something public or physical is claimed (A3 or A4) | 1,375 |
 | … by an author who was there or saw a trace | 38 |
 | … and it would conflict with known limits (A4) | 11 |
 | … and the work was finished by about 1848 | 2 |
@@ -279,8 +282,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D34 The death of the Nawab of Junagadh, told a hundred kilometres away | established fact | uncertain report | Words about the death on paper before a messenger came; the hour of death |
 | D35 The helper on the road: 'That was I' | probable event | uncertain report | A traveller who is told the details before he speaks; somebody at his side who notes the day |
 | D36 Dig here: hidden money, lost papers and buried goods | probable event | uncertain report | A question to family and village before the digging: who knew of it? |
+| D37 Two places on one day: Surat and Gadhada, 22 November 1824 | probable event | uncertain report | People in both towns who saw him that day and compared notes; the first copy of the heading |
 
-All 36 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 37 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -326,6 +330,8 @@ All 36 cases fail the fifth condition or leave it open, because at least one ord
 
 **Hidden money and lost papers (D36).** These stories have the form of a good test: a place is named, somebody digs, and the thing is there. Seven such finds are told, all in late collections; the poem of 1830 and the big chronicles have none of them. The best is the pot of 900 rupees under a tree at Jhinjhavadar, named by a devotee in trance and dug up at once. A merchant with a tradition of his own, Mulji Sheth, is said to have sat there. Three books agree on the sum, the tree and the nine cubits. They disagree on the side of the tree and on who was in trance. None says that the family was asked first whether an uncle had ever spoken of a pot, and on that everything depends. In another, a lost deed is found behind a plug in a roof beam: the same five steps are told of a Brahmin at Umreth and of a landowner at Palana, and in one version the person in trance is the dead man's own son. A last example shows how a wonder is added. The poem of 1830 tells how robbed pilgrims from Burhanpur were rescued and got everything back. In three later books a ring had been thrown into the bushes and lost, and he brings it out at Gadhada or Vadtal.
 
+**Surat and Gadhada on one day (D37).** The chronicle has him at Surat at sunrise on 22 November 1824; a talk in the Vachanamrut is headed with the same date and set at Gadhada, 157 km away. The *Harililamrut*, finished in January 1889, explains this by a second body and names the written talk as its proof. Three older books describe the road home, about a week of it, and the poem of 1830 gives the arrival: the 11th of the bright half of Magshar, not the 2nd. If the heading once read 12 (૧૨) and lost a digit, the talk falls on the day after he came home. That is a conjecture until an early manuscript is seen. To find out how often dates clash, 847 dated sentences in the decoded books were compared with the 273 dated headings (`05_analysis/date_test`). In 127 places a sentence and a heading share the lunar day and the year. In 106 of these the place agrees, but most of those are the chronicle repeating the talks under their own headings, so they test the method and not the history. Read one by one, the rest and a list of his dated festivals gave seven more clashes, three of them between two works of the same poet. No author before 1889 calls any of them a wonder. The poem of 1889 does so twice.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
@@ -337,7 +343,7 @@ All 36 cases fail the fifth condition or leave it open, because at least one ord
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 122 traces that a case should have left, 53 were searched for and not found, 29 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 126 traces that a case should have left, 55 were searched for and not found, 30 lie in archives that cannot be read from here, and only 3 silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -357,21 +363,23 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 32.9% of all reports. 2,155 of 2,513 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 98 of 188 links between accounts are unknown, 85 are partly or wholly dependent, and 5 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 359 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 31.0% of all reports. 2,355 of 2,709 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 101 of 194 links between accounts are unknown, 87 are partly or wholly dependent, and 6 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 355 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
-For the 196 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
+For the 225 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
 
-This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 420 episodes, 64 move up, 80 move down and 276 stay. Only when the strongest of all later versions is taken do more go up (80) than down (54). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 468 episodes, 78 move up, 92 move down and 298 stay. Only when the strongest of all later versions is taken do more go up (97) than down (63). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
 **One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. The same author used a second source, Bhumanand's year-book, and three more wonders stand only in his version: a meeting with the dead teacher Ramanand, the six months at Tera (D28), and a promise of distant sight to the women of Adhoi. Three others he copied as they were, among them the aerial cars that thousands saw at Machhiyav. He may have had tellers of his own for the additions; he names none. This shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
+
+**Two more steps of the same kind.** The *Harililamrut* offers two. One is the clash of dates at Surat and Gadhada, which became a double presence (D37). The other is the goldsmith Nagdan of Rajula, who fell from a ship. In the *Harililakalpataru* (11.7, written 1855–58) he prays, is held up, is found by his sailors, goes home and tells his family what happened. In the *Harililamrut* (8.41) Swaminarayan tells the family of the fall and the rescue before the man is back. The rescue from drowning needs no wonder if a man floats until his boat returns; the foretelling would need one, and it is the part that came last. The poet names his informants in general (10.20.2–8) and admits to ornament and haste (10.20.16–17), so he may have had this from Rajula. He does not say so.
 
 The same memoirist says near his end why he tells so few wonders: "we have not written of wonders"; a human body made from a drop is wonder enough (scan p. 302). Several stories that he tells plainly are wonders elsewhere. At Jetalpur the ghee runs to half a jar and carts arrive with more; in later books empty skins give ghee. In the raid at Gadhada one gun misfires and burns one man's beard; in another book thousands die.
 
 #### 5.4 Selection and failures
 
-The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. One poet says openly that outsiders were left out: a crash in the sky was seen and heard for two *yojanas* around, he writes, the followers were delighted, and "the thing was not told to unbelievers" (Bhaktachintamani 128.43–45). Followers did record matters that cut the other way, and this speaks for their honesty: 567 notes of doubt, 448 of accusation, 377 of failure, 496 of illness and 241 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). Asked to raise a man thought dead, he answers, "We do not know how to bring the dead to life" (10.26.9; D32). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. One poet says openly that outsiders were left out: a crash in the sky was seen and heard for two *yojanas* around, he writes, the followers were delighted, and "the thing was not told to unbelievers" (Bhaktachintamani 128.43–45). Followers did record matters that cut the other way, and this speaks for their honesty: 601 notes of doubt, 484 of accusation, 395 of failure, 538 of illness and 264 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). Asked to raise a man thought dead, he answers, "We do not know how to bring the dead to life" (10.26.9; D32). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
 
 #### 5.5 Could the whole be stronger than its parts?
 
@@ -387,10 +395,10 @@ A Bayesian figure is not given. The answer would be set by three numbers nobody 
 |---|---|---|
 | T1 | More than half the episodes in the Bhaktachintamani are private experiences | **Wrong.** 52 of 278 (19%) |
 | T2 | Versions disagree on a material point in more than half of the episodes told several times | Held: 71% |
-| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 64 up and 80 down on the coarse scale |
+| T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 78 up and 92 down on the coarse scale |
 | T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
 | T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
-| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,513 (3.7%) |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: 91 of 2,709 (3.4%) |
 | T7 | No prediction survives in a record written before the outcome | Held in what was read |
 
 T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
@@ -424,7 +432,7 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 **For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 2,382 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,714 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 
@@ -453,7 +461,7 @@ Any of these would lower it further: an early manuscript of Bhaktachintamani 55 
 4. **Coding is a judgment.** The second reader agreed on the kind of claim in 52 of 59 reports, but both readers are models of one family.
 5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
 6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
-7. **Dates.** Only 284 of 2,513 episodes carry a year, and 45 a day that could be computed.
+7. **Dates.** Only 330 of 2,709 episodes carry a year, and 62 a day that could be computed.
 8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
 
 ### 11. Conclusion
@@ -470,7 +478,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 36 cases
+# Part 3. The 37 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -713,7 +721,7 @@ Two Sanskrit books by monks who lived with him disagree on this one point, and n
   * निःससारोभयग्रामात्ततो युगपदीश्वरः = "Then the Lord went out from both villages at the same moment."
   * तदन्तिके स्थितिं कृत्वा कृतो दुर्गपुरे मया = "Made by me at Durgapur, staying near him."
 * **A4** [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 3.23.1–52 (vol. 2 PDF pp. 94–97); written VS 1912–15 (1855–58); P7, how the author knew is not stated. Becomes two for ten days; unnamed visitors go back and forth twice to check.
-* **A5** [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 5.13; written c.1884–94; P6, repeats another work. Verse retelling for an acharya who names the older works he used.
+* **A5** [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 5.13; written finished January 1889; P6, repeats another work. Verse retelling for an acharya who names the older works he used.
 * **A6** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.75.1–7 and 12.21; written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. Visits to the area with no doubling.
 * **A13** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.2.1–8 (vol. 5 pp. 50–51, image checked); written VS 1914–c.1927 (1858–c.1870); P7, how the author knew is not stated. On the dates of the two books only. In a vision after both their deaths he tells Muktanand: we had the Satsangijivan written, it could not have been written without our presence; Nityanand will make a book called Haridigvijay, and soon after that he will come back from the earth to the abode.
   * તેઓ ‘હરિદિગ્વિજય’ નામે ગ્રંથ કરશે અને તે પછી તેઓ તરત ભૂમિ ઉપરથી પાછા ધામમાં આવશે. = "He will make the book named Haridigvijay, and after that he will at once come back from the earth to the abode."
@@ -3386,16 +3394,118 @@ Hoards in the ground and papers in beams were common in this country, where ther
 
 **Still open:** Mulji Sheth's writings (G24). The unread books may hold more finds.
 
+## D37. Two places on one day: Surat and Gadhada, 22 November 1824
+
+**The occasion:** probable event (the journey to Surat); the day of the Gadhada talk is contradicted by the itineraries. **The wonder:** uncertain report; the clash of dates is real, the doubling is told only in a book of 1889.
+
+Two records put him on the same day in two towns 157 km apart. The day-by-day chronicle has him at Surat at sunrise on the 2nd of the bright half of Magshar, Samvat 1881 (22 November 1824). A talk in the Vachanamrut is headed with the same date and set at Gadhada. The poet of 1889 saw this and concluded that he had been in both. Three older books give the road home stage by stage, about a week long, and the poem of 1830 gives the day he arrived: the 11th. If the heading once read 12 and lost a digit, it falls on the day after his arrival, and nothing is left to explain. That reading is a conjecture; an early manuscript could test it.
+Seven other clashes of this kind were found by comparing every dated sentence. None of the older books calls any of them a wonder.
+
+**Claim:** On the day he left Surat he also sat in Dada Khachar's court at Gadhada "in a second form, with his company", answered his nephews' questions for a day and then vanished.
+
+**Principle at stake:** One human body occupies one place at one time.
+
+**Sources**
+
+* **S1** [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) Gadhada II-62 (serial 195), heading; written discourses 1819–29; P7, tells the setting, no wonder. Dates the talk Samvat 1881, Magshar sud 2, in Dada Khachar's court at Gadhada. His nephews Ayodhyaprasad and Raghuvir ask the first questions; Muktanand takes part. No remark on Surat.
+  * સંવત ૧૮૮૧ના માગશર સુદિ ૨ બીજને દિવસ = "In Samvat 1881, on the 2nd, Bij, of the bright half of Magshar"
+* **S2** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 27.92.24–27 (vol. 11 p. 639, image checked); written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. At sunrise on Magshar sud 2 the painter Duleram, a pupil of the Parsi Munibava, is brought to him in the bungalow at Surat and shows him a portrait. In the late afternoon he leaves the city (p. 652).
+  * માગશર સુદિ બીજને દિવસ જ્યારે સૂર્યોદય થયો = "When the sun rose on the day of Magshar sud 2"
+* **S3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 28.74.2–4 (vol. 12 p. 320, image checked); written VS 1914–c.1927 (1858–c.1870); P6, repeats another work. The same chronicle retells the Vachanamrut talk with the same heading, Samvat 1881, Magshar sud 2, at Gadhada, long after its Surat chapters. It does not notice that the two dates are the same.
+  * 1881ના માગશર સુદિ બીજને દિવસ = "on the day of Magshar sud 2 of 1881"
+* **S4** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 95.53–62; written VS 1887 (1830); P4, tells the setting, no wonder. Leaves Surat, sleeps at Kosad, goes on by Ankleshwar, Kelod, Amod, Kareli, Badalpur, Gudel, Dholera and Kariyani, and reaches Gadhada on Magshar sud 11 (2 December 1824).
+  * એમ કરી બહુનાં કલ્યાણ, આવ્યા ગઢડે શ્યામ સુજાણ; / સારા વરષમાં સુખરાશિ, માગશર સુદિ એકાદશી. = "So, having done good to many, the wise Shyam came to Gadhada; in a good year, a treasury of joy, on the eleventh of the bright half of Magshar."
+  * તે દિ આવિયા સુરત જઈ, જન બહુને અભયદાન દઈ; / કર્યો દિગવિજય જગ માંઇ, ખોટા ગુરુ રહ્યા ખત્તા ખાઈ. = "On that day he came back from Surat, having given many people freedom from fear."
+* **S5** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1881 section (pp. 301–311); written before c.1883; P4, tells the setting, no wonder. Nine days of feasts at Surat and the same road home; no dates and no doubling.
+* **S6** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 80–81 (part 2 pp. 340–347); written VS 1936 (1880); P1, author took part. The author was on this journey: at Kosad, the first halt, Swaminarayan sends him and another monk ahead to Bharuch to order three boats. He gives the same road and the entry into Gadhada with music. No doubling.
+  * એ બે સંતને ભરૂચ મોકલો = "send these two monks to Bharuch (the author is one of them; the name in brackets in the print is the editors')"
+* **S7** [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 8.35.15–23; written finished January 1889; P7, how the author knew is not stated. The only telling as a wonder. The people of Gadhada stop eating for longing; he goes there 'in a second form, with his company', sits in the assembly on Magshar sud 2, answers his nephews, gives them his sight for one day and vanishes. As proof the poet points to the written Vachanamrut, 'unknown to no one', and says that some of those who saw him off at Surat are still alive.
+  * માગશર શુદિ બીજે ત્યાં હરી = "there Hari on the 2nd of the bright half of Magshar"
+  * વચનામૃત તેનું લખાણું = "its Vachanamrut was written down"
+  * કોઈ જીવતા છે અહો રાજ = "some are living, O king"
+* **S8** [Hari Vicharan](https://www.anirdesh.com/) 8.27; written undated; author died 1848; P4, tells the setting, no wonder. Nishkulanand's list of dated festivals puts a gathering at Surat on Magshar vad 3 of the same year (9 December 1824), a week after the arrival at Gadhada that he gives in his own poem (S4).
+* **S9** [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 8.49.2–10; written finished January 1889; P7, how the author knew is not stated. A second pair in the same book: at the spring festival of 1826 he keeps a promise to two parties and goes to Ahmedabad and to Machhiyav at once, 'as he had done at Akha and Piplana'.
+  * એક રૂપે શ્રીપુર ગયા માવ = "in one form the Lord went to Shripur (Ahmedabad)"
+
+**Who depends on whom:** The wonder has one source, S7, written 64 years later by a poet who had not known him. He says what he built it on: a heading. The day at Surat rests on S2 alone; S4 and S6 give the road and S4 the arrival, and both fit S2. So the clash is between one chronicle's day and one heading's day.
+
+* S1 and S3: copied or same author. S3 retells the talk under its heading.
+* S1 and S7: copied or same author. The poet names the written talk as his proof; the nephews and the court come from it.
+* S4 and S5: connection unknown. Same stages in nearly the same order; both authors belonged to the community that travelled.
+* S5 and S6: connection unknown. Same road; S6 adds what the author did himself.
+* S2 and S7: connection unknown. The poem's Surat chapters tell the same visit; whether it used the chronicle was not tested.
+* S4 and S8: independent. Same author, two dates a week or more apart for one journey: he did not copy one from the other.
+
+**How the versions differ**
+
+**Where he was, day by day** (converted with `code/samvat.py`)
+
+| Day | Itineraries | Vachanamrut |
+|---|---|---|
+| 11 Nov 1824, Kartik vad 5 | crosses the Tapi into Surat (HCS vol. 11 p. 443) | |
+| 22 Nov, Magshar sud 2 | Surat at sunrise, leaves late in the day (HCS) | Gadhada II-62 |
+| about 29 Nov, sud 8 | home, if the stages of HCS are counted | |
+| 2 Dec, sud 11 | home (Bhaktachintamani) | |
+| **3 Dec, sud 12** | | the day a lost digit would give for II-62 |
+| 8 Dec, Magshar vad 2 | | Gadhada II-63 |
+
+* **The conjecture.** In Gujarati figures 12 is ૧૨ and 2 is ૨. If the first figure dropped out, the talk moves to the day after his return, and its place in the book, before the talk of 8 December, stays right. The heading also has the word *bij* (second), which would have been written after the slip. No early manuscript or edition has been seen.
+* **Who was where.** Muktanand is with him at Surat (HCS vol. 11 pp. 443–454, 622; VC part 2 pp. 338–345) and also takes part in the Gadhada talk. The poem of 1889 has Raghuvir on the road home from Surat (8.35.45), and he is one of the questioners at Gadhada. A doubling would have to include at least these two.
+
+**Other clashes of date and place found in the same search**
+
+| Day | Here | There | Told as a wonder? | Reading |
+|---|---|---|---|---|
+| 12 Feb 1826, spring festival | Vadtal: the Shikshapatri says it was written there on this day (its verses 2 and 211, read in Satsangijivan 4.44) | Sundariyana: Hari Vicharan 8.29, Lila Chintamani pp. 430–438; undated in Bhaktachintamani 98 and Bhumanand p. 335 | no | open. The chronicle tells the Sundariyana festival between talks of January and February 1825 (28.82), one year earlier |
+| 24 Mar 1826, colour festival | Ahmedabad: Vachanamrut headings a few days before and after; Bhaktachintamani 98; Bhumanand pp. 337–340 | Machhiyav: only Harililamrut 8.49 | **yes, only there** | the older books know Ahmedabad alone |
+| 28 Feb 1820, colour festival | Gadhada: headings of the day before and the day after | Machhiyav: Hari Vicharan 8.19, Purushottam Lila p. 546, Lila Chintamani p. 439 | no | the order of Bhaktachintamani 84–86 puts Machhiyav one year earlier |
+| 18 Mar 1821, colour festival | Panchala: headings before and after; Bhaktachintamani 88 | Gadhada: Hari Vicharan 8.20 | no | the same poet gives both; one entry is wrong |
+| 17 Nov 1828 | Gadhada: headings from Kartik sud 10 to vad 1 | Vadtal: Bhumanand p. 447, Lila Chintamani pp. 344–372 | no | Harililamrut 9.1–9.2 puts what looks like the same journey in March and April 1829, where the headings leave room |
+| 9 Dec 1824 | Gadhada: heading of 8 December; Bhaktachintamani 95.61 | Surat: Hari Vicharan 8.27 | no | the same poet gives both; one entry is wrong |
+| 11 Mar 1819 | Gadhada: Hari Vicharan 8.17 | Botad: Hari Vicharan 8.18 | no | about 25 km apart; both on one day is possible |
+
+Two further clashes dissolved on reading. A near-fatal illness at Panchala on Chaitra sud 9 of 1879 seems to meet a talk at Gadhada, but that year had two months of Chaitra and the heading says "second". The other is a year supplied by modern translators at Satsangijivan 4.1, which the Sanskrit's own weekday and lunar mansion rule out.
+
+**Date and place:** Surat 21.17 N, 72.83 E; Gadhada 21.97 N, 71.58 E (OpenStreetMap). Great-circle distance **157 km** across the Gulf of Khambhat; by the road described, round the head of the gulf, much more. The books count about a week for it. Surat was under the East India Company, Gadhada in Kathiawar.
+
+**People:** Swaminarayan (alleged agent; sceptical: not stated; own account: none on this); Muktanand (at Surat (HCS, VC) and in the Gadhada talk (Vachanamrut); sceptical: not stated; own account: nothing found on this day); Ayodhyaprasad and Raghuvir (his nephews; questioners at Gadhada; sceptical: not stated; own account: none found); Prasadanand (on the journey; author of S6; sceptical: not stated; own account: yes, S6: a journey without a doubling); unnamed devotees of Surat (said in 1889 to be still alive; sceptical: not stated; own account: no; none is named or quoted)
+
+**Outside traces**
+
+* Expected: A person at Gadhada who says that he came and went that day. Looked in: all books read; text search for Surat with 'second form', 'same day', Gadhada. Result (searched and absent): Only S7.
+* Expected: The monks who wrote the talk remark on it. Looked in: Vachanamrut Gadhada II-62 and II-63. Result (informative absence): The talk opens like any other; no word on Surat, though he had been away for weeks.
+* Expected: An early manuscript or the first print of II-62. Looked in: not online; draft request letters exist. Result (inaccessible archive): Would show whether the date reads 2 or 12.
+* Expected: Surat papers or police orders for his stay with a day. Looked in: see D14. Result (searched and absent): None found that give the day he left.
+
+**Competing explanations**
+
+* **The heading's date is wrong** (plausible). Predicts: A nearby date that fits both the itineraries and the order of the talks. For: 12 for 2 gives the day after the arrival in the poem of 1830, and stays before the next talk; dates in these books slip elsewhere (table). Against: The heading writes the day in a figure and in a word, and no variant has been seen. Left open: Which date the first copy had.
+* **The chronicle's day at Surat is wrong** (plausible). Predicts: Other books putting the departure earlier. For: Only one book gives the day, and it was finished years later. Against: The arrival on the 11th in the poem of 1830 fits a departure on the 2nd, and he could not be at Gadhada on the 2nd unless he had left Surat in the middle of November. Left open: nothing.
+* **A later poet reconciled two dates by a wonder** (positively supported). Predicts: The wonder appears late, only in one book, and leans on the texts instead of on people. For: Exactly this is found, twice in the same book. Against: He also says that some who were at Surat were alive; he may have asked them. Left open: Nothing.
+* **Real double presence** (asserted). Predicts: People in both towns who compare notes; the monks who wrote the talk amazed. For: S7 asserts it. Against: No one in either town is quoted; two or more companions would have been doubled as well; the older books are silent. Left open: nothing.
+
+**Strongest case for:** Two written records, made for different purposes, do put him in two distant towns on one day, and neither seems to know of the other. That is the pattern a real double presence would leave. The poet adds that eyewitnesses from Surat were alive when he wrote.
+
+**Strongest case against:** It is also the pattern that one wrong figure leaves. The same search turned up seven more clashes; the poet of 1830 contradicts his own dates three times. Nobody who made the journey, and nobody at Gadhada, says that anything strange took place. The one man who does wrote 64 years later and gives the heading as his evidence.
+
+**Six conditions:** 1 occurrence: *undetermined* (The journey is probable. Whether the talk took place on that day is the question); 2 critical observation: *fail* (Nobody reports having seen him in one town while others saw him in the other); 3 observer: *fail* (No observer is named; the evidence is two dates); 4 timing and provenance: *undetermined* (The dates stand in works of his disciples, but no dated manuscript of either passage was seen); 5 alternatives: *fail* (One wrong figure in one heading explains everything, and errors of this kind are shown in the same books); 6 principle: *pass* (One body, one place).
+
+**Would raise it:** Letters or notes from both towns written that day. Next best: early manuscripts of the talk that all read 2, and a Surat paper that dates his departure to 22 November.
+
+**Would lower it:** An early manuscript or the first edition of Gadhada II-62 with the date sud 12.
+
+**Still open:** The Vachanamrut manuscripts at Vadtal and Ahmedabad for this heading. For 12 February 1826: which year the Sundariyana festival belongs to, and whether the day in the Shikshapatri is the day of writing or a chosen festival date.
+
 # Part 4. Claim by claim
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,513 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,709 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
-| established fact | 9 |
+| established fact | 10 |
 | probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 28 |
+| uncertain report | 30 |
 | contradicted | 7 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -3433,6 +3543,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 | No. | Claim | Status | Evidence | What limits it |
 |---|---|---|---|---|
+| C69 | He was at Surat and at Gadhada on 22 November 1824. | **uncertain report** | D37; HL 8.35.15-23; VA Gadhada II-62; HCS 27.92.24 (IMG79) | Two dates clash. Only a poem of 1889 makes a double presence of it, and its proof is the heading of the talk. One lost digit (12 written as 2) would remove the clash; that reading is a conjecture. |
+| C70 | Dates in the works of his own monks contradict one another, and no author before 1889 calls such a clash a wonder. | **established fact** | D37; 05_analysis/date_test/clashes.csv | Holds for the works read. Seven clashes besides Surat and Gadhada were found; two more dissolved on reading. |
 | C18 | He was present at Akha and Piplana at the same time. | **uncertain report** | D04; HD 27.52-62; SJ 2.9 | Stated by one monk, who says that he wrote beside him. The Satsangijivan shares his verses here and has him go to one and then the other on the same day. One text was changed. The villages are about 2.8 km apart. |
 | C19 | Salt water became sweet for Lalji Suthar. | **unexplained observation** | D05; BC 55, 134 | First-person. The same water was not tasted by another person or at the same spot and time. |
 | C20 | A ball of light became three over Jetalpur on 14 April 1826. | **unexplained observation** | D23; Vachanamrut Jetalpur 5 | Told inside a dated discourse, one of the twelve outside the common 262. Fits a dividing fireball; none was found reported for that night in India. |
@@ -3479,6 +3591,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C65 | A traveller recognised him in the helper while he was there. | **contradicted** | D35 | In none of the stories with a later meeting; in several he asks why he was not recognised. |
 | C66 | He, or a person he put into trance, told of hidden money or goods that nobody present was said to know of, and they were found. | **uncertain report** | D36; RJ talk 4, NG talk 122, AK talks 468 and 554, LC ch. 51, AV talk 67 | All in late collections. Nobody is said to have asked the family first. The three books that tell the best one put the pot on two different sides of the tree. |
 | C67 | On the way from Burhanpur a pilgrim threw a ring away, and he produced it at Gadhada or Vadtal. | **uncertain report** | D36; RJ talk 37, NG p. 404, AK talk 621 against BC 153, HLK 11.15 | The two oldest books tell the same robbery and rescue without a ring and say that all goods were returned. |
+| C71 | He told at Rajula that the goldsmith Nagdan had fallen into the sea and been saved, before Nagdan came home. | **uncertain report** | HL 8.41 (1889) against HLK 11.7.1-26 (1855-58) | The older book has the fall and the rescue and says that Nagdan told it himself after he came home. The foretelling stands only in the later one. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ### Sayings against
@@ -3740,6 +3853,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | HD | [Haridigvijay](https://archive.org/details/shree-hari-digvijay) | Nityanand Swami (monk disciple) | yes | between February and June 1830 by its own account; between 1830 and 1851 by HCS 12.2.7-8 | tells the meeting with the governor at Rajkot (32.30-45); closing verses 49.63-69; HCS 12.2 places it after his death and shortly before the author died | machine reading of the Gujarati translation under the Sanskrit in a printed edition; Sanskrit read by eye at selected passages |
 | BY | [Bhayatmanand Swami-ni Vato](https://archive.org/details/000-01_202605) | Bhayatmanand (Bhai Atmanand) Swami (monk disciple) | yes | undated; after June 1830 (tells the death) and, by the editors, before the author died in Samvat 1914 (1857-58) | colophon (PDF p. 303): written by order of the acharya Raghuvirji; preface pp. 8-11 | modern print (2016) edited from several manuscripts, with bracketed additions and headings by the editors; own machine reading |
 | MK | [Uddhavgita and Satigita](https://vedic.study/scriptures/muktanand-kavya/gu/uddhav-gita/uddhav-gita-kadvu-1) | Muktanand Swami (monk disciple) | yes | Uddhavgita VS 1880, Wednesday, Shravan vad 8; Satigita VS 1880, Thursday, Jeth sud 3 | colophons; the weekday of the Satigita fits 1823 within a day | modern web edition of a printed text; earliest manuscript not seen (B.J. ms. 411 of the Satigita is said to be of 1823) |
+| HL | [Harililamrut (verse)](https://anirdesh.com/harililamrut/) | Acharya Viharilalji (second generation) | no | finished on the full moon of Posh, Samvat 1945 (January 1889) | closing chapter 10.20 | web text of the printed work |
 
 **Copying between the works**
 
@@ -3853,13 +3967,12 @@ Not proved. For the SJ, or its draft, being older: SJ chapters are reported by a
 
 One of the two authors had the other's text, or both had a common draft. Where the texts part, one of them changed it. At both pairs of towns the point of parting is the doubling itself. The evidence for simultaneous presence is therefore one author's addition to, or the other's removal from, a shared text, and not the agreement of two monks.
 
-# Part 9. What is still unread (16 bodies of material)
+# Part 9. What is still unread (15 bodies of material)
 
 KW means searched by keyword only; CAT means known from a catalogue only.
 
 | No. | Material | Access from here | Size | Read so far | Why it matters | Chance of changing the findings |
 |---|---|---|---|---|---|---|
-| UN06 | Harililamrut (verse, Viharilalji) | downloaded web text | 332 vishram | KW and priority chapters | 1884-94; late but influential | low |
 | UN09 | Muktanand: Uddhavgita, Satigita, songs, and works not in the web edition | Uddhavgita and Satigita as web text; page images of one printed volume, text layer unusable | 245 stanzas and songs in the first two; perhaps 16-29 further works | Uddhavgita, Satigita: READ in full on 28 December 2026 (work code MK; no report of anything extraordinary); others NONE | a statement about his conversion could stand in a song or letter | medium |
 | UN10 | Brahmanand works | some volumes online | 6 or more works | NONE | contemporary court poet, trained outsider before joining | medium |
 | UN11 | Satsangibhushan (Vasudevanand) | part 1 as page images in the Rekhta Gujarati viewer, not opened; sound recordings at archive.org (1Shree-Mad-Satsangi-Bhusan); no text found | unknown | NONE | contemporary; undated | medium |
@@ -3944,6 +4057,8 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | ERR33 | Protocol rule A9 leaves modern prefaces, lives of the authors and bracketed insertions out of all counts. The paper said this was done. It had been done only for the modern completion of the Haricharitramrut Sagar; 139 other reports of this kind were still counted | checking how the 2014 life of Achintyanand should be entered | Counts of reports and episodes too high by about 4%; more disciples and more stories of unknown origin than the old texts have. The eleven reports that reach the last step of the test, and every judgement on a case, are the same | 03_database/src/excluded_reports.csv lists each excluded report with its reason; build_db.py applies it; all numbers rebuilt |
 | ERR34 | The date of the warning at Nagadka (LC p. 306, Maha sud 5, Samvat 1868) was entered as February 1812. Computed, the day is 18 January 1812. | working out the dates for D33 | One date a month late in one record (AT.lc_a.139). No count changes. | Record corrected. All reports that carry both a full Samvat date and a converted one were then compared with the computed date: eight such records; the other seven agree to within a day, or are the bracketed dates of the editions. |
 | ERR35 | One reader coded 82 stories of the Purushottam Lila as 'relationship unknown' (P7), where the two readers of the rest of the book had coded the same kind of telling as 'narrator attributes without saying how he knows' (P4) | comparing the codes of the three parts before entering them | None in any earlier version; the book had not been counted yet | All 82 set to P4 in the extract file before the first count |
+| ERR36 | Two of five readers coded 14 plain narrations of the Harililamrut as 'relationship unknown' (P7), and one participant's scene as 'saw a trace' (P2) | comparing the codes of the parts before entering them | None in any earlier version; the book had not been counted yet | All set to P4 in the extract files before the first count |
+| ERR37 | The lead model at first took pp. 601-602 of the Haricharitramrut Sagar, vol. 12, for a second old witness to the double festival of 1826 and thought that a reading pass had missed it | checking the author of those pages | A wrong statement in a progress note; nothing in the database. The author died after 29.4 (p. 519); the pages are a modern completion and were rightly left out | D37 rests on the Harililamrut alone for the double festival |
 
 # Part 11. Limits to keep in mind
 
