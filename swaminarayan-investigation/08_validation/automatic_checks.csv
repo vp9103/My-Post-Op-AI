@@ -4,18 +4,18 @@ CSV and SQLite hold the same number of rows in every table,ok,19 tables
 works: every work_id present and used once,ok,65 rows
 attestations: every attestation_id present and used once,ok,3082 rows
 events: every event_id present and used once,ok,2185 rows
-passages: every passage_id present and used once,ok,2280 rows
+passages: every passage_id present and used once,ok,2292 rows
 people: every person_id present and used once,ok,1003 rows
 places: every place_id present and used once,ok,333 rows
-external_records: every id present and used once,ok,78 rows
+external_records: every id present and used once,ok,81 rows
 repositories: every repo_id present and used once,ok,57 rows
 manuscripts: every ms_id present and used once,ok,105 rows
-editions: every edition_id present and used once,ok,52 rows
-notes: every note_id present and used once,ok,6422 rows
+editions: every edition_id present and used once,ok,53 rows
+notes: every note_id present and used once,ok,6430 rows
 generic_claims: every generic_id present and used once,ok,698 rows
 claims: every claim_id present and used once,ok,3081 rows
 witnesses: every witness_id present and used once,ok,3307 rows
-adjudications: every case_id present and used once,ok,32 rows
+adjudications: every case_id present and used once,ok,33 rows
 attestations.event_id points to an existing row of events,ok,
 claims.attestation_id points to an existing row of attestations,ok,
 claims.event_id points to an existing row of events,ok,
@@ -48,5 +48,5 @@ paper: no placeholder left,ok,
 "paper, claims and dossiers: every D number exists",ok,
 brief and README carry the current numbers,ok,
 no excluded modern report is counted,ok,176 excluded
-no local path and no private e-mail address in text files,ok,377 files; two published temple addresses allowed
-files named in the documents exist,ok,181 mentions
+no local path and no private e-mail address in text files,ok,382 files; two published temple addresses allowed
+files named in the documents exist,ok,186 mentions

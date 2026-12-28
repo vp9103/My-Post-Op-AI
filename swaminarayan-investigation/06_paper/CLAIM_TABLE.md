@@ -5,9 +5,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 15 |
+| probable event | 16 |
 | unexplained observation | 4 |
-| uncertain report | 22 |
+| uncertain report | 24 |
 | contradicted | 6 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -64,6 +64,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C49 | Santdas dived into a lake and came up at Badrikashram. | **uncertain report** | D29; HS 7.12, HC 89, NG 380, PL ch. 10, VC part 1 | No one saw both ends. The place of the dive differs between the books; the fullest account describes a journey on foot. |
 | C50 | He gave Kushalbai a rosary at Dabhasa while he was elsewhere. | **uncertain report** | D15; BC 138.42-51 | The author has seen the rosary. Nobody else is said to have seen the giver, or to have known that she had no rosary before. The text does not say where he was that night. |
 | C51 | A jujube of about a maund was fetched from Badrikashram in under four days and eaten at Gadhada. | **uncertain report** | D30; AV talk 139, two editions | The teller ate of it. Size and origin rest on the monk who brought it; no one else tells of it. |
+| C59 | Jars of grain and a chest of bread did not run out in the famine of 1812-13. | **uncertain report** | D33; NG talk 383, RJ talks 42 and 117, GP 220 against HCS 15.7 | The jars were sealed on his order. Only one is said to have been looked into. For Jiva Khachar's household the givers of the grain are named. |
 | C52 | The moon, the stars and the river stood still at Panchala on 18 March 1821. | **contradicted** | D31; LC ch. 59 against AV 162, NG 185, BH, VC, HLK, HCS | One guest says so. Others tell the same night without it or as a figure of speech; the record of the Earth's rotation has no such stop. |
 | C53 | Spring came in bodily form at Sundariyana on 12 February 1826. | **uncertain report** | D31; HCS 28.91 against LC ch. 53, BH, VC | "I saw it with my own eyes" in one book; in another guest's book the merchants give the same gifts. |
 | C54 | He visited Bhaga Doshi of Botad and the wife of Bechar at Gadhada in the cholera, against word that they had died, and both got well. | **probable event** | D32; HCS 19.24, RJ talks 85 and 113, NG talks 34 and 298, BH p. 209, AK talk 191 | Several tellings of the same course; none by a patient or physician. |
@@ -80,6 +81,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C35 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
 | C36 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
 | C37 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
+| C57 | Before the famine of 1812-13 he urged followers in several places to store grain. | **probable event** | D33; BH pp. 146 and 149, HCS 14.38 and 14.46, LC ch. 34, RJ talk 137, NG talks 54, 382 and 479, VC part 1 pp. 265 and 270, AK talk 93, GP 4 and 213 | Eight books with different places and people. The letters that two of them mention have not been found. |
+| C58 | He knew of that famine by means other than the signs open to all. | **uncertain report** | D33; EXT053, EXT054, EXT055 | Scanty rain, refugees, locusts and a comet came first. In one book he gives the comet as the rule and says that it can fail. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ## Sayings against

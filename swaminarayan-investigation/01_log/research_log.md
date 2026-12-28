@@ -95,3 +95,11 @@
 - A first idea, that the wonder in Bhaga's story grew with time, was dropped: the version in which he is dead (HLK, 1855-58) is among the earliest on paper.
 - A Madras report of 1824 gives a named patient without a pulse at the wrist for nearly 36 hours who came round (B15). Nine cholera books were searched for Kathiawar; none reports on its villages.
 - Two lines about Vyapkanand in the talks of Adbhutanand were thought to be missing from the database. They are there, entered as a general statement (av_a, talk 21).
+
+### 18:00-19:40 UTC
+
+- New case D33, the famine of 1812-13. All passages on storing grain in the decoded books were read side by side with three outside accounts of the famine and of the comet of 1811 (EXT053-EXT055, page images IMG45-IMG48).
+- The place of the comet in the sky of Gadhada was worked out from the JPL orbit (`code/comet1811.py`). A first try with the ready-made comet body of the PyEphem library gave places that disagree with the published ones and was thrown away.
+- One converted date was a month late (ERR34). The other seven records with both a full Samvat date and a converted one were compared and stand.
+- Muktanand's Uddhavgita and Satigita were read in full by a smaller model (245 stanzas and songs, work code MK). They hold no report of anything extraordinary and nothing about his change of mind.
+- Readers are at work on the Purushottam Lila and on the talks of Aksharanand.

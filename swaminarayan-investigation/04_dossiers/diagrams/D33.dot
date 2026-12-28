@@ -1,0 +1,35 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"A1" [label="A1\nBhumanand, Harililamrut (prose) Samvat 1868\nbefore c.1883"];
+"A2" [label="A2\nBhumanand, Harililamrut (prose) Samvat 1868\nbefore c.1883"];
+"C1" [label="C1\nHaricharitramrut Sagar 14.38.26–39\nVS 1914–c.1927 (1858–c.1870)"];
+"C2" [label="C2\nHaricharitramrut Sagar 14.45.37–46.5\nVS 1914–c.1927 (1858–c.1870)"];
+"C3" [label="C3\nHaricharitramrut Sagar 14.63.15–21\nVS 1914–c.1927 (1858–c.1870)"];
+"L1" [label="L1\nLakshmiram, Lilachintamani ch. 34\nfrom VS 1882 on (colophon)"];
+"L2" [label="L2\nLakshmiram, Lilachintamani ch. 68\nfrom VS 1882 on (colophon)"];
+"K1" [label="K1\nRamji Sheth, Lilacharitra talks talk 137\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"K2" [label="K2\nNirgundas, talks talk 479\nVS 1941 (1885)"];
+"K3" [label="K3\nNirgundas, talks talk 54\nVS 1941 (1885)"];
+"P1" [label="P1\nPrasadanand, Vicharan Lilamrut vishram 21–22\nVS 1936 (1880)"];
+"P2" [label="P2\nAksharanand, talks talk 93\nsecond generation (b. VS 1901)"];
+"P3" [label="P3\nParamchaitanyanand, Gadhpur Lila no. 213\nundated, 19th c."];
+"P4" [label="P4\nParamchaitanyanand, Gadhpur Lila no. 4\nundated, 19th c."];
+"P5" [label="P5\nNirgundas, talks talk 382\nVS 1941 (1885)"];
+"M1" [label="M1\nNirgundas, talks talk 422\nVS 1941 (1885)"];
+"M2" [label="M2\nRamji Sheth, Lilacharitra talks talk 162\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"J1" [label="J1\nHaricharitramrut Sagar 15.7\nVS 1914–c.1927 (1858–c.1870)"];
+"J2" [label="J2\nParamchaitanyanand, Gadhpur Lila no. 220\nundated, 19th c."];
+"J3" [label="J3\nRamji Sheth, Lilacharitra talks talk 117\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"J4" [label="J4\nNirgundas, talks talk 383\nVS 1941 (1885)"];
+"J5" [label="J5\nRamji Sheth, Lilacharitra talks talk 42\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"K2" -> "K1" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"L1" -> "A1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"K1" -> "L1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"P3" -> "P2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"M2" -> "M1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"J2" -> "J1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"J3" -> "J1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"C2" -> "C1" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"C3" -> "C1" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"L2" -> "L1" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+}

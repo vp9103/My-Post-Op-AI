@@ -100,7 +100,7 @@ The examination rests on one early text. Nishkulanand was not yet a monk in VS 1
 
 | Trace we would expect | Where looked | Outcome type | Finding |
 |---|---|---|---|
-| Muktanand's own words | Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita by keyword; SJ Mahatmya ascribed to him; letters quoted in later books | searched and absent | His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.' |
+| Muktanand's own words | Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita read in full by a smaller model; SJ Mahatmya ascribed to him; letters quoted in later books | searched and absent | His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.' |
 | Early manuscript of his songs with a date before 1810 | B.J. Institute, Akshar Bhuvan, Trivedi's survey | inaccessible archive | Catalogue lines only. |
 
 ## Competing explanations

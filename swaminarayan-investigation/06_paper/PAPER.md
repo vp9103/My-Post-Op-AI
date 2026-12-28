@@ -8,9 +8,9 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 32 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-two cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-three cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -41,7 +41,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 2,280 chapters, discourses or page blocks has an entry, including 1,313 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,202 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,292 chapters, discourses or page blocks has an entry, including 1,325 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,210 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -71,6 +71,7 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Satsang Shiromani (SS) | Muktanand Swami | VS 1875, Monday, 4th of Ashadh (July 1818 or July 1819) | 24 page blocks | 23 | 3 |
 | Vachanamrut (VA) | talks of Swaminarayan set down by four monks | discourses dated 1819-1829; earliest dated copy reported 1832 | 274 discourses | 258 | 18 |
 | Vivek Chintamani and Panchratna (MV) | Muktanand Swami | Panchratna VS 1878, Shravan sud 2 (1821 or 1822); Vivek Chintamani VS 1882, Thursday, 11th of a dark half (probably 1 Jun 1826) | 70 page blocks | 70 | 0 |
+| Uddhavgita and Satigita (MK) | Muktanand Swami | Uddhavgita VS 1880, Wednesday, Shravan vad 8; Satigita VS 1880, Thursday, Jeth sud 3 | 12 page blocks | 12 | 0 |
 | Lilachintamani (LC) | Lakshmiram Shambhuram | from VS 1882 on; finish date uncertain | 34 page blocks | 6 | 74 |
 | Avatar Chintamani (AC) | Nishkulanand Swami | undated; within the author's lifetime | 1 poem | 1 | 0 |
 | Hari Smruti (HS) | Nishkulanand Swami | undated; within the author's lifetime | 7 chapters | 6 | 13 |
@@ -205,8 +206,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D30 The giant jujube fetched from Badrikashram and eaten at Gadhada | uncertain report | uncertain report | The weight, look and stone of the fruit; a second eater |
 | D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
 | D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
+| D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
 
-All 32 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 33 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -244,18 +246,20 @@ All 32 cases fail the fifth condition or leave it open, because at least one ord
 
 **Called back from the dead (D32).** Six stories in which someone taken for dead gets up again are told in two or more books. The two best attested belong to the cholera years. When word came that the merchant Bhaga Doshi of Botad had died, Swaminarayan said it could not be so and rode to him through the rain. Of five books, one has him laid out for burning and back from heaven. Three have him alive: "his last breath was going", "breath in the throat", ill in bed. The wife of Bechar at Gadhada lay under a cloth while others went for a shroud. All three books that tell it have Swaminarayan say beforehand that she was not dead, and in the oldest he then makes everybody swear not to say that he raised a dead woman. "Life does not leave at once" in this disease, he explains in another. An army surgeon in southern India wrote on 1 May 1818 of a cholera patient who came round after having been "perfectly insensible, and without pulse at the wrist for nearly 36 hours". So the visits and recoveries are probable and the raising of these two is contradicted. In the other four stories no sign of death, date or physician is given. This case also shows how the claim is made: a teller or a heading sums up "he brought her to life" under a text in which he says the opposite.
 
+**The famine of 1812–13 (D33).** Eight books say that he told followers beforehand to store grain, in different places and to different people. That he gave such advice is therefore probable. The famine itself is well recorded outside. How he knew is told in ways that exclude each other: nobody told him ("the coming year is not certain"), Shiva did, or three gods in a ball of light asked his leave. One of his own monks lets him explain the method. Asked how a great famine can be known in advance, he answers: when a comet rises towards the south-west, store grain for two years; and it may not turn out as we think. The great comet of 1811 had been in the sky since spring. The rains had been poor, starving people had come from Marwar, and locusts had eaten the crop. In the same book the Brahmins of Visnagar read the comet in the same way, and Ranchhodji Amarji, minister of Junagadh and no follower, sets it beside the famine in his history. During the famine jars are said not to have run out. He had them sealed at the top and emptied from a hole below, so that nobody saw the level. Only one is said to have been opened and found full. For the household that fed the most people, two books name the chiefs who were asked for grain and money.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 ### 4.4 What outside records confirm (Q5)
 
-52 outside records were entered, and 26 searches that found nothing are listed with their kind.
+55 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 98 traces that a case should have left, 42 were searched for and not found, 24 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 104 traces that a case should have left, 43 were searched for and not found, 25 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -275,7 +279,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 77 of 149 links between accounts are unknown, 68 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 83 of 159 links between accounts are unknown, 72 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 
@@ -342,7 +346,7 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 **For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 2,280 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,292 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 

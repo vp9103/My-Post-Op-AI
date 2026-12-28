@@ -45,7 +45,7 @@ o(f'''# Reported supernatural acts of Swaminarayan (1781-1830): all findings so 
 | Attack the strongest cases: D05 sweet water, D19 trances with a physician, D23 light at Jetalpur, D21 announced deaths | They carry the answer |
 | Check the translations of the quoted Gujarati and Sanskrit | The machine check proves that the words are in the text, not that they were understood rightly |
 | Test the independence claims in D04, D18 and D25 | The conclusions there rest on who copied whom |
-| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Aksharanand's talks, songs of Muktanand. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
+| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Aksharanand's talks. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
 | Look for reports that failed, or that a participant told without the wonder | They weigh as much as successes |
 
 **A form that can be merged back:** `case or report id | your finding | exact quotation in the original | translation | link and page | opened by you: yes/no | does it raise, lower or not change the judgment | why`.

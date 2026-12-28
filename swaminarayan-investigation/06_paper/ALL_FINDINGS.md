@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 32 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 33 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -23,7 +23,7 @@
 | Attack the strongest cases: D05 sweet water, D19 trances with a physician, D23 light at Jetalpur, D21 announced deaths | They carry the answer |
 | Check the translations of the quoted Gujarati and Sanskrit | The machine check proves that the words are in the text, not that they were understood rightly |
 | Test the independence claims in D04, D18 and D25 | The conclusions there rest on who copied whom |
-| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Aksharanand's talks, songs of Muktanand. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
+| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Aksharanand's talks. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
 | Look for reports that failed, or that a participant told without the wonder | They weigh as much as successes |
 
 **A form that can be merged back:** `case or report id | your finding | exact quotation in the original | translation | link and page | opened by you: yes/no | does it raise, lower or not change the judgment | why`.
@@ -34,13 +34,13 @@
 * **How the author knew:** P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 * **Six conditions for a demonstrated act:** 1 occurrence; 2 critical observation; 3 observer; 4 timing and provenance; 5 alternatives; 6 principle. All six must be met. *Undetermined* means that the record is silent.
 * **Dates:** V.S. is the Vikram Samvat year. Work codes such as BC or HCS are explained in Part 8.
-* **Numbers:** 31 works read in full; 28 of them hold reports that count. 3,082 reports; 2,185 episodes if doubtful duplicates are joined, 2,322 if they are kept apart.
+* **Numbers:** 32 works read in full; 28 of them hold reports that count. 3,082 reports; 2,185 episodes if doubtful duplicates are joined, 2,322 if they are kept apart.
 
 # Part 1. The short answer
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 32 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -52,6 +52,8 @@
 **Weaker than usually told.** Akha and Piplana at once (D04): two books by monks near him share whole verses here and part only on this point. One has him in both houses at the same moment, the other has him go to one and then the other on the same day. So one author changed the text. The villages are about 2.8 km apart, and nobody present is quoted. Ardeshar's dream (D14): British records put his appointment three years before the visit after which the dream is placed. The death (D18): prepared for with composure, but followers also describe months of illness, and the washing and burning of a body that one text says vanished in light. A disciple writes that three monks at the bedside saw heavenly cars; none of them is known to say so himself.
 
 **Raising the dead (D32).** The two best-attested people, both cholera patients, were alive by the books nearest to the scene, and he says so himself: "She has not died." In the oldest telling he then has everybody swear not to say that he raised a dead woman. That he went to them when others had given them up, and that they got well, is probable.
+
+**The foretold famine (D33).** Eight books say that he urged followers to store grain before the famine of 1812–13, and he probably did. The ordinary grounds are in the sources: poor rains in 1811, starving people from Marwar, locusts, and the great comet. One of his monks has him say so himself: a comet towards the south-west means store grain, "it may perhaps not happen as we suppose". No warning on paper from before the famine has been found; two books mention letters.
 
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 
@@ -67,9 +69,9 @@
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 32 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-two cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-three cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -100,7 +102,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 2,280 chapters, discourses or page blocks has an entry, including 1,313 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,202 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,292 chapters, discourses or page blocks has an entry, including 1,325 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,210 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -130,6 +132,7 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Satsang Shiromani (SS) | Muktanand Swami | VS 1875, Monday, 4th of Ashadh (July 1818 or July 1819) | 24 page blocks | 23 | 3 |
 | Vachanamrut (VA) | talks of Swaminarayan set down by four monks | discourses dated 1819-1829; earliest dated copy reported 1832 | 274 discourses | 258 | 18 |
 | Vivek Chintamani and Panchratna (MV) | Muktanand Swami | Panchratna VS 1878, Shravan sud 2 (1821 or 1822); Vivek Chintamani VS 1882, Thursday, 11th of a dark half (probably 1 Jun 1826) | 70 page blocks | 70 | 0 |
+| Uddhavgita and Satigita (MK) | Muktanand Swami | Uddhavgita VS 1880, Wednesday, Shravan vad 8; Satigita VS 1880, Thursday, Jeth sud 3 | 12 page blocks | 12 | 0 |
 | Lilachintamani (LC) | Lakshmiram Shambhuram | from VS 1882 on; finish date uncertain | 34 page blocks | 6 | 74 |
 | Avatar Chintamani (AC) | Nishkulanand Swami | undated; within the author's lifetime | 1 poem | 1 | 0 |
 | Hari Smruti (HS) | Nishkulanand Swami | undated; within the author's lifetime | 7 chapters | 6 | 13 |
@@ -264,8 +267,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D30 The giant jujube fetched from Badrikashram and eaten at Gadhada | uncertain report | uncertain report | The weight, look and stone of the fruit; a second eater |
 | D31 "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna | established fact for the festivals at Panchala | uncertain report | How the author knew: a clock, a second guest who agrees |
 | D32 Called back from the dead: Bhaga Doshi, Bechar's wife and four more | probable event | contradicted | Breath and pulse tested over hours before the return |
+| D33 The famine of 1812–13: foretold, and fed from jars that did not run out | established fact | uncertain report | A letter that names the year, older than the locusts and the comet; grain weighed before and after |
 
-All 32 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 33 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -303,18 +307,20 @@ All 32 cases fail the fifth condition or leave it open, because at least one ord
 
 **Called back from the dead (D32).** Six stories in which someone taken for dead gets up again are told in two or more books. The two best attested belong to the cholera years. When word came that the merchant Bhaga Doshi of Botad had died, Swaminarayan said it could not be so and rode to him through the rain. Of five books, one has him laid out for burning and back from heaven. Three have him alive: "his last breath was going", "breath in the throat", ill in bed. The wife of Bechar at Gadhada lay under a cloth while others went for a shroud. All three books that tell it have Swaminarayan say beforehand that she was not dead, and in the oldest he then makes everybody swear not to say that he raised a dead woman. "Life does not leave at once" in this disease, he explains in another. An army surgeon in southern India wrote on 1 May 1818 of a cholera patient who came round after having been "perfectly insensible, and without pulse at the wrist for nearly 36 hours". So the visits and recoveries are probable and the raising of these two is contradicted. In the other four stories no sign of death, date or physician is given. This case also shows how the claim is made: a teller or a heading sums up "he brought her to life" under a text in which he says the opposite.
 
+**The famine of 1812–13 (D33).** Eight books say that he told followers beforehand to store grain, in different places and to different people. That he gave such advice is therefore probable. The famine itself is well recorded outside. How he knew is told in ways that exclude each other: nobody told him ("the coming year is not certain"), Shiva did, or three gods in a ball of light asked his leave. One of his own monks lets him explain the method. Asked how a great famine can be known in advance, he answers: when a comet rises towards the south-west, store grain for two years; and it may not turn out as we think. The great comet of 1811 had been in the sky since spring. The rains had been poor, starving people had come from Marwar, and locusts had eaten the crop. In the same book the Brahmins of Visnagar read the comet in the same way, and Ranchhodji Amarji, minister of Junagadh and no follower, sets it beside the famine in his history. During the famine jars are said not to have run out. He had them sealed at the top and emptied from a hole below, so that nobody saw the level. Only one is said to have been opened and found full. For the household that fed the most people, two books name the chiefs who were asked for grain and money.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
 
-52 outside records were entered, and 26 searches that found nothing are listed with their kind.
+55 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 98 traces that a case should have left, 42 were searched for and not found, 24 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 104 traces that a case should have left, 43 were searched for and not found, 25 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -334,7 +340,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 77 of 149 links between accounts are unknown, 68 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 83 of 159 links between accounts are unknown, 72 are partly or wholly dependent, and 4 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -401,7 +407,7 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 **For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 2,280 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,292 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 
@@ -447,7 +453,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 32 cases
+# Part 3. The 33 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -592,7 +598,7 @@ Other passages tell far more of Santdas: bodily journeys beyond the Himalaya (BC
 
 **Outside traces**
 
-* Expected: Muktanand's own words. Looked in: Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita by keyword; SJ Mahatmya ascribed to him; letters quoted in later books. Result (searched and absent): His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.'
+* Expected: Muktanand's own words. Looked in: Dharmakhyan read in full (165 of 165 stanzas and songs); his Satsang Shiromani, Vivek Chintamani and Panchratna read; Uddhavgita and Satigita read in full by a smaller model; SJ Mahatmya ascribed to him; letters quoted in later books. Result (searched and absent): His testimony for the trances is there. Doubt, test and Santdas are not. In the Vivek Chintamani (section 32) he writes of unbelievers: 'when they see some power they call it conjuring; when they see none they come and ask for a miracle.'
 * Expected: Early manuscript of his songs with a date before 1810. Looked in: B.J. Institute, Akshar Bhuvan, Trivedi's survey. Result (inaccessible archive): Catalogue lines only.
 
 **Competing explanations**
@@ -2873,6 +2879,131 @@ With the goldsmith's boy the same happens between two books: "he must have faint
 
 **Still open:** Papers of the Doshi family of Botad; the talks of Aksharanand as a whole; whether his word before leaving was a guess, a hope or knowledge (compare D21).
 
+## D33. The famine of 1812–13: foretold, and fed from jars that did not run out
+
+**The occasion:** established fact (the famine); probable event (he urged followers beforehand to lay in grain). **The wonder:** uncertain report.
+
+The famine of Samvat 1869 is certain. Outsiders call it the severest in Kathiawar since 1791. Eight of the books read say that Swaminarayan told his followers beforehand to store grain, and they agree on this too well for it to be doubted: advice of that kind was probably given in the winter of 1811–12.
+
+What he said is told in two ways. In the plain versions it is good counsel. "Buy five hundred maunds of *kodra*, for the coming year is not certain", he says at Dabhan; at Panchala he asks how much grain there is and says "Take *jowar*" (Bhumanand, a monk of his circle). In the others it is news from above: Shiva has told him, or three gods come down in a ball of light to ask his leave to thin out mankind.
+
+One of his own monks also tells us **how he said a famine can be known**. Asked that very question at Kundal in the autumn of 1811, he answers: when a comet rises towards the south-west, store grain for two years and sell cattle; and he adds that it may not turn out as one thinks. The great comet of 1811 had by then been in the sky for months. Soon after, at the fair of Vautha, he tells the crowd that locusts have just eaten a rich harvest. A minister of Junagadh, no follower, also puts the comet and the famine side by side.
+
+So a warning before the famine is probable, and the sources themselves give the ordinary grounds for it. That he knew by other means is an uncertain report. The stories of jars that never emptied stand on one woman's look into one jar. For the household where the greatest number were fed, the books name the men who sent the grain.
+
+**Claim:** He foretold the famine of Samvat 1869 a year ahead. During it jars of grain and a chest of bread did not run out.
+
+**Principle at stake:** Foreknowledge of the monsoon of the coming year without any sign to go by; and the conservation of matter, for grain that is used and does not grow less.
+
+**Sources**
+
+* **A1** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1868 (p. 146); written before c.1883; P4, crowd only. Dabhan. Raghunathdas is told to buy 500 maunds of kodra, a coarse millet. He answers that there is plenty of pearl millet.
+  * આવતા વરસનો નિરધાર નથી = "there is no certainty about the coming year"
+* **A2** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1868 (p. 149); written before c.1883; P4, crowd only. Panchala. 'How much grain have you?' 'A little.' 'Take jowar.' Jhinabhai buys a hundred kalshi and fills the pits. No reason is given and no wonder claimed.
+  * તમારે દાણા કેટલા છે = "how much grain have you?"
+* **C1** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.38.26–39 (vol. 5, scan pp. 768–769); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. Kundal, before the fair of 30 October 1811. The host asks how a great famine can be known in advance. A comet towards the south-west; grain for two years; sell cattle. Not to be told to outsiders, for it may not come true and they would think ill of us. The gods are angry because a sacrifice was stopped.
+  * દક્ષિણ નૈઋત ખૂણા તરફ જ્યારે કેતુનો ઉદય થાય, ત્યારે દુષ્કાળ પડવાની સંભાવના હોવાથી અનાજનો સંઘરો કરવો જોઈએ = "When a comet rises towards the south, the south-west quarter, grain should be stored, since a famine is likely."
+  * આપણે ધારીએ તેવું કદાચ ન પણ થાય = "It may perhaps not happen as we suppose."
+* **C2** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.45.37–46.5 (vol. 5, scan pp. 794–795); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. Vautha, the fair of 30 October 1811. A comet rose in the month of Jeth of the year in which the sacrifice was stopped. This year much grain ripened and then locusts ate it. He tells followers, in hints, to store grain; one can live without sugar, butter, jewels, cattle, not without grain. 'As it comes to our sight, so we speak.'
+  * છેવટે કોપને પરિણામે ઘણાં જ તીડ આવ્યાં = "in the end, as a result of the wrath, very many locusts came"
+* **C3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.63.15–21 (vol. 5, scan p. 841); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. Visnagar. Here it is the learned Brahmins of the town who say it to him: in the year of the insult a fearful comet, in the next locusts, and what comes now all will see. They ask him to calm Rudra.
+  * ઘણો દુઃખકારી અને ભયંકર કેતુ આકાશમાં પ્રકટ્યો હતો = "a most grievous and terrible comet had appeared in the sky"
+* **L1** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 34 (pp. 306–307); written from VS 1882 on (colophon); P4, narrator says what people said and did. Nagadka, Maha sud 5, Samvat 1868 (18 January 1812). Shiva met him and said that grain should be kept. 'In this sixty-nine a hard time will come.' Fodder too. Nobody is to come to Gadhada.
+  * આ ઓગણોતેરે વિષમકાળ પ્રવર્તશે = "In this [year] sixty-nine a hard time will set in."
+* **L2** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 68 (pp. 522–523); written from VS 1882 on (colophon); P4, narrator says what people said and did. The same for the famine of Samvat 1881 (1824–25): Shiva appeared in the night, the rain will fail, store grain and grass. Letters go to all districts.
+  * તે પર્જન્ય નહિ વરસે = "the rain will not fall"
+* **K1** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 137 (p. 223); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. Nagadka. A Kathi woman: 'A letter has come from Kashi that on Vasant Panchami the whole earth will be buried.' He: 'That burial will not come, but a burial of food will', and bites at his wrist to show how people will be.
+  * એ ડટંતર તો નહિ આવે, પણ અન્નના ડટંતર તો આવશે. = "That ruin will not come, but a ruin of food will."
+* **K2** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 479 (p. 416); written VS 1941 (1885); P4, crowd only. The same in other words.
+  * મહા દુર્ભિક્ષ વર્ષ થાશે = "it will be a year of great famine"
+* **K3** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 54 (p. 108); written VS 1941 (1885); P4, narrator says what people said and did. During the famine he meets Brahmins of Halvad on the road: 'We wrote letters: sell jewels, sell the house, sell the bullocks and buy grain. Why did you not heed us?' They had forgotten.
+  * અમે કાગળ લખ્યા હતા = "we had written letters"
+* **P1** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 21–22 (scan pp. 265, 270); written VS 1936 (1880); P4, crowd only. Manavadar and Pipaliya. Keep grain in the jars, seal the lid and take it from the hole below. Next year the famine came, all cried for food and the followers were well.
+  * કોઠીઓમાં દાણા રાખજો = "keep grain in the jars"
+* **P2** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 93 (scan p. 171); written second generation (b. VS 1901); P6, crowd only. He tells all to sell cattle and jewels and to store grain. Khima the carpenter: 'I have two.' 'Sell them.' He means his wives; it is told as a joke.
+  * આગળ દુકાળ પડવાનો છે = "a famine is going to come"
+* **P3** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) no. 213 (scan pp. 532–533); written undated, 19th c.; P4, crowd only. The same Khima, now in earnest: he has two buffaloes, sells them, has grain in the famine. 'So Maharaj gave a proof.'
+  * બે ભેંસોને વેચી નાંખો ને અનાજનો સંગ્રહ કરો. = "Sell the two buffaloes and store grain."
+* **P4** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) no. 4 (scan pp. 141–142); written undated, 19th c.; P4, crowd only. Gadhada, a summer evening. A ball of light comes from the sky, turns into three and into Brahma, Vishnu and Shiva. They ask leave to lighten the earth of demons. He grants it: 'In the coming year a great famine will fall.' Nobody is to sell grain.
+  * સામું વરસ જે આવશે તે મહાકાળ પડશે = "in the year that is coming a great famine will fall"
+* **P5** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 382 (p. 361); written VS 1941 (1885); P4, crowd only. A merchant is told to put 500 rupees into 2,000 maunds of pigeon peas at four maunds a rupee. In the famine they sell for 8,000 rupees.
+  * તુવેર એક રૂપિયાની ચાર મણ મળે છે = "pigeon peas are to be had at four maunds for a rupee"
+* **M1** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 422 (p. 381); written VS 1941 (1885); P4, crowd only. Limbdi, the rains of sixty-nine: Mulji is to auction his cattle at half price. The drought is already there.
+  * હરાજી કરીને અર્ધા મૂલે આપી દેજે = "auction them and give them away at half price"
+* **M2** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 162 (p. 247); written VS 1945 (1888-89) or later; one undated manuscript copy; P3, author took part. The same sale, but before the famine of eighty-one, twelve years later.
+  * એકાસિયો કાળ = "the famine of eighty-one"
+* **J1** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 15.7 (vol. 6, scan pp. 62–64); written VS 1914–c.1927 (1858–c.1870); P4, crowd only. The famine itself, and Jiva Khachar, who has no grain left, feeds all comers and means to die. Two monks are set to beg for a year; what they leave over feeds ten or twelve of the household daily. Vasta Khachar does as he is told. Alaiya Khachar gives no answer. No endless grain.
+  * દશ-બાર જણ રોજ જમી શકે એટલું તે પ્રસાદીનું અન્ન થતું. = "The blessed food that was left was enough for ten or twelve people to eat every day."
+* **J2** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) no. 220 (scan pp. 552–553); written undated, 19th c.; P4, crowd only. The same household. Bread touched by Kunvarbai goes into a chest; taken out from morning to evening it does not run out. On the same page Vasta Khachar is asked for a thousand rupees, Alaiya refuses two thousand, and Ebhal and Dada Khachar give sixty kalshi of millet and a hundred thousand bundles of grass.
+  * સાઠ કળશી આપો અને એક લાખ પૂળા ખડના આપો = "give sixty kalshi and a hundred thousand bundles of grass"
+  * રોટલા લે, તોપણ ખૂટે નહીં = "they take bread, and still it does not run out"
+* **J3** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 117 (pp. 200–201); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. The same household. Fifty maunds of millet are bought and poured into a large jar; the lid is sealed; take from the hole, 'it will not run out'. That it did not is not said.
+  * સાણેથી બાજરો કાઢી કાઢીને ખાજો = "take the millet from the hole and eat"
+* **J4** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 383 (pp. 361–362); written VS 1941 (1885); P4, crowd only. Vadnagar. A widow's small jar with two maunds of moth beans: take from below, never from above, keep it covered. She sells and buys through the whole famine. When it is over she opens the top and it is as full as before. The same talk has him give the same advice, with no wonder, to Govindbhai of Karjisan.
+  * પૂર્વે હતી તેટલી જ ભરેલી રહી = "it had stayed just as full as it had been before"
+* **J5** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 42 (pp. 104–105); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, crowd only. A Brahmin ascetic woman and her son. He says that there is a jar of mung in the house. She denies it. A plastered jar in a corner is opened from below and pours out mung. It holds twenty maunds and makes 20,000 rupees.
+  * એ કોઠીમાંથી મગનો ઢગલો થયો = "a heap of mung came out of that jar"
+
+**Who depends on whom:** Bhumanand, the Sagar, Lakshmiram, Vicharan Lilamrut, Aksharanand, Gadhpur Lila and the pair Ramji/Nirgundas have different places, people and words. That he gave such advice rests on several routes. No two of these routes agree on how he knew.
+
+* K2 and K1: probably connected. Same woman, same letter from Kashi, same gesture, same order. Nirgundas and Ramji share many stories.
+* L1 and A1: connection unknown. Both have a month of reading from the Bhagavat at Nagadka in the same weeks. Bhumanand tells of the stay and of the readings and says nothing of Shiva or of a famine there; his advice about grain is at Dabhan and Panchala.
+* K1 and L1: connection unknown. Same village, and Vasant Panchami is the very day (Maha sud 5) on which the other book has him speak.
+* P3 and P2: connection unknown. Same man, same question and answer. In one the two are wives and it is a joke, in the other buffaloes and it is a proof.
+* M2 and M1: connection unknown. Same man, cattle, auction and oath not to eat first; twelve years apart.
+* J2 and J1: connection unknown. Same household, same despair, same three chiefs. The chest is only in one.
+* J3 and J1: connection unknown. Same household and despair. The jar is only in one.
+* C2 and C1: copied or same author. One author.
+* C3 and C1: copied or same author. One author.
+* L2 and L1: copied or same author. One author, one form of words for two famines.
+
+**How the versions differ**
+
+| Who told him? | Book |
+|---|---|
+| nobody; "the coming year is not certain" | Bhumanand |
+| the comet, the locusts, a broken sacrifice | Haricharitramrut Sagar |
+| Shiva, in the night | Lakshmiram, for both famines |
+| three gods in a ball of light, who ask his leave | Gadhpur Lila |
+| he answers a rumour from Kashi | Ramji, Nirgundas |
+
+**The grain jar.** Two books have him give all followers a piece of household advice: fill the jar, seal the lid, draw from the hole at the bottom. It keeps out insects. It also means that nobody sees how much is left. In three stories the same jar, with the same sealed lid and the same hole, is the one that does not run out. Only in one is it said that somebody looked afterwards.
+
+**Jiva Khachar's household** is fed by begging and by gifts from other chiefs (Sagar), from a jar of fifty maunds (Ramji), or from a chest of bread and twelve hundred maunds of millet (Gadhpur Lila; the kalshi reckoned at twenty maunds, as the edition of Bhumanand does).
+
+**Date and place:** The rains of 1811 were poor in the peninsula; Marwar starved and its people came south. Locusts came. The rains of 1812 began and then failed. The famine is named after Samvat 1869. Pestilence followed in 1813–14. The great comet was seen from March 1811 to the first weeks of 1812 and was at its brightest in September and October. Reckoned for Gadhada (`code/comet1811.py`), it stood in the south to south-west after dusk in April and early May; in Jeth (23 May to 19 June), the month in which the Sagar has it rise, it was low in the west; from September it was in the north-west and very bright.
+
+**People:** Raghunathdas of Dabhan (told to buy kodra; sceptical: not stated; own account: none); Jhinabhai of Panchala (bought jowar on his word; sceptical: not stated; own account: none found); Amra Patgir of Kundal (asked how famine can be foreseen; sceptical: not stated; own account: none); Brahmins of Visnagar (read the comet themselves; sceptical: not stated; own account: none; unnamed); A Kathi woman of Nagadka (brought the rumour from Kashi; sceptical: not stated; own account: none; unnamed); Jiva Khachar (his household was fed; sceptical: not stated; own account: none); Mulji Sheth of Limbdi (sold his cattle; sceptical: not stated; own account: none; the talks of Ramji have other things from his mouth); Ranchhodji Amarji (recorded comet, famine and plague; sceptical: not stated; own account: yes: EXT053)
+
+**Outside traces**
+
+* Expected: The famine. Looked in: Reports of officers; state records; a contemporary of Kathiawar. Result (found): EXT053–EXT055. 'The severest famine on record, since A.D. 1791, occurred throughout Kattyawar.' Several details in the Sagar are borne out: the crop knee-high and then dried up (the Ahmedabad report has it two or three feet high and withered), clouds that promise and do not rain, starving people from Marwar.
+* Expected: Signs that anyone could see before January 1812. Looked in: The same. Result (found): 'In 1811 there was a famine in Marwar, and in the peninsula scanty rain and scarcity' (EXT055). Locusts in Jhalavad, Kutch and Palanpur in the year before the famine (EXT054, EXT055). The comet in Samvat 1868, 'seen in the sky during four months' (EXT053).
+* Expected: Others who expected ill from the comet. Looked in: Ranchhodji Amarji; the Sagar. Result (found): Ranchhodji puts the comet next to the famine and quotes a line of the astronomers on it. The Gazetteer says that he ascribes the calamities to it. In the Sagar the Brahmins of Visnagar do the same.
+* Expected: One of the letters that told followers to buy grain. Looked in: Letters of the fellowship. Result (inaccessible archive): Two books say that such letters were written (K3; L2 for the later famine). None is printed in what was read. This is the document that would matter most.
+* Expected: The grain dealt out at Gadhada; Jhinabhai's purchase. Looked in: Account-books of the Khachars and of Panchala. Result (unindexed series): Not located.
+* Expected: Years in which he warned and nothing came. Looked in: All books read. Result (searched and absent): None is told. Nor would one expect it to be: the warnings are remembered because of the famines. So the number of misses is unknown.
+
+**Competing explanations**
+
+* **Reasoned foresight from open signs** (positively supported). Predicts: Advice after a poor year, with grounds; hedged; others think the same. For: Scanty rain, refugees, locusts and a comet all came before the dated warning. His own monk has him give the comet as the rule and add that it may not come true. The Brahmins of another town read the same signs. Against: The Sagar was written half a century later, and the author may have supplied the grounds himself. Left open: Why Bhumanand gives no reason.
+* **Standing advice remembered when it proved right** (plausible). Predicts: The same counsel in other years; the same sale placed in two years. For: Mulji's cattle are sold in 1812 or in 1824–25. Shiva speaks before both famines. The rule of two years' grain is general. Against: Bhumanand and Lakshmiram date it firmly to Samvat 1868. Left open: nothing.
+* **The heavenly source was added** (positively supported). Predicts: The plainest version nearest to him; the sources from above disagree. For: Bhumanand has none. Shiva alone, three gods, and a retort to a rumour exclude one another as the origin. Against: Lakshmiram also wrote early. Left open: nothing.
+* **Sealed jar and unseen supply** (positively supported). Predicts: Nobody measures; the gifts are named elsewhere. For: The jar is sealed on his order in every version. The Gadhpur Lila names the givers on the same page. Against: The widow of Vadnagar opened hers and found it full. Left open: That one jar, known from one talk by a man who was not there.
+* **Foreknowledge and unfailing grain** (asserted). Predicts: A warning on paper before the signs, with the year; grain weighed before and after. For: Lakshmiram names the year ahead of time; Nirgundas has the jar full. Against: Neither has an earlier paper behind it. Left open: nothing.
+
+**Strongest case for:** He told people in several places to lay in grain, named the year according to one book, and was right about the worst famine in twenty years. He pressed them to sell jewels, houses and cattle for it, which nobody does lightly. The rich and the learned did not all see it coming: pigeon peas were still to be had at four maunds to the rupee. And the followers who obeyed lived.
+
+**Strongest case against:** By January 1812 the rains had been poor, Marwar was starving, locusts had eaten the crop and a comet had hung in the sky for months. The Brahmins of Visnagar drew the same conclusion. In the Sagar he explains the method and says that it can fail. Nobody kept a list of warnings that came to nothing. As for the jars, he had them sealed so that nobody could look, and the chiefs who sent the grain are named.
+
+**Six conditions:** 1 occurrence: *pass* (The famine is certain. That he urged people beforehand to store grain is probable); 2 critical observation: *fail* (The critical thing is knowledge that the open signs could not give, or grain measured before and after. Neither is described); 3 observer: *fail* (Of those said to have been warned or fed, none left an account); 4 timing and provenance: *fail* (No warning is known on paper from before the famine. The letters that two books mention have not been found); 5 alternatives: *fail* (Foresight from drought, locusts and comet is positively supported, in part by his own explanation); 6 principle: *undetermined* (Grain that is used and does not lessen would break the conservation of matter. It was not observed under conditions that show it).
+
+**Would raise it:** One of the letters, dated before the rains of 1812 and naming the year. More still, if from before the locusts and the comet.
+
+**Would lower it:** A letter that gives the grounds, or the same warning in the letters of merchants or other holy men of that winter.
+
+**Still open:** Letters from Gadhada in Samvat 1867–68. Panchala's accounts. The Braj verses of Sagar 14.38 and 14.45, read here in the Gujarati translation. The Sanskrit line on the comet in Ranchhodji's book, garbled in print.
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
@@ -2880,9 +3011,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 15 |
+| probable event | 16 |
 | unexplained observation | 4 |
-| uncertain report | 22 |
+| uncertain report | 24 |
 | contradicted | 6 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -2939,6 +3070,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C49 | Santdas dived into a lake and came up at Badrikashram. | **uncertain report** | D29; HS 7.12, HC 89, NG 380, PL ch. 10, VC part 1 | No one saw both ends. The place of the dive differs between the books; the fullest account describes a journey on foot. |
 | C50 | He gave Kushalbai a rosary at Dabhasa while he was elsewhere. | **uncertain report** | D15; BC 138.42-51 | The author has seen the rosary. Nobody else is said to have seen the giver, or to have known that she had no rosary before. The text does not say where he was that night. |
 | C51 | A jujube of about a maund was fetched from Badrikashram in under four days and eaten at Gadhada. | **uncertain report** | D30; AV talk 139, two editions | The teller ate of it. Size and origin rest on the monk who brought it; no one else tells of it. |
+| C59 | Jars of grain and a chest of bread did not run out in the famine of 1812-13. | **uncertain report** | D33; NG talk 383, RJ talks 42 and 117, GP 220 against HCS 15.7 | The jars were sealed on his order. Only one is said to have been looked into. For Jiva Khachar's household the givers of the grain are named. |
 | C52 | The moon, the stars and the river stood still at Panchala on 18 March 1821. | **contradicted** | D31; LC ch. 59 against AV 162, NG 185, BH, VC, HLK, HCS | One guest says so. Others tell the same night without it or as a figure of speech; the record of the Earth's rotation has no such stop. |
 | C53 | Spring came in bodily form at Sundariyana on 12 February 1826. | **uncertain report** | D31; HCS 28.91 against LC ch. 53, BH, VC | "I saw it with my own eyes" in one book; in another guest's book the merchants give the same gifts. |
 | C54 | He visited Bhaga Doshi of Botad and the wife of Bechar at Gadhada in the cholera, against word that they had died, and both got well. | **probable event** | D32; HCS 19.24, RJ talks 85 and 113, NG talks 34 and 298, BH p. 209, AK talk 191 | Several tellings of the same course; none by a patient or physician. |
@@ -2955,6 +3087,8 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C35 | He foretold his own death to followers in the last days. | **probable event** | D18; BC 160, SJ 5.68 | He was gravely ill and said so. |
 | C36 | His body vanished in light and left no corpse. | **contradicted** | D18; SJ 5.68.66-68 against BC 161.36-40 | The Bhaktachintamani describes the washing, the procession and the burning of the body. The vanishing scene follows Bhagavata Purana 11.31. |
 | C37 | He chose the hour of his death and died by control over his body. | **uncertain report** | D18; BC 160-161, SJ 5.68 | Claimed by followers. Months of illness are told in the same body of texts. |
+| C57 | Before the famine of 1812-13 he urged followers in several places to store grain. | **probable event** | D33; BH pp. 146 and 149, HCS 14.38 and 14.46, LC ch. 34, RJ talk 137, NG talks 54, 382 and 479, VC part 1 pp. 265 and 270, AK talk 93, GP 4 and 213 | Eight books with different places and people. The letters that two of them mention have not been found. |
+| C58 | He knew of that famine by means other than the signs open to all. | **uncertain report** | D33; EXT053, EXT054, EXT055 | Scanty rain, refugees, locusts and a comet came first. In one book he gives the comet as the rule and says that it can fail. |
 | C38 | Any prediction is preserved in a document written before its outcome. | **contradicted** | T7; D10, D13, D21; 05_analysis/case_search | Not one was found in what was read. Unread archives could change this. |
 
 ### Sayings against
@@ -3045,7 +3179,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 # Part 6. Records from outside the movement
 
-52 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
+55 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
 
 * **EXT001** Anonymous (dateline Dhundooka; probably a British officer there - inference), Memorandum respecting a Sect lately introduced by a person calling himself Swamee Naraen (Bombay Courier, 24 Aug 1822), 1822 (dated 9 Jan 1822). Confirms: In his lifetime (Jan 1822) outsiders had been told that followers entered "Sumadhee" with insensibility to wounds and visions afterwards; about 100,000 followers by native estimate; Muslims and Dhers admitted; mendicants beat his disciples; a visit to Ahmedabad with a reported 50,000 people to consecrate a Nar-Narayan temple Does not confirm: That the writer saw any trance; that insensibility was tested; that the visions were true; who induced the state [link](https://archive.org/details/india.history.resource.2576)
 * **EXT002** Bombay Courier (reprint), Reprint in the Calcutta Journal, vol. V no. 226, 20 Sept 1822, 1822. Confirms: circulation of the memorandum in Calcutta within a month Does not confirm: anything independent 
@@ -3099,6 +3233,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 * **EXT050** James MacMurdo, Papers relating to the Earthquake which occurred in India in 1819 (Transactions of the Literary Society of Bombay, vol. III; Bombay reprint of 1877), No. 1, 1820. Confirms: That the great shock came ten to fifteen minutes before seven in the evening of 16 June 1819 in Kutch and about seven at Ahmedabad, lasted some two minutes, was followed the same evening by three slighter shocks before eleven and by others until 23 November; that the monsoon after it was the most severe in living memory; that slight shocks had been felt "of late years in Guzerat"; that within seven months people of all sects claimed to have foretold it. Kathiawar as a whole suffered little; Porbandar, Morbi and Amran are named as exceptions. Does not confirm: Anything about Swaminarayan, who is not mentioned. It does not say who the claimed prophets were. [link](https://archive.org/details/s6id13658340)
 * **EXT051** R. Ballantyne (Jodia), Captain Elwood (Porbandar), G. A. Stuart (camp in Kathiawar) and assistant surgeon James McAdam (Anjar), Letters and a medical report in the same Papers relating to the Earthquake of 1819, 1819. Confirms: The hour (a quarter to seven at Porbandar), severe damage at Jodia, Porbandar, Morbi, Amran and Navanagar, deaths at Mangrol, and that the shock was felt over the whole peninsula in which Gadhada lies. Does not confirm: Any warning. Gadhada, Loya and Swaminarayan are not named. [link](https://archive.org/details/s6id13658340)
 * **EXT052** Thomas Oldham, A Catalogue of Indian Earthquakes from the earliest time to the end of A.D. 1869 (Memoirs of the Geological Survey of India, vol. XIX, part 3), before 1878. Confirms: Date and extent of the shock of 16 June 1819; spires of the great mosque at Ahmedabad thrown down. A slight shock at Ahmedabad, Kaira and Daman on 13 August 1821. Does not confirm: Any shock at Ahmedabad between 1800 and 1818. The list depends on printed notices, so small ones may be missing. [link](https://archive.org/details/oldham-1883-xix-pt-3-memoirsofgeolog-191883geol)
+* **EXT053** Ranchhodji Amarji, Diwan of Junagadh, Tarikh-i-Sorath (Persian, c.1825; English translation, Bombay 1882), c.1825. Confirms: Failure of the rains and severe famine in Samvat 1869, pestilence in Samvat 1870, and a comet seen for four months in the year before the famine. Does not confirm: Any warning by anyone. The printed page sets the comet beside the famine; it does not say in so many words that one caused the other. [link](https://archive.org/details/history-of-sorath-halar-in-gujarat-ranchhodji-amarji)
+* **EXT054** A. T. Etheridge (compiler); Col. W. W. Anderson and Capt. LaTouche (Kattyawar), Lt-Col. Arthur (Pahlunpoor), an old resident of Kutch, the Collector of Ahmedabad, Report on past famines in the Bombay Presidency, 1867-68. Confirms: The famine; bad harvests and locusts before it; crops that grew two or three feet high and then withered; lowering clouds without rain; about 10,000 people fed daily by the Bhavnagar court. Two relief reports from Dholka are dated 5 and 8 October 1812. Does not confirm: Any warning. The years are given with an uncertainty of about one, being converted from Samvat years by memory. [link](https://archive.org/details/cu31924091209449)
+* **EXT055** Col. J. W. Watson, Gazetteer of the Bombay Presidency, vol. VIII, Kathiawar: famines, before 1884. Confirms: Scarcity and refugees in 1811, locusts in Jhalavad and want of rain in 1812, famine in 1812-13, pestilence, floods and rats after it. That the calamities were put down to the comet (from the Tarikh-i-Sorath). Does not confirm: Any warning. The Samvat year 1869 is equated with 1814 on p. 195, which is a slip: it ran from late 1812 to late 1813. [link](https://archive.org/details/in.ernet.dli.2015.281422)
 
 **Searches that found nothing (26).** The kind of silence is given, because an unread archive is not the same as an empty one.
 
@@ -3209,6 +3346,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | AN | [Achintyanand's works](https://archive.org/details/02_20260822_20260822_1134) | Achintyanand Brahmachari (second generation) | uncertain | undated | author's life | modern printed edition |
 | HD | [Haridigvijay](https://archive.org/details/shree-hari-digvijay) | Nityanand Swami (monk disciple) | yes | between February and June 1830 by its own account; between 1830 and 1851 by HCS 12.2.7-8 | tells the meeting with the governor at Rajkot (32.30-45); closing verses 49.63-69; HCS 12.2 places it after his death and shortly before the author died | machine reading of the Gujarati translation under the Sanskrit in a printed edition; Sanskrit read by eye at selected passages |
 | BY | [Bhayatmanand Swami-ni Vato](https://archive.org/details/000-01_202605) | Bhayatmanand (Bhai Atmanand) Swami (monk disciple) | yes | undated; after June 1830 (tells the death) and, by the editors, before the author died in Samvat 1914 (1857-58) | colophon (PDF p. 303): written by order of the acharya Raghuvirji; preface pp. 8-11 | modern print (2016) edited from several manuscripts, with bracketed additions and headings by the editors; own machine reading |
+| MK | [Uddhavgita and Satigita](https://vedic.study/scriptures/muktanand-kavya/gu/uddhav-gita/uddhav-gita-kadvu-1) | Muktanand Swami (monk disciple) | yes | Uddhavgita VS 1880, Wednesday, Shravan vad 8; Satigita VS 1880, Thursday, Jeth sud 3 | colophons; the weekday of the Satigita fits 1823 within a day | modern web edition of a printed text; earliest manuscript not seen (B.J. ms. 411 of the Satigita is said to be of 1823) |
 
 **Copying between the works**
 
@@ -3331,7 +3469,7 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | UN01 | Purushottam Lila (Achyutdas) | downloaded, decoded | 802 pp. | KW | second generation; copies Bhayatmanand's memoir with additions, so it shows how stories change | medium |
 | UN03 | Aksharanand Swamini Vato | downloaded, decoded | 1,034 pp. | KW | speaker born 1844; second generation | medium |
 | UN06 | Harililamrut (verse, Viharilalji) | downloaded web text | 332 vishram | KW and priority chapters | 1884-94; late but influential | low |
-| UN09 | Muktanand: Uddhavgita, Satigita, songs, and works not in the web edition | Uddhavgita and Satigita as web text; page images of one printed volume, text layer unusable | 245 stanzas and songs in the first two; perhaps 16-29 further works | Uddhavgita, Satigita: KW (28 Dec 2026: no trance, test, doubt or proof found); others NONE | a statement about his conversion could stand in a song or letter | medium |
+| UN09 | Muktanand: Uddhavgita, Satigita, songs, and works not in the web edition | Uddhavgita and Satigita as web text; page images of one printed volume, text layer unusable | 245 stanzas and songs in the first two; perhaps 16-29 further works | Uddhavgita, Satigita: READ in full on 28 December 2026 (work code MK; no report of anything extraordinary); others NONE | a statement about his conversion could stand in a song or letter | medium |
 | UN10 | Brahmanand works | some volumes online | 6 or more works | NONE | contemporary court poet, trained outsider before joining | medium |
 | UN11 | Satsangibhushan (Vasudevanand) | part 1 as page images in the Rekhta Gujarati viewer, not opened; sound recordings at archive.org (1Shree-Mad-Satsangi-Bhusan); no text found | unknown | NONE | contemporary; undated | medium |
 | UN13 | Brahmanishth Santoni Vato | downloaded | 381 pp. | KW | mixed late speakers | low |
@@ -3412,6 +3550,7 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | ERR31 | D04, the paper, the brief and the claims table treated the Satsangijivan and the Haridigvijay as two books that disagree, as if independent. They share whole verses around Akha and Piplana | comparing the verses by machine and by eye | The weight of the disagreement was misjudged: it is one text changed, not two testimonies | D04, paper, brief and claims table reworded; 05_analysis/hd_sj_parallels.md written |
 | ERR32 | The Kutch Lila was listed as an undated compilation by an unknown hand. Its preface says that it is the work of Achyutdas of Bhuj, already listed as Purushottam Lila | reading its preface while tracing copied passages | One work counted as two in the list of works; two dossiers (D05, D18) cited it beside its twin | works, editions and work codes corrected; both dossiers reworded |
 | ERR33 | Protocol rule A9 leaves modern prefaces, lives of the authors and bracketed insertions out of all counts. The paper said this was done. It had been done only for the modern completion of the Haricharitramrut Sagar; 139 other reports of this kind were still counted | checking how the 2014 life of Achintyanand should be entered | Counts of reports and episodes too high by about 4%; more disciples and more stories of unknown origin than the old texts have. The eleven reports that reach the last step of the test, and every judgement on a case, are the same | 03_database/src/excluded_reports.csv lists each excluded report with its reason; build_db.py applies it; all numbers rebuilt |
+| ERR34 | The date of the warning at Nagadka (LC p. 306, Maha sud 5, Samvat 1868) was entered as February 1812. Computed, the day is 18 January 1812. | working out the dates for D33 | One date a month late in one record (AT.lc_a.139). No count changes. | Record corrected. All reports that carry both a full Samvat date and a converted one were then compared with the computed date: eight such records; the other seven agree to within a day, or are the bracketed dates of the editions. |
 
 # Part 11. Limits to keep in mind
 

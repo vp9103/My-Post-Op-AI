@@ -4,7 +4,7 @@
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 32 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -16,6 +16,8 @@
 **Weaker than usually told.** Akha and Piplana at once (D04): two books by monks near him share whole verses here and part only on this point. One has him in both houses at the same moment, the other has him go to one and then the other on the same day. So one author changed the text. The villages are about 2.8 km apart, and nobody present is quoted. Ardeshar's dream (D14): British records put his appointment three years before the visit after which the dream is placed. The death (D18): prepared for with composure, but followers also describe months of illness, and the washing and burning of a body that one text says vanished in light. A disciple writes that three monks at the bedside saw heavenly cars; none of them is known to say so himself.
 
 **Raising the dead (D32).** The two best-attested people, both cholera patients, were alive by the books nearest to the scene, and he says so himself: "She has not died." In the oldest telling he then has everybody swear not to say that he raised a dead woman. That he went to them when others had given them up, and that they got well, is probable.
+
+**The foretold famine (D33).** Eight books say that he urged followers to store grain before the famine of 1812–13, and he probably did. The ordinary grounds are in the sources: poor rains in 1811, starving people from Marwar, locusts, and the great comet. One of his monks has him say so himself: a comet towards the south-west means store grain, "it may perhaps not happen as we suppose". No warning on paper from before the famine has been found; two books mention letters.
 
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
 

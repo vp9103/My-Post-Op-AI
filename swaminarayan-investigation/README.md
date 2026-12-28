@@ -18,7 +18,7 @@ The work was done by one AI system on 28 December 2026. It is not peer reviewed,
 | C | Database | `03_database/evidence.sqlite`, `evidence.xlsx`, `evidence.json.gz`, and one CSV per table in `03_database/csv/` |
 | D | Census of repositories and manuscripts | [`02_census/`](02_census/), with `unread_material.csv` for what is not covered |
 | – | Everything so far in one text file, for a second reader | [`06_paper/ALL_FINDINGS.md`](06_paper/ALL_FINDINGS.md) |
-| E | 32 case dossiers | [`04_dossiers/README.md`](04_dossiers/README.md) |
+| E | 33 case dossiers | [`04_dossiers/README.md`](04_dossiers/README.md) |
 | F | Search log | [`01_log/`](01_log/): `SEARCH_LOG.csv` (all queries), `research_log.md`, `access_failures.csv`, `error_log.csv` |
 | G | Code and checks | `code/`, [`08_validation/VALIDATION.md`](08_validation/VALIDATION.md) |
 | H | What to ask for next, and draft letters | [`07_acquisition/`](07_acquisition/). No letter has been sent |
@@ -36,7 +36,7 @@ for r in c.execute("select * from search where search match 'seawater OR salt' l
 PY
 ```
 
-`AT.` is one report in one book, `EV.` one episode under the strict rule, `EP.` under the permissive rule, `D01` to `D32` are cases. Report and case numbers do not change. An episode takes the number of its earliest telling, so its number can change when an older book is added; every such change is listed in `03_database/src/event_id_changes.csv`.
+`AT.` is one report in one book, `EV.` one episode under the strict rule, `EP.` under the permissive rule, `D01` to `D33` are cases. Report and case numbers do not change. An episode takes the number of its earliest telling, so its number can change when an older book is added; every such change is listed in `03_database/src/event_id_changes.csv`.
 
 ## How to resume
 
