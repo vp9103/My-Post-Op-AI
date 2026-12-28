@@ -86,7 +86,7 @@ On the day he left Surat he also sat in Dada Khachar's court at Gadhada "in a se
 | 12 Feb 1826, spring festival | Vadtal: the Shikshapatri says it was written there on this day (its verses 2 and 211, read in Satsangijivan 4.44) | Sundariyana: Hari Vicharan 8.29, Lila Chintamani pp. 430–438; undated in Bhaktachintamani 98 and Bhumanand p. 335 | no | open. The chronicle tells the Sundariyana festival between talks of January and February 1825 (28.82), one year earlier |
 | 24 Mar 1826, colour festival | Ahmedabad: Vachanamrut headings a few days before and after; Bhaktachintamani 98; Bhumanand pp. 337–340 | Machhiyav: only Harililamrut 8.49 | **yes, only there** | the older books know Ahmedabad alone |
 | 28 Feb 1820, colour festival | Gadhada: headings of the day before and the day after | Machhiyav: Hari Vicharan 8.19, Purushottam Lila p. 546, Lila Chintamani p. 439 | no | the order of Bhaktachintamani 84–86 puts Machhiyav one year earlier |
-| 18 Mar 1821, colour festival | Panchala: headings before and after; Bhaktachintamani 88 | Gadhada: Hari Vicharan 8.20 | no | the same poet gives both; one entry is wrong |
+| 18 Mar 1821, colour festival | Panchala: headings before and after; Satsangijivan 4.20–23 by its order | Gadhada: Hari Vicharan 8.20; Bhaktachintamani 86 by its order; Bhumanand pp. 258–260 | no | open, and part of a larger clash of two years over one whole round of stays: see D38 |
 | 17 Nov 1828 | Gadhada: headings from Kartik sud 10 to vad 1 | Vadtal: Bhumanand p. 447, Lila Chintamani pp. 344–372 | no | Harililamrut 9.1–9.2 puts what looks like the same journey in March and April 1829, where the headings leave room |
 | 9 Dec 1824 | Gadhada: heading of 8 December; Bhaktachintamani 95.61 | Surat: Hari Vicharan 8.27 | no | the same poet gives both; one entry is wrong |
 | 11 Mar 1819 | Gadhada: Hari Vicharan 8.17 | Botad: Hari Vicharan 8.18 | no | about 25 km apart; both on one day is possible |
@@ -146,7 +146,7 @@ Two written records, made for different purposes, do put him in two distant town
 
 ## Strongest case against
 
-It is also the pattern that one wrong figure leaves. The same search turned up seven more clashes; the poet of 1830 contradicts his own dates three times. Nobody who made the journey, and nobody at Gadhada, says that anything strange took place. The one man who does wrote 64 years later and gives the heading as his evidence.
+It is also the pattern that one wrong figure leaves. The same search turned up seven more clashes; the poet of 1830 contradicts his own dates twice. Nobody who made the journey, and nobody at Gadhada, says that anything strange took place. The one man who does wrote 64 years later and gives the heading as his evidence.
 
 ## The six gates
 

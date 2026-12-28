@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 37 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 38 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -61,6 +61,8 @@
 
 **Surat and Gadhada on one day (D37).** A chronicle and the heading of a talk put him in two towns, 157 km apart, on 22 November 1824. A poem of 1889 made a double presence of it. The older books give the road home day by day, and one lost digit in the heading would explain the clash. Seven more clashes of dates turned up in the same search, and no older author calls any of them a wonder.
 
+**Eclipses (D38).** The sky can be checked without an archive. An eclipse that a disciple was said to have turned away at Vadodara fits one that took place by day, as he himself said: "it will be seen in another continent". A "total" eclipse of the Sun at Gadhada never happened there in Swaminarayan's lifetime. A plain eclipse of the Moon told by two of his monks did: 26 January 1823. It also shows that two early sets of dates differ by two years for a whole winter.
+
 **Hidden money (D36).** Seven finds are told, among them a pot of 900 rupees under a tree, named by a man in trance and dug up at once. All stand in late books, and none says that the family was asked first. One lost deed is found by the same five steps in two different villages.
 
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.
@@ -79,7 +81,7 @@
 
 **Material.** 35 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-seven cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-eight cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,982 reports of 2,709 to 2,985 distinct episodes. About half (1,375) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -283,8 +285,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D35 The helper on the road: 'That was I' | probable event | uncertain report | A traveller who is told the details before he speaks; somebody at his side who notes the day |
 | D36 Dig here: hidden money, lost papers and buried goods | probable event | uncertain report | A question to family and village before the digging: who knew of it? |
 | D37 Two places on one day: Surat and Gadhada, 22 November 1824 | probable event | uncertain report | People in both towns who saw him that day and compared notes; the first copy of the heading |
+| D38 Eclipses: one called off, one that waited, one that was total | established fact that a total eclipse of the Moon was visible on 26 January 1823 | uncertain report | A dated almanac forecast for that night and a report from that night |
 
-All 37 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 38 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -332,18 +335,27 @@ All 37 cases fail the fifth condition or leave it open, because at least one ord
 
 **Surat and Gadhada on one day (D37).** The chronicle has him at Surat at sunrise on 22 November 1824; a talk in the Vachanamrut is headed with the same date and set at Gadhada, 157 km away. The *Harililamrut*, finished in January 1889, explains this by a second body and names the written talk as its proof. Three older books describe the road home, about a week of it, and the poem of 1830 gives the arrival: the 11th of the bright half of Magshar, not the 2nd. If the heading once read 12 (૧૨) and lost a digit, the talk falls on the day after he came home. That is a conjecture until an early manuscript is seen. To find out how often dates clash, 847 dated sentences in the decoded books were compared with the 273 dated headings (`05_analysis/date_test`). In 127 places a sentence and a heading share the lunar day and the year. In 106 of these the place agrees, but most of those are the chronicle repeating the talks under their own headings, so they test the method and not the history. Read one by one, the rest and a list of his dated festivals gave seven more clashes, three of them between two works of the same poet. No author before 1889 calls any of them a wonder. The poem of 1889 does so twice.
 
+**Eclipses (D38).** Here the sky itself can be asked. All eclipses visible from Gujarat between 1781 and 1869 were computed and checked against NASA's catalogues. Four stories were then held against the list; the stories were known first, so this is no blind test.
+
+- *Called off.* At Vadodara astrologers announce an eclipse of the Moon, Gopalanand denies it, and none is seen. He says later that he turned it away. In the fuller telling he also says that it "will be seen in another continent". Seven eclipses of the right season and period fell in Gujarat's daytime. A correct denial needs astronomy, and his own words supply it.
+- *Waited.* The eclipse on the day of Mulji Brahmachari's death is said to have held off until he was cremated. Only the later of two tellings has it. On one of the two possible days a deep eclipse began at 12:53 in the ordinary course.
+- *Total.* A learned follower writes that the Sun was wholly covered at Gadhada and midday grew dark. No eclipse there in Swaminarayan's lifetime was total; the deepest covered 84 per cent of the diameter.
+- *Confirmed.* The eclipse of the Moon at Loya, told without any wonder by two monks of his circle, fits 26 January 1823 to the evening, darkness included.
+
+The last one has a price. The headings of the Vachanamrut put the round Sarangpur – Kariyani – Loya – Panchala, 55 talks, two years earlier than the itineraries do. Either he went twice, or the best-dated book of the tradition, or its rivals, are two years out for a whole winter. Dates in these works, even early ones, carry that much uncertainty unless something outside fixes them.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
 
-57 outside records were entered, and 26 searches that found nothing are listed with their kind.
+60 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 126 traces that a case should have left, 55 were searched for and not found, 30 lie in archives that cannot be read from here, and only 3 silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 130 traces that a case should have left, 55 were searched for and not found, 31 lie in archives that cannot be read from here, and only 4 silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -363,7 +375,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 31.0% of all reports. 2,355 of 2,709 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 101 of 194 links between accounts are unknown, 87 are partly or wholly dependent, and 6 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 355 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 31.0% of all reports. 2,355 of 2,709 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 106 of 199 links between accounts are unknown, 87 are partly or wholly dependent, and 6 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 355 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
@@ -478,7 +490,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 37 cases
+# Part 3. The 38 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -2660,7 +2672,7 @@ A second monk of the same name does not help: the *Haricharitra Chintamani* name
 
 ## D31. "I was there": the moon stands still, Spring comes in person, Krishna at Mangrol, the ghosts of Darya Khan, the fire of Gajakarna
 
-**The occasion:** established fact for the festivals at Panchala (March 1821) and Sundariyana (February 1826), as gatherings told by many hands; probable for the others. **The wonder:** uncertain report; for the standing moon, contradicted if meant literally.
+**The occasion:** established fact for the festivals at Panchala (March 1821 by the headings of the Vachanamrut; 1823 by Nishkulanand and Bhumanand, see D38) and Sundariyana (February 1826), as gatherings told by many hands; probable for the others. **The wonder:** uncertain report; for the standing moon, contradicted if meant literally.
 
 A man who was there is the best kind of source. After all books had been read, this case took up every remaining report in which an author says so and what he tells would break a known limit. In each scene another book tells the same event, or the author's own words say more than they seem to.
 
@@ -3459,7 +3471,7 @@ Seven other clashes of this kind were found by comparing every dated sentence. N
 | 12 Feb 1826, spring festival | Vadtal: the Shikshapatri says it was written there on this day (its verses 2 and 211, read in Satsangijivan 4.44) | Sundariyana: Hari Vicharan 8.29, Lila Chintamani pp. 430–438; undated in Bhaktachintamani 98 and Bhumanand p. 335 | no | open. The chronicle tells the Sundariyana festival between talks of January and February 1825 (28.82), one year earlier |
 | 24 Mar 1826, colour festival | Ahmedabad: Vachanamrut headings a few days before and after; Bhaktachintamani 98; Bhumanand pp. 337–340 | Machhiyav: only Harililamrut 8.49 | **yes, only there** | the older books know Ahmedabad alone |
 | 28 Feb 1820, colour festival | Gadhada: headings of the day before and the day after | Machhiyav: Hari Vicharan 8.19, Purushottam Lila p. 546, Lila Chintamani p. 439 | no | the order of Bhaktachintamani 84–86 puts Machhiyav one year earlier |
-| 18 Mar 1821, colour festival | Panchala: headings before and after; Bhaktachintamani 88 | Gadhada: Hari Vicharan 8.20 | no | the same poet gives both; one entry is wrong |
+| 18 Mar 1821, colour festival | Panchala: headings before and after; Satsangijivan 4.20–23 by its order | Gadhada: Hari Vicharan 8.20; Bhaktachintamani 86 by its order; Bhumanand pp. 258–260 | no | open, and part of a larger clash of two years over one whole round of stays: see D38 |
 | 17 Nov 1828 | Gadhada: headings from Kartik sud 10 to vad 1 | Vadtal: Bhumanand p. 447, Lila Chintamani pp. 344–372 | no | Harililamrut 9.1–9.2 puts what looks like the same journey in March and April 1829, where the headings leave room |
 | 9 Dec 1824 | Gadhada: heading of 8 December; Bhaktachintamani 95.61 | Surat: Hari Vicharan 8.27 | no | the same poet gives both; one entry is wrong |
 | 11 Mar 1819 | Gadhada: Hari Vicharan 8.17 | Botad: Hari Vicharan 8.18 | no | about 25 km apart; both on one day is possible |
@@ -3486,7 +3498,7 @@ Two further clashes dissolved on reading. A near-fatal illness at Panchala on Ch
 
 **Strongest case for:** Two written records, made for different purposes, do put him in two distant towns on one day, and neither seems to know of the other. That is the pattern a real double presence would leave. The poet adds that eyewitnesses from Surat were alive when he wrote.
 
-**Strongest case against:** It is also the pattern that one wrong figure leaves. The same search turned up seven more clashes; the poet of 1830 contradicts his own dates three times. Nobody who made the journey, and nobody at Gadhada, says that anything strange took place. The one man who does wrote 64 years later and gives the heading as his evidence.
+**Strongest case against:** It is also the pattern that one wrong figure leaves. The same search turned up seven more clashes; the poet of 1830 contradicts his own dates twice. Nobody who made the journey, and nobody at Gadhada, says that anything strange took place. The one man who does wrote 64 years later and gives the heading as his evidence.
 
 **Six conditions:** 1 occurrence: *undetermined* (The journey is probable. Whether the talk took place on that day is the question); 2 critical observation: *fail* (Nobody reports having seen him in one town while others saw him in the other); 3 observer: *fail* (No observer is named; the evidence is two dates); 4 timing and provenance: *undetermined* (The dates stand in works of his disciples, but no dated manuscript of either passage was seen); 5 alternatives: *fail* (One wrong figure in one heading explains everything, and errors of this kind are shown in the same books); 6 principle: *pass* (One body, one place).
 
@@ -3496,17 +3508,117 @@ Two further clashes dissolved on reading. A near-fatal illness at Panchala on Ch
 
 **Still open:** The Vachanamrut manuscripts at Vadtal and Ahmedabad for this heading. For 12 February 1826: which year the Sundariyana festival belongs to, and whether the day in the Shikshapatri is the day of writing or a chosen festival date.
 
+## D38. Eclipses: one called off, one that waited, one that was total
+
+**The occasion:** established fact that a total eclipse of the Moon was visible on 26 January 1823; probable event (an eclipse announced at Vadodara and not seen); the total eclipse of the Sun at Gadhada is contradicted. **The wonder:** uncertain report; nothing in the sky is out of order.
+
+Eclipses are the one kind of event in these books that can be checked to the minute without any archive. Every eclipse visible from Gujarat between 1781 and 1869 was computed (`05_analysis/eclipses/visible.csv`) and compared with NASA's catalogues; magnitudes agree within about 0.015.
+
+**Called off (Vadodara, after 1826).** Astrologers announce an eclipse of the full moon. Gopalanand says there will be none, and none is seen. Later he says that he turned it away. In the fuller telling he also says: "In this continent the eclipse will not be seen, but it will be seen in another." That is what an astronomer would say. In the rainy seasons of 1829 to 1848 seven eclipses of the Moon took place while it was daytime in Gujarat.
+
+**Waited (Gadhada, 1847 or 1848).** The eclipse due on the day Mulji Brahmachari died came only after his cremation. Only the later of two tellings has this. If he died on 9 October 1847, a deep eclipse of the Sun began at 12:53 and ended at 16:15, with nobody's help.
+
+**Total (Gadhada, before 1830).** Lakshmiram writes that the Sun was wholly covered and that it grew dark at midday. No eclipse of the Sun was total at Gadhada in Swaminarayan's lifetime. The deepest, on 14 April 1828, covered 84 per cent of the diameter.
+
+**Confirmed.** An eclipse of the Moon at Loya on the full moon of Maha, with "a very dark night", fits 26 January 1823: total, from 20:24 to 23:56. The only other eclipse visible on that full moon between 1800 and 1830 was a partial one in 1804.
+
+**Claim:** An eclipse was prevented, or put off, by a holy man's will; gods and the demon Rahu were seen at others.
+
+**Principle at stake:** The Moon's orbit cannot be changed by an act of will, and no eclipse can be removed or delayed without changing it.
+
+**Sources**
+
+* **E1** [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) talk 17 (scan pp. 49–50; p. 50 checked on the image); written dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.); P4, narrator says what people said and did. After the spring festival at Vadtal Gopalanand stays at Vadodara into the rains. A proud, learned Brahmin says there will be an eclipse this full moon and stakes his sacred thread. At night the town and the ruler watch, and horsemen are sent ten *gau* out. No eclipse. At Vadtal Nityanand complains: people give lakhs of rupees in alms at an eclipse. 'The Brahmin was very proud, so I made it fly.'
+  * તે બ્રાહ્મણ બહુ ગર્વિષ્ઠ હતો ને જેમ તેમ બોલતો હતો તેથી ઉડાવી મેલ્યું = "That Brahmin was very proud and talked at random, so I made it fly"
+* **E2** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 709 (scan pp. 565–566; p. 566 checked on the image); written second generation (b. VS 1901); P4, narrator says what people said and did. It is the scholar Krishnaram who denies the eclipse, and he and the astrologers stake their heads. Next day they bring their books to Gopalanand. He backs Krishnaram and says where it will be seen. At the hour they search the sky with a telescope. Afterwards he tells Krishnaram that he had to turn the eclipse for his sake.
+  * આ ખંડમાં તો ગ્રહણ નહીં દેખાય, પણ બીજા ખંડમાં દેખાશે = "In this continent the eclipse will not be seen, but it will be seen in another continent"
+  * તમારે માટે મારે આ ગ્રહણને ફેરવવું પડ્યું = "For you I had to turn this eclipse"
+* **E3** [Monji Bhagat ni Vato](https://archive.org/details/02_20260822_20260822_1134) talk 32 (scan pp. 75–77; p. 75 checked on the image); written dictated by order of the third Vadtal acharya, Viharilalji (later 19th c.); P4, narrator says what people said and did. Mulji Brahmachari's death in Samvat 1904. He sits warming himself at a brazier and has taken a purge; a woman in trance brings a summons; he dies the same day. **No eclipse is mentioned.**
+  * મૂળજી બ્રહ્મચારી શ્રીગઢપુરમાં નિવાસ કરીને રહ્યા હતા = "Mulji Brahmachari was living at Gadhada (the sentence begins: in the year Samvat 1904)"
+* **E4** [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 892 (scan pp. 702–703; p. 703 checked on the image); written second generation (b. VS 1901); P4, tells the setting, no wonder. The same death on a new-moon day. The eclipse due that day does not come; when all are back from the cremation, it comes. Thousands of heavenly cars are seen at Lakshmivadi.
+  * જ્યારે બ્રહ્મચારીને અગ્નિસંસ્કાર કરીને સૌ આવ્યા ત્યારપછી ગ્રહણ થયું = "when all had come back from cremating the Brahmachari, after that the eclipse took place"
+* **E5** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 29 (scan p. 267, checked on the image); written from VS 1882 on (colophon); P7, how the author knew is not stated. Gadhada, no date. The Sun is wholly covered and it grows dark in the middle of the day. The author says he pictures the scene 'by the kindness of monks and devotees', so he was probably told of it.
+  * તે સમે સૂર્ય ખગ્રાસ થયો(આખો ઘેરાઈ ગયો). તે સમે દિન મધ્યે અંધકાર થઈ ગયો = "At that time the Sun was wholly devoured (the whole of it was covered). At that time darkness fell in the middle of the day"
+* **E6** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) talk 223 (scan pp. 554–555); written undated, 19th c.; P5, crowd only. Gadhada, a new-moon day. He tells the assembly that by his word all will see Rahu's true form. All see him, fierce, and the discus that drives him off.
+  * આ સમયે મારાં વચનથી એનું જેવું સ્વરૂપ છે, તેવું સર્વને દેખાશે = "Now, by my word, everyone will see his form as it is"
+* **E7** [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 7.83.42–43; written finished January 1889; P4, tells the setting, no wonder. Near Panchala, while the Sun is eclipsed, he calls the fish and other creatures of the river and puts them all into trance. Placed shortly before the ninth of Chaitra.
+  * નદીનાં મત્સ્ય આદિ બોલાવી, શ્યામે સૌને સમાધિ કરાવી = "calling the fish and other creatures of the river, Shyam put them all into samadhi"
+* **E8** [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 87.58–60; written VS 1887 (1830); P4, tells the setting, no wonder. At Loya, after the spring festival. The full moon is devoured, the eclipse is 'very great' and the night very dark. When the Moon is clear he bathes in the Bhadra with thousands. **No wonder.**
+  * પછી આવી છે પૂરણમાસી, લીધી રાકેશ રાહુએ ગ્રાસી; / મોટું ગ્રહણ થયું મહાભારી, થઈ નિશા અતિશે અંધારી. = "Then the full-moon day came; Rahu took the lord of the night in his jaws. A great, very mighty eclipse took place; the night became exceedingly dark."
+* **E9** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) Samvat 1879 section (scan p. 283, checked on the image); written before c.1883; P4, tells the setting, no wonder. 'A great eclipse came at that festival.' Chanting while it lasted; bathing in the Bhadar; the monks shivered and warmed themselves at fires. No wonder.
+  * પછી એ સમૈયામાં એક મોટું ગ્રહણ આવ્યું = "Then at that festival a great eclipse came"
+* **E10** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 24.62 (vol. 10 pp. 299–302); written VS 1914–c.1927 (1858–c.1870); P4, tells the setting, no wonder. Night falls on the full moon of Maha, the Moon rises, *then* Rahu takes it. Songs until the Moon is free; then the ride to the river. No wonder.
+  * રાત્રિ થઈ ત્યારે ચંદ્રોદય થયો. તે પછી રાહુએ ચંદ્રનું ગ્રહણ કર્યું = "When night came the Moon rose. After that Rahu eclipsed the Moon"
+* **E11** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) vishram 51 (part 1 pp. 610–612); written VS 1936 (1880); P4, narrator says what people said and did. The same bath. Those who had trances saw freed souls and gods bathing behind him, and laughed.
+  * તે સમાધિવાળા દેખતા ને હસતા હતા = "those who had samadhi saw it and laughed"
+
+**Who depends on whom:** For Vadodara there is one story in two late tellings and no one who says "I watched". For Mulji's death the older telling lacks the eclipse. The Loya eclipse has two authors of the first generation who differ in detail, and an outside check that neither could have supplied: the poem was finished in 1830.
+
+* E1 and E2: connection unknown. Same town, full moon, crowd and reproach by Nityanand; the parts of the scholar and the astrologers are exchanged. Two tellings of one story.
+* E3 and E4: connection unknown. Same purge, same death; the eclipse stands only in the later telling.
+* E8 and E9: connection unknown. Both authors lived in the community in 1823. Different details: the darkness in one, the cold in the other.
+* E8 and E10: connection unknown. Same festival and bath; whether the chronicle used the poem here was not tested.
+* E9 and E11: connection unknown. Same festival and bath; the visions stand only in E11.
+
+**How the versions differ**
+
+**The sky against the stories** (local mean time; magnitude = part of the diameter covered)
+
+| Story | What the sky did |
+|---|---|
+| Eclipse called off at Vadodara, rainy season, after Raghuvirji became acharya (November 1826) | Moon eclipsed below Gujarat's horizon, around midday or in the afternoon: 13 Sep 1829 (0.51), 23 Aug 1831 (0.49), 21 Jun 1834 (total), 13 Aug 1840 (0.62), 2 Aug 1841 (total), 22 Jul 1842 (0.30), 13 Sep 1848 (total) |
+| the same, if the forecast was for the night | near misses, in which the Moon passed only through the outer half-shadow and nothing is seen: 13 Jul 1832, 04:09; 25 Aug 1839, 02:44. A scratch of 0.08 at 03:28 on 11 Jun 1835 |
+| Eclipse after Mulji's cremation, new moon | 9 Oct 1847, 12:53 to 16:15, 0.91 at 14:45. On 27 Sep 1848 a partial eclipse passed north of Gadhada |
+| Total eclipse of the Sun at Gadhada before June 1830 | none. Deepest: 14 Apr 1828 (0.84), 19 Nov 1816 (0.79), 17 Jul 1814 (0.73) |
+| Eclipse of the Sun shortly before Chaitra sud 9, near Panchala | none in any year from 1800 to 1830. The nearest is 14 Apr 1828, three weeks *after* that day |
+| Eclipse of the Moon at Loya, full moon of Maha | 26 Jan 1823, total, 20:24 to 23:56. On the same full moon of 1821 there was none |
+
+**Which day did Mulji die?** Vidhatranand's modern life gives the new moon of Bhadarva, Samvat 1904 (VD p. 13). The books count years in two ways, so this is 9 October 1847 or 27 September 1848 (`code/samvat.py`). A community page has him alive at a festival in the bright half of that month in "1848 C.E." (lndym.svg.org, opened; a modern life without sources). On the first date the eclipse of E4 is real and nothing waited. On the second no eclipse was visible at Gadhada, and E4 is wrong.
+
+**What the eclipse at Loya does to the calendar.** Nishkulanand puts the round Kariyani – Loya – Panchala in Samvat 1879 by name (Hari Vicharan 8), and his poem tells it between the temple at Ahmedabad (February 1822) and the temple at Bhuj (May 1823). Bhumanand also has it under 1879, in a section that runs through two winters, the first of them at Gadhada. The Vachanamrut dates the same round, with 55 talks from Sarangpur to Panchala, to Samvat 1877 (August 1820 to March 1821), and the Satsangijivan too tells it before the temple of February 1822 (4.10–25). The sky supports Nishkulanand's year for the stay with the eclipse. The chronicle follows the headings and so puts the eclipse in a winter that had none. Either he made the same round twice, or one set of dates is two years out. The headings of 1879 that place him at Gadhada on 13 and 18 February 1823 speak for two rounds; the silence of every itinerary about a second one speaks against.
+
+**Date and place:** Gadhada 21.97 N, 71.58 E; Vadodara 22.30 N, 73.19 E. Loya lies near Gadhada. The community kept the eclipse rules of its law-book: fasting, bathing and alms (Satsangijivan 5.19), so eclipses were noticed and prepared for.
+
+**People:** Gopalanand (said to have turned the eclipse away; died 1852; sceptical: not stated; own account: none on this. The talks ascribed to him have the story only in the modern preface (left out)); Krishnaram Shastri (in E2 says there will be no eclipse; sceptical: not stated; own account: none found); The astrologers of Vadodara (forecast the eclipse; sceptical: yes; own account: none found); Nityanand (complains of the lost alms; sceptical: not stated; own account: none found); Lakshmiram (author of E5; sceptical: not stated; own account: yes, but as told to him); Nishkulanand and Bhumanand (authors of E8 and E9; sceptical: not stated; own account: both, in works on his life; neither says 'I was there')
+
+**Outside traces**
+
+* Expected: The Moon's position before and after the story out of step with theory. Looked in: eclipses seen before and after: 26 January 1823 in these books; the NASA catalogues for the whole century. Result (informative absence): One orbit fits the eclipse of 1823 told here and the computed list. An eclipse removed at Vadodara would have been removed for the whole night side of the Earth.
+* Expected: An almanac of Vadodara or Ahmedabad with the forecast. Looked in: printed or manuscript *panchangs* of Samvat 1883 to 1904. Result (unindexed series): None found online. It would show whether an eclipse was forecast, and for which hour.
+* Expected: The ruler's horsemen, the crowd, the wager. Looked in: Baroda state papers and Residency diaries. Result (unindexed series): Not searched for this; no index entry seen.
+* Expected: The day of Mulji's death. Looked in: temple records at Gadhada. Result (inaccessible archive): Would decide between 1847 and 1848.
+
+**Competing explanations**
+
+* **The eclipse took place by day, below the horizon** (positively supported). Predicts: Someone who can reckon says 'not here, but elsewhere'; a watcher sees nothing. For: Gopalanand says exactly this in E2; seven such eclipses in the right season. Against: Working astrologers should know that a daytime eclipse of the Moon is not seen, and E1 has the town watching at night. Left open: Why the astrologers staked so much.
+* **The almanac was wrong** (plausible). Predicts: Forecasts that fail when the Moon passes just outside the shadow. For: Burgess worked the eclipse of 6 February 1860 by the *Surya Siddhanta*: it came out total, though only four fifths of the Moon was covered, because the reckoned node was 3½ degrees out (p. 442). An error of that size could turn the near misses of 1832 and 1839 into forecast eclipses. Against: Which tables the astrologers used is not known; many used later handbooks. Left open: nothing.
+* **Cloud** (plausible). Predicts: Rainy season; nothing seen though the eclipse took place. For: Both tellings are set in the rains or allow it; horsemen sent ten *gau* out suggest that the sky was doubtful in town. Against: Neither telling mentions cloud. Left open: nothing.
+* **The story grew** (positively supported). Predicts: Later or fuller tellings add the wonder. For: The eclipse at Mulji's death is only in the later telling, 'total' only in Lakshmiram, the gods in the river only in Prasadanand. Against: In both tellings of Vadodara the wonder is already there. Left open: Nothing.
+* **The eclipse was turned away** (asserted). Predicts: A gap in the regular run of eclipses. For: He says so. Against: No gap; and his own sentence in E2 has the eclipse taking place elsewhere. Left open: nothing.
+
+**Strongest case for:** A public forecast by experts, a public denial, stakes on both sides, a whole town watching, and the denial came true. That is better than most prophecies in these books: the prediction was made before the outcome and against the experts. Outsiders are said to have drawn the conclusion themselves.
+
+**Strongest case against:** A correct forecast that no eclipse will be seen needs astronomy, not power over the Moon, and his own words give the astronomy. Nobody dates the event, so the one test that could be decisive, the sky of that night, can only be run over a list. What can be tested in the other stories fails or needs no wonder.
+
+**Six conditions:** 1 occurrence: *undetermined* (Two late tellings of one story, undated); 2 critical observation: *fail* (What was observed is that no eclipse was seen. That an eclipse was due and was removed was not observed); 3 observer: *undetermined* (Astrologers and a scholar are named as watchers, one of them by name, but none left a report); 4 timing and provenance: *fail* (Told by men of the next generation; no date); 5 alternatives: *fail* (Daylight eclipses, almanac error and cloud each explain it); 6 principle: *pass* (Removing an eclipse would mean moving the Moon).
+
+**Would raise it:** A dated almanac that forecasts an eclipse for a night on which modern reckoning also has one visible at Vadodara under a clear sky, with a report from that night that the Moon stayed whole.
+
+**Would lower it:** The date of the story, if it falls on one of the listed daytime eclipses or near misses.
+
+**Still open:** The date of the Vadodara story. The day of Mulji's death. Whether the round Sarangpur – Kariyani – Loya – Panchala was made once or twice.
+
 # Part 4. Claim by claim
 
 Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,709 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
-| established fact | 10 |
+| established fact | 12 |
 | probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 30 |
-| contradicted | 7 |
+| uncertain report | 32 |
+| contradicted | 8 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -3565,6 +3677,11 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C50 | He gave Kushalbai a rosary at Dabhasa while he was elsewhere. | **uncertain report** | D15; BC 138.42-51 | The author has seen the rosary. Nobody else is said to have seen the giver, or to have known that she had no rosary before. The text does not say where he was that night. |
 | C51 | A jujube of about a maund was fetched from Badrikashram in under four days and eaten at Gadhada. | **uncertain report** | D30; AV talk 139, two editions | The teller ate of it. Size and origin rest on the monk who brought it; no one else tells of it. |
 | C59 | Jars of grain and a chest of bread did not run out in the famine of 1812-13. | **uncertain report** | D33; NG talk 383, RJ talks 42 and 117, GP 220 against HCS 15.7 | The jars were sealed on his order. Only one is said to have been looked into. For Jiva Khachar's household the givers of the grain are named. |
+| C72 | Gopalanand turned an eclipse of the Moon away at Vadodara. | **uncertain report** | D38; MJ 17; AK 709; 05_analysis/eclipses | Two late tellings, no date. In one he says himself that it will be seen in another continent. Seven eclipses of the right season fell in daytime. |
+| C73 | The eclipse due on the day of Mulji Brahmachari's death waited until he had been cremated. | **uncertain report** | D38; AK 892 against MJ 32 | Only in the later telling. On one of the two possible days a deep eclipse began at 12:53 anyway; on the other none was visible. |
+| C74 | An eclipse of the Sun was total at Gadhada in his lifetime and made it dark at midday. | **contradicted** | D38; LC ch. 29 against EXT059 and code/eclipses.py | The deepest one there covered 84 per cent of the diameter (14 April 1828). |
+| C75 | An eclipse of the Moon described at Loya took place on 26 January 1823. | **established fact** | D38; BC 87.58; BH p. 283; HCS 24.62; EXT058 | The eclipse and its darkness are fixed by calculation. That he was at Loya on that night rests on the books. |
+| C76 | The headings of the Vachanamrut and the itineraries of two of his monks differ by two years on one whole round of stays. | **established fact** | D38; clashes.csv X11 | Two rounds, or one set of dates is wrong. Not decided. |
 | C52 | The moon, the stars and the river stood still at Panchala on 18 March 1821. | **contradicted** | D31; LC ch. 59 against AV 162, NG 185, BH, VC, HLK, HCS | One guest says so. Others tell the same night without it or as a figure of speech; the record of the Earth's rotation has no such stop. |
 | C53 | Spring came in bodily form at Sundariyana on 12 February 1826. | **uncertain report** | D31; HCS 28.91 against LC ch. 53, BH, VC | "I saw it with my own eyes" in one book; in another guest's book the merchants give the same gifts. |
 | C54 | He visited Bhaga Doshi of Botad and the wife of Bechar at Gadhada in the cholera, against word that they had died, and both got well. | **probable event** | D32; HCS 19.24, RJ talks 85 and 113, NG talks 34 and 298, BH p. 209, AK talk 191 | Several tellings of the same course; none by a patient or physician. |
@@ -3683,7 +3800,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 # Part 6. Records from outside the movement
 
-57 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
+60 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
 
 * **EXT001** Anonymous (dateline Dhundooka; probably a British officer there - inference), Memorandum respecting a Sect lately introduced by a person calling himself Swamee Naraen (Bombay Courier, 24 Aug 1822), 1822 (dated 9 Jan 1822). Confirms: In his lifetime (Jan 1822) outsiders had been told that followers entered "Sumadhee" with insensibility to wounds and visions afterwards; about 100,000 followers by native estimate; Muslims and Dhers admitted; mendicants beat his disciples; a visit to Ahmedabad with a reported 50,000 people to consecrate a Nar-Narayan temple Does not confirm: That the writer saw any trance; that insensibility was tested; that the visions were true; who induced the state [link](https://archive.org/details/india.history.resource.2576)
 * **EXT002** Bombay Courier (reprint), Reprint in the Calcutta Journal, vol. V no. 226, 20 Sept 1822, 1822. Confirms: circulation of the memorandum in Calcutta within a month Does not confirm: anything independent 
@@ -3742,6 +3859,9 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 * **EXT055** Col. J. W. Watson, Gazetteer of the Bombay Presidency, vol. VIII, Kathiawar: famines, before 1884. Confirms: Scarcity and refugees in 1811, locusts in Jhalavad and want of rain in 1812, famine in 1812-13, pestilence, floods and rats after it. That the calamities were put down to the comet (from the Tarikh-i-Sorath). Does not confirm: Any warning. The Samvat year 1869 is equated with 1814 on p. 195, which is a slip: it ran from late 1812 to late 1813. [link](https://archive.org/details/in.ernet.dli.2015.281422)
 * **EXT056** F. D. Ballantine, at Baroda, to Francis Warden, Chief Secretary, Bombay, Letter of 9 March 1811, Political Department diary 371 of 1811; printed in J. H. Gense and D. R. Banaji (eds.), The Gaikwads of Baroda: English Documents, vol. VIII, Anandrao Gaikwad (1809-1814), 1811. Confirms: The day of the nawab's death, eleven days after it. That news of it travelled through the Gaekwad's army in Kathiawar and was written up at Baroda by 9 March. Does not confirm: Anything about Swaminarayan. No hour, no cause of death. [link](https://archive.org/details/in.ernet.dli.2015.283202)
 * **EXT057** Ranchhodji Amarji, Diwan of Junagadh, Tarikh-i-Sorath (Persian, c.1825; English translation, Bombay 1882), c.1825. Confirms: The day of the death, by the Indian calendar: Phalgun sud 4, Samvat 1867 = Tuesday 26 February 1811 by calculation, the same day as in the dispatch (EXT056). Does not confirm: Anything about Swaminarayan. No hour, no cause of death. [link](https://archive.org/details/history-of-sorath-halar-in-gujarat-ranchhodji-amarji)
+* **EXT058** F. Espenak and J. Meeus, NASA Goddard Space Flight Center, Five Millennium Catalog of Lunar Eclipses: 1801 to 1900, 21st century. Confirms: A total eclipse of the Moon on 26 January 1823 (S.1879 Maha sud 15), umbral magnitude 1.73; none in the umbra on 17 February 1821 (-1.02). Does not confirm: That anyone was at Loya, or that a story is dated rightly. [link](https://eclipse.gsfc.nasa.gov/LEcat5/LE1801-1900.html)
+* **EXT059** F. Espenak and J. Meeus, NASA Goddard Space Flight Center, Five Millennium Catalog of Solar Eclipses: 1801 to 1900, 21st century. Confirms: An annular eclipse on 9 October 1847 with its centre at 28 N 53 E, seen as partial (0.91) from Gadhada; on 27 September 1848 only a partial eclipse of the far north. Does not confirm: The day of Mulji Brahmachari's death. [link](https://eclipse.gsfc.nasa.gov/SEcat5/SE1801-1900.html)
+* **EXT060** Ebenezer Burgess and the Committee of Publication, Translation of the Surya-Siddhanta, Journal of the American Oriental Society 6 (1860), 1860. Confirms: By 1860 this textbook of Indian astronomy could make a partial eclipse total, through an error of about 3 1/2 degrees in the node. Does not confirm: Which tables the astrologers of Vadodara used. [link](https://archive.org/details/jstor-592174)
 
 **Searches that found nothing (26).** The kind of silence is given, because an unread archive is not the same as an empty one.
 
@@ -4059,6 +4179,8 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | ERR35 | One reader coded 82 stories of the Purushottam Lila as 'relationship unknown' (P7), where the two readers of the rest of the book had coded the same kind of telling as 'narrator attributes without saying how he knows' (P4) | comparing the codes of the three parts before entering them | None in any earlier version; the book had not been counted yet | All 82 set to P4 in the extract file before the first count |
 | ERR36 | Two of five readers coded 14 plain narrations of the Harililamrut as 'relationship unknown' (P7), and one participant's scene as 'saw a trace' (P2) | comparing the codes of the parts before entering them | None in any earlier version; the book had not been counted yet | All set to P4 in the extract files before the first count |
 | ERR37 | The lead model at first took pp. 601-602 of the Haricharitramrut Sagar, vol. 12, for a second old witness to the double festival of 1826 and thought that a reading pass had missed it | checking the author of those pages | A wrong statement in a progress note; nothing in the database. The author died after 29.4 (p. 519); the pages are a modern completion and were rightly left out | D37 rests on the Harililamrut alone for the double festival |
+| ERR38 | Case D37 and the list of clashes said that the poet of 1830 contradicts himself about the colour festival of March 1821. His poem (ch. 88) means the festival of 1823, as its place between the temples of 1822 and 1823 shows | working out the winter of the eclipse at Loya | One row of a table and one count in D37; no conclusion | Row X5 rewritten, X11 added, "three times" made "twice" |
+| ERR39 | code/samvat.py searched too short a span of days and returned no date for some late months (205 of 1,872 test conversions empty) | a date in Bhadarva 1904 that would not convert | Some reports in the database had no computed date. No wrong date was given: every earlier result is unchanged | Span widened from 75 to 95 days; 60 of 1,872 remain empty; database, calendar audit and date test run again |
 
 # Part 11. Limits to keep in mind
 

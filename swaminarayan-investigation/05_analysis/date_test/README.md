@@ -14,6 +14,6 @@
 
 **What the agreement is worth.** 102 of the 106 stand in the Haricharitramrut Sagar, which mostly retells these very talks under their own headings. They show that the method reads dates rightly. They are not independent evidence that he was there.
 
-**Result.** `clashes.csv` lists ten: eight that remain and two that dissolved. X1 and X3 are told as a double presence, both only in the Harililamrut, finished in 1889. In X4, X5 and X7 the same poet of 1830 contradicts himself.
+**Result.** `clashes.csv` lists eleven: nine that remain and two that dissolved. X1 and X3 are told as a double presence, both only in the Harililamrut, finished in 1889. In X4 and X7 the same poet of 1830 contradicts himself. X11 was found later, through the eclipses (D38).
 
 **Limits.** The year is often not in the sentence; the script then takes the last year named before it, which can be wrong. A sentence that says "the next day" is missed. The text of the books is not in this repository for copyright reasons; the editions are in `03_database/src/editions.csv`. Dates were converted with `code/samvat.py`.

@@ -130,3 +130,10 @@
 - Amendment A15 set out the test of dates before its results were read. Result: one clash of dates was made into a double presence, in 1889; seven others were left alone by their authors.
 - A caution on the test: about 100 of its 106 agreements are the chronicle repeating talks under their own headings. They show that the method reads dates rightly. They are not independent agreement.
 - Pages 519 and following of the last volume of the Haricharitramrut Sagar are a modern completion and are not used as evidence (ERR37).
+
+### 28 December 2026, 20:26-20:41 UTC. Eclipses (D38)
+
+- Eclipse stories were collected first and the sky computed afterwards, so the comparison is exploratory, not a blind test.
+- The program agrees with NASA's catalogues within about 0.015 in magnitude for the eclipses compared.
+- An earlier working note had the poem of 1830 running two winters together. Reading chapters 84 to 89 again showed the opposite: the poem is in order, and the eclipse supports it. The mistake had entered one row of D37 (ERR38).
+- The date converter had a gap (ERR39). It gave no wrong dates, but left some months empty.

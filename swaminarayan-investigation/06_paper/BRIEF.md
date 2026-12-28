@@ -25,6 +25,8 @@
 
 **Surat and Gadhada on one day (D37).** A chronicle and the heading of a talk put him in two towns, 157 km apart, on 22 November 1824. A poem of 1889 made a double presence of it. The older books give the road home day by day, and one lost digit in the heading would explain the clash. Seven more clashes of dates turned up in the same search, and no older author calls any of them a wonder.
 
+**Eclipses (D38).** The sky can be checked without an archive. An eclipse that a disciple was said to have turned away at Vadodara fits one that took place by day, as he himself said: "it will be seen in another continent". A "total" eclipse of the Sun at Gadhada never happened there in Swaminarayan's lifetime. A plain eclipse of the Moon told by two of his monks did: 26 January 1823. It also shows that two early sets of dates differ by two years for a whole winter.
+
 **Hidden money (D36).** Seven finds are told, among them a pot of 900 rupees under a tree, named by a man in trance and dug up at once. All stand in late books, and none says that the family was asked first. One lost deed is found by the same five steps in two different villages.
 
 **How a wonder can enter a text.** A monk who sat fanning him tells how a small cloud formed and it rained, as he had said (D25). A later author copied the passage almost word for word and added that the god Indra came in person and bowed. The same author tells of a monk who lay six months in trance under fodder at Tera (D28). That story too stands inside a passage taken from an older book, which does not have it, and it does not fit the dates.

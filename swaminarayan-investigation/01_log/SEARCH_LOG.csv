@@ -1892,3 +1892,7 @@ utc,strand,tool,query_or_url,language,location,result,status,note
 2026-12-28T20:24Z,works,code/date_test.py,"every sentence with month, half and lunar day",Gujarati,43 book folders and 273 dated headings,847 dated sentences; 574 on the lunar day of a heading; 127 also in its year; 106 with the same place,done,D37; 05_analysis/date_test
 2026-12-28T20:24Z,works,all decoded books,"two forms, second form, in both villages",Gujarati,43 book folders,52 places; no other book turns a clash of dates into a double presence,found,D37
 2026-12-28T20:24Z,works,anirdesh.com,"Harililamrut, read from first to last",Gujarati,332 vishram,380 reports entered,done,ED329
+2026-12-28T20:41Z,astronomy,code/eclipses.py,"all eclipses visible from Gadhada, Vadodara and Bhuj, 1781-1869",,,435 rows; checked against EXT058 and EXT059,done,D38; 05_analysis/eclipses
+2026-12-28T20:41Z,works,all decoded books,"eclipse, Rahu (Gujarati)",Gujarati,43 book folders,105 passages read; four stories with a wonder,done,D38
+2026-12-28T20:41Z,web,lndym.svg.org,https://lndym.svg.org/?p=1958,English,,"modern life of Mulji Brahmachari: Samvat 1904 (1848 C.E.), Jal-Jilani festival; no source given",found,D38
+2026-12-28T20:41Z,web,swaminarayan.wales,page on Mukundanand Brahmachari,English,,404 on opening; only a search snippet was seen,not opened,D38

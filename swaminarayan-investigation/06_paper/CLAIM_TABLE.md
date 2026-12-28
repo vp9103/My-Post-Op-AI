@@ -4,11 +4,11 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 | Status | Claims |
 |---|---|
-| established fact | 10 |
+| established fact | 12 |
 | probable event | 18 |
 | unexplained observation | 4 |
-| uncertain report | 30 |
-| contradicted | 7 |
+| uncertain report | 32 |
+| contradicted | 8 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
 
@@ -67,6 +67,11 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C50 | He gave Kushalbai a rosary at Dabhasa while he was elsewhere. | **uncertain report** | D15; BC 138.42-51 | The author has seen the rosary. Nobody else is said to have seen the giver, or to have known that she had no rosary before. The text does not say where he was that night. |
 | C51 | A jujube of about a maund was fetched from Badrikashram in under four days and eaten at Gadhada. | **uncertain report** | D30; AV talk 139, two editions | The teller ate of it. Size and origin rest on the monk who brought it; no one else tells of it. |
 | C59 | Jars of grain and a chest of bread did not run out in the famine of 1812-13. | **uncertain report** | D33; NG talk 383, RJ talks 42 and 117, GP 220 against HCS 15.7 | The jars were sealed on his order. Only one is said to have been looked into. For Jiva Khachar's household the givers of the grain are named. |
+| C72 | Gopalanand turned an eclipse of the Moon away at Vadodara. | **uncertain report** | D38; MJ 17; AK 709; 05_analysis/eclipses | Two late tellings, no date. In one he says himself that it will be seen in another continent. Seven eclipses of the right season fell in daytime. |
+| C73 | The eclipse due on the day of Mulji Brahmachari's death waited until he had been cremated. | **uncertain report** | D38; AK 892 against MJ 32 | Only in the later telling. On one of the two possible days a deep eclipse began at 12:53 anyway; on the other none was visible. |
+| C74 | An eclipse of the Sun was total at Gadhada in his lifetime and made it dark at midday. | **contradicted** | D38; LC ch. 29 against EXT059 and code/eclipses.py | The deepest one there covered 84 per cent of the diameter (14 April 1828). |
+| C75 | An eclipse of the Moon described at Loya took place on 26 January 1823. | **established fact** | D38; BC 87.58; BH p. 283; HCS 24.62; EXT058 | The eclipse and its darkness are fixed by calculation. That he was at Loya on that night rests on the books. |
+| C76 | The headings of the Vachanamrut and the itineraries of two of his monks differ by two years on one whole round of stays. | **established fact** | D38; clashes.csv X11 | Two rounds, or one set of dates is wrong. Not decided. |
 | C52 | The moon, the stars and the river stood still at Panchala on 18 March 1821. | **contradicted** | D31; LC ch. 59 against AV 162, NG 185, BH, VC, HLK, HCS | One guest says so. Others tell the same night without it or as a figure of speech; the record of the Earth's rotation has no such stop. |
 | C53 | Spring came in bodily form at Sundariyana on 12 February 1826. | **uncertain report** | D31; HCS 28.91 against LC ch. 53, BH, VC | "I saw it with my own eyes" in one book; in another guest's book the merchants give the same gifts. |
 | C54 | He visited Bhaga Doshi of Botad and the wife of Bechar at Gadhada in the cholera, against word that they had died, and both got well. | **probable event** | D32; HCS 19.24, RJ talks 85 and 113, NG talks 34 and 298, BH p. 209, AK talk 191 | Several tellings of the same course; none by a patient or physician. |

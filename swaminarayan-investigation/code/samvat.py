@@ -38,7 +38,7 @@ def convert(y,month,pak,t):
         # Gregorian year in which that month falls (Chaitra~Mar/Apr of g); Posh-Fagan fall in g+1
         if month<=9: a,b=dt.date(g,2,20),dt.date(g+1,1,20)
         else: a,b=dt.date(g,12,1),dt.date(g+1,4,25)
-        lo=dt.date(g,3,1)+dt.timedelta(days=int((month-1)*29.5)-5); hi=lo+dt.timedelta(days=75)
+        lo=dt.date(g,3,1)+dt.timedelta(days=int((month-1)*29.5)-5); hi=lo+dt.timedelta(days=95)
         out[r]=find(lo,hi,month,pak,t)
     return out
 if __name__=="__main__":

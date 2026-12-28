@@ -7,7 +7,7 @@ events: every event_id present and used once,ok,2709 rows
 passages: every passage_id present and used once,ok,2714 rows
 people: every person_id present and used once,ok,1264 rows
 places: every place_id present and used once,ok,424 rows
-external_records: every id present and used once,ok,83 rows
+external_records: every id present and used once,ok,86 rows
 repositories: every repo_id present and used once,ok,57 rows
 manuscripts: every ms_id present and used once,ok,105 rows
 editions: every edition_id present and used once,ok,54 rows
@@ -15,7 +15,7 @@ notes: every note_id present and used once,ok,7133 rows
 generic_claims: every generic_id present and used once,ok,749 rows
 claims: every claim_id present and used once,ok,3981 rows
 witnesses: every witness_id present and used once,ok,4157 rows
-adjudications: every case_id present and used once,ok,37 rows
+adjudications: every case_id present and used once,ok,38 rows
 attestations.event_id points to an existing row of events,ok,
 claims.attestation_id points to an existing row of attestations,ok,
 claims.event_id points to an existing row of events,ok,
@@ -48,5 +48,5 @@ paper: no placeholder left,ok,
 "paper, claims and dossiers: every D number exists",ok,
 brief and README carry the current numbers,ok,
 no excluded modern report is counted,ok,186 excluded
-no local path and no private e-mail address in text files,ok,417 files; two published temple addresses allowed
-files named in the documents exist,ok,204 mentions
+no local path and no private e-mail address in text files,ok,423 files; two published temple addresses allowed
+files named in the documents exist,ok,210 mentions

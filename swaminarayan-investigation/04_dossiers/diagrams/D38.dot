@@ -1,0 +1,19 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nMonji Bhagat ni Vato talk 17\ndictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)"];
+"E2" [label="E2\nAksharanand, talks talk 709\nsecond generation (b. VS 1901)"];
+"E3" [label="E3\nMonji Bhagat ni Vato talk 32\ndictated by order of the third Vadtal acharya, Viharilalji (later 19th c.)"];
+"E4" [label="E4\nAksharanand, talks talk 892\nsecond generation (b. VS 1901)"];
+"E5" [label="E5\nLakshmiram, Lilachintamani ch. 29\nfrom VS 1882 on (colophon)"];
+"E6" [label="E6\nParamchaitanyanand, Gadhpur Lila talk 223\nundated, 19th c."];
+"E7" [label="E7\nHarililamrut (verse) 7.83.42–43\nfinished January 1889"];
+"E8" [label="E8\nBhaktachintamani 87.58–60\nVS 1887 (1830)"];
+"E9" [label="E9\nBhumanand, Harililamrut (prose) Samvat 1879 section\nbefore c.1883"];
+"E10" [label="E10\nHaricharitramrut Sagar 24.62\nVS 1914–c.1927 (1858–c.1870)"];
+"E11" [label="E11\nPrasadanand, Vicharan Lilamrut vishram 51\nVS 1936 (1880)"];
+"E1" -> "E2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"E3" -> "E4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"E8" -> "E9" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"E8" -> "E10" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"E9" -> "E11" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

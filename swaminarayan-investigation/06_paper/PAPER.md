@@ -10,7 +10,7 @@ Version of 28 December 2026. Research and writing by one AI system (Claude) with
 
 **Material.** 35 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-seven cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Thirty-eight cases were examined against six conditions fixed beforehand.
 
 **Results.** The works contain 3,982 reports of 2,709 to 2,985 distinct episodes. About half (1,375) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
@@ -214,8 +214,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D35 The helper on the road: 'That was I' | probable event | uncertain report | A traveller who is told the details before he speaks; somebody at his side who notes the day |
 | D36 Dig here: hidden money, lost papers and buried goods | probable event | uncertain report | A question to family and village before the digging: who knew of it? |
 | D37 Two places on one day: Surat and Gadhada, 22 November 1824 | probable event | uncertain report | People in both towns who saw him that day and compared notes; the first copy of the heading |
+| D38 Eclipses: one called off, one that waited, one that was total | established fact that a total eclipse of the Moon was visible on 26 January 1823 | uncertain report | A dated almanac forecast for that night and a report from that night |
 
-All 37 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 38 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -263,18 +264,27 @@ All 37 cases fail the fifth condition or leave it open, because at least one ord
 
 **Surat and Gadhada on one day (D37).** The chronicle has him at Surat at sunrise on 22 November 1824; a talk in the Vachanamrut is headed with the same date and set at Gadhada, 157 km away. The *Harililamrut*, finished in January 1889, explains this by a second body and names the written talk as its proof. Three older books describe the road home, about a week of it, and the poem of 1830 gives the arrival: the 11th of the bright half of Magshar, not the 2nd. If the heading once read 12 (૧૨) and lost a digit, the talk falls on the day after he came home. That is a conjecture until an early manuscript is seen. To find out how often dates clash, 847 dated sentences in the decoded books were compared with the 273 dated headings (`05_analysis/date_test`). In 127 places a sentence and a heading share the lunar day and the year. In 106 of these the place agrees, but most of those are the chronicle repeating the talks under their own headings, so they test the method and not the history. Read one by one, the rest and a list of his dated festivals gave seven more clashes, three of them between two works of the same poet. No author before 1889 calls any of them a wonder. The poem of 1889 does so twice.
 
+**Eclipses (D38).** Here the sky itself can be asked. All eclipses visible from Gujarat between 1781 and 1869 were computed and checked against NASA's catalogues. Four stories were then held against the list; the stories were known first, so this is no blind test.
+
+- *Called off.* At Vadodara astrologers announce an eclipse of the Moon, Gopalanand denies it, and none is seen. He says later that he turned it away. In the fuller telling he also says that it "will be seen in another continent". Seven eclipses of the right season and period fell in Gujarat's daytime. A correct denial needs astronomy, and his own words supply it.
+- *Waited.* The eclipse on the day of Mulji Brahmachari's death is said to have held off until he was cremated. Only the later of two tellings has it. On one of the two possible days a deep eclipse began at 12:53 in the ordinary course.
+- *Total.* A learned follower writes that the Sun was wholly covered at Gadhada and midday grew dark. No eclipse there in Swaminarayan's lifetime was total; the deepest covered 84 per cent of the diameter.
+- *Confirmed.* The eclipse of the Moon at Loya, told without any wonder by two monks of his circle, fits 26 January 1823 to the evening, darkness included.
+
+The last one has a price. The headings of the Vachanamrut put the round Sarangpur – Kariyani – Loya – Panchala, 55 talks, two years earlier than the itineraries do. Either he went twice, or the best-dated book of the tradition, or its rivals, are two years out for a whole winter. Dates in these works, even early ones, carry that much uncertainty unless something outside fixes them.
+
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 ### 4.4 What outside records confirm (Q5)
 
-57 outside records were entered, and 26 searches that found nothing are listed with their kind.
+60 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 126 traces that a case should have left, 55 were searched for and not found, 30 lie in archives that cannot be read from here, and only 3 silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 130 traces that a case should have left, 55 were searched for and not found, 31 lie in archives that cannot be read from here, and only 4 silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ## 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -294,7 +304,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 31.0% of all reports. 2,355 of 2,709 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 101 of 194 links between accounts are unknown, 87 are partly or wholly dependent, and 6 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 355 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 31.0% of all reports. 2,355 of 2,709 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 106 of 199 links between accounts are unknown, 87 are partly or wholly dependent, and 6 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 355 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 
