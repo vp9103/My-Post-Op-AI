@@ -63,7 +63,8 @@
 
 ### 17:15-17:30 UTC
 
-- New case D26: Sachchidanand at Gadhada tells the visit to Dharampur (early 1816), with a note "with weekday and date" claimed in a book of 1880. Original passages read in five works; BC 72 and LC ch. 25-27 read for the visit itself. What he is said to have told did happen. The time of telling is not given anywhere, and a messenger had been back.
+- New case D26: Sachchidanand at Gadhada tells the visit to Dharampur (early 1816), with a note "with weekday and date" claimed in a book of 1880. Original passages read in seven works; BC 72 and LC ch. 25-27 read for the visit itself. What he is said to have told did happen. The time of telling is not given anywhere, and a messenger had been back.
 - The two reports that claim a note made before the news are now in the acquisition list (G22) and in draft letter L2 (not sent).
+- A fourth telling, with another doubter and another dish, was found in the unread talks of Aksharanand (986) by a search with both spellings of Dharampur.
 - The first draft of D26 left out the talk of Nirgundas (433), which has the same occasion with a doubter. The table of duplicates showed it, and the case was rewritten before it entered the paper.
 - Log rows added for searches and a download that had not been entered (meteor catalogue, two place lookups, the Dharampur web search).

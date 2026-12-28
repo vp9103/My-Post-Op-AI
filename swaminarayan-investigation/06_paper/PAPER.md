@@ -256,7 +256,7 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 ### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.6% of all reports. 1,821 of 2,180 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 56 of 113 links between accounts are unknown, 56 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.6% of all reports. 1,821 of 2,180 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 56 of 114 links between accounts are unknown, 57 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 ### 5.3 Do stories grow?
 

@@ -3,6 +3,7 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "S1" [label="S1\nPrasadanand, Vicharan Lilamrut part 1, vishram 28\nVS 1936 (1880)"];
 "S2" [label="S2\nHaricharitramrut Sagar 16.28.40–16.29.8\nVS 1914–c.1927 (1858–c.1870)"];
 "S8" [label="S8\nNirgundas, talks talk 433\nVS 1941 (1885)"];
+"S11" [label="S11\nAksharanand, talks talk 986\nsecond generation (b. VS 1901)"];
 "S9" [label="S9\nBhaktachintamani 72.29–51\nVS 1887 (1830)"];
 "S10" [label="S10\nLakshmiram, Lilachintamani ch. 25–27\nfrom VS 1882 on (colophon)"];
 "S3" [label="S3\nBhaktachintamani 134.42–45\nVS 1887 (1830)"];
@@ -15,5 +16,6 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "S4" -> "S5" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "S3" -> "S2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "S2" -> "S8" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"S8" -> "S11" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
 "S9" -> "S10" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
 }

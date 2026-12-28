@@ -8,7 +8,7 @@
 
 ## In short
 
-Early in 1816 Swaminarayan was at Dharampur in south Gujarat, some 230 km from Gadhada in a straight line, across the Gulf of Khambhat. The monk Sachchidanand had stayed behind. Three late works say that at Gadhada he knew what was going on there. One of them, finished in 1880, adds what almost every other story of distant knowledge lacks. The household says, "we have written it with weekday and date."
+Early in 1816 Swaminarayan was at Dharampur in south Gujarat, some 230 km from Gadhada in a straight line, across the Gulf of Khambhat. The monk Sachchidanand had stayed behind. Four later works say that at Gadhada he knew, or shared in, what was going on there. One of them, finished in 1880, adds what almost every other story of distant knowledge lacks. The household says, "we have written it with weekday and date."
 
 What he is said to have told was true. The elephant, the crown, the offered kingdom and the visit to Vansda all stand in the poem of 1830, and all but the visit in the account of Lakshmiram, who was at Dharampur. So everything turns on when he told it, and no text says when. The note has not been found, and in the story nobody opens it. Swaminarayan first tells them about the visit himself, and only then do they speak of the note.
 
@@ -27,6 +27,7 @@ A monk at Gadhada knew by trance, day by day, what Swaminarayan did some 230 km 
 | S1 | [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) part 1, vishram 28 (p. 338) | VS 1936 (1880) | P4 | narrator attributes speech to a participant | Back at Gadhada, asked about the people of Dharampur, he tells of the queen, the offered kingdom and his footprints. Then they say: here Sachchidanand was in samadhi; he told us of the elephant ride, the crown, the offered kingdom and your doings at Vansda; 'we have written it with weekday and date'. The meal is served. No comparison follows. |
 | S2 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 16.28.40–16.29.8 (vol. 6, PDF pp. 527–528) | VS 1914–c.1927 (1858–c.1870) | P7 | source relationship unknown | From the day of departure a monk (the editors add the name) sits in meditation. He tells the others at Gadhada which meal was eaten at each halt, and what happened at Dharampur and Vansda, 'as it was'. No writing is mentioned. His body moves about as he sees Swaminarayan move; he is shut in, the door locked, people keep watch; he gets out unseen and is seen roaming in the woods; devotees bring him back. |
 | S8 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 433 (pp. 386–387) | VS 1941 (1885) | P4 | narrator attributes speech to a participant | The same occasion again, told by a monk of the next generation. Sachchidanand is ploughing at Radhavav when the cart comes back. He asks where Maharaj is and is told 'at Dharampur'. He falls down, changed. Shackled, locked in and watched, he gets out 'his body having become divine', and is caught and shut in again. Offered food, he says that Maharaj eats twice a day and gives him his leavings. Ladha Thakkar: 'you are lying'. He vomits up sweet rice that, he says, Maharaj has just eaten. No writing, and no word of the doings at Dharampur. |
+| S11 | [Aksharanand, talks](https://archive.org/details/02_20260822_20260822_1134) talk 986 (pp. 758–759) | second generation (b. VS 1901) | P7 | repeats another work | By a brahmachari born in 1844. He was away for a month and sent leavings from Dharampur, which the swami ate sitting at Gadhada. Harji Thakkar asks why he eats nothing, and answers: 'that cannot be held true'. The swami says that he has just been given curds and rice, and brings them up. 'Then all believed.' |
 | S9 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 72.29–51 | VS 1887 (1830) | P4 | source relationship unknown | The visit itself, fourteen years later: he reaches Dharampur; the queen, called back from another village, offers him the kingdom and he declines; the party from Surat puts the great crown on his head; he rides the elephant by torchlight; then three days at Vansda; then back to Dharampur for the spring festival. No word of Sachchidanand. |
 | S10 | [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 25–27 (pp. 230–255) | from VS 1882 on (colophon) | P1 | author took part | Lakshmiram, who was there: the queen comes back from Vansda; the party from Surat brings a crown; he rides the elephant wearing it, and the crown is so tall that the canopy has to come off; on the fourth of the bright half of Magh she offers him the kingdom, and he calls it a basket of hell. On the road Muktanand's party had been told that he had gone to Vansda. No word of Sachchidanand. |
 | S3 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 134.42–45 | VS 1887 (1830) | P4 | source relationship unknown | The locked house only. Lost in meditation, he is taken for mad and shackled; the shackles break. Then he is shut in the house, locked, with a guard; the Beloved takes him out while locks and doors stay shut. No place, no year, no journey. |
@@ -51,6 +52,9 @@ A monk at Gadhada knew by trance, day by day, what Swaminarayan did some 230 km 
 
 **S8** (Nirgundas, talks talk 433): તમે જૂઠ્ઠું બોલો છો.  
 *You are lying.*
+
+**S11** (Aksharanand, talks talk 986): તે વાત સત્ય મનાય નહીં.  
+*That cannot be held true.*
 
 **S9** (Bhaktachintamani 72.41): સુંદર ગજ શણગારિયો, તે ઉપર્યે બેઠા હરિ; / શહેર સર્વે સનાથ થયું, નાથ નીર્ખ્યા નયણાં ભરી.  
 *A fine elephant was decked out, and on it sat Hari; the whole town was blessed, seeing the Lord to their eyes' fill.*
@@ -83,6 +87,8 @@ A monk at Gadhada knew by trance, day by day, what Swaminarayan did some 230 km 
 | the locked house | yes, no place or occasion | yes, at Gadhada | no | yes, near Gadhada |
 | how it began | "lost in meditation" | from the day of departure | not said | on being told that he had gone to Dharampur |
 
+A fifth version (S11) has the meals only, with another doubter and another dish.
+
 The order differs too. In S1 the visit to Vansda follows the festival; in the poem of 1830 it comes before it. A dated note would settle which is right, and S1 does not use it for that.
 
 The Harililakalpataru (11.3.16–24) tells the fetters and the locked room of a Kshatriya called Motabha at Moda. Whether this is the same man was not settled.
@@ -104,7 +110,7 @@ Gadhada, in the court of Dada Khachar, winter of Samvat 1872. He was at Dharampu
 
 ## Source dependence
 
-For knowledge from afar there are three late works whose connection is not known. No one who was in the house left an account. For the locked house the oldest text is the poem of 1830; the later ones may go back to it.
+For knowledge from afar there are four later works whose connection is not known. No one who was in the house left an account. For the locked house the oldest text is the poem of 1830; the later ones may go back to it.
 
 ![Dependence diagram](diagrams/D26.svg)
 
@@ -115,6 +121,7 @@ For knowledge from afar there are three late works whose connection is not known
 | S4 | S5 | partly dependent | Same details in the same order, nearly the same closing words. |
 | S3 | S2 | partly dependent | Shut in, locked, guarded, out all the same. S2 is some decades later. S3 gives no place or occasion; S2 and S8 give Gadhada or Radhavav in 1816. |
 | S2 | S8 | unknown | The same occasion, the locks, the being caught and brought back, and the meals. S8 has the ploughing, the shackles and the doubter; S2 has the telling of the doings. They may share a tradition of the monks, or S8 may draw on S2. |
+| S8 | S11 | partly dependent | One story: the refusal to eat, the doubter, the food brought up. The doubter is Ladha Thakkar in one and Harji Thakkar in the other; the dish is sweet rice in one and curds and rice in the other. |
 | S9 | S10 | unknown | The same events in much the same order. S10 has details of its own. |
 
 ## Outside traces
@@ -131,6 +138,7 @@ For knowledge from afar there are three late works whose connection is not known
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
 | News by messenger and letter | What he tells is of the kind a messenger would tell, and is known in the house by the time of the return | Bhaguji's report and the letter, both in HCS; in S8 he is told where Swaminarayan is before anything begins; an elephant and a crown are the first things a messenger would tell | S2 speaks of each halt from the first day; the crown, by S10, came after Bhaguji's report | When he said what | positively supported |
+| Food eaten earlier in the day, for the meals | Rice of a common kind comes up; nobody knows what was served at Dharampur at that hour | S8 and S11 disagree on the dish; no one compared it with a menu | Both say that he had refused food in the house | Whether he had been watched | plausible |
 | Likely guesses | Meals, processions, gifts and a queen's devotion are named; surprises are not | She had invited him and was known as devoted; at Vadodara he had already ridden an elephant (S1 makes the comparison itself) | The offered kingdom and the crown are less ordinary | What he got wrong | plausible |
 | Agreement made in the telling | The items he is said to have seen are the items the book has just told | In S1 the list repeats the author's own chapter on Dharampur, and the kingdom has just been mentioned by Swaminarayan | They claim a dated note | The note | plausible |
 | Knowledge without a channel | Unexpected, exact particulars in a note older than any messenger | The claim of a dated note; S6 has him speak before the news, to a doubter | No particular in S1 or S2 is both surprising and shown to be earlier than the news | The note | not testable as it stands |
@@ -138,7 +146,7 @@ For knowledge from afar there are three late works whose connection is not known
 
 ## Strongest case for an anomaly
 
-Here, for once, followers did what a careful observer should do. They heard a man in trance describe events several days' journey away, wrote them down with the weekday and the date, and told Swaminarayan of it when he came home. What he described is confirmed by a man who was at Dharampur and by a poem of 1830. Two other works tell of the same monk, at the same time, sharing in what was done there.
+Here, for once, followers did what a careful observer should do. They heard a man in trance describe events several days' journey away, wrote them down with the weekday and the date, and told Swaminarayan of it when he came home. What he described is confirmed by a man who was at Dharampur and by a poem of 1830. Three other works tell of the same monk, at the same time, sharing in what was done there.
 
 ## Strongest case against
 
@@ -148,7 +156,7 @@ The note is mentioned in one sentence of a book finished sixty-four years later,
 
 | Gate | Result | Reason |
 |---|---|---|
-| 1. Occurrence | undetermined | Three late works; no one who was in the house left an account. |
+| 1. Occurrence | undetermined | Four later works; no one who was in the house left an account. |
 | 2. Critical observation | fail | What he said, and when, is not recorded in any text we have. No one saw him pass the door. |
 | 3. Observer | fail | The writers of the note are not named. Ladha Thakkar doubted the meals, not the telling, and left no account. |
 | 4. Timing and provenance | fail | A dated note is claimed and not produced. |
