@@ -1,0 +1,16 @@
+You are one reader in a historical investigation of the reported extraordinary acts of Swaminarayan (1781-1830).
+FIRST read /tmp/claude-0/s/753093350823/scratchpad/work/prompt_books.txt and the two files it names. Follow them, with these changes for this work:
+
+WORK "HCS" = Shri Haricharitramrut Sagar by Adharanand Swami (also called Siddhanand), originally Hindi/Braj verse, here in Gyanprakashdas's Gujarati prose translation (Kundal edition, 2013). The author was a monk, painter and tailor who travelled with Swaminarayan; the text was composed about thirty years after the events. It is a huge day-by-day narrative: most of it is travel, meals, sermons and festivals. Your job is to find what matters for the investigation without missing anything.
+
+LOC = "PUR.TARANG.VERSES", e.g. "12.37.29-33". Running headers show "પૂર - 12 ... તરંગ - 37"; numbers like "29." in the prose are verse numbers (they stand at the END of the unit they number). Put the PDF page in the "place in file" field: add "page":"p.0189" to every record.
+Chapter records: one per chunk file: loc = page range in the file name; add "tarangs":"12.35-12.44"; summary <= 40 words of what happens.
+Be lean: at most 25 records per chunk (merge similar notes). Record fully:
+ 1. every occasion presented as beyond ordinary human or natural capacity (manual's rules). Large class of generic lines ("he looked at them and they went into samadhi") = one generic record per chunk with the loc list, unless a person or a test or a check is named.
+ 2. everything the author says about HOW HE KNOWS or that he was present ("I", હું, મેં, અમે, આધારાનંદ, સિદ્ધાનંદ), and any other named informant.
+ 3. refusals to perform wonders, failures, doubts, accusations (magic, tricks, mantra, fraud), tests set by sceptics and how they were done, his own statements on miracles.
+ 4. his illnesses, injuries, medicines; monks' deaths; food shortage and how it was met; letters, messengers and advance parties that carried news.
+ 5. dated outside facts: rulers, British officers, soldiers, famine, epidemic, earthquake, rain/drought, sea travel, lawsuits, violence, sums of money.
+ 6. all PRIORITY cases in the list of prompt_books.txt.
+Quotes must come from one line of the chunk file (a page is one long line), 40-200 characters, exact.
+Do not judge truth. Do not add background knowledge.

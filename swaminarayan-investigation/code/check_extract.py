@@ -11,7 +11,7 @@ for i,l in enumerate(open(f,encoding="utf8"),1):
     try:r=json.loads(l)
     except Exception as e: print("LINE",i,"INVALID JSON",e);bad+=1;continue
     n[r.get("type")]=n.get(r.get("type"),0)+1
-    if r["type"]=="chapter": seen[r["loc"]]=seen.get(r["loc"],0)+1; continue
+    if r["type"]=="chapter": k0=(r.get("work",""),r["loc"]); seen[k0]=seen.get(k0,0)+1; continue
     q=norm(r.get("quote",""))
     if not q: print("LINE",i,r.get("loc"),"NO QUOTE");bad+=1
     elif q not in alltxt: print("LINE",i,r.get("loc"),"QUOTE NOT FOUND:",q[:90]);bad+=1
