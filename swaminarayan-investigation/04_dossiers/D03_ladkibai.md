@@ -20,8 +20,8 @@ He could bring on samadhi in a named person and direct what she looked for insid
 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
-| C1 | [Vachanamrut](https://www.anirdesh.com/vachanamrut/) Gadhada I-25, ¶2 | discourses 1819–29 | P3 | author took part | First-person report by the man who induced the trance, taken down by the compilers. |
-| C2 | [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 103 (p. 184) | undated, 19th c. | P4 | narrator attributes speech to a participant | A Ladkibai story in a family tradition written down some seventy years later; identity with C1 not established. |
+| C1 | [Vachanamrut](https://www.anirdesh.com/vachanamrut/index.php) Gadhada I-25, ¶2 | discourses 1819–29 | P3 | author took part | First-person report by the man who induced the trance, taken down by the compilers. |
+| C2 | [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 103 (p. 184) | VS 1945 (1888-89) or later; one undated manuscript copy | P4 | narrator attributes speech to a participant | A Ladkibai story in a family tradition written down some seventy years later; identity with C1 not established. |
 | C3 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.22.12 (vol. 5 p. 130) | VS 1914–c.1927 (1858–c.1870) | P4 | source relationship unknown | A Ladkibai who sees attackers in trance and tells nobody. Probably another person. |
 
 ### Original wording

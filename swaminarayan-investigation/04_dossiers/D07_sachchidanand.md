@@ -20,11 +20,11 @@ A man lived through three days without breathing or heartbeat.
 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
-| D1 | [Bhaktachintamani](https://www.anirdesh.com/bc/) 134.34–38 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | At sea, in joy at remembering Hari, pulse and breath go. Three days pass without breath. The body is stacked in wood and fire is ready. Swaminarayan comes and raises him. Those who had come for the burning are amazed. |
+| D1 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 134.34–38 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | At sea, in joy at remembering Hari, pulse and breath go. Three days pass without breath. The body is stacked in wood and fire is ready. Swaminarayan comes and raises him. Those who had come for the burning are amazed. |
 | D2 | [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) (p. 701) | second generation (monk from VS 1890) | P4 | narrator attributes speech to a participant | Calls it samadhi. People on shore take him for dead and lay him on a pyre. |
 | D3 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 432 (p. 384) | VS 1941 (1885) | P6 | repeats another work | Short version of the ship and pyre story. |
 | D4 | [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 211 (pp. 420–421) | about 1877–83 | P3 | author names a participant as informant | On a hill road he falls into trance on news of Swaminarayan. Chaitanyanand alone guards him with stones three days and nights. On the fourth day a cot is sent. Pulse and breath are not mentioned. |
-| D5 | [Bhaktachintamani](https://www.anirdesh.com/bc/) 92.21–30 | VS 1887 (1830) | P3 | narrator attributes speech to a participant | Lies in samadhi for days on the bank of the Gomti at Dwarka; a companion says he will wake in five or ten days. |
+| D5 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 92.21–30 | VS 1887 (1830) | P3 | narrator attributes speech to a participant | Lies in samadhi for days on the bank of the Gomti at Dwarka; a companion says he will wake in five or ten days. |
 
 ### Original wording
 

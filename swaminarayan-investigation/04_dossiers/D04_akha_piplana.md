@@ -20,13 +20,13 @@ Two hosts, one in Akha and one in Piplana, each invited him for the same day, an
 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
-| A1 | [Satsangijivan](https://swaminarayan.faith/scriptures/en/satsangi-jeevan) 2.9.4–5 (Sanskrit) | by 1829–31 | P4 | narrator attributes speech to a participant | First Akshaya village, then Piplana that very day; stayed six months in the two villages. |
-| A2 | [Satsangijivan](https://swaminarayan.faith/scriptures/en/satsangi-jeevan) 2.9.4–5 (modern Gujarati rendering) | modern translation | P6 | repeats another work | Adds a second form; the English heading also says he was at both places simultaneously. |
+| A1 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.9.4–5 (Sanskrit) | by 1829–31 | P4 | narrator attributes speech to a participant | First Akshaya village, then Piplana that very day; stayed six months in the two villages. |
+| A2 | [Satsangijivan](https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/) 2.9.4–5 (modern Gujarati rendering) | modern translation | P6 | repeats another work | Adds a second form; the English heading also says he was at both places simultaneously. |
 | A3 | [Haridigvijay](https://archive.org/details/shree-hari-digvijay) 27.52–62 (scan pp. 365–366, image checked) | undated (Nityanand Swami) | P7 | source relationship unknown | Two devotees come together to invite him; to please both he enters both houses at once, separately. |
 | A4 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 3.23.1–52 (vol. 2 PDF pp. 94–97) | VS 1912–15 (1855–58) | P7 | source relationship unknown | Becomes two for ten days; unnamed visitors go back and forth twice to check. |
-| A5 | [Harililamrut (verse)](https://www.anirdesh.com/hla/) 5.13 | c.1884–94 | P6 | repeats another work | Verse retelling for an acharya who names the older works he used. |
+| A5 | [Harililamrut (verse)](https://www.anirdesh.com/harililamrut/index.php) 5.13 | c.1884–94 | P6 | repeats another work | Verse retelling for an acharya who names the older works he used. |
 | A6 | [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 6.75.1–7 and 12.21 | VS 1914–c.1927 (1858–c.1870) | P4 | mentions the setting but tells no wonder | Visits to the area with no doubling. |
-| A7 | [Bhaktachintamani](https://www.anirdesh.com/bc/) visits to Akha and Piplana | VS 1887 (1830) | P4 | mentions the setting but tells no wonder | Visits only. The author collects wonders for forty chapters and does not tell this one. |
+| A7 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) visits to Akha and Piplana | VS 1887 (1830) | P4 | mentions the setting but tells no wonder | Visits only. The author collects wonders for forty chapters and does not tell this one. |
 | A8 | [Vasudevcharandas, Haricharitra Chintamani](https://archive.org/details/02_20260822_20260822_1134) kiran 109.45–50 (p. 471) | c.1870 | P4 | mentions the setting but tells no wonder | Six months of feeding Brahmins at Piplana, then Akha: told as ordinary visits by a man who had been his attendant. |
 | A9 | [Premanand, Harikrishna-Narayan-Charitramrut](https://archive.org/details/000-01_202605) (p. 462) | VS 1911 (1854) | P4 | mentions the setting but tells no wonder | Visit with no doubling. |
 

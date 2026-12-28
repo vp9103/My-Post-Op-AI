@@ -2,22 +2,22 @@
  "BC": {
   "short": "Bhaktachintamani",
   "written": "VS 1887 (1830)",
-  "url": "https://www.anirdesh.com/bc/"
+  "url": "https://www.anirdesh.com/chintamani/index.php"
  },
  "SJ": {
   "short": "Satsangijivan",
   "written": "by 1829–31",
-  "url": "https://swaminarayan.faith/scriptures/en/satsangi-jeevan"
+  "url": "https://www.swaminarayan.faith/scriptures/en/satsangi-jeevan/"
  },
  "VA": {
   "short": "Vachanamrut",
   "written": "discourses 1819–29",
-  "url": "https://www.anirdesh.com/vachanamrut/"
+  "url": "https://www.anirdesh.com/vachanamrut/index.php"
  },
  "SV": {
   "short": "Swamini Vato",
   "written": "talks, 1840s–60s",
-  "url": "https://www.anirdesh.com/vato/"
+  "url": "https://www.anirdesh.com/vato/index.php"
  },
  "HCS": {
   "short": "Haricharitramrut Sagar",
@@ -37,7 +37,7 @@
  "HL": {
   "short": "Harililamrut (verse)",
   "written": "c.1884–94",
-  "url": "https://www.anirdesh.com/hla/"
+  "url": "https://www.anirdesh.com/harililamrut/index.php"
  },
  "BH": {
   "short": "Bhumanand, Harililamrut (prose)",
@@ -51,7 +51,7 @@
  },
  "RJ": {
   "short": "Ramji Sheth, Lilacharitra talks",
-  "written": "undated, 19th c.",
+  "written": "VS 1945 (1888-89) or later; one undated manuscript copy",
   "url": "https://archive.org/details/000-01_202605"
  },
  "PL": {
@@ -112,12 +112,12 @@
  "HS": {
   "short": "Nishkulanand, Hari Smruti",
   "written": "c.1828–32",
-  "url": "https://www.anirdesh.com/nishkulanand/"
+  "url": "https://archive.org/details/000-01_202605"
  },
  "PP": {
   "short": "Nishkulanand, Purushottam Prakash",
   "written": "1831–46",
-  "url": "https://www.anirdesh.com/nishkulanand/"
+  "url": "https://archive.org/details/000-01_202605"
  },
  "SK": {
   "short": "Shukanand volume",

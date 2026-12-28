@@ -8,7 +8,7 @@
 
 ## In short
 
-A farmer whose fields were taken by relatives or neighbours because of his faith carries a red-hot iron ball and wins his land. The older text does not say the hands were looked at afterwards. The later one says the onlookers saw they were not burnt. Hot-iron ordeals were a real way of settling land disputes in western India, and people did sometimes come through them. The size and heat of the ball, the seconds of contact and the state of the palms the next day are not recorded.
+A farmer whose fields were taken by relatives or neighbours because of his faith carries a red-hot iron ball and wins his land. The older text does not say the hands were looked at afterwards. The later one says the onlookers saw they were not burnt. Hot-iron ordeals were a real way of settling land disputes in western India, and people did sometimes come through them. The size and heat of the ball, the seconds of contact and the state of the palms the next day are not recorded. A British judge who had watched such ordeals in Gujarat wrote that leaves laid on the hand "usually protect the person from injury", and the same region told the same wonder of a goldsmith with no stated tie to the movement.
 
 ## What exactly is claimed
 
@@ -20,9 +20,11 @@ He held a glowing iron ball in both hands while walking and was not burnt.
 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
-| G1 | [Bhaktachintamani](https://www.anirdesh.com/bc/) 137.5–18 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Kala's brothers seize his fields to make him leave the fellowship. The ruler has been bribed. All agree on an oath by ordeal. An iron ball is heated red. Swaminarayan appears and tells him to take it in both hands without fear. He holds it and takes his land. |
+| G1 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 137.5–18 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Kala's brothers seize his fields to make him leave the fellowship. The ruler has been bribed. All agree on an oath by ordeal. An iron ball is heated red. Swaminarayan appears and tells him to take it in both hands without fear. He holds it and takes his land. |
 | G2 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.13 (vol. 4 pp. 362–364) | VS 1912–15 (1855–58) | P4 | narrator attributes speech to a participant | Kala, a merchant-caste devotee of Kundalya. Officials, bribed, deny his title; the king himself orders the test: both hands, twenty steps. Done in front of officials and enemies. The villagers and officials see the hands are not burnt; the officials reward him. |
 | G3 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) a prayer (p. 508) | VS 1941 (1885) | P6 | repeats another work | Names three men, the brazier Gopal, Patel Kala and Patel Trikam, as protected from a heated iron ball. |
+| G4 | [Outside record](../03_database/external_records.jsonl) Forbes, Ras Mala II pp. 282–284 (EXT043) | 1856 | P2 | independent source on an observable component | Not about Kala. Hot iron on leaves in the hand, seen by Forbes himself: 'The leaves usually protect the person from injury.' A goldsmith lifts a glowing ring unhurt; his opponent is blistered. |
+| G5 | [Outside record](../03_database/external_records.jsonl) Report on Prantij and Harsol (EXT044) | 1820s | P7 | independent source on an observable component | Not about Kala. Kolis proved innocence by 'carrying a red-hot ball a certain distance'. |
 
 ### Original wording
 
@@ -71,13 +73,13 @@ One story in two forms, plus a later list that knows of two more ordeals. Nobody
 | Trace we would expect | Where looked | Outcome type | Finding |
 |---|---|---|---|
 | Land judgement or settlement in Kala's favour | Kathiawar agency and state records | inaccessible archive | Village and state cannot be fixed; no index online. |
-| Custom of the hot-iron test for boundaries and theft | science_review.md, section on ordeals | searched and found | The practice is documented for western India; it commonly involved leaves or paste on the palms and a set number of steps. Such details, if used here, are not told. |
+| Custom of the hot-iron test in disputes | Ras Mala vol. II (EXT043); Ahmedabad survey report (EXT044) | searched and found | Practised in Gujarat in this period. Leaves were placed on the hand and usually prevented injury. Whether leaves were used for Kala is not told. |
 
 ## Competing explanations
 
 | Explanation | Predicts | Supported by | Counts against it | Left over | Standing |
 |---|---|---|---|---|---|
-| Real ordeal, protected or brief contact | Leaves, sweat, ash or calluses; a quick walk; light or no burns | Standard procedure elsewhere used leaves; farmers' palms are calloused; brief contact is survivable | The texts mention no leaves | Glowing metal held firmly for twenty steps would still burn badly without protection | plausible |
+| Real ordeal, protected or brief contact | Leaves on the palms; a short walk; light or no burns | Forbes saw the ordeal with leaves in Gujarat and says that they usually prevented injury | The texts mention no leaves | Glowing metal held firmly for twenty steps would still burn badly without protection | positively supported as local custom |
 | Ordeal accepted on nerve | Opponents or officials yield when he picks it up or is ready to | G1 ends with possession of the land, not inspection of hands | He is said to have held it |  | speculative |
 | Real immunity to heat | Examined palms unburnt after firm contact with glowing iron | G2 | G2 is later and may supply what G1 left out |  | asserted |
 
@@ -87,7 +89,7 @@ The test was set and prepared by enemies who had every reason to make it hot and
 
 ## Strongest case against
 
-The first writer, a carpenter and smith's neighbour who loved such details, does not tell us the one that matters. It turns up a generation later.
+The first writer does not say that anyone looked at the hands afterwards. That detail turns up a generation later. Other people in Gujarat, with no part in this faith, were also said to have passed the same test.
 
 ## The six gates
 

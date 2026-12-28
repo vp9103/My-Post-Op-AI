@@ -20,7 +20,7 @@ A dead man's spirit returned to his body long enough to deliver a message.
 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
-| E1 | [Bhaktachintamani](https://www.anirdesh.com/bc/) 137.41–50 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Falls ill of the epidemic (marki) at the Godavari and dies quickly. Swaminarayan comes for him; he asks leave to tell the others; by then the body is at the burning ground. It stirs in the wood. He speaks, claps, leads the chant, takes leave. |
+| E1 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 137.41–50 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Falls ill of the epidemic (marki) at the Godavari and dies quickly. Swaminarayan comes for him; he asks leave to tell the others; by then the body is at the burning ground. It stirs in the wood. He speaks, claps, leads the chant, takes leave. |
 | E2 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.43 (vol. 4 pp. 453–456) | VS 1912–15 (1855–58) | P4 | narrator attributes speech to a participant | Same story, longer. Travels with Brahmin companions; body put on the pyre; limbs move; he tells of his end and of many deaths to come; they convert; he departs and is cremated. |
 
 ### Original wording
@@ -40,7 +40,7 @@ In E1 the promise is that chanters will **live** ("તો તમે સર્વ
 
 ## Date, place and jurisdiction
 
-A bathing place on the Godavari, probably at the time of a pilgrim gathering; undated. Epidemic cholera broke out at pilgrim gatherings in the Deccan in several years after 1817. British or Peshwa/Bombay jurisdiction depending on place and year. Not identifiable further from the text.
+A bathing place on the Godavari, probably at the time of a pilgrim gathering; undated. The Bombay Medical Board's cholera reports of 1819 describe the epidemic that spread from 1817 (science_sources.csv B14); the text's word is only marki, 'epidemic'. British or Peshwa/Bombay jurisdiction depending on place and year. Not identifiable further from the text.
 
 ## People
 
@@ -63,7 +63,7 @@ One line of transmission so far as can be shown. The companions are the only pos
 
 | Trace we would expect | Where looked | Outcome type | Finding |
 |---|---|---|---|
-| Epidemic among Godavari pilgrims | Bombay medical reports and histories of cholera, via science_review.md | searched and found in general | Epidemics at pilgrim gatherings are well recorded after 1817. The particular one cannot be fixed without a year. |
+| Epidemic among Godavari pilgrims | Bombay Medical Board cholera reports, 1819 (science_sources.csv B14) | searched and found | A cholera epidemic did reach the Bombay territories from 1817–18. No record of this gathering was found, and none can be sought without a year. |
 | Conversion of a group of Brahmins from Ahmedabad | Works in the coverage table | searched and absent | No name or group appears. |
 
 ## Competing explanations

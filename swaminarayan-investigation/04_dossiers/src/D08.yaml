@@ -17,13 +17,13 @@ edges:
 variants: |
   In E1 the promise is that chanters will **live** ("તો તમે સર્વે જીવતા રહો"). In E2 the companions are told to worship **for release**, and many deaths are foretold. No test of death or interval is given in either.
 setting: |
-  A bathing place on the Godavari, probably at the time of a pilgrim gathering; undated. Epidemic cholera broke out at pilgrim gatherings in the Deccan in several years after 1817. British or Peshwa/Bombay jurisdiction depending on place and year. Not identifiable further from the text.
+  A bathing place on the Godavari, probably at the time of a pilgrim gathering; undated. The Bombay Medical Board's cholera reports of 1819 describe the epidemic that spread from 1817 (science_sources.csv B14); the text's word is only marki, 'epidemic'. British or Peshwa/Bombay jurisdiction depending on place and year. Not identifiable further from the text.
 people:
 - {name: Pranvallabh, role: "the man said to have died and revived", affiliation: follower, own: "no; words quoted"}
 - {name: "companions, unnamed", role: "carried him to the burning ground", affiliation: "Brahmin fellow pilgrims; outsiders until then, in E2", sceptical: "not stated", own: "no"}
 dependence_note: "One line of transmission so far as can be shown. The companions are the only possible informants and are not named."
 traces:
-- {expect: "Epidemic among Godavari pilgrims", where: "Bombay medical reports and histories of cholera, via science_review.md", type: searched and found in general, found: "Epidemics at pilgrim gatherings are well recorded after 1817. The particular one cannot be fixed without a year."}
+- {expect: "Epidemic among Godavari pilgrims", where: "Bombay Medical Board cholera reports, 1819 (science_sources.csv B14)", type: searched and found, found: "A cholera epidemic did reach the Bombay territories from 1817–18. No record of this gathering was found, and none can be sought without a year."}
 - {expect: "Conversion of a group of Brahmins from Ahmedabad", where: "Works in the coverage table", type: searched and absent, found: "No name or group appears."}
 alternatives:
 - {name: "Mistaken death in cholera-like collapse", predicts: "Cold, pulseless, still body; hurried cremation; brief revival, then death", supports: "All of this is in the text; nineteenth-century reports of the same are cited in science_review.md", against: "His coherent speech and chant are more than usual", left: "Length of the speech, which a narrator can easily extend", standing: positively supported}

@@ -3,11 +3,11 @@
 case tables (CSV) from the hand-written case files in 04_dossiers/src/*.yaml.
 
 Usage: python3 code/build_dossiers.py [--check TEXTROOT]
-  --check TEXTROOT  also test every Gujarati/Sanskrit quotation marked "@BC c.v" or carrying
-                    a "file" key against the working texts (not in the repository).
+  --check TEXTROOT  also test every quotation against the working text of the cited work (not in the
+                    repository); "file" narrows this to one file, "unchecked" marks a by-eye reading.
 Quotations written "@BC 134.14" are resolved from 04_dossiers/src/quotes_bc.json.
 """
-import csv, glob, json, os, re, subprocess, sys
+import csv, glob, json, os, re, subprocess, sys,unicodedata
 import yaml
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC=f'{ROOT}/04_dossiers/src'; OUT=f'{ROOT}/04_dossiers'; DB=f'{ROOT}/03_database/csv'
@@ -66,13 +66,23 @@ def build(f):
     d.append('}'); dot=f"{OUT}/diagrams/{cid}.dot"; open(dot,'w',encoding='utf8').write('\n'.join(d))
     subprocess.run(['dot','-Tsvg',dot,'-o',f"{OUT}/diagrams/{cid}.svg"],check=True)
     return c
+BOOKS={'SJ':['text/sj_sa'],'VA':['text/va_gu'],'HL':['text/hl'],'BC':['text/bc'],'HLK':['ch/hlk_*'],'HCS':['ch/hcs_*'],'BH':['ch/bhumanand'],'KL':['ch/kutch_lila'],
+ 'RJ':['ch/ramji'],'PL':['ch/purushottam_lila'],'NG':['ch/nirgundas'],'AK':['ch/aksharanand'],'VC':['ch/vichran*'],'AV':['ch/adbhut_kundal'],'HC':['ch/hcc'],'LC':['ch/lakshmiram'],
+ 'HK':['ch/hknc'],'GP':['ch/gadhpur_lila'],'GL':['ch/gop_lila'],'GV':['ch/gop_vato'],'SK':['ch/shukanand']}
+_cache={}
+def nz(s): return re.sub(r'[\s\u200b-\u200d\ufeff]+',' ',unicodedata.normalize('NFC',s)).strip()
+def booktext(root,w):
+    if w not in _cache: _cache[w]=nz(' '.join(open(f,encoding='utf8').read() for d in BOOKS.get(w,[]) for f in sorted(glob.glob(f'{root}/{d}/*.txt'))))
+    return _cache[w]
 def check(c,root):
+    """every quotation must stand in the working text of the work it is cited from (file key = that one file)"""
     bad=0
     for a in c['attestations']:
         for x in (a['q'] if isinstance(a.get('q'),list) else [a.get('q')]):
-            if x and not x.startswith('@BC') and a.get('file'):
-                t=re.sub(r'\s+',' ',open(os.path.join(root,a['file']),encoding='utf8').read())
-                if re.sub(r'\s+',' ',x.strip()) not in t: bad+=1; print('QUOTE NOT FOUND',c['id'],a['ref'],x[:70])
+            if not x or x.startswith('@BC'): continue
+            if a.get('unchecked'): print('note: by-eye quotation',c['id'],a['ref'],a['unchecked']); continue
+            t=nz(open(os.path.join(root,a['file']),encoding='utf8').read()) if a.get('file') else booktext(root,a['work'])
+            if nz(x) not in t: bad+=1; print('QUOTE NOT FOUND',c['id'],a['ref'],x[:70])
     refs={a['ref'] for a in c['attestations']}|{x['ref'] for x in c.get('nodes',[])}
     for e in c['edges']:
         for k in('from','to'):

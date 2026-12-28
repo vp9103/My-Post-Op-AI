@@ -5,7 +5,7 @@ priority: "§7, the land dispute and ordeal (BC 137)"
 occasion_status: uncertain report; the procedure is historically ordinary
 anomaly_status: uncertain report; injury outcome barely described
 summary: |
-  A farmer whose fields were taken by relatives or neighbours because of his faith carries a red-hot iron ball and wins his land. The older text does not say the hands were looked at afterwards. The later one says the onlookers saw they were not burnt. Hot-iron ordeals were a real way of settling land disputes in western India, and people did sometimes come through them. The size and heat of the ball, the seconds of contact and the state of the palms the next day are not recorded.
+  A farmer whose fields were taken by relatives or neighbours because of his faith carries a red-hot iron ball and wins his land. The older text does not say the hands were looked at afterwards. The later one says the onlookers saw they were not burnt. Hot-iron ordeals were a real way of settling land disputes in western India, and people did sometimes come through them. The size and heat of the ball, the seconds of contact and the state of the palms the next day are not recorded. A British judge who had watched such ordeals in Gujarat wrote that leaves laid on the hand "usually protect the person from injury", and the same region told the same wonder of a goldsmith with no stated tie to the movement.
 claim: |
   He held a glowing iron ball in both hands while walking and was not burnt.
 principle: Heat conduction from metal at about 700–900 °C destroys skin within a fraction of a second of firm contact.
@@ -13,6 +13,8 @@ attestations:
 - {ref: G1, work: BC, loc: "137.5–18", prox: P4, basis: attrib, says: "Kala's brothers seize his fields to make him leave the fellowship. The ruler has been bribed. All agree on an oath by ordeal. An iron ball is heated red. Swaminarayan appears and tells him to take it in both hands without fear. He holds it and takes his land.", q: ["@BC 137.14", "@BC 137.16", "@BC 137.17"], tr: ["They heated an iron ball red and said: 'If you are true, take it and walk.' Seeing it Kala thinks: 'Lord, how will you bring me across?'", "The Imperishable came and said: 'Be without fear, servant. Leave fear and take the ball in both hands; you will not be burnt,' so says the Lord.", "Then Kala, holding the ball in his hands, walked and took his own land. All say the fellowship showed itself; the opponents went off with black faces."]}
 - {ref: G2, work: HLK, loc: "11.13", page: "vol. 4 pp. 362–364", prox: P4, basis: attrib, says: "Kala, a merchant-caste devotee of Kundalya. Officials, bribed, deny his title; the king himself orders the test: both hands, twenty steps. Done in front of officials and enemies. The villagers and officials see the hands are not burnt; the officials reward him."}
 - {ref: G3, work: NG, loc: "a prayer", page: "p. 508", prox: P6, basis: repeat, says: "Names three men, the brazier Gopal, Patel Kala and Patel Trikam, as protected from a heated iron ball."}
+- {ref: G4, work: EXT, loc: "Forbes, Ras Mala II pp. 282–284 (EXT043)", written: "1856", prox: P2, basis: external, says: "Not about Kala. Hot iron on leaves in the hand, seen by Forbes himself: 'The leaves usually protect the person from injury.' A goldsmith lifts a glowing ring unhurt; his opponent is blistered."}
+- {ref: G5, work: EXT, loc: "Report on Prantij and Harsol (EXT044)", written: "1820s", prox: P7, basis: external, says: "Not about Kala. Kolis proved innocence by 'carrying a red-hot ball a certain distance'."}
 edges:
 - {from: G1, to: G2, state: PD, why: "Same man, motive, bribery, ball, promise and outcome; G2 adds caste, distance, officials and the inspection."}
 - {from: G1, to: G3, state: U, why: "Adds two other names, so it draws on something beyond G1."}
@@ -31,13 +33,13 @@ people:
 dependence_note: "One story in two forms, plus a later list that knows of two more ordeals. Nobody is named as informant."
 traces:
 - {expect: "Land judgement or settlement in Kala's favour", where: "Kathiawar agency and state records", type: inaccessible archive, found: "Village and state cannot be fixed; no index online."}
-- {expect: "Custom of the hot-iron test for boundaries and theft", where: "science_review.md, section on ordeals", type: searched and found, found: "The practice is documented for western India; it commonly involved leaves or paste on the palms and a set number of steps. Such details, if used here, are not told."}
+- {expect: "Custom of the hot-iron test in disputes", where: "Ras Mala vol. II (EXT043); Ahmedabad survey report (EXT044)", type: searched and found, found: "Practised in Gujarat in this period. Leaves were placed on the hand and usually prevented injury. Whether leaves were used for Kala is not told."}
 alternatives:
-- {name: "Real ordeal, protected or brief contact", predicts: "Leaves, sweat, ash or calluses; a quick walk; light or no burns", supports: "Standard procedure elsewhere used leaves; farmers' palms are calloused; brief contact is survivable", against: "The texts mention no leaves", left: "Glowing metal held firmly for twenty steps would still burn badly without protection", standing: plausible, by analogy}
+- {name: "Real ordeal, protected or brief contact", predicts: "Leaves on the palms; a short walk; light or no burns", supports: "Forbes saw the ordeal with leaves in Gujarat and says that they usually prevented injury", against: "The texts mention no leaves", left: "Glowing metal held firmly for twenty steps would still burn badly without protection", standing: positively supported as local custom}
 - {name: "Ordeal accepted on nerve", predicts: "Opponents or officials yield when he picks it up or is ready to", supports: "G1 ends with possession of the land, not inspection of hands", against: "He is said to have held it", left: "", standing: speculative}
 - {name: "Real immunity to heat", predicts: "Examined palms unburnt after firm contact with glowing iron", supports: "G2", against: "G2 is later and may supply what G1 left out", left: "", standing: asserted}
 affirmative: "The test was set and prepared by enemies who had every reason to make it hot and to check his hands."
-sceptical: "The first writer, a carpenter and smith's neighbour who loved such details, does not tell us the one that matters. It turns up a generation later."
+sceptical: "The first writer does not say that anyone looked at the hands afterwards. That detail turns up a generation later. Other people in Gujarat, with no part in this faith, were also said to have passed the same test."
 gates:
   1: [undetermined, "Ordinary procedure; one line, no informant."]
   2: [fail, "Temperature, contact time, protection and palms are not recorded in the earliest text."]

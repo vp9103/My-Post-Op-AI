@@ -20,7 +20,7 @@ Swaminarayan appeared in the sea with a boat, freed and landed the drowning man,
 
 | Ref | Work | Written | Proximity | Basis | What it says |
 |---|---|---|---|---|---|
-| F1 | [Bhaktachintamani](https://www.anirdesh.com/bc/) 136.5–23 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Pirates bind him, strike his head with knives and throw him in alive. Swaminarayan comes with a small boat, unties both hands, seats him and brings him slowly to shore. At home the mother resists the widow's rites; Swaminarayan tells her to wager he will come at noon tomorrow; he comes. |
+| F1 | [Bhaktachintamani](https://www.anirdesh.com/chintamani/index.php) 136.5–23 | VS 1887 (1830) | P4 | narrator attributes speech to a participant | Pirates bind him, strike his head with knives and throw him in alive. Swaminarayan comes with a small boat, unties both hands, seats him and brings him slowly to shore. At home the mother resists the widow's rites; Swaminarayan tells her to wager he will come at noon tomorrow; he comes. |
 | F2 | [Harililakalpataru (Achintyanand, for Acharya Raghuvirji)](https://archive.org/details/000-01_202605) 11.6.1–45 (vol. 4 pp. 342–345) | VS 1912–15 (1855–58) | P4 | narrator attributes speech to a participant | Wankaner in Jhalawad. Head cut with a knife, thrown into the sea. Swaminarayan comes disguised as a merchant with a helmsman, feeds him and puts him ashore; a rich merchant nurses him. The family is told he is dead. Swaminarayan appears to the mother: he will come at midday tomorrow. He does. |
 | F3 | [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) a prayer (p. 508) | VS 1941 (1885) | P6 | repeats another work | Lists 'the Brahmin Jivram protected in the sea' among known rescues. |
 | F4 | [Shukanand volume](https://archive.org/details/02_20260822_20260822_1134) Lokmangal Namavali 958 (p. 342) | undated, 19th c. | P6 | repeats another work | Names Jivram among devotees saved from water. |
@@ -44,7 +44,7 @@ Swaminarayan appeared in the sea with a boat, freed and landed the drowning man,
 
 ## Date, place and jurisdiction
 
-Sindh to the Gulf of Kutch; grain trade in rice; pirates of the Kutch and Okhamandal coasts, active until British action in 1816–20. Wankaner was a Jhala state in Jhalawad, Kathiawar. Undated. Piracy fits a date before about 1820, but that is an inference.
+Sindh to the Gulf of Kutch; grain trade in rice; pirates of the Okhamandal coast, against whom Col. Walker marched in 1807 (Kathiawar Gazetteer, Bombay Gazetteer VIII, general history). Wankaner was a Jhala state in Jhalawad, Kathiawar. Undated. The date cannot be narrowed from the text.
 
 ## People
 
