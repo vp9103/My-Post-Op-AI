@@ -1,0 +1,44 @@
+id: D07
+slug: sachchidanand
+title: Sachchidanand without breath for three days
+priority: "§7, Sachchidanand's reported prolonged absence of breath (BC 134)"
+occasion_status: probable event (he had long trances; followers and strangers thought him dead at least once)
+anomaly_status: unexplained observation as described; three days without breath rests on one line without an observer
+summary: |
+  On the way to Kutch by ship Sachchidanand is said to have lost pulse and breath and to have been laid on the pyre after three days. The other versions already call it samadhi. In the closest reminiscence with a named watcher, he lies in trance for three days on a hill road beside Chaitanyanand, and nothing is said of absent breath. He was well known for such states and for frailty, bleeding and giant meals. Nobody is said to have tested his breath.
+claim: "A man lived through three days without breathing or heartbeat."
+principle: Irreversible brain injury within minutes of circulatory arrest at normal temperature.
+attestations:
+- {ref: D1, work: BC, loc: "134.34–38", prox: P4, basis: attrib, says: "At sea, in joy at remembering Hari, pulse and breath go. Three days pass without breath. The body is stacked in wood and fire is ready. Swaminarayan comes and raises him. Those who had come for the burning are amazed.", q: ["@BC 134.35", "@BC 134.36", "@BC 134.37"], tr: ["He remembered Shri Hari's form and great joy came in his body; through it pulse and breath did not remain; the body dropped, the signs were found.", "Three days went by over him; no breath moved, he had met death; then they stacked the body in wood and made ready to give fire.", "At that moment the root of joy came, Swami Sahajanand, to take care; he raised the servant from the pyre; the Imperishable gave this proof."]}
+- {ref: D2, work: PL, loc: "", page: "p. 701", prox: P4, basis: attrib, says: "Calls it samadhi. People on shore take him for dead and lay him on a pyre."}
+- {ref: D3, work: NG, loc: "talk 432", page: "p. 384", prox: P6, basis: repeat, says: "Short version of the ship and pyre story."}
+- {ref: D4, work: AV, loc: "talk 211", page: "pp. 420–421", prox: P3, basis: interview, says: "On a hill road he falls into trance on news of Swaminarayan. Chaitanyanand alone guards him with stones three days and nights. On the fourth day a cot is sent. Pulse and breath are not mentioned."}
+- {ref: D5, work: BC, loc: "92.21–30", prox: P3, basis: attrib, says: "Lies in samadhi for days on the bank of the Gomti at Dwarka; a companion says he will wake in five or ten days."}
+edges:
+- {from: D1, to: D2, state: PD, why: "Same ship, shore and pyre; D2 softens death to samadhi."}
+- {from: D1, to: D3, state: PD, why: "Same order in fewer words."}
+- {from: D4, to: D1, state: U, why: "Same man and same three days in another place; the number may have moved from one story to another."}
+variants: "Three days occurs at sea (D1) and on the hill road (D4). Length of trance in D5 is a companion's forecast."
+setting: "Coast of Kutch or passage to it, undated, before 1830. Kutch state."
+people:
+- {name: Sachchidanand Swami, role: subject, affiliation: monk, own: "none found"}
+- {name: "people on shore", role: "prepared the pyre", affiliation: "not stated", sceptical: "not stated", own: "no"}
+- {name: Chaitanyanand, role: "guarded him in D4", affiliation: monk, own: "his report lies behind D4"}
+dependence_note: "The pyre story has one root. The hill-road story has a named watcher and is probably separate."
+traces:
+- {expect: "Report by a named shipmate or port official", where: "Works in the coverage table; Kutch records", type: searched and absent, found: "No name in any version. Port records not online."}
+alternatives:
+- {name: "Prolonged trance with very shallow breath", predicts: "Still, pale, breath too slight for laymen to see; wakes to a voice", supports: "His history of trances; D2 and D4; an instrumented case with breathing under 5% of baseline and a normal ECG for about half an hour (science_review.md)", against: "Three days without water would leave him very weak; not mentioned", left: "The claim of no breath at all", standing: positively supported}
+- {name: "Exaggerated length", predicts: "The same number in different stories", supports: "D1 against D4", against: "", left: "", standing: positively supported}
+- {name: "Real absence of breath for three days", predicts: "Stiffening, cooling, decay", supports: "'The signs were found' (134.35)", against: "The signs are not listed, and no decay is mentioned after three days on a warm coast", left: "", standing: asserted}
+affirmative: "People who had no wish to burn a living monk waited three days and still judged him dead."
+sceptical: "They would have smelt it if he had been. Three days' stillness without decay is what shows that he was alive."
+gates:
+  1: [pass, "Long trances told by several works."]
+  2: [fail, "No observer is said to have tested breath; the signs of death are not named."]
+  3: [fail, "No named witness of the pyre story."]
+  4: [fail, "Undated; informant not named."]
+  5: [fail, "Trance with slight breathing."]
+  6: [pass, "Survival without circulation or breathing."]
+raise: "A shipmate's or official's report with repeated tests by mirror or water vessel over the three days."
+lower: "A shipmate's report that he was seen to breathe."

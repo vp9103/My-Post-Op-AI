@@ -1,0 +1,12 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"B1" [label="B1\nBhaktachintamani 49.51–72\nVS 1887 (1830)"];
+"B2" [label="B2\nBhumanand, Harililamrut (prose) S.1859\nbefore c.1883"];
+"B3" [label="B3\nHaricharitramrut Sagar 19.39\nmodern insertion"];
+"B4" [label="B4\nHaricharitramrut Sagar 3.33\nVS 1914–c.1927 (1858–c.1870)"];
+"B5" [label="B5\nGopalanand, talks \nrecorded by disciples; printed 1904"];
+"B6" [label="B6\nAdbhutanand, talks talk 169\nabout 1877–83"];
+"B1" -> "B3" [color="#aa3333",fontcolor="#aa3333",style=solid,label="dependent"];
+"B1" -> "B5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"B2" -> "B1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

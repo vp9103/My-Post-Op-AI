@@ -1,0 +1,18 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"E1" [label="E1\nBhaktachintamani 135.5–12\nVS 1887 (1830)"];
+"E2" [label="E2\nHaricharitramrut Sagar 19.31.7–22\nVS 1914–c.1927 (1858–c.1870)"];
+"E3" [label="E3\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.9.18–36\nVS 1912–15 (1855–58)"];
+"E4" [label="E4\nBhaktachintamani 135.13–18 (Surat)\nVS 1887 (1830)"];
+"E5" [label="E5\nAdbhutanand, talks talk 178\nabout 1877–83"];
+"E6" [label="E6\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.10\nVS 1912–15 (1855–58)"];
+"E7" [label="E7\nBhaktachintamani 135.19–29 (Jalsen)\nVS 1887 (1830)"];
+"E8" [label="E8\nBhaktachintamani 133.37–48 (Jadavji)\nVS 1887 (1830)"];
+"E9" [label="E9\nHarililakalpataru (Achintyanand, for Acharya Raghuvirji) 11.11.6–36\nVS 1912–15 (1855–58)"];
+"E1" -> "E3" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"E1" -> "E2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"E4" -> "E6" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"E4" -> "E5" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"E7" -> "E6" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"E8" -> "E9" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+}

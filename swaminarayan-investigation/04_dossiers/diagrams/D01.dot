@@ -1,0 +1,13 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"A1" [label="A1\nSatsangijivan 2.44.20–47 (Sanskrit)\nby 1829–31"];
+"A2" [label="A2\nBhaktachintamani 49.77–78\nVS 1887 (1830)"];
+"A3" [label="A3\nOutside record Bombay Courier, 24 Aug 1822 (EXT001)\ndated 9 Jan 1822"];
+"A4" [label="A4\nAdbhutanand, talks talk 150\nabout 1877–83"];
+"A5" [label="A5\nBhumanand, Harililamrut (prose) S.1874\nbefore c.1883"];
+"A6" [label="A6\nAdbhutanand, talks talk 126\nabout 1877–83"];
+"A7" [label="A7\nOutside record Briggs 1849 (EXT018)\n1849"];
+"A1" -> "A2" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"A1" -> "A3" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"A3" -> "A7" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

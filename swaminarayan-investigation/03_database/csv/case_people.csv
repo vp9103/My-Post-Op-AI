@@ -1,4 +1,13 @@
 case_id,name,role,affiliation,sceptical,skill,own_account
+D01,"pulse experts, unnamed",felt for pulse,outsiders,"yes, as a group",traditional pulse reading,none found
+D01,Natthu Bhatt and other Brahmin scholars,"charged trickery, then questioned the subjects","outside, then converted in the story",True,Sanskrit learning,none found
+D01,Shatanand Muni,author,joined later; 2.48.27 says he first saw Swaminarayan afterwards at Dabhan,not stated,not stated,not an eyewitness
+D02,Muktanand Swami,examiner,senior disciple of Ramanand,"yes, of the trances",poet and scholar; no medical training known,No account of this test found in the works examined. Early manuscripts of his works were not accessible.
+D02,Santdas,subject,monk already near Swaminarayan,not stated,not stated,words quoted only
+D02,Jetha and Madhavdas,gave assurances,followers,not stated,not stated,no
+D03,Ladkibai,subject,"follower, Bhat community",not stated,not stated,no; six words quoted
+D03,Swaminarayan,induced the trance; narrator,not stated,not stated,not stated,"yes, as recorded speech"
+D03,compilers of the Vachanamrut,wrote it down,senior monks,not stated,not stated,no claim to have seen the trance
 D04,Swaminarayan,alleged agent,founder,not stated,not stated,none found on this event
 D04,two hosts (names differ or are not given),said to have received him,devotees,not stated,not stated,no
 D04,visitors who went between the villages (A4),said to have checked,unnamed,not stated,not stated,no
@@ -9,8 +18,15 @@ D06,Shobharam Shastri,"father, present throughout",follower at the time of the i
 D06,Vishnu Shastri (named only in C2),the patient,follower's child,not stated,not stated,words quoted in C1 only
 D06,the mother and household,present,not stated,not stated,not stated,no
 D06,Nishkulanand Swami,wrote down the father's account,monk,not stated,not stated,"yes, as recorder"
+D07,Sachchidanand Swami,subject,monk,not stated,not stated,none found
+D07,people on shore,prepared the pyre,not stated,not stated,not stated,no
+D07,Chaitanyanand,guarded him in D4,monk,not stated,not stated,his report lies behind D4
 D08,Pranvallabh,the man said to have died and revived,follower,not stated,not stated,no; words quoted
 D08,"companions, unnamed",carried him to the burning ground,"Brahmin fellow pilgrims; outsiders until then, in E2",not stated,not stated,no
+D09,Muktanand Swami,target (E1–E3),senior monk,not stated,not stated,none found
+D09,Atmanand and three monks,victims (E7),monks,not stated,not stated,none found
+D09,Jadavji,survivor,"follower, merchant",not stated,not stated,none found
+D09,"the physician (E8, E9)",gave the powder,outside,not stated,physician,his admission is quoted in E9
 D10,Jivram,victim and only possible witness of the rescue,follower,not stated,not stated,no
 D10,"his mother, unnamed",received the vision and announced the return,"follower, by implication",not stated,not stated,no
 D10,relatives,heard the wager,not stated,"yes, thought him dead",not stated,no

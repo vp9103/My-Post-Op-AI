@@ -1,4 +1,11 @@
 case_id,expected_trace,where,outcome_type,finding
+D01,Statement by a named physician of Ahmedabad,39 text sets by keyword; all works in the coverage table,searched and absent,None.
+D01,Mention in the British press or memoirs,"Bombay Courier, Calcutta Journal, Asiatic Journal, Heber, Gazetteers",searched and found,"The claim, not the test."
+D01,Peshwa or Gaekwad city papers of 1809–10,Pune and Baroda archives,inaccessible archive,Not online.
+D02,Muktanand's own words,"Muktanand Kavya (first volume, keyword search only), SJ Mahatmya ascribed to him, letters quoted in later books",searched and absent,None on this test. Only part of his works was searchable.
+D02,Early manuscript of his songs with a date before 1810,"B.J. Institute, Akshar Bhuvan, Trivedi's survey",inaccessible archive,Catalogue lines only.
+D03,The other participants in the assembly mentioning it,Works in the coverage table,searched and absent,None.
+D03,Early manuscript reading,Dharmaj manuscript 1832 (Trivedi),inaccessible archive,"Described, not seen. Swamini Vato 5/48, 5/139 and 5/236 discuss editing of the record."
 D04,Two people's own statements fixing the hour at each place,All works listed in the coverage table; keyword search for both village names together over 39 text sets,searched and absent,None. Only narrators speak.
 D04,Mention by the attendant or by Nishkulanand,"HC, BC, PP, HS, HV read in full",informative absence,They tell the visits without the wonder.
 D04,Junagadh court or revenue record of the feasts,not online,inaccessible archive,"Would confirm feasts, not a doubling."
@@ -8,8 +15,11 @@ D05,A kept sample (B3 says a vessel was filled),All versions,searched and absent
 D06,Physician's attendance (Baroda had court vaidyas),C1–C5,searched and absent,No physician is mentioned in any version.
 D06,Later career of a Vishnu Shastri of Baroda,Gazetteers and printed Baroda documents searched for the scholar's name,unindexed series,Not located; Baroda pandit pension and Dakshina registers would be the place.
 D06,The son's own later statement,All works in the coverage table (name search),searched and absent,None.
+D07,Report by a named shipmate or port official,Works in the coverage table; Kutch records,searched and absent,No name in any version. Port records not online.
 D08,Epidemic among Godavari pilgrims,"Bombay medical reports and histories of cholera, via science_review.md",searched and found in general,Epidemics at pilgrim gatherings are well recorded after 1817. The particular one cannot be fixed without a year.
 D08,Conversion of a group of Brahmins from Ahmedabad,Works in the coverage table,searched and absent,No name or group appears.
+D09,Police or court notice of three or four deaths by a physician's error,Works searched; state records,inaccessible archive,"E9 says the caste shielded the physician from punishment, so a record may never have existed."
+D09,Statement by one of the twenty monks,Works in the coverage table,searched and absent,None beyond E5's sentence.
 D10,Loss of a boat from Sindh with rice,Bombay Marine and Kathiawar agency piracy papers,inaccessible archive,Not online; without a year or vessel name a search would be blind.
 D10,Wankaner state or family record,not online,inaccessible archive,
 D10,Record of the wager made before noon,All versions,searched and absent,The announcement is known only after its success.

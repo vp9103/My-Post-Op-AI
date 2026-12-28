@@ -1,4 +1,12 @@
 case_id,explanation,predicts,supported_by,against,left_over,standing
+D01,Trance with catalepsy and reduced pain response,"Stillness, staring eyes, no flinch, instant end on a cue from the leader, vivid visions in familiar imagery",Every item is in A1; surgical series under mesmeric trance in Bengal in the 1840s; other sources in science_review.md,The number 'by thousands',Whether burns or cuts were serious,positively supported
+D01,Pulse present but not felt,"Weak radial pulse missed in a crowd, by touch only","Even trained responders miss pulses often; an instrumented case of 2025 in which a physician felt no pulse and heard no heart sounds, yet the ECG was normal (science_review.md)",Several examiners are said to have tried,,positively supported
+D01,Pretence by some,Accusations at the time; other passages warn against sham trance,The opponents' charge in A1; Swaminarayan himself speaks of sham trances in several works,Fire and blade would expose many,,plausible for some
+D01,Circulation really stopped,"No breath, cooling, no bleeding",No palpable pulse,None of these signs was looked for,,asserted
+D02,"Deep trance in a practised subject, weak pulse missed by a layman","One known trance subject, brief check at wrist and ankle",All stated in B1,Muktanand was looking for fraud,,positively supported
+D02,Deliberate pulse suppression,Radial pulse can vanish by arm pressure; ankle pulses are often hard to feel,Known demonstration technique (science_review.md),No sign of deceit by Santdas in the text,,possible
+D02,Real suspension of life,Signs beyond pulse,B1's words,Not looked for,,asserted
+D03,Induced trance with alarming imagery,"Distress, light, sensation of heat, still able to speak",Everything in the text,,,positively supported
 D04,Both villages visited the same day,Honest reports that he ate at both places that day,A1 says exactly this; the distance is 2.8 km,"Contradicts A3–A5, which are later or undated",Nothing in A1,positively supported
 D04,Literary modelling on the Bhagavata,"Shared plot and words, no local detail, no named observer",A3's vocabulary; the same plot told of other places,A real event could also be described in scriptural language,Why these two villages were chosen,positively supported
 D04,Genuine double presence,Some participant at each place fixing the time,"A3, A4 assert it",The oldest text and four other biographies omit it,,asserted without observational detail
@@ -9,9 +17,16 @@ D05,Salt water actually changed,"Same water salt, then sweet, then salt",The aut
 D06,"Severe illness with faint pulse and shallow breath, then recovery",Lay observers unable to find a pulse; sudden return of speech,"C2 describes dying, not dead; trained responders miss a pulse in a large share of tests even at normal pressure (science_review.md)",C1's flat statement that breath did not remain,Coincidence of recovery with the vision,positively supported
 D06,"Febrile delirium or faint with a vision, in a household expecting him to appear",The boy reports the visitor the family prayed to,His reported words,The family also say they saw him,Shared vision; see the discussion of private experiences,plausible
 D06,Return from death,"Established death, then life",C1's words,"No test, interval or examiner; C2 lacks it",,asserted; critical observation missing
+D07,Prolonged trance with very shallow breath,"Still, pale, breath too slight for laymen to see; wakes to a voice",His history of trances; D2 and D4; an instrumented case with breathing under 5% of baseline and a normal ECG for about half an hour (science_review.md),Three days without water would leave him very weak; not mentioned,The claim of no breath at all,positively supported
+D07,Exaggerated length,The same number in different stories,D1 against D4,,,positively supported
+D07,Real absence of breath for three days,"Stiffening, cooling, decay",'The signs were found' (134.35),"The signs are not listed, and no decay is mentioned after three days on a warm coast",,asserted
 D08,Mistaken death in cholera-like collapse,"Cold, pulseless, still body; hurried cremation; brief revival, then death",All of this is in the text; nineteenth-century reports of the same are cited in science_review.md,His coherent speech and chant are more than usual,"Length of the speech, which a narrator can easily extend",positively supported
 D08,Pious story about a companion's good death,"Didactic speech, unnamed witnesses, conversions",E2's growth of the speeches,"Real place, disease and home town",,plausible
 D08,Return from death,Established death,The narrator's word,No sign or interval,,asserted
+D09,Sub-lethal dose or spoiled food,"Sudden vomiting, faintness, fear, then recovery of all",All recovered; E5 speaks of sickness about,Blue skin and lost speech suggest something serious,,plausible
+D09,Survivorship,Stories come from groups or people who lived,E8 states that companions died,,,positively supported
+D09,Skin irritant,"Burning, redness, peeling where applied",E2 in full,,,positively supported for the Ahmedabad case
+D09,Neutralised poison,Proof of a lethal dose taken,The narrators,Never tested; nobody unaffected watched,,asserted
 D10,Rescue by a passing trading boat,"An unknown merchant with a crew takes him aboard, feeds him and lands him",F2 says he looked like a merchant with a helmsman; the coast was busy,F1 says the victim knew him,Identification of the stranger as Swaminarayan,positively supported
 D10,"Mother's conviction, later sharpened to an hour",She refuses the death news before any vision,"F1 136.19: 'my Jivram is not dead', spoken before the vision",The hour is stated in both versions,A coincidence or a messenger ahead of him if the hour is accurate,plausible
 D10,Foreknowledge,A record or independent hearer of the wager before noon,Relatives are said to have heard it,None left a statement,,asserted

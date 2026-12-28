@@ -1,0 +1,39 @@
+id: D03
+slug: ladkibai
+title: Ladkibai cries out "I am burning"
+priority: "§7, Ladkibai's samadhi (Vachanamrut Gadhada I-25)"
+occasion_status: probable event (best-dated trance report in the corpus)
+anomaly_status: private experience; nothing physically anomalous is claimed
+summary: |
+  Swaminarayan himself tells this story, in a discourse dated 23 December 1819, as something that happened "just now". He caused a woman of the Bhat community to enter samadhi; she saw a very great light, screamed and said she was burning. He offers it as a lesson on what is lacking without self-knowledge, not as a wonder. The date is the date of the talk. The trance is undated. No bystander, place, burn or test is mentioned.
+claim: "He could bring on samadhi in a named person and direct what she looked for inside it."
+principle: None is challenged. Induced trance and inner light are ordinary human experiences.
+attestations:
+- {ref: C1, work: VA, loc: "Gadhada I-25, ¶2", prox: P3, basis: part, says: "First-person report by the man who induced the trance, taken down by the compilers.", q: "અને હમણાં અમે એક હરિભક્તને સમાધિ કરાવી હતી તે તેને તેજ અતિશય દેખાણું; તે તેજને જોઈને ચીસ પાડવા માંડી ને કહ્યું જે, ‘હું બળુ છું.’", tr: "Recently we had caused a devotee to go into samadhi, and very great light appeared to that person, who, seeing the light, began to scream and said: 'I am burning.'"}
+- {ref: C2, work: RJ, loc: "talk 103", page: "p. 184", prox: P4, basis: attrib, says: "A Ladkibai story in a family tradition written down some seventy years later; identity with C1 not established."}
+- {ref: C3, work: HCS, loc: "12.22.12", page: "vol. 5 p. 130", prox: P4, basis: unknown, says: "A Ladkibai who sees attackers in trance and tells nobody. Probably another person."}
+edges:
+- {from: C1, to: C2, state: U, why: "Same name only."}
+- {from: C1, to: C3, state: U, why: "Same name only."}
+setting: "Discourse: Posh sud 7, VS 1876 = 23 December 1819, Gadhada, Dada Khachar's court (Kathi chief, Gohilwad). Event: 'recently'; place not stated."
+people:
+- {name: Ladkibai, role: subject, affiliation: "follower, Bhat community", own: "no; six words quoted"}
+- {name: Swaminarayan, role: "induced the trance; narrator", own: "yes, as recorded speech"}
+- {name: "compilers of the Vachanamrut", role: "wrote it down", affiliation: "senior monks", own: "no claim to have seen the trance"}
+dependence_note: "One source, close to the event and dated. This is the nearest thing in the corpus to a first-person record by Swaminarayan of an act of his own."
+traces:
+- {expect: "The other participants in the assembly mentioning it", where: "Works in the coverage table", type: searched and absent, found: "None."}
+- {expect: "Early manuscript reading", where: "Dharmaj manuscript 1832 (Trivedi)", type: inaccessible archive, found: "Described, not seen. Swamini Vato 5/48, 5/139 and 5/236 discuss editing of the record."}
+alternatives:
+- {name: "Induced trance with alarming imagery", predicts: "Distress, light, sensation of heat, still able to speak", supports: "Everything in the text", against: "", left: "", standing: positively supported}
+affirmative: "It proves, as well as any text of the period can, that he induced trances in particular people and spoke about it plainly at the time."
+sceptical: "He tells it as a mishap and gives his own explanation of samadhi by breath and concentration in the same discourse."
+gates:
+  1: [pass, "Dated first-person speech."]
+  2: [fail, "Only a scream and words were observable."]
+  3: [undetermined, "The narrator took part; nobody else is cited."]
+  4: [pass, "Told soon after, in a dated discourse; the wording rests on later editing."]
+  5: [fail, "Induced trance is sufficient."]
+  6: [fail, "No physical principle is involved."]
+raise: "Not applicable: the claim is not of a physical anomaly."
+lower: "Not applicable."

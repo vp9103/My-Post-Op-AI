@@ -1,4 +1,12 @@
 case_id,from,to,state,reason
+D01,A1,A2,unknown,Same city; no shared detail beyond trance and pulse. BC does not describe A1's gathering.
+D01,A1,A3,unknown,"Both speak of insensibility to injury, seven to thirteen years apart. The newspaper names no place or test. Its informants were local people, so a shared popular report is possible."
+D01,A3,A7,unknown,Later outsider; source not given.
+D02,B1,B3,dependent,Modern insertion retells the older scene.
+D02,B1,B5,unknown,Theme only.
+D02,B2,B1,unknown,Same place and quarrel. BH confirms the quarrel and is silent on the test.
+D03,C1,C2,unknown,Same name only.
+D03,C1,C3,unknown,Same name only.
 D04,BHP,A3,dependent,"Same plot (two hosts invite together, he pleases both, enters both houses) and matching vocabulary: युगपत्, उभयोः, प्रिय/प्रीणन."
 D04,A3,A4,unknown,"Same plot, later book by the same circle; no verbatim comparison was possible because only a Gujarati translation of A4 was read."
 D04,A1,A2,dependent,Translation with an addition.
@@ -15,7 +23,16 @@ D05,B5,B6,unknown,"Share the unusual 'vein of Ganga and Jamuna', but name differ
 D06,SHO,C1,partly dependent,The author names him as informant and says he wrote when told.
 D06,SHO,C2,unknown,"No informant named; could come from the family, from C1, or from both."
 D06,C1,C2,unknown,"Same core and same chapter neighbourhood as other BC 133–155 stories retold in Skandha 11, but the boy's name and the floor-laying are new."
+D07,D1,D2,partly dependent,"Same ship, shore and pyre; D2 softens death to samadhi."
+D07,D1,D3,partly dependent,Same order in fewer words.
+D07,D4,D1,unknown,Same man and same three days in another place; the number may have moved from one story to another.
 D08,E1,E2,partly dependent,"Same man, place, disease, warning, hand-clapping chant and order; E2 only enlarges the speeches."
+D09,E1,E3,partly dependent,Same setting and injury to the applier; E3 adds the appearance.
+D09,E1,E2,unknown,"Same attack; E2 gives plainer, different detail and names Ravaji and Damodar."
+D09,E4,E6,partly dependent,"Same number, place and order."
+D09,E4,E5,unknown,Same city and act. Adbhutanand was with the monks sent to Surat; E5 is a single sentence.
+D09,E7,E6,partly dependent,"Same leader, village and number."
+D09,E8,E9,partly dependent,"Same man and mistake. The number of dead differs, four against three."
 D10,F1,F2,partly dependent,"Same town, errand, wounds, false death news, mother, noon arrival; F2 changes the rescuer's form and adds the nurse."
 D10,F1,F3,partly dependent,Allusion after the book was well known.
 D10,F1,F4,unknown,Bare name; date of the hymn not established.

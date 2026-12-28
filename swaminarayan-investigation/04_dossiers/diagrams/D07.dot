@@ -1,0 +1,11 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"D1" [label="D1\nBhaktachintamani 134.34–38\nVS 1887 (1830)"];
+"D2" [label="D2\nAchyutdas, Purushottam Lila \nsecond generation (monk from VS 1890)"];
+"D3" [label="D3\nNirgundas, talks talk 432\nVS 1941 (1885)"];
+"D4" [label="D4\nAdbhutanand, talks talk 211\nabout 1877–83"];
+"D5" [label="D5\nBhaktachintamani 92.21–30\nVS 1887 (1830)"];
+"D1" -> "D2" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"D1" -> "D3" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"D4" -> "D1" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+}

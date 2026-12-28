@@ -1,0 +1,54 @@
+id: D09
+slug: poisonings
+title: Poisoned monks and followers who recovered
+priority: "§7, group poisonings (BC 135), with the Jadavji case (BC 133)"
+occasion_status: probable event for hostility and tainted alms; each poisoning an uncertain report
+anomaly_status: uncertain report
+summary: |
+  Four separate accounts belong here: Muktanand's poisoned sandal paste at Ahmedabad, sixteen monks at Surat, four at Jalsen, and the merchant Jadavji. No poison is identified, no dose is known, and in the group cases nobody unaffected is named as a witness. In the Jadavji case the companions who ate the same powder died, which shows selection: the survivors tell the story. The sandal-paste incident is the most revealing, because a later but plainer source describes skin burns, wiping with a wet cloth and recovery.
+claim: "Lethal poison was made harmless at his appearance."
+principle: Dose-dependent toxicity.
+attestations:
+- {ref: E1, work: BC, loc: "135.5–12", prox: P4, basis: attrib, says: "Muktanand refuses poisoned consecrated food. Poisoned sandal is smeared on him: no harm to him, but the smearer's skin comes off and a man who stared at it loses his sight.", q: ["@BC 135.10"], tr: ["It was smeared on Muktanand's body; there the Lord helped him. Muktanand came to no harm; the skin of the smearers' hands went."]}
+- {ref: E2, work: HCS, loc: "19.31.7–22", page: "vol. 8 p. 160", prox: P4, basis: attrib, says: "A packet taken for scented powder is mixed in. Muktanand's skin burns and reddens, Ravaji's fingers burn. He wipes it off, finishes the reading; sniffing it gives a headache; they bury it. No wonder."}
+- {ref: E3, work: HLK, loc: "11.9.18–36", page: "vol. 4 pp. 352–353", prox: P4, basis: attrib, says: "Poisoned sweets and camphor. Muktanand burns; Swaminarayan appears and names the poison; the applier's skin peels."}
+- {ref: E4, work: BC, loc: "135.13–18 (Surat)", prox: P4, basis: attrib, says: "Sixteen eat and fall; throats close, pulses leave their place; he appears and the pain is gone.", q: ["@BC 135.16"], tr: ["Sixteen monks together ate it; as they ate they fell to the ground; the throat closed, the tongue shrank, and the pulse of all left its home."]}
+- {ref: E5, work: AV, loc: "talk 178", page: "p. 361", prox: P3, basis: attrib, says: "At Surat poison was put in the bag; all recovered. Sickness was already widespread."}
+- {ref: E6, work: HLK, loc: "11.10", page: "vol. 4 pp. 353–356", prox: P4, basis: attrib, says: "Surat (Niranjanand's sixteen) and Jalsen (Atmanand's four), with a visible god on Garuda at Jalsen."}
+- {ref: E7, work: BC, loc: "135.19–29 (Jalsen)", prox: P4, basis: attrib, says: "Atmanand and three others turn blue as glass, lose speech, pray inwardly, see him, recover.", q: ["@BC 135.24"], tr: ["The body became like blue glass; fear came and the monks were distressed; the throat was blocked, speech stopped; no hope of survival remained."]}
+- {ref: E8, work: BC, loc: "133.37–48 (Jadavji)", prox: P4, basis: attrib, says: "A physician gives poison by mistake for a digestive. Four others die, Jadavji lives."}
+- {ref: E9, work: HLK, loc: "11.11.6–36", page: "vol. 4 pp. 356–358", prox: P4, basis: attrib, says: "Same story: three die; the physician checks his bag and admits the error."}
+edges:
+- {from: E1, to: E3, state: PD, why: "Same setting and injury to the applier; E3 adds the appearance."}
+- {from: E1, to: E2, state: U, why: "Same attack; E2 gives plainer, different detail and names Ravaji and Damodar."}
+- {from: E4, to: E6, state: PD, why: "Same number, place and order."}
+- {from: E4, to: E5, state: U, why: "Same city and act. Adbhutanand was with the monks sent to Surat; E5 is a single sentence."}
+- {from: E7, to: E6, state: PD, why: "Same leader, village and number."}
+- {from: E8, to: E9, state: PD, why: "Same man and mistake. The number of dead differs, four against three."}
+variants: "Muktanand unharmed (E1), burnt and wiped clean (E2), burnt and warned by an apparition (E3). Dead companions of Jadavji: four (E8), three (E9)."
+setting: "Ahmedabad, Surat and Jalsan (Kaira district). Undated; the Surat group by AV's editor around VS 1866. Peshwa, Gaekwad and Company territory."
+people:
+- {name: Muktanand Swami, role: "target (E1–E3)", affiliation: "senior monk", own: "none found"}
+- {name: "Atmanand and three monks", role: "victims (E7)", affiliation: monks, own: "none found"}
+- {name: Jadavji, role: survivor, affiliation: "follower, merchant", own: "none found"}
+- {name: "the physician (E8, E9)", role: "gave the powder", affiliation: "outside", skill: physician, own: "his admission is quoted in E9"}
+dependence_note: "E2 looks like a separate line from E1, close to the household it describes."
+traces:
+- {expect: "Police or court notice of three or four deaths by a physician's error", where: "Works searched; state records", type: inaccessible archive, found: "E9 says the caste shielded the physician from punishment, so a record may never have existed."}
+- {expect: "Statement by one of the twenty monks", where: "Works in the coverage table", type: searched and absent, found: "None beyond E5's sentence."}
+alternatives:
+- {name: "Sub-lethal dose or spoiled food", predicts: "Sudden vomiting, faintness, fear, then recovery of all", supports: "All recovered; E5 speaks of sickness about", against: "Blue skin and lost speech suggest something serious", left: "", standing: plausible}
+- {name: "Survivorship", predicts: "Stories come from groups or people who lived", supports: "E8 states that companions died", against: "", left: "", standing: positively supported}
+- {name: "Skin irritant", predicts: "Burning, redness, peeling where applied", supports: "E2 in full", against: "", left: "", standing: positively supported for the Ahmedabad case}
+- {name: "Neutralised poison", predicts: "Proof of a lethal dose taken", supports: "The narrators", against: "Never tested; nobody unaffected watched", left: "", standing: asserted}
+affirmative: "Twenty monks in two places were all struck down and all recovered, and hostile rivals had the motive."
+sceptical: "In none of these cases is it known what was swallowed or how much, and the one incident with a sober second account turns into a rash."
+gates:
+  1: [undetermined, "Hostility is well attested. Each poisoning rests on few lines."]
+  2: [fail, "No substance, dose, or unaffected observer."]
+  3: [fail, "No named examiner."]
+  4: [fail, "Undated."]
+  5: [fail, "Sub-lethal dosing and survivorship."]
+  6: [pass, "Toxicology."]
+raise: "Contemporary identification of the poison from remains, with animals or others dying of the same portion."
+lower: "A monk's own account of an ordinary sickness."
