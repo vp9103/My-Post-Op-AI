@@ -11,7 +11,7 @@ None of these letters has been sent. They need a sender, a purpose statement and
 > 1. Satsangijivan, the oldest dated copy you hold (one dated 1829 has been reported): book 2, chapters 5, 9 and 44 to 47; book 5, chapters 66 to 70; and the colophon.
 > 2. Shukanand Swami's draft account of the last days and the cremation: all leaves.
 > 3. Any manuscript of Monji Bhagat's talks: talk 42 and the colophon.
-> 4. Haricharitramrut Sagar: the leaves for volume 3, tarangs 28 to 33, and volume 28, tarangs 97 to 136.
+> 4. Haricharitramrut Sagar: the leaves for volume 3, tarangs 28 to 33; volume 19, tarang 26 (the date of the earthquake); and volume 28, tarangs 97 to 136.
 > 5. Any letter written before 1835 that mentions samadhi, an illness, a foretold event or the days before Jeth sud 10, Samvat 1886.
 >
 > If a list of the holdings of Akshar Bhuvan, the Sant Library or Raghuvir Vadi can be shared, a copy of it would help more than any single manuscript. I will follow your rules on handling, credit and publication, and will send you what I find, including anything that does not support a received account.
@@ -77,6 +77,21 @@ None of these letters has been sent. They need a sender, a purpose statement and
 > Could images be supplied of these items from your printed catalogues: accession 908 (no. 3683, Haricharitamrita of Krishnananda), 1080 (no. 3679, Sahajananda Svami Katha), 5314/0 (no. 3285, Shikshapatri with commentary, V. 1882) and, in the Gujarat Vidya Sabha collection, 1006 (no. 1607, Shikshapatri, Sam. 1886)? I would also like to consult the catalogue of Gujarati manuscripts by Vora (1987).
 >
 > [Name, address]
+
+## L8. Swaminarayan temple, Bhuj (G23)
+
+> Respected sir or madam,
+>
+> The third edition of your *Shri Purushottam Lilamrut Sukhsagar* (Kutch Lila) lists the letters kept in the Akshar Bhavan. I am working on a source history of the early accounts of Bhagwan Swaminarayan's life and would be grateful to know whether the following may be photographed, or whether transcripts exist:
+>
+> 1. The ten numbered letters shown in the fifteenth case, front and back.
+> 2. The four letters in the sixth and eleventh cases about books, the site of the temple and Pragji Dave.
+> 3. The receipt of Maharaja Vajesinh of Bhavnagar and Kunwar Bhavsinh for the turban, in the eighth case.
+> 4. The library's manuscript of Achyutdas Swami's work, chapter 36 (the rain at Kalatalav), and the colophon.
+>
+> Dates, seals and the names of the writers matter most to me. I will follow your rules on handling, credit and publication.
+>
+> [Name, address, purpose]
 
 ## L7. Mission, university and Jain libraries (G16, G17)
 

@@ -8,6 +8,7 @@ R=[
 ('By January 1822 an outsider had been told that his followers entered "Sumadhee", in which "no wound or infliction produces the slightest effect, or pain".',EF,'EXT001 (Bombay Courier, 24 August 1822)','Establishes the reputation. The writer reports what others said, not something seen.'),
 ('Ardeshar was Kotwal of the suburbs of Surat from 1820 and of the city from 1821.',EF,'D14; EXT030, EXT033, EXT034, EXT039','Four accounts outside the movement\'s own books. The later ones may share a source.'),
 ('Memka and other villages of Wadhwan were ravaged in the wars of 1805-06.',EF,'EXT041, EXT042','Confirms the war, not a warning given beforehand.'),
+('He was at Gadhada and felt the great earthquake of 16 June 1819.',PE,'D27; BH p. 242; HCS 19.26; EXT050, EXT051','The earthquake is certain. Two books place him at Gadhada; the hour fits, the lunar date in one of them is half a month out.','C45'),
 ('Followers were beaten, robbed and expelled in several towns.',PE,'D09; works read','Many tellers; no outside record of a particular case found.'),
 ('He was seriously ill more than once, and in his last months was treated and weakened.',PE,'D18; VC, NG, HCS, LC','Told against interest by followers.')]),
 ('Trance (samadhi)',[
@@ -36,6 +37,7 @@ R=[
 ('Followers died on days they had announced.',UO,'D21','Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it.'),
 ('Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came.',UR,'D26; VC part 1 p. 338; HCS 16.28-29','A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house.'),
 ('It rained at Kalatalav after he had said that it would if he left Tera.',PE,'D25; BY talk 58','First-person, by the monk beside him. He was watching the sky; no date or season is given.'),
+('He foretold the earthquake of 1819, stopped it by a word, or set earthquakes off by striking the ground.',UR,'D27; GP story 5; HCS 19.26; RJ talk 11; AV talk 41','Each version is in one line of telling and they exclude each other. The two plainest accounts have none of it. An outsider wrote in January 1820 that men of all sects were claiming to have foretold it.','C46'),
 ('The god Indra came in person at Kalatalav and bowed to him.',CO,'D25; PL ch. 36 against BY talk 58','Added in a copy of an eyewitness account that does not have it.'),
 ('Umaiyabai\'s promise brought rain to Vadodara.',UR,'D13','Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain).'),
 ('Food multiplied at feasts.',UR,'reports typed food-multiplication','No quantity before and after is recorded by anyone present.')]),
@@ -53,9 +55,12 @@ R=[
 ('At least one act of his has been shown to conflict with a known physical or biological principle.','not demonstrated','All dossiers; 05_analysis/cumulative/filters.csv','No case passes all six gates.'),
 ('It has been shown that no such act occurred.','not demonstrated','02_census/unread_material.csv; D05, D24','Silence of the record leaves cases undetermined. It does not refute them.')]),
 ]
-rows=[]; n=0
+rows=[]; n=0   # claims added after 28 Dec 2026 17:20 UTC carry their number as a fifth item, so that older numbers never move
 for g,L in R:
-    for c,s,e,w in L: n+=1; rows.append((f'C{n:02d}',g,c,s,e,w))
+    for c,s,e,w,*no in L:
+        if not no: n+=1
+        rows.append((no[0] if no else f'C{n:02d}',g,c,s,e,w))
+assert len({r[0] for r in rows})==len(rows); n=len(rows)
 w=csv.writer(open('06_paper/claim_table.csv','w',encoding='utf8',newline=''),lineterminator='\n'); w.writerow(['claim_no','group','claim','status','evidence','what_limits_it']); w.writerows(rows)
 import collections; c=collections.Counter(r[3] for r in rows)
 o=['# Claim-by-claim table','','Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The '+f"{sum(1 for _ in csv.reader(open('03_database/csv/events.csv',encoding='utf8')))-1:,}"+' catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.','','| Status | Claims |','|---|---|']+[f'| {k} | {c.get(k,0)} |' for k in(EF,PE,UO,UR,CO,DV,'not demonstrated')]+['']

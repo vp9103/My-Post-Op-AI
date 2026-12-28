@@ -5,7 +5,7 @@
 - **What is well supported:** people around him fell into deep trances, some of them in public. A Bombay newspaper reported the claim in 1822, in his lifetime.
 - **What remains unexplained as described:** salt water that a named man found sweet, a light seen by an assembly on 14 April 1826, trances in which no pulse was felt, and deaths on announced days. In each, the observation that would decide the matter is missing.
 - **What was not found:** an outsider who saw a wonder, a prediction on paper from before its outcome, or two accounts of one wonder that are shown to be independent.
-- **What could change this:** 19 bodies of material that are unread or only partly examined, and archives that cannot be reached online.
+- **What could change this:** 18 bodies of material that are unread or only partly examined, and archives that cannot be reached online.
 
 The work was done by one AI system on 28 December 2026. It is not peer reviewed, not independently replicated and not preregistered.
 
@@ -18,7 +18,7 @@ The work was done by one AI system on 28 December 2026. It is not peer reviewed,
 | C | Database | `03_database/evidence.sqlite`, `evidence.xlsx`, `evidence.json.gz`, and one CSV per table in `03_database/csv/` |
 | D | Census of repositories and manuscripts | [`02_census/`](02_census/), with `unread_material.csv` for what is not covered |
 | – | Everything so far in one text file, for a second reader | [`06_paper/ALL_FINDINGS.md`](06_paper/ALL_FINDINGS.md) |
-| E | 26 case dossiers | [`04_dossiers/README.md`](04_dossiers/README.md) |
+| E | 27 case dossiers | [`04_dossiers/README.md`](04_dossiers/README.md) |
 | F | Search log | [`01_log/`](01_log/): `SEARCH_LOG.csv` (all queries), `research_log.md`, `access_failures.csv`, `error_log.csv` |
 | G | Code and checks | `code/`, [`08_validation/VALIDATION.md`](08_validation/VALIDATION.md) |
 | H | What to ask for next, and draft letters | [`07_acquisition/`](07_acquisition/). No letter has been sent |
@@ -36,12 +36,12 @@ for r in c.execute("select * from search where search match 'seawater OR salt' l
 PY
 ```
 
-`AT.` is one report in one book, `EV.` one episode under the strict rule, `EP.` under the permissive rule, `D01` to `D26` are cases. Report and case numbers do not change. An episode takes the number of its earliest telling, so its number can change when an older book is added; every such change is listed in `03_database/src/event_id_changes.csv`.
+`AT.` is one report in one book, `EV.` one episode under the strict rule, `EP.` under the permissive rule, `D01` to `D27` are cases. Report and case numbers do not change. An episode takes the number of its earliest telling, so its number can change when an older book is added; every such change is listed in `03_database/src/event_id_changes.csv`.
 
 ## How to resume
 
 1. Read `02_census/unread_material.csv`. UN19 (two manuscripts in Ahmedabad) and UN20 (letters and drafts) have the best chance of changing something.
-2. Being read or still to read at the time of this version: Purushottam Lila, the 127 pages of the Kutch Lila that differ from it, Aksharanand's talks. The links are in `03_database/src/editions.csv`.
+2. Being read or still to read at the time of this version: Purushottam Lila, Aksharanand's talks, the songs of Muktanand. The links are in `03_database/src/editions.csv`.
 3. Fetch a book with `code/fetch.sh`, turn it into text with `code/sulekh.py` or `code/ocr_pdf.sh`, cut it with `code/chunk_book.py`.
 4. Read it under `00_protocol/EXTRACTION_MANUAL.md`. Save records in `03_database/extract/`. Test them with `code/check_extract.py`, which compares every quotation with the text.
 5. Compare new reports with existing episodes (`code/dedupe/README.md`) and add the verdicts to `05_analysis/dedupe/pair_judgements.csv`.

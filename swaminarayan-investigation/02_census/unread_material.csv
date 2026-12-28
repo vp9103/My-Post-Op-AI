@@ -1,6 +1,5 @@
 id,material,work_id,access_from_here,extent,coverage_so_far,why_it_matters,chance_of_changing_findings
 UN01,Purushottam Lila (Achyutdas),W062,"downloaded, decoded",802 pp.,KW,"second generation; copies Bhayatmanand's memoir with additions, so it shows how stories change",medium
-UN02,Kutch Lila,W063,downloaded; damaged text layer,127 pp. that do not match UN01 (of 619),KW,another printing of UN01,low
 UN03,Aksharanand Swamini Vato,W044,"downloaded, decoded","1,034 pp.",KW,speaker born 1844; second generation,medium
 UN04,Vidhatranand Swamina Grantho,W051,"downloaded, decoded",190 pp.,READ in full on 28 December 2026 (no longer unread; row kept so the number stays stable),contemporary monk; tracts,used; see D18
 UN05,Achintyanand Swami: life and works,W057,"downloaded, decoded",159 pp.,READ in full on 28 December 2026 (no longer unread; row kept so the number stays stable),second generation,read; nothing on his lifetime from a witness
@@ -18,7 +17,7 @@ UN16,"Durgpur Mahatmya, parts 1-2",,downloaded,653 pp.,KW,place-glorification,lo
 UN17,Uttar Gujaratni Lila,,downloaded,680 pp.,KW,undated compilation,low
 UN18,Brahmasamhita,,downloaded OCR,unknown,KW,devotional poem,low
 UN19,"Haricharitramrita (Krishnananda), B.J. acc. 908; Sahajananda Svami Katha, B.J. acc. 1080",W027; W028,catalogue entries only,2 manuscripts,CAT,"unedited, unprinted as far as found; not mentioned by any printed work read",high
-UN20,"Letters, drafts (khardas) and autograph notes at Dholera, Gadhada, Vadtal, Ahmedabad",W010,physical access only,unknown,CAT,could hold dated notes made before an outcome,high
+UN20,"Letters, drafts (khardas) and autograph notes at Bhuj, Dholera, Gadhada, Vadtal, Ahmedabad",W010,physical access only,unknown,CAT; 15 letters at Bhuj are described in a printed inventory (M091-M105),could hold dated notes made before an outcome,high
 UN21,"Kirtans of Premanand, Muktanand, Brahmanand, Nishkulanand and others",W019,several collections online,several thousand poems,PM volume read; rest NONE,devotional verse; few events expected,low
 UN22,"Sanskrit of the Satsangijivan, continuous reading",W011,text online; full open data set,328 adhyay,read at recorded passages only,the English could soften or strengthen a claim,medium
 UN23,"Printed Harililakalpataru, Sanskrit verse",W034,page images; Sanskrit not decoded,"2,182 pp.",NONE for the Sanskrit,the Gujarati rendering could differ,low

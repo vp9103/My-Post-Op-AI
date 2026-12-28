@@ -1,13 +1,13 @@
 # Claim-by-claim table
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,180 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 13 |
+| probable event | 14 |
 | unexplained observation | 4 |
-| uncertain report | 15 |
+| uncertain report | 16 |
 | contradicted | 3 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -21,6 +21,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C03 | By January 1822 an outsider had been told that his followers entered "Sumadhee", in which "no wound or infliction produces the slightest effect, or pain". | **established fact** | EXT001 (Bombay Courier, 24 August 1822) | Establishes the reputation. The writer reports what others said, not something seen. |
 | C04 | Ardeshar was Kotwal of the suburbs of Surat from 1820 and of the city from 1821. | **established fact** | D14; EXT030, EXT033, EXT034, EXT039 | Four accounts outside the movement's own books. The later ones may share a source. |
 | C05 | Memka and other villages of Wadhwan were ravaged in the wars of 1805-06. | **established fact** | EXT041, EXT042 | Confirms the war, not a warning given beforehand. |
+| C45 | He was at Gadhada and felt the great earthquake of 16 June 1819. | **probable event** | D27; BH p. 242; HCS 19.26; EXT050, EXT051 | The earthquake is certain. Two books place him at Gadhada; the hour fits, the lunar date in one of them is half a month out. |
 | C06 | Followers were beaten, robbed and expelled in several towns. | **probable event** | D09; works read | Many tellers; no outside record of a particular case found. |
 | C07 | He was seriously ill more than once, and in his last months was treated and weakened. | **probable event** | D18; VC, NG, HCS, LC | Told against interest by followers. |
 
@@ -57,6 +58,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C29 | Followers died on days they had announced. | **unexplained observation** | D21 | Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it. |
 | C30 | Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came. | **uncertain report** | D26; VC part 1 p. 338; HCS 16.28-29 | A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house. |
 | C31 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
+| C46 | He foretold the earthquake of 1819, stopped it by a word, or set earthquakes off by striking the ground. | **uncertain report** | D27; GP story 5; HCS 19.26; RJ talk 11; AV talk 41 | Each version is in one line of telling and they exclude each other. The two plainest accounts have none of it. An outsider wrote in January 1820 that men of all sects were claiming to have foretold it. |
 | C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
 | C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
 | C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |

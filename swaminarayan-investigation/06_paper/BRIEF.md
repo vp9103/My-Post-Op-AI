@@ -4,7 +4,7 @@
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,071 reports of 2,180 to 2,316 episodes. In 38 of the 1,108 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -21,4 +21,4 @@
 
 **Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
 
-**Limits.** Printed and online editions, no manuscripts, no archive visited. 19 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 18 bodies of material remain unread or partly read; see `../02_census/unread_material.csv`.

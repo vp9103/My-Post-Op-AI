@@ -1,0 +1,26 @@
+digraph G {
+rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#f4f4f0",color="#555555",fontname="Helvetica",fontsize=11]; edge [fontname="Helvetica",fontsize=9];
+"Q1" [label="Q1\nBhumanand, Harililamrut (prose) lila of Samvat 1876\nbefore c.1883"];
+"Q2" [label="Q2\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 34\nafter June 1830, before 1858"];
+"Q3" [label="Q3\nAchyutdas, Purushottam Lila ch. 89\nsecond generation (monk from VS 1890)"];
+"Q4" [label="Q4\nHaricharitramrut Sagar 19.26.9–22\nVS 1914–c.1927 (1858–c.1870)"];
+"Q5" [label="Q5\nParamchaitanyanand, Gadhpur Lila story 5\nundated, 19th c."];
+"Q6" [label="Q6\nRamji Sheth, Lilacharitra talks talk 11\nVS 1945 (1888-89) or later; one undated manuscript copy"];
+"Q7" [label="Q7\nNirgundas, talks talk 452\nVS 1941 (1885)"];
+"Q8" [label="Q8\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 38\nafter June 1830, before 1858"];
+"Q9" [label="Q9\nAdbhutanand, talks talk 41\nabout 1877–83"];
+"Q10" [label="Q10\nLakshmiram, Lilachintamani ch. 1\nfrom VS 1882 on (colophon)"];
+"Q11" [label="Q11\nPrasadanand, Vicharan Lilamrut ch. 22\nVS 1936 (1880)"];
+"Q12" [label="Q12\nMaharajni Lila (ascribed to Gopalanand) lila 97\nundated, 19th c."];
+"Q13" [label="Q13\nHaricharitramrut Sagar 14.68.21–25\nVS 1914–c.1927 (1858–c.1870)"];
+"Q14" [label="Q14\nOutside record EXT050\nsee entry"];
+"Q15" [label="Q15\nOutside record EXT051\nsee entry"];
+"Q6" -> "Q7" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"Q8" -> "Q9" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
+"Q9" -> "Q10" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"Q10" -> "Q11" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"Q11" -> "Q12" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"Q12" -> "Q13" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"Q1" -> "Q4" [color="#888888",fontcolor="#888888",style=dotted,label="unknown"];
+"Q14" -> "Q4" [color="#2b7a3d",fontcolor="#2b7a3d",style=solid,label="independent"];
+}

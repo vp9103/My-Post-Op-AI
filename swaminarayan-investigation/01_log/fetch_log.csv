@@ -492,3 +492,6 @@ utc,url,http_status,bytes,sha256,local_file,note
 2026-12-28T16:57Z,https://archive.org/details/dli.ernet.106192,200,973442,dd1645c7538cdbf436d02f5af13877455a63cfcb02d261c7f02c50ea01210705,raw/dharampur/,machine text; history of Dharampur
 2026-12-28T16:57Z,https://archive.org/details/in.ernet.dli.2015.127296,200,182436,c324a4f1c668e67aa9a63d172b29f69b15a6e3cba8a284f1d6311df081fb7f66,raw/dharampur/,machine text; history of Dharampur
 2026-12-28T15:23Z,https://archive.org/details/reportofbritisha61brit,200,2146247,aca07704cc4ef5ea6f9b136abb343060bd8e86d9c96fe0913e313504ef3ad197,raw/meteor/,machine text of the British Association report for 1860; the meteor tables were read from page images n148-n150
+2026-12-28T17:20Z,https://archive.org/details/oldham-1883-xix-pt-3-memoirsofgeolog-191883geol,200,124357,ab3a5b7fc2d0609e9714a8058a6586d03836b9f53dfb79762936416714c0cd50,raw/quake/,machine text of Oldham 1883
+2026-12-28T17:20Z,https://archive.org/details/s6id13658340,200,1526479,7365f9e73aa7ab4f24e958a980a4669f8281f973f1535828550516db6531fc83,raw/quake/,"machine text, Trans. Lit. Soc. Bombay III (reprint 1877)"
+2026-12-28T17:22Z,https://archive.org/details/s6id13658340,200,53655543,75477c284de48fd50d986401332cb1ec719329e49904c006a18810a6ec1b22bf,raw/quake/,scan PDF of the same

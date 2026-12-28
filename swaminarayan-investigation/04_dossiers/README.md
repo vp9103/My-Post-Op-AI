@@ -30,3 +30,4 @@ Each page gives the original wording, the versions, the people, a dependence dia
 | [D24](D24_lakshmiram-ship-to-surat.md) | Lakshmiram's ship: 'that Shastri saw it' | probable event | uncertain report | pass · undetermined · fail · undetermined · fail · undetermined |
 | [D25](D25_rain-at-kalatalav.md) | Rain at Kalatalav and Sarangpur: one memoir, two retellings | probable event (Kalatalav) | uncertain report | pass · pass · undetermined · fail · fail · fail |
 | [D26](D26_sachchidanand-tells-the-journey.md) | Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date' | uncertain report | uncertain report | undetermined · fail · fail · fail · fail · undetermined |
+| [D27](D27_earthquake-of-1819.md) | The earthquake of 16 June 1819: felt, foretold, stilled or caused? | established fact (the earthquake); probable event (he was at Gadhada and felt it) | uncertain report | pass · fail · fail · fail · fail · undetermined |

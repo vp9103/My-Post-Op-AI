@@ -1849,3 +1849,9 @@ utc,strand,tool,query_or_url,language,location,result,status,note
 2026-12-28T17:12Z,cases,own machine text,"Dharampur (one spelling) or Vansda near Sachchidanand, in 12 text folders",Gujarati,corpus,2 passages (HCS; VC),incomplete,D26; missed Nirgundas because he spells the town differently
 2026-12-28T17:13Z,cases,own machine text,"Sachchidanand with locks, shackles or a closed house, in Nirgundas",Gujarati,corpus,1 passage (talk 433),found,"D26; had been missed when the case was first drafted, found through the duplicate table"
 2026-12-28T17:19Z,cases,own machine text,"ધરમપુર, ધર્મપુર, ધર્મપોર, વાંસદ, વાસદ, વાંશદ within 700 characters of five spellings of Sachchidanand, in all 43 text folders",Gujarati,corpus,"4 works: HCS, VC, NG, AK",found,D26; the passage in AK (talk 986) comes from a book not yet read in full
+2026-12-28T17:19Z,cases,own machine text,"earthquake words (ધરતીકંપ, ભૂકંપ, પૃથ્વી/ધરતી/ભૂમિ/જમીન + હાલી, કંપ, ધ્રૂજ, ધમધમ …), all 43 text folders and the web editions",Gujarati; Sanskrit; English,corpus,13 passages in 11 works tell of a shock in his time,found,D27
+2026-12-28T17:20Z,external,archive.org advanced search,title:(transactions literary society bombay),English,archive.org,13 items,found,"vol. III used (EXT050, EXT051)"
+2026-12-28T17:20Z,external,archive.org advanced search,title:(catalogue indian earthquakes),English,archive.org,1 item,found,Oldham (EXT052)
+2026-12-28T17:20Z,external,archive.org advanced search,title:(cutch earthquake 1819),English,archive.org,0 items,nothing found,
+2026-12-28T17:22Z,external,machine text of EXT050-EXT051,"Swam, Sahaj, Narrain, Narayan, Sadho, prophe, foretold, predict",English,archive.org,no mention of him; one passage on prophets,searched and absent,EXTN26
+2026-12-28T17:30Z,census,own machine text,"letters listed in the Kutch Lila, Appendix K",Gujarati,corpus,15 letters described,found,census M091-M105

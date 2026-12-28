@@ -6,7 +6,7 @@
 
 ## How to use this file
 
-**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 26 cases in full; the later parts are lists to look things up in.
+**If you are a second reader, please test this work and do not just agree with it.** It is long. Parts 1 and 2 give the answer and the argument; Part 3 has the 27 cases in full; the later parts are lists to look things up in.
 
 1. Treat every statement here as a claim to check, not as a fact. The links lead to the texts.
 2. Before you read a case, look at its title and sources only, and judge the sources yourself. Then compare.
@@ -23,7 +23,7 @@
 | Attack the strongest cases: D05 sweet water, D19 trances with a physician, D23 light at Jetalpur, D21 announced deaths | They carry the answer |
 | Check the translations of the quoted Gujarati and Sanskrit | The machine check proves that the words are in the text, not that they were understood rightly |
 | Test the independence claims in D04, D18 and D25 | The conclusions there rest on who copied whom |
-| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Kutch Lila, Aksharanand's talks, songs of Muktanand. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
+| Read works nobody has read yet (Part 9) | Being read now or next, so skip these: Purushottam Lila, Aksharanand's talks, songs of Muktanand. Free: Harililamrut, Brahmanand, Tadrupanand and Balmukund, Durgpur Mahatmya, Uttar Gujaratni Lila, Bhakt Akhyan and its companions |
 | Look for reports that failed, or that a participant told without the wonder | They weigh as much as successes |
 
 **A form that can be merged back:** `case or report id | your finding | exact quotation in the original | translation | link and page | opened by you: yes/no | does it raise, lower or not change the judgment | why`.
@@ -34,13 +34,13 @@
 * **How the author knew:** P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 * **Six conditions for a demonstrated act:** 1 occurrence; 2 critical observation; 3 observer; 4 timing and provenance; 5 alternatives; 6 principle. All six must be met. *Undetermined* means that the record is silent.
 * **Dates:** V.S. is the Vikram Samvat year. Work codes such as BC or HCS are explained in Part 8.
-* **Numbers:** 31 works read in full; 28 of them hold reports that count. 3,071 reports; 2,180 episodes if doubtful duplicates are joined, 2,316 if they are kept apart.
+* **Numbers:** 31 works read in full; 28 of them hold reports that count. 3,082 reports; 2,185 episodes if doubtful duplicates are joined, 2,322 if they are kept apart.
 
 # Part 1. The short answer
 
 **Bottom line.** No single act is shown to have broken a law of nature, and none is ruled out. Many reports are sincere and a few observations remain unexplained as described. What is missing each time is the one observation that would settle it.
 
-**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,071 reports of 2,180 to 2,316 episodes. In 38 of the 1,108 episodes with a public or physical claim, a writer was there or saw a trace.
+**Basis.** 31 works by followers read in full, and British, Indian and Parsi records: 3,082 reports of 2,185 to 2,322 episodes. In 38 of the 1,110 episodes with a public or physical claim, a writer was there or saw a trace.
 
 | Strongest cases | Why strong | What is missing |
 |---|---|---|
@@ -57,7 +57,7 @@
 
 **Comparison.** Thirty-five cases of other figures were put to the same six conditions. None meets all six. A worldwide ranking cannot be supported.
 
-**Limits.** Printed and online editions, no manuscripts, no archive visited. 19 bodies of material remain unread or partly read; see Part 9.
+**Limits.** Printed and online editions, no manuscripts, no archive visited. 18 bodies of material remain unread or partly read; see Part 9.
 
 # Part 2. The paper
 
@@ -65,13 +65,13 @@
 
 **Question.** Swaminarayan is reported by his followers to have done many things that would, if they happened as told, require a revision of physics or biology. Is there one act for which the evidence establishes this?
 
-**Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1822 on were searched. No manuscript was handled, and no archive was visited.
+**Material.** 31 works by followers were read in full in the editions reachable online, among them the Vachanamrut, the Bhaktachintamani (1830), the Satsangijivan and the twelve volumes of the Haricharitramrut Sagar. British, Indian and Parsi records from 1819 on were searched. No manuscript was handled, and no archive was visited.
 
-**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-six cases were examined against six conditions fixed beforehand.
+**Method.** Every report was coded for what it claims and how its author knew. Repeated tellings were joined under a strict and a permissive rule. Twenty-seven cases were examined against six conditions fixed beforehand.
 
-**Results.** The works contain 3,071 reports of 2,180 to 2,316 distinct episodes. About half (1,108) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
+**Results.** The works contain 3,082 reports of 2,185 to 2,322 distinct episodes. About half (1,110) claim something physical or public. In only 38 of these does the author claim to have been there or to have seen a trace of it, and only 11 of those would conflict with known limits. One of these, salt water that turned sweet, comes to us in the first person from a poem finished four months after his death. It lacks the one test that would decide it. Trances around him are described in a book of 1818 or 1819 by Muktanand, by tradition their first great doubter, and a Bombay newspaper of 1822 confirms that they were already famous. No outside record found describes an extraordinary event that its author saw. No prediction was found in a document written before the outcome.
 
-**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 19 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
+**Conclusion.** The evidence read does not establish a supernatural act. It does establish that people around him passed into deep trances, that sincere people were convinced by what they saw, and that a few observations remain unexplained as described. It does not show that nothing extraordinary occurred. A further 18 bodies of relevant material remain unread or only partly examined, and some of them could move this judgment.
 
 ### 1. The question, and what would answer it
 
@@ -98,7 +98,7 @@ What would have changed the answer was also written down beforehand. Towards an 
 
 **Protocol.** Written on 28 December 2026 before any case was opened, with seven predictions (section 5.6). The author's own expectation, that no decisive evidence would be found, was recorded as a bias to be guarded against. Amendments are dated in `00_protocol/PROTOCOL.md`.
 
-**Reading.** Works were read continuously, not by keyword. Each of 2,272 chapters, discourses or page blocks has an entry, including 1,310 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,163 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
+**Reading.** Works were read continuously, not by keyword. Each of 2,280 chapters, discourses or page blocks has an entry, including 1,313 with no report. Several works were read by a smaller model under the same written rules. Every quotation, 10,202 in all, was compared by machine with the text it came from. This proves that the words are there. It does not prove that they were understood rightly.
 
 **Coding.** What a report claims: A0 nothing extraordinary; A1 a private experience; A2 knowledge of hidden or future things; A3 a public outcome within natural variation, such as a recovery; A4 a public outcome that would conflict with known limits if it happened as told. How the author knew: P1 took part; P2 saw a trace; P3 names an informant; P4 tells what people said and did without saying how that was learned; P5 a crowd; P6 repeats an older work; P7 not known.
 
@@ -150,6 +150,7 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 | Harikrishna-Narayan-Charitramrut (HK) | Premanand Swami | VS 1911 (20 Nov 1854) | 41 page blocks | 17 | 40 |
 | Harililakalpataru (HLK) | Achintyanand Brahmachari for Acharya Raghuvirji | 28 Nov 1855 - 17 Nov 1858 | 164 chapters | 37 | 373 |
 | Haricharitramrut Sagar (HCS) | Adharanand (Siddhanand) Swami | begun VS 1914, 13 years or more | 517 page blocks | 238 | 482 |
+| Kutch Lila (another edition of the Purushottam Lila) (KL) | Achyutdas Swami | second half of the 19th century | 8 page blocks | 3 | 11 |
 | Haricharitra Chintamani (HC) | Vasudevcharandas (Gumanji of Kauka) | about 1870 | 22 page blocks | 14 | 20 |
 | Adbhutanand Swami's talks (AV) | talks of Adbhutanand set down by Ghanshyamcharandas and rewritten by Harijivandas | heard about 1878-83; printed 1970s | 35 page blocks | 4 | 178 |
 | Monji Bhagat's talks (MJ) | Monji Bhagat | by order of Acharya Viharilalji (held office about 1879-1899) | 9 page blocks | 2 | 38 |
@@ -159,12 +160,12 @@ Two manuscripts not mentioned in any printed work read are listed at the B.J. In
 
 Each work was read from its first to its last page in the edition named in `03_database/src/editions.csv`. A page block is about 28,000 characters.
 
-Not read, or searched by keyword only: 19 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
+Not read, or searched by keyword only: 18 bodies of material in `02_census/unread_material.csv`, each with its size and the chance that it would change the findings. The number of manuscripts reported at Vadtal alone is given as 3,800 to 4,000 by one scholar (Trivedi 2024), whose own figures do not quite agree. This is a count of manuscripts of every kind. It is not a count of witnesses, and no item list is public.
 
 #### 3.3 Limits of the texts
 
-- **Most of what was read comes through one publisher.** 2,003 of 3,071 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,437 of 2,180 episodes are known here only from these editions.
-- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 165 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
+- **Most of what was read comes through one publisher.** 2,003 of 3,082 reports were read in editions of the Kundaldham press (2007–2019), which marks many insertions and says that it has reworked sentences. 1,436 of 2,185 episodes are known here only from these editions.
+- **Titles and dates mislead.** The last part of the Haricharitramrut Sagar (29.5 on) is a modern completion. It was read, set apart and left out of all counts. So were 176 reports that stand only in modern prefaces, lives of the authors, footnotes and insertions (`03_database/src/excluded_reports.csv`).
 - **Authors mix what they saw with what they heard.** Lakshmiram says so plainly: he wrote what he saw with his own eyes and also what he learned by asking senior followers (colophon, p. 680).
 - **The discourses were written down from memory.** The Satsangijivan says that Muktanand and other monks wrote them "after recalling them", 262 in number (5.68.79–80). The printed edition of 1877 closes with a note that four monks, Muktanand, Gopalanand, Nityanand and Shukanand, wrote them down "as they heard them and according to their understanding", and it counts the same 262, place by place. Both were checked on page images. Neither says how soon the writing followed. The twelve texts outside that number, among them the one with the light at Jetalpur, are less securely dated than the rest.
 - **The Bhaktachintamani is stable in print.** Its web text was compared with a printing of 1924. No couplet is missing or added on either side as far as the scan can be read; the machine read 8,413 of 8,527. No manuscript was compared, so changes before printing remain possible.
@@ -176,15 +177,15 @@ Not read, or searched by keyword only: 19 bodies of material in `02_census/unrea
 
 | | Strict rule (lower bound) | Permissive rule (upper bound) |
 |---|---|---|
-| Distinct episodes | 2,180 | 2,316 |
-| Acts credited to Swaminarayan | 1,706 | 1,816 |
-| Acts credited to disciples | 201 | 212 |
+| Distinct episodes | 2,185 | 2,322 |
+| Acts credited to Swaminarayan | 1,709 | 1,821 |
+| Acts credited to disciples | 203 | 213 |
 | Experiences credited to his influence | 136 | 139 |
 | Other beings or persons | 137 | 149 |
 
-These are episodes tied to a person or an occasion. A further 697 general statements ("thousands went into trance") are kept apart. 1,759 episodes (81%) are told by one work only, 421 by two or more, and 160 by three or more.
+These are episodes tied to a person or an occasion. A further 698 general statements ("thousands went into trance") are kept apart. 1,763 episodes (81%) are told by one work only, 422 by two or more, and 161 by three or more.
 
-In the earliest work that tells each episode, 715 are private experiences, 377 claims of knowledge, 496 public events within natural variation, 561 claims that would conflict with known limits, and 31 no wonder at all.
+In the earliest work that tells each episode, 717 are private experiences, 378 claims of knowledge, 498 public events within natural variation, 561 claims that would conflict with known limits, and 31 no wonder at all.
 
 #### 4.2 Who saw it (Q4)
 
@@ -193,16 +194,16 @@ In the earliest work that tells each episode, 715 are private experiences, 377 c
 | Author took part or was present | 92 |
 | Author saw an object or trace | 1 |
 | Author names an informant | 159 |
-| Speech and acts told, source not said | 1,725 |
+| Speech and acts told, source not said | 1,730 |
 | Crowd | 160 |
 | Repeats an older work, or unknown | 43 |
 
-1,573 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
+1,578 episodes name at least one person as witness, subject or informant. Very few of those people left a statement of their own. The next table applies one demand after another. It is not a judgment on honesty; it shows where the record could decide anything.
 
 | Demand | Episodes left |
 |---|---|
-| All episodes, strict rule | 2,180 |
-| Something public or physical is claimed (A3 or A4) | 1,108 |
+| All episodes, strict rule | 2,185 |
+| Something public or physical is claimed (A3 or A4) | 1,110 |
 | … by an author who was there or saw a trace | 38 |
 | … and it would conflict with known limits (A4) | 11 |
 | … and the work was finished by about 1848 | 2 |
@@ -255,8 +256,9 @@ Below that step stand 27 events of a public or physical kind that would break no
 | D24 Lakshmiram's ship: 'that Shastri saw it' | probable event | uncertain report | Another witness on board |
 | D25 Rain at Kalatalav and Sarangpur: one memoir, two retellings | probable event | uncertain report | Date, season, length of the dry spell, and the times it did not rain |
 | D26 Sachchidanand at Gadhada tells the Dharampur journey, 'written down with weekday and date' | uncertain report | uncertain report | The dated note itself, and when the messenger spoke |
+| D27 The earthquake of 16 June 1819: felt, foretold, stilled or caused? | established fact | uncertain report | The warning, on paper older than the shock |
 
-All 26 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
+All 27 cases fail the fifth condition or leave it open, because at least one ordinary explanation with real support fits what is recorded.
 
 **Mass trance at Ahmedabad (D01).** The Satsangijivan (2.44) tells of a large assembly in motionless trance, of pulse experts who searched again and again and found no pulse, and of hostile men who used fire and small blades without response. It is the strongest scene in the corpus, because the testers are opponents. The Bhaktachintamani (49) does not describe this gathering: its tested case is one man at Meghpur, and its lines on Ahmedabad speak of trance and absent pulse, not of tests. No examiner is named, breathing was not tested, and the wounds and the length of the trance are not described. A search of every text set found no statement by anyone who applied a test. The *Haridigvijay* (34) has the same scene, but it shares whole verses with the Satsangijivan and is not a second witness. A monk's memoir (*Bhayatmanand Swami-ni Vato*, talk 39) has what may be the plain form: scholars at Ahmedabad say that trance is impossible in this age; he puts one monk into trance, lays one live coal on his foot and asks what he feels. There is no crowd, no knife and no pulse test in it. That trances of this kind happened in public near him is probable.
 
@@ -280,20 +282,22 @@ All 26 cases fail the fifth condition or leave it open, because at least one ord
 
 **A note said to be older than the news (D26).** While Swaminarayan was at Dharampur early in 1816, the monk Sachchidanand is said to have described the visit from Gadhada, some 230 km away. A book finished in 1880 has the household say, "we have written it with weekday and date". The poem of 1830 and an eyewitness of the visit confirm the things he is said to have told: the elephant, the crown and the offered kingdom. So he told true things; the question is when. The note has not been found, and nobody in the story opens it. A messenger had come back to the same house before the festival, and a letter came ahead of the travellers. This is one of only two reports in the corpus that claim a note made before the news. Either note, if it survives, would be worth more than any further retelling.
 
+**The earthquake of 1819 (D27).** This is the one great physical event of his lifetime that outsiders timed and described within a day. It struck Kutch a little before seven in the evening of 16 June 1819 and was felt from Nepal to Pondicherry (EXT050–EXT052). Thirteen passages in eleven of the followers' books have the earth shake in his time, and they do not agree about his part in it. In the plainest, a chief takes him by the hand and leads him off the veranda, all chant, and it stops; or he uses the shock as an example in a talk. In others he tells the earth to be still, or announces the shock the same day, or sets it off by striking the ground. The announcement is in one book only, in a scene where a man grieves who, by the same book, had died more than five years before. The visit to the Peshwa's officer at Ahmedabad shows how such a thing can grow: the memoirist has him say "there is a God; he will not bear it" and walk out; a later book has the same sentence, then a blow on the ground and an earthquake that breaks tanks. Captain MacMurdo, writing in Kutch on 27 January 1820, remarks that "prophets sprung up from all classes, castes, and sects: some asserted that they had foretold the calamity which had occurred". So claims to have foretold this earthquake were in the air within seven months, about many people. The followers' memory of the event itself is good: the hour, the order of epidemic, shock and extraordinary rains, and the damage in Kutch all fit.
+
 **Trances examined (D19) and coals (D20).** At least eight works tell of someone who feels for a pulse and finds none. The best single case names its examiner: the physician Ramchandra at Vadtal in the winter of 1826–27, who said that he could bring a man back from a faint but not from this. The examiner left no statement of his own. The memoirist has Jain laymen at Jetalpur feel a monk's pulse, look for his breath and find neither. He adds elsewhere that countless people lost their breath at the sight of Swaminarayan, "but seeing it, nobody became a follower". Three disciples write that Swaminarayan taught followers to draw in pulse and breath at will: Muktanand (*Dharmakhyan* 108–109), the Satsangijivan (2.8.36–44) and Premanand in 1854 (*Harikrishna-Narayan-Charitramrut* 37.44–63, checked on page images). The *Haridigvijay* (27.34–44) has it too. The first two and the *Haridigvijay* depend on one another. All credit the trances to grace. These are still statements, from within, that the state could be taught and practised, and that in it a cut or a burn was not felt. In the most explicit coal story the flesh burns and the coal goes out in the man's own blood. The people did not feel it, but they were not immune, and their blood was flowing.
 
 **The remaining cases** stand in the dossiers with their versions and searches. In none is the deciding observation recorded. Two come close to a real test. In one, sceptics strip a boy before his trance and he wakes with three sweets (D15); nobody is said to have searched his mouth, the floor or the people beside him. In the other, doubters choose the unlettered man who is to recite the Vedas (D22); but the poem of 1830 that describes this visit does not mention the recital.
 
 #### 4.4 What outside records confirm (Q5)
 
-49 outside records were entered, and 25 searches that found nothing are listed with their kind.
+52 outside records were entered, and 26 searches that found nothing are listed with their kind.
 
 - **Reputation.** The *Bombay Courier* of 24 August 1822 printed a memorandum dated Dhandhuka, 9 January 1822: his votaries are "sometimes indulged with what they call a Sumadhee, in which the spirit is said to leave the body", and "no wound or infliction produces the slightest effect, or pain". It names no one who saw it. It proves that the claim was in circulation eight years before his death. Four later notices copy it.
 - **An outsider who met him.** Heber, in March 1825, wrote that there was "nothing about him indicative of any extraordinary talent", and recorded no wonder told to him. He also respected the moral effect of the teaching, as other officials did.
 - **An outside explanation in the century itself.** Briggs (1849) compared the trances with mesmerism. Hostile Indian writers spoke of deceit. Neither shows evidence from the time of the events.
 - **People and events.** Ardeshar's offices at Surat, Malcolm's tour of 1830 and the war around Memka are confirmed. None of these records mentions the wonder attached to it.
 
-Of 68 traces that a case should have left, 27 were searched for and not found, 19 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
+Of 74 traces that a case should have left, 29 were searched for and not found, 20 lie in archives that cannot be read from here, and only two silences are informative. In general the silence of outside records proves little: few such records exist for villages of that time, and most are not indexed.
 
 ### 5. Explanations and cumulative weight (Q6, Q7)
 
@@ -313,13 +317,13 @@ A mechanism shown elsewhere proves that something is possible. It does not prove
 
 #### 5.2 Why the reports cannot be multiplied
 
-Two thousand reports are not two thousand trials. The three largest works supply 37.6% of all reports. 1,821 of 2,180 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 56 of 114 links between accounts are unknown, 57 are partly or wholly dependent, and one is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
+Two thousand reports are not two thousand trials. The three largest works supply 37.4% of all reports. 1,826 of 2,185 episodes first appear in works later than about 1848. The authors knew one another, heard the same talks and read the same books. In the dependency tables, 61 of 122 links between accounts are unknown, 59 are partly or wholly dependent, and 2 is shown to be independent; that one confirms a man's offices, not a wonder. Leaving out any single work removes at most 362 episodes (Haricharitramrut Sagar), so the count does not hang on one book. The quality of the best evidence hangs on two or three first-person voices.
 
 #### 5.3 Do stories grow?
 
-For the 160 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
+For the 161 episodes told by three or more works, versions contradict one another on a material point in 104 (71% of those that could be judged). Later versions claim more than the earliest in 63, less in 13, the same in 58 and both in 13. A second reading of 26 agreed well on contradiction (kappa 0.75) and only modestly on direction (kappa 0.37), though it found the same balance, 8 stronger to 2 weaker. 
 
-This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 337 episodes, 52 move up, 63 move down and 222 stay. Only when the strongest of all later versions is taken do more go up (62) than down (47). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
+This first measure is weak, for two reasons. Coding the direction was uncertain, and a reader who weighs one early version against several later ones has more chances to find a stronger one. The coarse five-step scale of claims allows a fairer test, and it does not confirm growth. Between the earliest and the latest version of 338 episodes, 52 move up, 63 move down and 223 stay. Only when the strongest of all later versions is taken do more go up (62) than down (47). So the texts show much contradiction in detail. They do not show a general law that the wonders grow. Single cases do show it, such as the light at Jetalpur.
 
 **One controlled case.** The memoir of the monk Bhayatmanand and the *Purushottam Lila* of Achyutdas, head of the Bhuj temple in the next generation, allow a cleaner look. Achyutdas copied the memoir. Of the 14,678 words on scan pages 78–137 of the memoir, 7,630 stand in runs of five or more words that recur in his book, and where the memoir has "I" he has "Atmanand Swami". So the source, the copy and the changes are all visible (D25; `05_analysis/copying`). At Kalatalav in Kutch the memoirist sat fanning Swaminarayan, who had said that rain would come if he left Tera. He kept looking at the sky, a cloud the size of a cot formed, and it rained. Achyutdas repeats this almost word for word, drops the small cloud, and adds that the god Indra came in bodily form, bowed full length and praised him. The man who was sitting there mentions no visitor. Both printings of Achyutdas's book have the sentence, and his chapter summary names it, so no modern editor added it. Four other scenes with a wonder in the copied stretch pass over unchanged: a sparrow stilled by his look, a failed trance, a man who loses his power to send others into trance, and a blind scholar who says "this is not a man". One in five is no rate. It shows how a wonder can enter a text without fraud in the witness, in one step, within about a generation, and that most copying was faithful.
 
@@ -327,7 +331,7 @@ The same memoirist says near his end why he tells so few wonders: "we have not w
 
 #### 5.4 Selection and failures
 
-The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 541 notes of doubt, 423 of accusation, 353 of failure, 439 of illness and 226 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
+The works were written to build faith. No one kept a list of prayers that went unanswered, so there is no denominator. Followers did record matters that cut the other way, and this speaks for their honesty: 542 notes of doubt, 424 of accusation, 354 of failure, 443 of illness and 226 of refusal. In the Haricharitramrut Sagar he writes to a sick ruler, "We do not cure diseases of the body", and mentions the grave illness of his own brother (28.103.17). Prasadanand heard a reply read out to the ruler of Baroda: "We do not give anyone a kingdom, wealth or sons" (*Vicharan Lilamrut* 2, p. 520). At Mangrol he says, "Now we have changed the method altogether and have given up miracles", because they confused simple people and left no lasting conviction; a great person could still give them at will (6.68.22–32). In the same talk he warns that anyone who feigns trance will be found out, and names the test: live coals on the body, two or three times, without a hair stirring (6.68.34–35). Village headmen who ask for a wonder are told, "We do not give any wonder" (Nirgundas, pp. 292–293). To a British officer who asks to see his power he answers that right understanding is the great power (17.75). He searches all night for his own hidden mare (18.18–19), and gathers stores for a sacrifice that the government then forbids; a follower asks why he had not foreseen it (Ramji Sheth, pp. 221–222).
 
 #### 5.5 Could the whole be stronger than its parts?
 
@@ -346,7 +350,7 @@ A Bayesian figure is not given. The answer would be set by three numbers nobody 
 | T3 | Later versions are more often stronger than weaker | **Not settled.** 63 to 13 on a reader's judgment with modest agreement; 52 up and 63 down on the coarse scale |
 | T4 | No outsider's record from the time confirms an extraordinary event as the author's own observation | Held in what was reachable |
 | T5 | An outside record shows the reputation in his lifetime | Held: 1822 |
-| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,180 (4.2%) |
+| T6 | Fewer than 10% of episodes have a participant's own account | Held: 92 of 2,185 (4.2%) |
 | T7 | No prediction survives in a record written before the outcome | Held in what was read |
 
 T1 matters. The author expected mostly visions. The Bhaktachintamani in fact claims mostly outward, public things.
@@ -380,7 +384,7 @@ A worldwide ranking cannot be supported. The sample was chosen for a purpose, th
 
 **For.** Many people who gave up family, property and caste to follow him said that they had seen what they could not explain. They included scholars and former opponents, and the monk said to have been the first great sceptic of the trances wrote a book in their praise. They wrote down his illnesses, refusals and jokes, which is not how a legend is polished. A senior monk of known character says in the first person, in a book of 1830, that salt water became sweet in his mouth. A learned Brahmin says that he saw his ship lifted out of the sea. The trances were known to outsiders in his lifetime. If one such report is accurate in every detail, the question is answered yes, and nothing found here proves that none is.
 
-**Against.** In 2,272 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
+**Against.** In 2,280 chapters and page blocks, not one report was found that holds the observation that would exclude an ordinary cause. Where versions can be compared, they contradict one another in most cases, and in some, such as the light at Jetalpur and the rain at Kalatalav, the wonder grew. Where the texts let us check, trance could be taught, coals burned the skin, the teacher fell ill and called physicians. He himself, in his followers' own books, turns requests for wonders aside. Other figures with the same kind of record have been examined closely, and the wonders did not hold.
 
 The second argument is stronger on the present evidence. It rests partly on silence, and silence could end.
 
@@ -393,11 +397,11 @@ The second argument is stronger on the present evidence. It rests partly on sile
 | 3 | Satsangijivan manuscript reported as 1829, book 2 chapters 5, 9, 44-47 and book 5 chapters 66-70 | Akshar Bhuvan, Vadtal | moderate |
 | 4 | Shukanand's handwritten draft of the last days and any draft of Monji's talks | Sant Library, Vadtal | moderate |
 | 5 | Letters of 1829-30 from Gadhada or Vadtal that describe the last illness, and letters on trance from the years about 1802-1812 | Temple and family collections | high |
-| 6 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | high if found |
-| 7 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
-| 8 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | low |
+| 6 | Images of the fifteen original letters, among them one from Muktanand and other monks to Swaminarayan and two documents of Raja Vajesinh of Bhavnagar | Shri Swaminarayan Mandir, Bhuj (Akshar Bhavan) | moderate |
+| 7 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | high if found |
+| 8 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | low to moderate |
 
-The full list of twenty, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
+The full list of 23, with shelf marks where they were verified, is in `07_acquisition/`. Draft letters are there too. None has been sent.
 
 Any of these would lower it further: an early manuscript of Bhaktachintamani 55 without the sweet water, a fireball reported over western India on 14 April 1826, or a trance subject's own account of learning the state.
 
@@ -409,7 +413,7 @@ Any of these would lower it further: an early manuscript of Bhaktachintamani 55 
 4. **Coding is a judgment.** The second reader agreed on the kind of claim in 52 of 59 reports, but both readers are models of one family.
 5. **English was read in full for the Vachanamrut, Satsangijivan and Swamini Vato;** the originals only at the places used.
 6. **Archives of India were out of reach.** Absence from this paper is not absence from the archive.
-7. **Dates.** Only 270 of 2,180 episodes carry a year, and 45 a day that could be computed.
+7. **Dates.** Only 270 of 2,185 episodes carry a year, and 45 a day that could be computed.
 8. **One investigator, one stated expectation.** The overturn search (`08_validation/OVERTURN_SEARCH.md`) was meant to counter this. It cannot remove it.
 
 ### 11. Conclusion
@@ -426,7 +430,7 @@ Works, editions and links: `03_database/src/editions.csv`, `02_census/works.csv`
 
 Y. Trivedi's dissertation (Columbia, 2024, https://doi.org/10.7916/swfb-en81) is cited secondhand for manuscript holdings that were not seen.
 
-# Part 3. The 26 cases
+# Part 3. The 27 cases
 
 For each case: the claim, the sources with their dates and how each author knew, the original words, who copied whom, outside traces, competing explanations, both strongest arguments and the six conditions.
 
@@ -770,7 +774,7 @@ This is the best-attested physical claim in the corpus, because the writer of th
 * **B3** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 12.24.7–15 (vol. 5 p. 137); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Swaminarayan is the thirsty one. He tells the servant to bring salt water; where it is drawn it has become sweet; 'all' watched; they fill a vessel; a servant who stays behind finds it very salt.
 * **B4** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605)  (p. 73); written before c.1883; P4, narrator says what people said and did. Swaminarayan is thirsty and says 'taste it and see'; Nishkulanand tastes, finds it sweet, gives it to him; tasted again it is salt.
   * પાણી ચાખી તો જુવો ! = "Just taste the water and see!"
-* **B5** [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 29 (p. 165); written second generation (monk from VS 1890); P4, narrator says what people said and did. Lalji is thirsty. Swaminarayan shows him a vein of water in the Rann and says that the streams of Ganga and Jamuna join here; tasted, it is sweet; tasted again, salt.
+* **B5** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 29 (p. 165); written second generation (monk from VS 1890); P4, narrator says what people said and did. Lalji is thirsty. Swaminarayan shows him a vein of water in the Rann and says that the streams of Ganga and Jamuna join here; tasted, it is sweet; tasted again, salt.
   * આ પાણીમાં તો ગંગા-જમુનાની સેર્યુ મળે છે = "In this water the veins of Ganga and Jamuna join."
 * **B6** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 9 (pp. 55–56); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, narrator says what people said and did. A different companion, the Brahmin Devkrishna of Vadhvan, with monks. He tastes: poison-salt. Told to go on, they walk 20–25 steps to where 'the vein has come'; it is sweet and all drink. He lingers and it is salt. 'That vein does not stay still; it moves on and sea water comes back.'
   * એ ગંગા-જમુનાની સેરુ તો સ્થિર રહેતી નથી = "That vein of Ganga and Jamuna does not stay fixed."
@@ -1543,7 +1547,7 @@ That Swaminarayan died at Gadhada on Tuesday 1 June 1830, aged 49, is establishe
 * **E5** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 769–784); written second generation (monk from VS 1890); P6, repeats another work. Retells E3 and puts it on the ninth. On the tenth adds a second farewell, in which Muktanand feels the pulse and says it still flows well; breath control; then washing, dressing and cremation. Followers name three earlier illnesses and ask why he will not take pity this time.
   * મહારાજ, નાડી તો સુધી સારી વહે છે. = "Maharaj, the pulse still flows well."
   * અને એક વખતે આંહીં ગઢડામાં માંદા થયા હતા ત્યારે પણ અમારા ઉપર દયા કરીને દેહ રાખ્યો. અને આ વખતે કેમ દયા નથી લાવતા = "And once when you were ill here in Gadhada, then too you took pity on us and kept your body. Why do you not take pity this time?"
-* **E6** [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 545–559); written second generation (monk from VS 1890); P6, repeats another work. Another printing of the same author's work as E5, not a further account.
+* **E6** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 99–100 (pp. 545–559); written second generation (monk from VS 1890); P6, repeats another work. Another printing of the same author's work as E5, not a further account.
   * હે મહારાજ ! નાડી તો હજી સુધી સારી વહે છે. = "Maharaj, the pulse still flows well even now."
 * **E7** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) S.1886 (pp. 483–490); written before c.1883; P4, how the author knew is not stated. In his last winter he sometimes ate and sometimes did not. In late January he says his strength has come back. Farewell and meditation as in E1. No illness, body or funeral is mentioned. The list of those present includes his brother Ichchharam, whose death the same book tells three years earlier.
   * તેની વિગત રામપ્રતાપજીભાઈ, ઇચ્છારામજીભાઈ, અયોધ્યા પ્રસાદજી, રઘુવીરજી, મુક્તાનંદસ્વામી, = "Their details: Rampratapji, Ichchharamji, Ayodhyaprasadji, Raghuvirji, Muktanand Swami."
@@ -1590,6 +1594,7 @@ Illness: five months in E1; days without food, a boil and collapse in E3–E5; b
 * Expected: Notice of the death in the press or in official papers. Looked in: Oriental Christian Spectator 1830; Bombay Courier and Gazette 1830. Result (found in part): OCS September 1830 (EXT011). Runs of the newspapers for June to August 1830 were not reached.
 * Expected: Letters announcing the illness or fixing the day beforehand. Looked in: Letters printed in the works read; temple collections. Result (inaccessible archive): No letter with a day named in advance was found. Temple letter files could not be searched.
 * Expected: Storm, fires, meteors, rain of stones and blood over the province. Looked in: Gazetteers and newspapers. Result (searched and absent): Nothing found; the newspapers for that month were not reached.
+* Expected: Remains of the body, if it was burnt and did not vanish. Looked in: Relic lists of the temples. Result (found): The Bhuj temple's printed inventory lists 'bones (asthi) of Shriji Maharaj' set among golden flowers (Kutch Lila, 3rd ed., PDF p. 595). The list is modern and rests on the temple's custody; no document of transfer is quoted.
 * Expected: A British medical or political note on his last illness. Looked in: Kathiawar Agency records, Bombay Political Consultations. Result (inaccessible archive): Not online.
 
 **Competing explanations**
@@ -2069,7 +2074,7 @@ The monk Bhai Atmanand (Bhayatmanand) tells in the first person how Swaminarayan
   * ત્યારે ખાટલા જેવડું વાદળું દેખાતું હતું. = "Then a cloud the size of a cot was seen."
 * **K3** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 36 (pp. 295–296, p. 296 checked on the page image); written second generation (monk from VS 1890); P6, repeats another work. K1 word for word for most of its length, in the third person. The cloud the size of a cot is gone: 'the sky was all water'. After the first drops the god Indra comes embodied, bows, praises him and returns to his place. The author's own chapter summary lists it: 'he went to Tera and Indra praised him' (p. 302).
   * ઇન્દ્રે પણ મૂર્તિમાન આવીને મહારાજને સાષ્ટાંગ દંડવત પ્રણામપૂર્વક સ્તુતિ ઘણી કરી = "And Indra too, coming in bodily form, praised Maharaj much, with full-length prostration."
-* **K4** [Achyutdas, Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 36 (p. 203, page image); written second generation (monk from VS 1890); P6, repeats another work. The Bhuj temple's own printing of the same work (third edition). It has the same added sentence, so the addition is not a modern editor's.
+* **K4** [Achyutdas, Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) ch. 36 (p. 203, page image); written second generation (monk from VS 1890); P6, repeats another work. The Bhuj temple's own printing of the same work (third edition). It has the same added sentence, so the addition is not a modern editor's.
 * **K5** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 139 (scan p. 221, checked on the page image); written after June 1830, before 1858; P4, how the author knew is not stated. Sarangpur, Jiva Khachar's court, during a dry spell. The followers: 'the crops are drying for want of one rain.' He: 'Is it in our hands?' They: 'if you do it, all is in your hands.' He stands in the yard, clapping and calling 'Swaminarayan'; then rain came. His hair was soaked. The back wall of the room fell, he warned that the side wall would fall too, and it did. The author does not say that he was there.
   * વરસાદની તાણ્ય હતી = "There was want of rain."
   * શું અમારા હાથમાં = "Is it in our hands?"
@@ -2224,16 +2229,140 @@ The Harililakalpataru (11.3.16–24) tells the fetters and the locked room of a 
 
 **Still open:** Whether any library lists notes of Sachchidanand's sayings; the same for the note on Motiram's death (S7), for which place, writer and date of news are all missing.
 
+## D27. The earthquake of 16 June 1819: felt, foretold, stilled or caused?
+
+**The occasion:** established fact (the earthquake); probable event (he was at Gadhada and felt it). **The wonder:** uncertain report.
+
+On the evening of Wednesday 16 June 1819, a little before seven, one of the great earthquakes of India struck Kutch. It is on record from letters written the next morning at Porbandar and Jodia. Thirteen passages in eleven of the followers' books that were read tell of the earth shaking in his time. They fall into four groups:
+
+1. **He felt it like everyone else.** The earth moves, a Kathi chief takes him by the hand and leads him off the veranda, all chant, it stops (Bhumanand). He uses it as an example in a talk (the memoirist Bhayatmanand). It ruins a village in Kutch (Achyutdas).
+2. **He told it to stop.** (Haricharitramrut Sagar.)
+3. **He announced it the same day.** (Gadhpur Lila.)
+4. **He caused it by striking the ground.** At Loya (two books) and in the court at Ahmedabad (four books).
+
+Having known him does not by itself settle which version is right: monks who had known him stand behind groups 1, 2 and 4. But the oldest datable account, the memoir written before 1858, is in group 1. It also tells the visit to the Ahmedabad court, with the same quarrel and the same retort as the later books, and with no earthquake at all. The foretelling is found in one book of unknown date, and that scene has a mourner in it who, by the same book, had died more than five years before.
+
+An outsider in Kutch noted seven months after the event that men "from all classes, castes, and sects" were already saying that they had foretold it. That is the best evidence in this whole file of how such claims arise, and how fast.
+
+**Claim:** He said on the same day that the earth would shake that night. He ordered the quaking earth to be still and it obeyed. In other tellings he set it off by striking the ground with his hands.
+
+**Principle at stake:** Foretelling an earthquake to the day would be beyond any present knowledge; no method of short-term prediction is known. Starting or stopping one by word or by hand would break the conservation of energy as well as everything known of the causes of earthquakes.
+
+**Sources**
+
+* **Q1** [Bhumanand, Harililamrut (prose)](https://archive.org/details/000-01_202605) lila of Samvat 1876 (PDF p. 242); written before c.1883; P4, narrator says what people said and did. 'Once Maharaj sat on the veranda at Gadhada, holding an assembly. At that time the earth moved. Then Somla Khachar took his hand and brought him down from the veranda.' He and all the monks chant. 'When the earth had finished moving he sat on the bed again.' Then comes Diwali. The author was not there: he joined him later, at Jetalpur, on the same page.
+  * તે સમે પૃથ્વી હલી, ત્યારે સોમલા ખાચરે શ્રીજીનો હાથ ઝાલીને ઓસરીથી હેઠે ઉતાર્યા = "At that time the earth moved. Then Somla Khachar took Shriji's hand and brought him down from the veranda."
+* **Q2** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 34 (scan p. 70); written after June 1830, before 1858; P4, how the author knew is not stated. In the middle of a talk on concentration 'the earth moved'. He said: 'Look, how long did it take the earth to move? In the same way it takes no time for the aim to be reached; but where are such vessels?' No date. The author does not say that he was there.
+  * એમ વાત કરે છે, ત્યાં પૃથ્વી હાલી = "While he was talking, the earth moved."
+  * જુઓને પૃથ્વી હાલતા કેટલી વાર લાગી = "Look, how long did it take for the earth to move?"
+* **Q3** [Achyutdas, Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) ch. 89 (p. 689 (same story in the Kutch Lila, p. 491)); written second generation (monk from VS 1890); P6, how the author knew is not stated. Ratna, a mason driven out of Baladiya in Kutch for his faith, is told at Gadhada: go back if the owner of the village comes to fetch you. A few months later the earth moved and the houses of Baladiya fell. The village had no other mason, and the owner came with a cart to fetch him. Nothing is said of an earthquake having been foretold.
+  * થોડાક મહિના પછી પૃથ્વી હાલી, તેથી ગામ બળદિયામાં ઘર સર્વે પડી ગયાં = "A few months later the earth moved, and so all the houses in the village of Baladiya fell."
+* **Q4** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 19.26.9–22 (vol. 8, PDF pp. 142–144); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. Ashadh sud 9, dusk, the lamp just lit. He says: 'Oh, an earthquake!' He goes out into the yard and repeats the name of Narayan; the followers crowd round him; everything sways. It lasts one ghadi, rests one ghadi and begins again. The people think their death has come. He tells the earth: 'now be still for the good of the devotees', and at once it is still. He says so heavy an earthquake had never been heard of.
+  * હવે તું હરિભક્તોનાં હિતને માટે સ્થિર થઈ જા = "Now be still, for the good of the devotees."
+  * ત્યારે ભૂમિ તરત સ્થિર થઈ ગઈ = "Then the earth at once became still."
+* **Q5** [Paramchaitanyanand, Gadhpur Lila](https://archive.org/details/02_20260822_20260822_1134) story 5 (PDF pp. 143–146); written undated, 19th c.; P4, narrator says what people said and did. Dada Khachar is gravely ill at Gadhada; the kinsmen say he will die. He sits up, draws a sword and says: the earth will quake tonight, and with this sword I shall bring down forts and towers and destroy the sinners. Dada Khachar loses consciousness and is shown the heavens. 'That same night the earth quaked, and so thousands of forts and towers fell and thousands of demons perished.' His father Ebhal is present, grieving.
+  * આજ રાત્રીએ પૃથ્વી કંપશે = "Tonight the earth will quake."
+  * તે જ રાત્રે પૃથ્વી કંપી તેથી હજારો ગઢ તથા કોઠા પડી ગયા = "That same night the earth quaked, and so thousands of forts and towers fell."
+* **Q6** [Ramji Sheth, Lilacharitra talks](https://archive.org/details/000-01_202605) talk 11 (PDF p. 58); written VS 1945 (1888-89) or later; one undated manuscript copy; P4, how the author knew is not stated. Loya, on the river bank, evening. Two monks come who have been beaten with thorn switches. Tears come to his eyes; he strikes the earth with both hands, 'and by that the earth shook so that houses fell in most of the country, and the rumbling went on for a long time'.
+  * પૃથ્વી એવી ધ્રૂજી જે ઘણાખરા મલકમાં ઘર પડી ગયાં = "The earth shook so that houses fell in most of the country."
+* **Q7** [Nirgundas, talks](https://archive.org/details/02_20260822_20260822_1134) talk 452 (PDF p. 401); written VS 1941 (1885); P4, narrator says what people said and did. The same story, somewhat smaller: 'the houses of some people fell'.
+  * પોતાના બે હાથ પૃથ્વી પર પટક્યા. તેણે કરીને પૃથ્વી થરથર કંપી = "He struck the earth with his two hands. By that the earth trembled."
+* **Q8** [Bhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato)](https://archive.org/details/000-01_202605) talk 38 (scan pp. 72–73); written after June 1830, before 1858; P4, tells the setting, no wonder. The visit to the Peshwa's officer in the Bhadra citadel at Ahmedabad, with the cushion laid over an oil tank. The Brahmins insult him. He says to the officer: 'I am a monk and it is nothing to me, but there is a God; he will not bear it', and walks out. **No earthquake.**
+  * ભગવાન છે, તે નહીં ખમે = "There is a God; he will not bear it."
+* **Q9** [Adbhutanand, talks](https://archive.org/details/000-01_202605) talk 41 (PDF pp. 123, 167); written about 1877–83; P4, narrator says what people said and did. The same visit and the same retort: 'there is some God; he will not be able to bear it'. Then he strikes the ground with his right hand; the earth quakes, tanks break and a niche falls in the middle of the court.
+  * કોઈક ભગવાન છે, તે નહિ ખમી શકે = "There is some God; he will not be able to bear it."
+  * તેણે કરીને પૃથ્વી કંપી તે કેટલાક ટાંકા તૂટ્યા = "By that the earth quaked, and some tanks broke."
+* **Q10** [Lakshmiram, Lilachintamani](https://archive.org/details/000-01_202605) ch. 1 (PDF pp. 77–78); written from VS 1882 on (colophon); P4, narrator says what people said and did. The same visit. He strikes the ground gently with both hands; it trembles 'for four or five ghatis', about an hour and a half to two hours. The court cries 'throw him out, what a great sorcerer!'
+  * તેણે કરીને પૃથ્વી ધ્રૂજવા લાગી. તે ચાર-પાંચ ઘટી સુધી કંપતી રહી = "By that the earth began to tremble. It went on trembling for four or five ghatis."
+* **Q11** [Prasadanand, Vicharan Lilamrut](https://archive.org/details/02_20260822_20260822_1134) ch. 22 (vol. 1, PDF p. 273); written VS 1936 (1880); P4, narrator says what people said and did. The same visit. The ruler orders him out of the city; a monk's eyes flash; he takes the monk's hand and says that in this descent he has taken on a gentle nature; the earth trembles. Four pages earlier (p. 269) it also trembles when he warns the Jadejas against killing their daughters.
+  * ત્યારે પૃથ્વી થરથર કંપી = "Then the earth trembled."
+* **Q12** [Maharajni Lila (ascribed to Gopalanand)](https://archive.org/details/000-01_202605) lila 97 (PDF pp. 257–259); written undated, 19th c.; P4, how the author knew is not stated. The same visit. The earth trembles as he stops a monk from uttering a curse.
+  * તે વખતે પૃથ્વી ધણેણી = "At that time the earth shook."
+* **Q13** [Haricharitramrut Sagar](https://archive.org/details/000-01_202605) 14.68.21–25 (vol. 5, PDF p. 859); written VS 1914–c.1927 (1858–c.1870); P4, narrator says what people said and did. The same visit, but the shock comes at midnight, hours after the audience, while the officer is in bed. 'At that time Shri Hari held the earth steady.' A follower says that the city would have been destroyed. Next day the officer sends a gilded carriage.
+  * પણ તે સમયે શ્રીહરિએ ભૂમિને સ્થિર રાખી = "But at that time Shri Hari held the earth steady."
+* **Q14** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) EXT050 (pp. 97–114 of the reprint; pp. 103 and 114 checked on the page image); written see entry; P1, outside source on an observable part. Captain James MacMurdo, resident in Kutch, who sat outside a house at Anjar when it struck, writing on 27 January 1820.
+  * Prophets sprung up from all classes, castes, and sects: some asserted that they had foretold the calamity which had occurred
+* **Q15** [Outside record](https://github.com/vp9103/My-Post-Op-AI/blob/claude/gallant-galileo-3pgn7g/swaminarayan-investigation/03_database/external_records.jsonl) EXT051 (pp. 115–124 of the reprint); written see entry; P1, outside source on an observable part. Letters written the day after by officers at Jodia, Porbandar and in a camp in Kathiawar, and a surgeon's report. 'The earthquake appears to have been felt all over Kattiwar.'
+  * The earthquake appears to have been felt all over Kattiwar, and as far east as Kaira and Baroda
+
+**Who depends on whom:** For the earthquake itself there are many independent witnesses, none of whom mentions him. For the prediction there is one book. For the command there is one book. For the blow at Loya there is one story in two books. For the quake in the Ahmedabad court there are four tellings of unknown relation, against one older memoir without it.
+
+* Q6 and Q7: probably connected. Same scene, order and gesture; which came first is not known. Q6 was dictated about 1888 or later, Q7 set down in 1885.
+* Q8 and Q9: probably connected. Same trap, same challenge about a sacrifice, and the same odd retort (a God who will not bear it). Q9 is the later and has the blow and the quake after the retort.
+* Q9 and Q10: connection unknown. Same blow on the ground; no shared wording found.
+* Q10 and Q11: connection unknown. 
+* Q11 and Q12: connection unknown. In both the quake comes when a monk's anger is restrained.
+* Q12 and Q13: connection unknown. Q13 has the visit without a quake in court and puts a shock at midnight.
+* Q1 and Q4: connection unknown. Same place and the chant in the open; the led-out man of Q1 is the commander of Q4.
+* Q14 and Q4: independent. Different languages, camps and purposes.
+
+**How the versions differ**
+
+**The same event in the followers' books**
+
+| | foretold | caused by him | stopped by him | what he does |
+|---|---|---|---|---|
+| Bhumanand (Q1) | no | no | no | is led off the veranda by the hand, chants |
+| Memoirist (Q2) | no | no | no | uses it as an example |
+| Achyutdas (Q3) | no | no | no | not present |
+| Haricharitramrut Sagar (Q4) | no; "oh, an earthquake!" | no | yes, the second shock | goes outside, chants, commands |
+| Gadhpur Lila (Q5) | yes, the same day | yes, by the sword | no | draws a sword at a sickbed |
+| Ramji, Nirgundas (Q6, Q7) | no | yes, by his hands | no | strikes the ground at Loya |
+
+**The audience at Ahmedabad**
+
+| | the retort "a God will not bear it" | blow on the ground | when the earth shakes |
+|---|---|---|---|
+| Memoirist, before 1858 (Q8) | yes | no | it does not |
+| Haricharitramrut Sagar, 1858–c. 1870 (Q13) | – | no | at midnight, hours later |
+| Prasadanand, 1880 (Q11) | – | no | in court |
+| Adbhutanand, c. 1877–83 (Q9) | yes | yes | in court; tanks break |
+| Lakshmiram, from 1826 on, finish uncertain (Q10) | – | yes | in court, for well over an hour |
+
+The dates of writing do not make a clean ladder, because Lakshmiram's book was begun early and finished at an unknown date. What can be said is that the one memoir by a monk of the time has the words and not the quake.
+
+**Date and place:** **Date.** 16 June 1819 was a Wednesday; computed for this file, the lunar day at sunrise was the ninth of the dark half, in Gujarat *Jeth vad 9*. The Haricharitramrut Sagar says *Ashadh sud 9*, which is 2 July, sixteen days later. The modern editors date the passage to 16 June without remarking on the difference. In the northern calendar, where a month begins with its dark half, 16 June was *Ashadh* vad 9, so that a single word would be wrong. But the author's own closing notes in the same work (Vaishakh vad 5, Thursday, in 1860; Shravan vad 8, Saturday, in 1863) fit only the Gujarat calendar, so this way out is weak. More likely he was half a month out, writing some forty years later. The Braj original was not seen. Taken as it stands, the date falls among the aftershocks, of which one felt by people standing came on 4 July at three in the morning. **Hour.** Dusk, "when the lamp was lit". Kutch felt it ten to fifteen minutes before seven, Ahmedabad about seven. Sunset at Gadhada that day was about a quarter to seven by local time. The hour fits very well. **What followed.** The same book goes on to a monsoon of extraordinary rain. MacMurdo writes: "The memory of any person living can furnish no example of so severe a season." An epidemic, the earthquake and the rains stand in the right order. **Length.** The Sagar makes each shock last one ghadi, 24 minutes. Those who were in it said two to four minutes, and MacMurdo thought two. **Loya and "most of the country".** MacMurdo knew of no tradition of an earlier earthquake of any violence in Kutch. If houses fell over a wide area, it was this one. He also says that Kathiawar as a whole suffered little; Porbandar, Morbi and Amran were the exceptions. And the Sagar and Bhumanand have him at Gadhada, not Loya, when a great shock came. **Ahmedabad.** The audience took place under the Peshwa's officer, thus before 1818 and years before the great earthquake. MacMurdo mentions "the slight shocks felt of late years in Guzerat". So a light shock on some night of those years is quite possible; a shock that broke tanks is not on record.
+
+**People:** Somla Khachar (led him off the veranda (Q1); sceptical: no; own account: none found); Dada Khachar (Uttamraja) (is said to have told the assembly next morning (Q5); sceptical: no; own account: none found); Ebhal Khachar (Abhayraja) (grieves at the sickbed in Q5; sceptical: not stated; own account: none; his death is dated 13 November 1813 by the editors of the same book (PDF pp. 229–230)); Jiva Khachar and Mulu Khachar (hear the threat in Q5; sceptical: yes; own account: none found); Captain James MacMurdo (wrote the main outside account; sceptical: unknown; own account: yes (EXT050)); The Peshwa's officer at Ahmedabad (received him in the Bhadra; sceptical: yes; own account: none found)
+
+**Outside traces**
+
+* Expected: A great earthquake in Gujarat in his time. Looked in: letters and reports of officers; catalogues. Result (found): EXT050–EXT052: day, hour, length, extent and damage.
+* Expected: Talk, in 1819, of a holy man in Kathiawar who foretold it. Looked in: MacMurdo's paper, which has two pages on prophecies then current. Result (searched and absent): He names no one. He gives a letter from Benares foretelling the end of the world on 24 September 1819, a paper from Mecca, and unnamed prophets of all sects. His silence proves little, but the passage shows that the claim to have foretold it was common property by January 1820.
+* Expected: Shocks at Ahmedabad before 1818. Looked in: Oldham's catalogue; MacMurdo. Result (searched and absent): Oldham lists none at Ahmedabad between 1800 and 1818. MacMurdo's footnote mentions slight shocks in Gujarat 'of late years', without dates.
+* Expected: A letter from Gadhada to other places in June 1819. Looked in: letters of the fellowship. Result (inaccessible archive): None is printed in what was read.
+* Expected: Damage at Baladiya, Kutch. Looked in: Kutch Agency papers. Result (unindexed series): Not named in the printed papers. The surgeon's report says that even the smallest villages were levelled.
+
+**Competing explanations**
+
+* **He felt it like everyone else, and the rest was added** (positively supported). Predicts: The plainest accounts come from those nearest to him; control or foreknowledge appears in later or more devotional tellings, in ways that contradict each other. For: Q1 and Q2 are plain. The four wonder versions disagree on place, on what he did and on whether he was surprised. Q8 has the Ahmedabad scene without a quake. Against: The Gadhpur Lila cannot be dated, so it is not shown to be later than Bhumanand. Left open: nothing.
+* **He did say something about ruin beforehand** (plausible). Predicts: A general threat against sinners, sharpened after the event. For: Talk of coming judgement was common; the Sagar has him explain earthquakes as the earth's answer to sin. Against: nothing found. Left open: What he said, and when.
+* **The shock stopped by itself** (positively supported). Predicts: Every shock ends within minutes, whatever is said. For: Main shock about two minutes; none of the later ones above fifty seconds; MacMurdo felt three more before eleven the same night, and small ones went on for months. Against: nothing found. Left open: nothing.
+* **He foretold it** (asserted). Predicts: Someone wrote the prediction down before dusk on 16 June, or at least more than one book knows of it. For: Q5, with date, act and named hearers. Against: Only one book has it. A man long dead stands in the scene. In the Sagar he exclaims in surprise. Neither Bhumanand nor the memoirist knows of it. Left open: nothing.
+* **He caused or stopped it** (asserted). Predicts: Shocks that begin and end at his act, in front of outsiders who say so. For: Q4, Q6, Q7, Q9–Q13. Against: The greatest changes were at Sindri in the Rann, some 330 kilometres from Gadhada, and the shock was felt from Nepal to Pondicherry. In Q1 he is led to safety by the hand. Left open: nothing.
+
+**Strongest case for:** The earthquake is real, and the followers' memory of it is good: the right hour, the right order of events, the right scale. One book says that he announced it before several named men, two of them hostile, and that a well-known landholder told the whole assembly next morning. Another says that when it began again and people gave themselves up for lost he told it to stop, and it stopped. That the older writers are silent may mean only that they were elsewhere, as Bhumanand was.
+
+**Strongest case against:** Here is one public event with a fixed date, and the followers' books give it four stories that cannot all be true. The two plainest come from monks who knew him: he is helped off a veranda, he makes a remark. The prediction is in one book, in a scene with a dead man in it, joined to a tour of the heavens and an image delivered by a craftsman who vanishes. Every earthquake stops. And we happen to have a neutral observer who watched people of every sect claim, within months, to have foretold this very one.
+
+**Six conditions:** 1 occurrence: *pass* (The earthquake is certain. That he was at Gadhada and felt it is probable); 2 critical observation: *fail* (The critical thing is not the shock but a warning before it, or a command to which it answered. No writer says that he heard either); 3 observer: *fail* (Named hearers of the warning (Dada, Jiva and Mulu Khachar) left nothing); 4 timing and provenance: *fail* (No prediction recorded beforehand; the only scene that has it contradicts the same book's date for Ebhal Khachar's death); 5 alternatives: *fail* (Added detail is positively supported by the plain versions and by MacMurdo's remark; shocks end by themselves); 6 principle: *undetermined* (A prediction to the day, truly made, would be beyond present knowledge. None is shown).
+
+**Would raise it:** A letter, diary or account-book entry of 16 June 1819 or earlier that has the warning; or a statement by Jiva or Mulu Khachar.
+
+**Would lower it:** An early copy of the Gadhpur Lila without the warning, or the same warning in the mouth of some other holy man of 1819.
+
+**Still open:** The Braj text of Haricharitramrut Sagar 19.26.9 (sud or vad?). The manuscripts of the Gadhpur Lila. Letters sent from Gadhada in the summer of 1819.
+
 # Part 4. Claim by claim
 
-Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,180 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
+Status words are those of the protocol, section 7. "Established fact" can be a fact about what a source says; the wording of each claim shows which. The 2,185 catalogued events that are not examined one by one stand in `03_database/csv/events.csv` with the default status *uncertain report*.
 
 | Status | Claims |
 |---|---|
 | established fact | 7 |
-| probable event | 13 |
+| probable event | 14 |
 | unexplained observation | 4 |
-| uncertain report | 15 |
+| uncertain report | 16 |
 | contradicted | 3 |
 | demonstrated violation | 0 |
 | not demonstrated | 2 |
@@ -2247,6 +2376,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C03 | By January 1822 an outsider had been told that his followers entered "Sumadhee", in which "no wound or infliction produces the slightest effect, or pain". | **established fact** | EXT001 (Bombay Courier, 24 August 1822) | Establishes the reputation. The writer reports what others said, not something seen. |
 | C04 | Ardeshar was Kotwal of the suburbs of Surat from 1820 and of the city from 1821. | **established fact** | D14; EXT030, EXT033, EXT034, EXT039 | Four accounts outside the movement's own books. The later ones may share a source. |
 | C05 | Memka and other villages of Wadhwan were ravaged in the wars of 1805-06. | **established fact** | EXT041, EXT042 | Confirms the war, not a warning given beforehand. |
+| C45 | He was at Gadhada and felt the great earthquake of 16 June 1819. | **probable event** | D27; BH p. 242; HCS 19.26; EXT050, EXT051 | The earthquake is certain. Two books place him at Gadhada; the hour fits, the lunar date in one of them is half a month out. |
 | C06 | Followers were beaten, robbed and expelled in several towns. | **probable event** | D09; works read | Many tellers; no outside record of a particular case found. |
 | C07 | He was seriously ill more than once, and in his last months was treated and weakened. | **probable event** | D18; VC, NG, HCS, LC | Told against interest by followers. |
 
@@ -2283,6 +2413,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | C29 | Followers died on days they had announced. | **unexplained observation** | D21 | Many tellers. No announcement survives in writing from before a death; intent, fasting and illness bear on it. |
 | C30 | Sachchidanand, at Gadhada, described the visit to Dharampur before news of it came. | **uncertain report** | D26; VC part 1 p. 338; HCS 16.28-29 | A dated note is claimed in 1880 and has not been found. What he described did happen (BC 72; LC ch. 25-27), but a messenger and a letter had brought news to the same house. |
 | C31 | It rained at Kalatalav after he had said that it would if he left Tera. | **probable event** | D25; BY talk 58 | First-person, by the monk beside him. He was watching the sky; no date or season is given. |
+| C46 | He foretold the earthquake of 1819, stopped it by a word, or set earthquakes off by striking the ground. | **uncertain report** | D27; GP story 5; HCS 19.26; RJ talk 11; AV talk 41 | Each version is in one line of telling and they exclude each other. The two plainest accounts have none of it. An outsider wrote in January 1820 that men of all sects were claiming to have foretold it. |
 | C32 | The god Indra came in person at Kalatalav and bowed to him. | **contradicted** | D25; PL ch. 36 against BY talk 58 | Added in a copy of an eyewitness account that does not have it. |
 | C33 | Umaiyabai's promise brought rain to Vadodara. | **uncertain report** | D13 | Rain within a week of a monsoon dry spell is about a one-in-two event there (05_analysis/rain). |
 | C34 | Food multiplied at feasts. | **uncertain report** | reports typed food-multiplication | No quantity before and after is recorded by anyone present. |
@@ -2384,7 +2515,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 
 # Part 6. Records from outside the movement
 
-49 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
+52 records. In none of them does the writer say that he saw a wonder; those that mention wonders repeat what others said.
 
 * **EXT001** Anonymous (dateline Dhundooka; probably a British officer there - inference), Memorandum respecting a Sect lately introduced by a person calling himself Swamee Naraen (Bombay Courier, 24 Aug 1822), 1822 (dated 9 Jan 1822). Confirms: In his lifetime (Jan 1822) outsiders had been told that followers entered "Sumadhee" with insensibility to wounds and visions afterwards; about 100,000 followers by native estimate; Muslims and Dhers admitted; mendicants beat his disciples; a visit to Ahmedabad with a reported 50,000 people to consecrate a Nar-Narayan temple Does not confirm: That the writer saw any trance; that insensibility was tested; that the visions were true; who induced the state [link](https://archive.org/details/india.history.resource.2576)
 * **EXT002** Bombay Courier (reprint), Reprint in the Calcutta Journal, vol. V no. 226, 20 Sept 1822, 1822. Confirms: circulation of the memorandum in Calcutta within a month Does not confirm: anything independent 
@@ -2435,8 +2566,11 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 * **EXT047** R. P. Greg, A Catalogue of Meteorites and Fireballs, from A.D. 2 to A.D. 1860 (Report of the British Association for 1860, pp. 48-120), 1860. Confirms: Bright fireballs that divide or are made of several balls, some with trails lasting minutes, were reported in India in these years. For 14 April 1826 a fireball is listed at Glasgow only. Does not confirm: Any light over Jetalpur on 14 April 1826. The Glasgow entry is a same-day coincidence: with about 17 dated days listed for 1826 a chance match on a given day is roughly 1 in 20, and an object over Scotland could not be seen from Gujarat. [link](https://archive.org/details/reportofbritisha61brit)
 * **EXT048** James M. Campbell (ed.), Gazetteer of the Bombay Presidency, vol. VI: Rewa Kantha, Narukot, Cambay and Surat States, 1880. Confirms: The order of chiefs Rupdev, Vijaydev; that Vijaydev died in 1857 and was a debtor from 1831. This agrees with the family dates cited by the editors of the Haricharitramrut Sagar (EXT049). Does not confirm: Any visit by Swaminarayan; the queen Kushalkunvarba, who is not named here. [link](https://archive.org/details/dli.ernet.106192)
 * **EXT049** Family registers and memorials of the ruling house at Dharampur, cited by the modern editors of the Haricharitramrut Sagar, Dates of death of four members of the house, not known. Confirms: That the regent Kushalkunvarba died on Fagan sud 11 of Samvat 1872, Sunday 10 March 1816; her husband Somdev on 7 June 1784, her son Rupdev on 19 March 1807, her grandson Vijaydev on 17 May 1857. All four lunar days were recomputed here and fall on the civil dates given; 1857 agrees with EXT048. Does not confirm: That she foretold her death, or that he appeared at it. The interval is about five weeks after the festival of 3 February 1816, not the fifteen days of the memoir (BY talk 128). [link](https://archive.org/details/000-01_202605)
+* **EXT050** James MacMurdo, Papers relating to the Earthquake which occurred in India in 1819 (Transactions of the Literary Society of Bombay, vol. III; Bombay reprint of 1877), No. 1, 1820. Confirms: That the great shock came ten to fifteen minutes before seven in the evening of 16 June 1819 in Kutch and about seven at Ahmedabad, lasted some two minutes, was followed the same evening by three slighter shocks before eleven and by others until 23 November; that the monsoon after it was the most severe in living memory; that slight shocks had been felt "of late years in Guzerat"; that within seven months people of all sects claimed to have foretold it. Kathiawar as a whole suffered little; Porbandar, Morbi and Amran are named as exceptions. Does not confirm: Anything about Swaminarayan, who is not mentioned. It does not say who the claimed prophets were. [link](https://archive.org/details/s6id13658340)
+* **EXT051** R. Ballantyne (Jodia), Captain Elwood (Porbandar), G. A. Stuart (camp in Kathiawar) and assistant surgeon James McAdam (Anjar), Letters and a medical report in the same Papers relating to the Earthquake of 1819, 1819. Confirms: The hour (a quarter to seven at Porbandar), severe damage at Jodia, Porbandar, Morbi, Amran and Navanagar, deaths at Mangrol, and that the shock was felt over the whole peninsula in which Gadhada lies. Does not confirm: Any warning. Gadhada, Loya and Swaminarayan are not named. [link](https://archive.org/details/s6id13658340)
+* **EXT052** Thomas Oldham, A Catalogue of Indian Earthquakes from the earliest time to the end of A.D. 1869 (Memoirs of the Geological Survey of India, vol. XIX, part 3), before 1878. Confirms: Date and extent of the shock of 16 June 1819; spires of the great mosque at Ahmedabad thrown down. A slight shock at Ahmedabad, Kaira and Daman on 13 August 1821. Does not confirm: Any shock at Ahmedabad between 1800 and 1818. The list depends on printed notices, so small ones may be missing. [link](https://archive.org/details/oldham-1883-xix-pt-3-memoirsofgeolog-191883geol)
 
-**Searches that found nothing (25).** The kind of silence is given, because an unread archive is not the same as an empty one.
+**Searches that found nothing (26).** The kind of silence is given, because an unread archive is not the same as an empty one.
 
 * **EXTN01** John Kaye, Life and Correspondence of Sir John Malcolm, vol. II (1856). informative_absence. lifecorresponden02kaye Read the passage on the 1829-30 Gujarat, Kathiawar and Cutch tour (c. pp. 541-545) and regex search of the volume: no mention of Swaminarayan or Rajkot.
 * **EXTN02** Sir John Malcolm, The Government of India (1833), including his minutes on Kathiawar. informative_absence. governmentindia00malcgoog Regex search of the full OCR text: no mention of Swaminarayan. Confirms Malcolm was in Kathiawar and conferred with the acting political agent, Mr Blane.
@@ -2463,6 +2597,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 * **EXTN23** Chabuk (Bombay Gujarati newspaper), 1843, said to have printed the Dinanath Bhatt conversation. missing_series. archive.org No digitised issues found.
 * **EXTN24** Mirat-i-Ahmadi. not_applicable. archive.org Ends in 1761, twenty years before his birth.
 * **EXTN25** HathiTrust and Google Books page views. inaccessible_archive. hathitrust.org; books.google.com Blocked (HTTP 403/429); not bypassed.
+* **EXTN26** A prediction by Swaminarayan in the papers of 1819-20 on the earthquake. searched_and_absent. Papers relating to the Earthquake which occurred in India in 1819, all pages (reprint pp. 97-124) No mention of him, of Gadhada or of any named prophet. The pages were read through in the machine text; words also searched: Swam, Sahaj, Narrain, Narayan, Sadho, prophe, foretold, predict.
 
 # Part 7. The same six conditions applied to other figures
 
@@ -2537,7 +2672,7 @@ Status words are those of the protocol, section 7. "Established fact" can be a f
 | MJ | [Monji Bhagat's talks](https://archive.org/details/02_20260822_20260822_1134) | Monji Bhagat (lay attendant) | yes | by order of Acharya Viharilalji (held office about 1879-1899) | colophon; dates of office from general knowledge | modern printed edition |
 | NG | [Nirgundas Swami's talks](https://archive.org/details/02_20260822_20260822_1134) | talks of Nirgundas Swami (second generation) | uncertain | VS 1941 (1885) | colophon | modern printed edition |
 | PL | [Purushottam Lila](https://archive.org/details/02_20260822_20260822_1134) | Achyutdas Swami (second generation) | no | second half of the 19th century | author's life | modern printed edition |
-| KL | [Kutch Lila (another printing of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) | Achyutdas Swami (second generation) | no | second half of the 19th century | author's life; its own preface | modern printed edition |
+| KL | [Kutch Lila (another edition of the Purushottam Lila)](https://archive.org/details/02_20260822_20260822_1134) | Achyutdas Swami (second generation) | no | second half of the 19th century | author's life; its own preface | modern printed edition |
 | RJ | [Lilacharitra talks](https://archive.org/details/000-01_202605) | Ramji Sheth of Memka (lay disciple) | yes (saw him four times as a youth) | dictated in old age, one passage VS 1945 or later | internal reference | modern printed edition from one manuscript copy |
 | AK | [Aksharanand Swami's talks](https://archive.org/details/02_20260822_20260822_1134) | Aksharanand Brahmachari (second generation) | no | author VS 1901-1988 (1844-1931) | author's life | modern printed edition |
 | VD | [Vidhatranand's tracts](https://archive.org/details/02_20260822_20260822_1134) | Vidhatranand Swami (monk disciple) | yes | undated; tells the death in 1830; its author died, by the modern life sketch, in Samvat 1907 (1850-51) | content and life sketch | modern printed edition |
@@ -2639,14 +2774,13 @@ Not proved. For the SJ, or its draft, being older: SJ chapters are reported by a
 
 One of the two authors had the other's text, or both had a common draft. Where the texts part, one of them changed it. At both pairs of towns the point of parting is the doubling itself. The evidence for simultaneous presence is therefore one author's addition to, or the other's removal from, a shared text, and not the agreement of two monks.
 
-# Part 9. What is still unread (19 bodies of material)
+# Part 9. What is still unread (18 bodies of material)
 
 KW means searched by keyword only; CAT means known from a catalogue only.
 
 | No. | Material | Access from here | Size | Read so far | Why it matters | Chance of changing the findings |
 |---|---|---|---|---|---|---|
 | UN01 | Purushottam Lila (Achyutdas) | downloaded, decoded | 802 pp. | KW | second generation; copies Bhayatmanand's memoir with additions, so it shows how stories change | medium |
-| UN02 | Kutch Lila | downloaded; damaged text layer | 127 pp. that do not match UN01 (of 619) | KW | another printing of UN01 | low |
 | UN03 | Aksharanand Swamini Vato | downloaded, decoded | 1,034 pp. | KW | speaker born 1844; second generation | medium |
 | UN06 | Harililamrut (verse, Viharilalji) | downloaded web text | 332 vishram | KW and priority chapters | 1884-94; late but influential | low |
 | UN09 | Muktanand: Uddhavgita, Satigita, songs, and works not in the web edition | Uddhavgita and Satigita as web text; page images of one printed volume, text layer unusable | 245 stanzas and songs in the first two; perhaps 16-29 further works | Uddhavgita, Satigita: KW (28 Dec 2026: no trance, test, doubt or proof found); others NONE | a statement about his conversion could stand in a song or letter | medium |
@@ -2659,7 +2793,7 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | UN17 | Uttar Gujaratni Lila | downloaded | 680 pp. | KW | undated compilation | low |
 | UN18 | Brahmasamhita | downloaded OCR | unknown | KW | devotional poem | low |
 | UN19 | Haricharitramrita (Krishnananda), B.J. acc. 908; Sahajananda Svami Katha, B.J. acc. 1080 | catalogue entries only | 2 manuscripts | CAT | unedited, unprinted as far as found; not mentioned by any printed work read | high |
-| UN20 | Letters, drafts (khardas) and autograph notes at Dholera, Gadhada, Vadtal, Ahmedabad | physical access only | unknown | CAT | could hold dated notes made before an outcome | high |
+| UN20 | Letters, drafts (khardas) and autograph notes at Bhuj, Dholera, Gadhada, Vadtal, Ahmedabad | physical access only | unknown | CAT; 15 letters at Bhuj are described in a printed inventory (M091-M105) | could hold dated notes made before an outcome | high |
 | UN21 | Kirtans of Premanand, Muktanand, Brahmanand, Nishkulanand and others | several collections online | several thousand poems | PM volume read; rest NONE | devotional verse; few events expected | low |
 | UN22 | Sanskrit of the Satsangijivan, continuous reading | text online; full open data set | 328 adhyay | read at recorded passages only | the English could soften or strengthen a claim | medium |
 | UN23 | Printed Harililakalpataru, Sanskrit verse | page images; Sanskrit not decoded | 2,182 pp. | NONE for the Sanskrit | the Gujarati rendering could differ | low |
@@ -2674,23 +2808,24 @@ KW means searched by keyword only; CAT means known from a catalogue only.
 | 3 | Satsangijivan manuscript reported as 1829, book 2 chapters 5, 9, 44-47 and book 5 chapters 66-70 | Akshar Bhuvan, Vadtal | The text says it was finished after June 1830. A copy dated 1829 would show which chapters existed before the death, and whether the tested mass trance was among them. | not online |
 | 4 | Shukanand's handwritten draft of the last days and any draft of Monji's talks | Sant Library, Vadtal | These two texts tell of a pulse that stopped and started days before the death. They may share one origin. The drafts would show the first wording, the hand and any date. | not online |
 | 5 | Letters of 1829-30 from Gadhada or Vadtal that describe the last illness, and letters on trance from the years about 1802-1812 | Temple and family collections | Letters are written before a story settles. One reported letter dated 1800 survives, so others may. | not online |
-| 6 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | The only two reports found that say a note was made before the news came (D26). If either exists on paper of the time it can be compared with independent accounts of the same days. | not online |
-| 7 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | Would settle whether and how Malcolm met him, what was said and what state of health he was in. An official might also record a reputation for trance. | catalogue only |
-| 8 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | May carry a death notice or an account of the Rajkot meeting. | not in the digitised set |
-| 9 | The original memorandum behind the Bombay Courier article of 24 August 1822, dated Dhandhuka 9 January 1822 | Maharashtra State Archives; British Library | It is the one outside record from his lifetime that mentions trance and insensibility. The author, and whether he saw a trance, are not known. The date conflicts with the usual date of the Ahmedabad consecration. | printed text only |
-| 10 | Vachanamrut copy reported as 1832 (Dharmaj), Gadhada I-25 and Jetalpur 5 | Nathji Mandal, Anand | Would show the first wording of the Ladkibai trance and of the light at Jetalpur. | not online |
-| 11 | Baroda state records in Marathi and Gujarati, about 1802-1830: Vitthalrao Devaji, the Ahmedabad governors, tribute expeditions, the Vadodara invitation | Gujarat State Archives, Vadodara and Gandhinagar; Maharashtra State Archives, Pune | Expected home of orders on the expulsion from Ahmedabad, the Jetalpur sacrifice, the Memka raid and the hosting by Sayajirao. | site only; no search tool reached |
-| 12 | Family, land and court records for Shobharam Shastri (Vadodara), Ardeshar Kotwal (Surat), Jivram (sea trade), and the village of the ordeal by hot iron | Gujarat State Archives; families; Surat municipal and court records | Would test whether the persons, illnesses, voyages and suits existed as told. | not online |
-| 13 | Manuscript of the original Braj text of Haricharitramrut Sagar for the passages marked by the editors as additions | Akshar Bhuvan, Vadtal; Akshardham, Gandhinagar | The edition read here is a modern Gujarati version with insertions in brackets. | not online |
-| 14 | Manuscript of the talks of Ramji Sheth of Memka (Muli copy) and any date for the deaths of Panbai and Santokbai | Muli; private holder named in the edition | The death of Panbai is among the best told foreknowledge cases and has no date. | not online |
-| 15 | Two catalogued lives not found in print: Haricharitamrita by Krishnananda and the anonymous Sahajananda Svami Katha | B.J. Institute of Learning and Research, Ahmedabad | Works from outside the usual list might preserve an independent route. | catalogue entry only |
-| 16 | Dated Shikshapatri copies of Samvat 1882 and 1886 | B.J. Institute; Gujarat Vidya Sabha collection | Bears on dates and handwriting, not on wonders. | catalogue entry only |
-| 17 | Oriental Christian Spectator 1831-35 and 1839-49, Dnyanodaya vol. VIII (1849), Chabuk (1843) | Mission and university libraries | Hostile writers were the most likely to print failures and exposures. | volumes not found online |
-| 18 | Tracts and letters by Jain, Shaiva, Muslim and Pushtimarg opponents before 1880 | Jain bhandars at Limbdi, Koba and Patan; private libraries | Opponents are named in many stories and none of their own accounts has been found. | not indexed |
-| 19 | Catalogue of Gujarati manuscripts by Vora (1987) and the National Mission for Manuscripts database | B.J. Institute; National Mission for Manuscripts | Would list more copies of known works. | site unreachable or print only |
-| 20 | High resolution images, ink and paper report and chain of custody for the letter of 1800 | BAPS Akshardham, Gandhinagar | The earliest dated paper connected with him. It shows a young ascetic asking for guidance. | one image online |
-| 21 | Holdings behind the closed doors of Raghuvir Vadi, and temple archives of other branches that publish no list | Vadtal and others | Contents unknown, so the effect cannot be judged. | no list |
-| 22 | Photographs and transcription of the memorial of queen Kushalkunvarba and of the family registers at Dharampur | Ruling family of Dharampur, Valsad district; memorial by the river in the town | Dates the death of a follower of whom a foretold death is told. It would be the first outside date for such a story. | not online |
+| 6 | Images of the fifteen original letters, among them one from Muktanand and other monks to Swaminarayan and two documents of Raja Vajesinh of Bhavnagar | Shri Swaminarayan Mandir, Bhuj (Akshar Bhavan) | The only group of original letters found that is described one by one. Letters to and from him show what was spoken of at the time, and whether any wonder was. The inventory mentions books, sites, money and visits and no wonder. | not online |
+| 7 | The written note, 'with weekday and date', of what Sachchidanand told at Gadhada in early 1816; and the note of Vasudev Brahmachari's dream of the death of Motiram, father of Gopalanand | Temple libraries at Gadhada, Vadtal and Ahmedabad; family of Dada Khachar | The only two reports found that say a note was made before the news came (D26). If either exists on paper of the time it can be compared with independent accounts of the same days. | not online |
+| 8 | Papers of the Political Agent in Kathiawar and the Rajkot Agency, 1820-1830, and the tour papers of Governor Malcolm, February-March 1830 | British Library, India Office Records; Maharashtra State Archives | Would settle whether and how Malcolm met him, what was said and what state of health he was in. An official might also record a reputation for trance. | catalogue only |
+| 9 | Bombay Courier for 1830 and Bombay Gazette for January-April 1830 | British Library; other newspaper libraries | May carry a death notice or an account of the Rajkot meeting. | not in the digitised set |
+| 10 | The original memorandum behind the Bombay Courier article of 24 August 1822, dated Dhandhuka 9 January 1822 | Maharashtra State Archives; British Library | It is the one outside record from his lifetime that mentions trance and insensibility. The author, and whether he saw a trance, are not known. The date conflicts with the usual date of the Ahmedabad consecration. | printed text only |
+| 11 | Vachanamrut copy reported as 1832 (Dharmaj), Gadhada I-25 and Jetalpur 5 | Nathji Mandal, Anand | Would show the first wording of the Ladkibai trance and of the light at Jetalpur. | not online |
+| 12 | Baroda state records in Marathi and Gujarati, about 1802-1830: Vitthalrao Devaji, the Ahmedabad governors, tribute expeditions, the Vadodara invitation | Gujarat State Archives, Vadodara and Gandhinagar; Maharashtra State Archives, Pune | Expected home of orders on the expulsion from Ahmedabad, the Jetalpur sacrifice, the Memka raid and the hosting by Sayajirao. | site only; no search tool reached |
+| 13 | Family, land and court records for Shobharam Shastri (Vadodara), Ardeshar Kotwal (Surat), Jivram (sea trade), and the village of the ordeal by hot iron | Gujarat State Archives; families; Surat municipal and court records | Would test whether the persons, illnesses, voyages and suits existed as told. | not online |
+| 14 | Manuscript of the original Braj text of Haricharitramrut Sagar for the passages marked by the editors as additions | Akshar Bhuvan, Vadtal; Akshardham, Gandhinagar | The edition read here is a modern Gujarati version with insertions in brackets. | not online |
+| 15 | Manuscript of the talks of Ramji Sheth of Memka (Muli copy) and any date for the deaths of Panbai and Santokbai | Muli; private holder named in the edition | The death of Panbai is among the best told foreknowledge cases and has no date. | not online |
+| 16 | Two catalogued lives not found in print: Haricharitamrita by Krishnananda and the anonymous Sahajananda Svami Katha | B.J. Institute of Learning and Research, Ahmedabad | Works from outside the usual list might preserve an independent route. | catalogue entry only |
+| 17 | Dated Shikshapatri copies of Samvat 1882 and 1886 | B.J. Institute; Gujarat Vidya Sabha collection | Bears on dates and handwriting, not on wonders. | catalogue entry only |
+| 18 | Oriental Christian Spectator 1831-35 and 1839-49, Dnyanodaya vol. VIII (1849), Chabuk (1843) | Mission and university libraries | Hostile writers were the most likely to print failures and exposures. | volumes not found online |
+| 19 | Tracts and letters by Jain, Shaiva, Muslim and Pushtimarg opponents before 1880 | Jain bhandars at Limbdi, Koba and Patan; private libraries | Opponents are named in many stories and none of their own accounts has been found. | not indexed |
+| 20 | Catalogue of Gujarati manuscripts by Vora (1987) and the National Mission for Manuscripts database | B.J. Institute; National Mission for Manuscripts | Would list more copies of known works. | site unreachable or print only |
+| 21 | High resolution images, ink and paper report and chain of custody for the letter of 1800 | BAPS Akshardham, Gandhinagar | The earliest dated paper connected with him. It shows a young ascetic asking for guidance. | one image online |
+| 22 | Holdings behind the closed doors of Raghuvir Vadi, and temple archives of other branches that publish no list | Vadtal and others | Contents unknown, so the effect cannot be judged. | no list |
+| 23 | Photographs and transcription of the memorial of queen Kushalkunvarba and of the family registers at Dharampur | Ruling family of Dharampur, Valsad district; memorial by the river in the town | Dates the death of a follower of whom a foretold death is told. It would be the first outside date for such a story. | not online |
 
 # Part 10. Errors found in this work, and what was done
 

@@ -1,0 +1,111 @@
+id: D27
+slug: earthquake-of-1819
+title: "The earthquake of 16 June 1819: felt, foretold, stilled or caused?"
+priority: "Expansion beyond §7: a real, precisely dated physical event that outsiders recorded within days and that many followers' books tell"
+occasion_status: established fact (the earthquake); probable event (he was at Gadhada and felt it)
+anomaly_status: uncertain report
+summary: |
+  On the evening of Wednesday 16 June 1819, a little before seven, one of the great earthquakes of India struck Kutch. It is on record from letters written the next morning at Porbandar and Jodia. Thirteen passages in eleven of the followers' books that were read tell of the earth shaking in his time. They fall into four groups:
+
+  1. **He felt it like everyone else.** The earth moves, a Kathi chief takes him by the hand and leads him off the veranda, all chant, it stops (Bhumanand). He uses it as an example in a talk (the memoirist Bhayatmanand). It ruins a village in Kutch (Achyutdas).
+  2. **He told it to stop.** (Haricharitramrut Sagar.)
+  3. **He announced it the same day.** (Gadhpur Lila.)
+  4. **He caused it by striking the ground.** At Loya (two books) and in the court at Ahmedabad (four books).
+
+  Having known him does not by itself settle which version is right: monks who had known him stand behind groups 1, 2 and 4. But the oldest datable account, the memoir written before 1858, is in group 1. It also tells the visit to the Ahmedabad court, with the same quarrel and the same retort as the later books, and with no earthquake at all. The foretelling is found in one book of unknown date, and that scene has a mourner in it who, by the same book, had died more than five years before.
+
+  An outsider in Kutch noted seven months after the event that men "from all classes, castes, and sects" were already saying that they had foretold it. That is the best evidence in this whole file of how such claims arise, and how fast.
+claim: "He said on the same day that the earth would shake that night. He ordered the quaking earth to be still and it obeyed. In other tellings he set it off by striking the ground with his hands."
+principle: "Foretelling an earthquake to the day would be beyond any present knowledge; no method of short-term prediction is known. Starting or stopping one by word or by hand would break the conservation of energy as well as everything known of the causes of earthquakes."
+attestations:
+- {ref: Q1, work: BH, loc: "lila of Samvat 1876", page: "PDF p. 242", prox: P4, basis: attrib, says: "'Once Maharaj sat on the veranda at Gadhada, holding an assembly. At that time the earth moved. Then Somla Khachar took his hand and brought him down from the veranda.' He and all the monks chant. 'When the earth had finished moving he sat on the bed again.' Then comes Diwali. The author was not there: he joined him later, at Jetalpur, on the same page.", q: ["તે સમે પૃથ્વી હલી, ત્યારે સોમલા ખાચરે શ્રીજીનો હાથ ઝાલીને ઓસરીથી હેઠે ઉતાર્યા"], tr: ["At that time the earth moved. Then Somla Khachar took Shriji's hand and brought him down from the veranda."]}
+- {ref: Q2, work: BY, loc: "talk 34", page: "scan p. 70", prox: P4, basis: unknown, says: "In the middle of a talk on concentration 'the earth moved'. He said: 'Look, how long did it take the earth to move? In the same way it takes no time for the aim to be reached; but where are such vessels?' No date. The author does not say that he was there.", q: ["એમ વાત કરે છે, ત્યાં પૃથ્વી હાલી", "જુઓને પૃથ્વી હાલતા કેટલી વાર લાગી"], tr: ["While he was talking, the earth moved.", "Look, how long did it take for the earth to move?"]}
+- {ref: Q3, work: PL, loc: "ch. 89", page: "p. 689 (same story in the Kutch Lila, p. 491)", prox: P6, basis: unknown, says: "Ratna, a mason driven out of Baladiya in Kutch for his faith, is told at Gadhada: go back if the owner of the village comes to fetch you. A few months later the earth moved and the houses of Baladiya fell. The village had no other mason, and the owner came with a cart to fetch him. Nothing is said of an earthquake having been foretold.", q: ["થોડાક મહિના પછી પૃથ્વી હાલી, તેથી ગામ બળદિયામાં ઘર સર્વે પડી ગયાં"], tr: ["A few months later the earth moved, and so all the houses in the village of Baladiya fell."]}
+- {ref: Q4, work: HCS, loc: "19.26.9–22", page: "vol. 8, PDF pp. 142–144", prox: P4, basis: attrib, says: "Ashadh sud 9, dusk, the lamp just lit. He says: 'Oh, an earthquake!' He goes out into the yard and repeats the name of Narayan; the followers crowd round him; everything sways. It lasts one ghadi, rests one ghadi and begins again. The people think their death has come. He tells the earth: 'now be still for the good of the devotees', and at once it is still. He says so heavy an earthquake had never been heard of.", q: ["હવે તું હરિભક્તોનાં હિતને માટે સ્થિર થઈ જા", "ત્યારે ભૂમિ તરત સ્થિર થઈ ગઈ"], tr: ["Now be still, for the good of the devotees.", "Then the earth at once became still."]}
+- {ref: Q5, work: GP, loc: "story 5", page: "PDF pp. 143–146", prox: P4, basis: attrib, says: "Dada Khachar is gravely ill at Gadhada; the kinsmen say he will die. He sits up, draws a sword and says: the earth will quake tonight, and with this sword I shall bring down forts and towers and destroy the sinners. Dada Khachar loses consciousness and is shown the heavens. 'That same night the earth quaked, and so thousands of forts and towers fell and thousands of demons perished.' His father Ebhal is present, grieving.", q: ["આજ રાત્રીએ પૃથ્વી કંપશે", "તે જ રાત્રે પૃથ્વી કંપી તેથી હજારો ગઢ તથા કોઠા પડી ગયા"], tr: ["Tonight the earth will quake.", "That same night the earth quaked, and so thousands of forts and towers fell."]}
+- {ref: Q6, work: RJ, loc: "talk 11", page: "PDF p. 58", prox: P4, basis: unknown, says: "Loya, on the river bank, evening. Two monks come who have been beaten with thorn switches. Tears come to his eyes; he strikes the earth with both hands, 'and by that the earth shook so that houses fell in most of the country, and the rumbling went on for a long time'.", q: ["પૃથ્વી એવી ધ્રૂજી જે ઘણાખરા મલકમાં ઘર પડી ગયાં"], tr: ["The earth shook so that houses fell in most of the country."]}
+- {ref: Q7, work: NG, loc: "talk 452", page: "PDF p. 401", prox: P4, basis: attrib, says: "The same story, somewhat smaller: 'the houses of some people fell'.", q: ["પોતાના બે હાથ પૃથ્વી પર પટક્યા. તેણે કરીને પૃથ્વી થરથર કંપી"], tr: ["He struck the earth with his two hands. By that the earth trembled."]}
+- {ref: Q8, work: BY, loc: "talk 38", page: "scan pp. 72–73", prox: P4, basis: none, says: "The visit to the Peshwa's officer in the Bhadra citadel at Ahmedabad, with the cushion laid over an oil tank. The Brahmins insult him. He says to the officer: 'I am a monk and it is nothing to me, but there is a God; he will not bear it', and walks out. **No earthquake.**", q: ["ભગવાન છે, તે નહીં ખમે"], tr: ["There is a God; he will not bear it."]}
+- {ref: Q9, work: AV, loc: "talk 41", page: "PDF pp. 123, 167", prox: P4, basis: attrib, says: "The same visit and the same retort: 'there is some God; he will not be able to bear it'. Then he strikes the ground with his right hand; the earth quakes, tanks break and a niche falls in the middle of the court.", q: ["કોઈક ભગવાન છે, તે નહિ ખમી શકે", "તેણે કરીને પૃથ્વી કંપી તે કેટલાક ટાંકા તૂટ્યા"], tr: ["There is some God; he will not be able to bear it.", "By that the earth quaked, and some tanks broke."]}
+- {ref: Q10, work: LC, loc: "ch. 1", page: "PDF pp. 77–78", prox: P4, basis: attrib, says: "The same visit. He strikes the ground gently with both hands; it trembles 'for four or five ghatis', about an hour and a half to two hours. The court cries 'throw him out, what a great sorcerer!'", q: ["તેણે કરીને પૃથ્વી ધ્રૂજવા લાગી. તે ચાર-પાંચ ઘટી સુધી કંપતી રહી"], tr: ["By that the earth began to tremble. It went on trembling for four or five ghatis."]}
+- {ref: Q11, work: VC, loc: "ch. 22", page: "vol. 1, PDF p. 273", prox: P4, basis: attrib, says: "The same visit. The ruler orders him out of the city; a monk's eyes flash; he takes the monk's hand and says that in this descent he has taken on a gentle nature; the earth trembles. Four pages earlier (p. 269) it also trembles when he warns the Jadejas against killing their daughters.", q: ["ત્યારે પૃથ્વી થરથર કંપી"], tr: ["Then the earth trembled."]}
+- {ref: Q12, work: GL, loc: "lila 97", page: "PDF pp. 257–259", prox: P4, basis: unknown, says: "The same visit. The earth trembles as he stops a monk from uttering a curse.", q: ["તે વખતે પૃથ્વી ધણેણી"], tr: ["At that time the earth shook."]}
+- {ref: Q13, work: HCS, loc: "14.68.21–25", page: "vol. 5, PDF p. 859", prox: P4, basis: attrib, says: "The same visit, but the shock comes at midnight, hours after the audience, while the officer is in bed. 'At that time Shri Hari held the earth steady.' A follower says that the city would have been destroyed. Next day the officer sends a gilded carriage.", q: ["પણ તે સમયે શ્રીહરિએ ભૂમિને સ્થિર રાખી"], tr: ["But at that time Shri Hari held the earth steady."]}
+- {ref: Q14, work: EXT, loc: "EXT050", page: "pp. 97–114 of the reprint; pp. 103 and 114 checked on the page image", unchecked: "outside text, read on the page image", prox: P1, basis: external, says: "Captain James MacMurdo, resident in Kutch, who sat outside a house at Anjar when it struck, writing on 27 January 1820.", q: ["Prophets sprung up from all classes, castes, and sects: some asserted that they had foretold the calamity which had occurred"], tr: [""]}
+- {ref: Q15, work: EXT, loc: "EXT051", page: "pp. 115–124 of the reprint", unchecked: "outside text, read in the machine text of the scan", prox: P1, basis: external, says: "Letters written the day after by officers at Jodia, Porbandar and in a camp in Kathiawar, and a surgeon's report. 'The earthquake appears to have been felt all over Kattiwar.'", q: ["The earthquake appears to have been felt all over Kattiwar, and as far east as Kaira and Baroda"], tr: [""]}
+edges:
+- {from: Q6, to: Q7, state: PD, why: "Same scene, order and gesture; which came first is not known. Q6 was dictated about 1888 or later, Q7 set down in 1885."}
+- {from: Q8, to: Q9, state: PD, why: "Same trap, same challenge about a sacrifice, and the same odd retort (a God who will not bear it). Q9 is the later and has the blow and the quake after the retort."}
+- {from: Q9, to: Q10, state: U, why: "Same blow on the ground; no shared wording found."}
+- {from: Q10, to: Q11, state: U, why: ""}
+- {from: Q11, to: Q12, state: U, why: "In both the quake comes when a monk's anger is restrained."}
+- {from: Q12, to: Q13, state: U, why: "Q13 has the visit without a quake in court and puts a shock at midnight."}
+- {from: Q1, to: Q4, state: U, why: "Same place and the chant in the open; the led-out man of Q1 is the commander of Q4."}
+- {from: Q14, to: Q4, state: I, why: "Different languages, camps and purposes."}
+variants: |
+  **The same event in the followers' books**
+
+  | | foretold | caused by him | stopped by him | what he does |
+  |---|---|---|---|---|
+  | Bhumanand (Q1) | no | no | no | is led off the veranda by the hand, chants |
+  | Memoirist (Q2) | no | no | no | uses it as an example |
+  | Achyutdas (Q3) | no | no | no | not present |
+  | Haricharitramrut Sagar (Q4) | no; "oh, an earthquake!" | no | yes, the second shock | goes outside, chants, commands |
+  | Gadhpur Lila (Q5) | yes, the same day | yes, by the sword | no | draws a sword at a sickbed |
+  | Ramji, Nirgundas (Q6, Q7) | no | yes, by his hands | no | strikes the ground at Loya |
+
+  **The audience at Ahmedabad**
+
+  | | the retort "a God will not bear it" | blow on the ground | when the earth shakes |
+  |---|---|---|---|
+  | Memoirist, before 1858 (Q8) | yes | no | it does not |
+  | Haricharitramrut Sagar, 1858–c. 1870 (Q13) | – | no | at midnight, hours later |
+  | Prasadanand, 1880 (Q11) | – | no | in court |
+  | Adbhutanand, c. 1877–83 (Q9) | yes | yes | in court; tanks break |
+  | Lakshmiram, from 1826 on, finish uncertain (Q10) | – | yes | in court, for well over an hour |
+
+  The dates of writing do not make a clean ladder, because Lakshmiram's book was begun early and finished at an unknown date. What can be said is that the one memoir by a monk of the time has the words and not the quake.
+setting: |
+  **Date.** 16 June 1819 was a Wednesday; computed for this file, the lunar day at sunrise was the ninth of the dark half, in Gujarat *Jeth vad 9*. The Haricharitramrut Sagar says *Ashadh sud 9*, which is 2 July, sixteen days later. The modern editors date the passage to 16 June without remarking on the difference. In the northern calendar, where a month begins with its dark half, 16 June was *Ashadh* vad 9, so that a single word would be wrong. But the author's own closing notes in the same work (Vaishakh vad 5, Thursday, in 1860; Shravan vad 8, Saturday, in 1863) fit only the Gujarat calendar, so this way out is weak. More likely he was half a month out, writing some forty years later. The Braj original was not seen. Taken as it stands, the date falls among the aftershocks, of which one felt by people standing came on 4 July at three in the morning.
+
+  **Hour.** Dusk, "when the lamp was lit". Kutch felt it ten to fifteen minutes before seven, Ahmedabad about seven. Sunset at Gadhada that day was about a quarter to seven by local time. The hour fits very well.
+
+  **What followed.** The same book goes on to a monsoon of extraordinary rain. MacMurdo writes: "The memory of any person living can furnish no example of so severe a season." An epidemic, the earthquake and the rains stand in the right order.
+
+  **Length.** The Sagar makes each shock last one ghadi, 24 minutes. Those who were in it said two to four minutes, and MacMurdo thought two.
+
+  **Loya and "most of the country".** MacMurdo knew of no tradition of an earlier earthquake of any violence in Kutch. If houses fell over a wide area, it was this one. He also says that Kathiawar as a whole suffered little; Porbandar, Morbi and Amran were the exceptions. And the Sagar and Bhumanand have him at Gadhada, not Loya, when a great shock came.
+
+  **Ahmedabad.** The audience took place under the Peshwa's officer, thus before 1818 and years before the great earthquake. MacMurdo mentions "the slight shocks felt of late years in Guzerat". So a light shock on some night of those years is quite possible; a shock that broke tanks is not on record.
+people:
+- {name: "Somla Khachar", role: "led him off the veranda (Q1)", affiliation: "Kathi chief, follower", sceptical: no, own: "none found"}
+- {name: "Dada Khachar (Uttamraja)", role: "is said to have told the assembly next morning (Q5)", affiliation: "host at Gadhada", sceptical: no, own: "none found"}
+- {name: "Ebhal Khachar (Abhayraja)", role: "grieves at the sickbed in Q5", affiliation: "father of Dada Khachar", own: "none; his death is dated 13 November 1813 by the editors of the same book (PDF pp. 229–230)"}
+- {name: "Jiva Khachar and Mulu Khachar", role: "hear the threat in Q5", affiliation: "kinsmen, hostile", sceptical: yes, own: "none found"}
+- {name: "Captain James MacMurdo", role: "wrote the main outside account", affiliation: "East India Company officer in Kutch, no connection with the fellowship", sceptical: unknown, own: "yes (EXT050)"}
+- {name: "The Peshwa's officer at Ahmedabad", role: "received him in the Bhadra", affiliation: "outsider, hostile", sceptical: yes, own: "none found"}
+dependence_note: "For the earthquake itself there are many independent witnesses, none of whom mentions him. For the prediction there is one book. For the command there is one book. For the blow at Loya there is one story in two books. For the quake in the Ahmedabad court there are four tellings of unknown relation, against one older memoir without it."
+traces:
+- {expect: "A great earthquake in Gujarat in his time", where: "letters and reports of officers; catalogues", type: found, found: "EXT050–EXT052: day, hour, length, extent and damage."}
+- {expect: "Talk, in 1819, of a holy man in Kathiawar who foretold it", where: "MacMurdo's paper, which has two pages on prophecies then current", type: searched and absent, found: "He names no one. He gives a letter from Benares foretelling the end of the world on 24 September 1819, a paper from Mecca, and unnamed prophets of all sects. His silence proves little, but the passage shows that the claim to have foretold it was common property by January 1820."}
+- {expect: "Shocks at Ahmedabad before 1818", where: "Oldham's catalogue; MacMurdo", type: searched and absent, found: "Oldham lists none at Ahmedabad between 1800 and 1818. MacMurdo's footnote mentions slight shocks in Gujarat 'of late years', without dates."}
+- {expect: "A letter from Gadhada to other places in June 1819", where: "letters of the fellowship", type: inaccessible archive, found: "None is printed in what was read."}
+- {expect: "Damage at Baladiya, Kutch", where: "Kutch Agency papers", type: unindexed series, found: "Not named in the printed papers. The surgeon's report says that even the smallest villages were levelled."}
+alternatives:
+- {name: "He felt it like everyone else, and the rest was added", predicts: "The plainest accounts come from those nearest to him; control or foreknowledge appears in later or more devotional tellings, in ways that contradict each other", supports: "Q1 and Q2 are plain. The four wonder versions disagree on place, on what he did and on whether he was surprised. Q8 has the Ahmedabad scene without a quake", against: "The Gadhpur Lila cannot be dated, so it is not shown to be later than Bhumanand", left: "", standing: positively supported}
+- {name: "He did say something about ruin beforehand", predicts: "A general threat against sinners, sharpened after the event", supports: "Talk of coming judgement was common; the Sagar has him explain earthquakes as the earth's answer to sin", against: "", left: "What he said, and when", standing: plausible}
+- {name: "The shock stopped by itself", predicts: "Every shock ends within minutes, whatever is said", supports: "Main shock about two minutes; none of the later ones above fifty seconds; MacMurdo felt three more before eleven the same night, and small ones went on for months", against: "", left: "", standing: positively supported}
+- {name: "He foretold it", predicts: "Someone wrote the prediction down before dusk on 16 June, or at least more than one book knows of it", supports: "Q5, with date, act and named hearers", against: "Only one book has it. A man long dead stands in the scene. In the Sagar he exclaims in surprise. Neither Bhumanand nor the memoirist knows of it", left: "", standing: asserted}
+- {name: "He caused or stopped it", predicts: "Shocks that begin and end at his act, in front of outsiders who say so", supports: "Q4, Q6, Q7, Q9–Q13", against: "The greatest changes were at Sindri in the Rann, some 330 kilometres from Gadhada, and the shock was felt from Nepal to Pondicherry. In Q1 he is led to safety by the hand", left: "", standing: asserted}
+affirmative: "The earthquake is real, and the followers' memory of it is good: the right hour, the right order of events, the right scale. One book says that he announced it before several named men, two of them hostile, and that a well-known landholder told the whole assembly next morning. Another says that when it began again and people gave themselves up for lost he told it to stop, and it stopped. That the older writers are silent may mean only that they were elsewhere, as Bhumanand was."
+sceptical: "Here is one public event with a fixed date, and the followers' books give it four stories that cannot all be true. The two plainest come from monks who knew him: he is helped off a veranda, he makes a remark. The prediction is in one book, in a scene with a dead man in it, joined to a tour of the heavens and an image delivered by a craftsman who vanishes. Every earthquake stops. And we happen to have a neutral observer who watched people of every sect claim, within months, to have foretold this very one."
+gates:
+  1: [pass, "The earthquake is certain. That he was at Gadhada and felt it is probable."]
+  2: [fail, "The critical thing is not the shock but a warning before it, or a command to which it answered. No writer says that he heard either."]
+  3: [fail, "Named hearers of the warning (Dada, Jiva and Mulu Khachar) left nothing."]
+  4: [fail, "No prediction recorded beforehand; the only scene that has it contradicts the same book's date for Ebhal Khachar's death."]
+  5: [fail, "Added detail is positively supported by the plain versions and by MacMurdo's remark; shocks end by themselves."]
+  6: [undetermined, "A prediction to the day, truly made, would be beyond present knowledge. None is shown."]
+raise: "A letter, diary or account-book entry of 16 June 1819 or earlier that has the warning; or a statement by Jiva or Mulu Khachar."
+lower: "An early copy of the Gadhpur Lila without the warning, or the same warning in the mouth of some other holy man of 1819."
+open: "The Braj text of Haricharitramrut Sagar 19.26.9 (sud or vad?). The manuscripts of the Gadhpur Lila. Letters sent from Gadhada in the summer of 1819."

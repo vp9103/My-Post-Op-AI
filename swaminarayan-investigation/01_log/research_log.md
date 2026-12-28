@@ -68,3 +68,10 @@
 - A fourth telling, with another doubter and another dish, was found in the unread talks of Aksharanand (986) by a search with both spellings of Dharampur.
 - The first draft of D26 left out the talk of Nirgundas (433), which has the same occasion with a doubter. The table of duplicates showed it, and the case was rewritten before it entered the paper.
 - Log rows added for searches and a download that had not been entered (meteor catalogue, two place lookups, the Dharampur web search).
+
+### 17:18-17:40 UTC
+
+- New case D27, the earthquake of 16 June 1819. Originals read side by side in BH, BY, PL, KL, HCS (two places), GP, RJ, NG, AV, LC, VC and GL; the papers of 1819-20 read through in the machine text and two pages on the image (EXT050-EXT052, EXTN26).
+- A first draft explained the date in the *Haricharitramrut Sagar* (Ashadh sud 9 for Jeth vad 9) by the northern calendar. The author's own colophons (Thursday 10 May 1860; Saturday 5 September 1863) follow the Gujarat calendar, so the explanation was taken back before the case entered the paper.
+- The 127 pages of the *Kutch Lila* that do not match the *Purushottam Lila* were read in full by a smaller model. Chapters 1-21 tell the same things in other words, so "another printing" (ERR32) is too narrow: it is another edition of the text. 11 reports count; 11 from the modern life of the author and the temple's appendices do not (rule A9).
+- Appendix K of that book lists original letters at the Bhuj temple one by one. Fifteen were added to the census (M091-M105), with gap G23 and draft letter L8 (not sent). It also lists bones kept as relics (D18).

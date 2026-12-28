@@ -3,7 +3,7 @@ rankdir=LR; bgcolor="white"; node [shape=box,style="rounded,filled",fillcolor="#
 "K1" [label="K1\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 58\nafter June 1830, before 1858"];
 "K2" [label="K2\nNirgundas, talks talk 30\nVS 1941 (1885)"];
 "K3" [label="K3\nAchyutdas, Purushottam Lila ch. 36\nsecond generation (monk from VS 1890)"];
-"K4" [label="K4\nAchyutdas, Kutch Lila (another printing of the Purushottam Lila) ch. 36\nsecond generation (monk from VS 1890)"];
+"K4" [label="K4\nAchyutdas, Kutch Lila (another edition of the Purushottam Lila) ch. 36\nsecond generation (monk from VS 1890)"];
 "K5" [label="K5\nBhayatmanand (Bhai Atmanand), memoir (Bhayatmanand Swami-ni Vato) talk 139\nafter June 1830, before 1858"];
 "K6" [label="K6\nNirgundas, talks talk 28\nVS 1941 (1885)"];
 "K5" -> "K6" [color="#c77700",fontcolor="#c77700",style=dashed,label="partly dependent"];
