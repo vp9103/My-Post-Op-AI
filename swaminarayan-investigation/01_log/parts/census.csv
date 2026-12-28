@@ -23,3 +23,122 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T08:40:24Z,IIIF,https://iiif.bodleian.ox.ac.uk/iiif/manifest/1dfe50c9-dc45-4391-a011-b979dc251c6b.json,en,Digital Bodleian,shelf mark MS. Ind. Inst. Sansk. 72; 384 images; Keith 1903 no. 27,read_full,
 2026-12-28T08:40:24Z,IIIF image,"MS. Ind. Inst. Sansk. 72: images viewed: inside upper cover, fol. Ar, iv v, v r, v v, 5v, 7v, 57v (detail), 166r, 166v, 175v, 176r, 176v",sa/gu/braj,Digital Bodleian,"colophons read directly from images: samvat 1887 ashadh shukla 11 guruvasare durgapattane, scribe Nilakanthanandamuni; samvat 1880 na phagan vadi 6 shanivasare",read_part,"13 of 384 images looked at (2 further downloaded: 1v, 165v, 167r not all studied)"
 2026-12-28T08:40:24Z,computation,pyephem tithi check: VS 1887 Ashadh sud 11 Thursday; VS 1880 Phagan vad 6 Saturday; VS 1913 Chaitra sud 1 Thursday,-,local,"1830-07-01 Thu = sud 11 (1828,1829,1831 are Wed, Sun, Wed); 1824-03-20 Sat = vad 6; 1857-03-26 Thu = sud 1",found,agrees with published conversions
+2026-12-28T08:45:48Z,curl,https://south-asian.bodleian.ox.ac.uk/catalog/manuscript_03540,en,Oxford,Anubis bot challenge page; record not displayed,blocked,record id taken from Digital Bodleian metadata
+2026-12-28T08:45:48Z,curl,https://south-asian.bodleian.ox.ac.uk/?q=Swaminarayan | Sahajananda | Satananda | Nityananda | Muktananda (5 searches),en,Oxford,Anubis bot challenge,blocked,inaccessible_archive (catalogue search not testable)
+2026-12-28T08:45:48Z,curl,https://www.vadtalmandir.org/asset/images/new_imgs_v2/Shree_Swaminarayan_Research_Centre.pdf,en/gu,Vadtal,"9-page image PDF, all pages read: blank Assistant Professor application form. No manuscript or holdings information.",read_full,
+2026-12-28T08:45:48Z,curl,web.archive.org CDX shikshapatri.org.uk,en,Internet Archive,connection reset,error,
+2026-12-28T08:45:48Z,curl,https://eprints.soas.ac.uk/31501,en,SOAS,no response,error,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(swaminarayan) AND mediatype:texts,en,archive.org,51 items,found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(svaminarayan OR svaminarayana) texts,en,archive.org,3 items,found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(sahajanand OR sahajananda) texts,en,archive.org,"85 items, mostly irrelevant",found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(harililamrut OR haricharitramrut OR harililakalpataru + spelling variants),en,archive.org,0 items,no_result,searched_absent
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(satsangijivan OR satsangi jivan OR satsangibhushan),en,archive.org,"14 items; all Satsangi Jivan, no Satsangibhushan",found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(vachanamrut OR vachnamrut OR vachanamrit),en,archive.org,"69 items, mostly other sects",found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(bhaktachintamani OR nishkulanand OR purushottam prakash),en,archive.org,14 items,found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(shikshapatri OR siksapatri),en,archive.org,57 items,found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,subject:swaminarayan texts,en,archive.org,93 items,found,
+2026-12-28T08:45:48Z,archive.org advancedsearch,title:(gopalanand|gunatitanand|muktanand|premanand) AND subject:swaminarayan,en,archive.org,4 items,found,
+2026-12-28T08:45:48Z,curl,"archive.org Buhler, Catalogue of Sanskrit MSS in private libraries of Gujarat etc., Fasc. I 1871 (india.history.resource.89860) and later fasc. 1873 (india.history.resource.74812), OCR grep: swami.n|svami.n|satsang|sahaj|sikshapat|vadtal|gadhada",en/sa,archive.org,1 hit only: Satsangavijayanataka (a drama; not shown to be Swaminarayan-related),no_result,"searched_absent in OCR text; OCR of nagari is poor, so absence is weak. Tokens with diacritics may be mis-OCRed."
+2026-12-28T08:45:48Z,curl,"archive.org nand-santo-na-grantho (12 pp. PDF, read as page images)",gu,archive.org,"modern list of works by paramhansas with column hast prat (manuscript); no repository, shelf mark or compiler name",read_full,"secondary finding aid, anonymous; created 2025-04-15 per PDF metadata"
+2026-12-28T08:45:48Z,curl,archive.org SahajanandSwamiVachanamrutPrarambha and in.ernet.dli.2015.404800 djvu text,gu/sa,archive.org,OCR unusable garbage; page images needed,read_part,
+2026-12-28T08:45:48Z,WebSearch,Haricharitramrut Sagar pdf download (Gujarati query),gu,web,only author biography hit (swaminarayanvadtalgadi.org),no_result,searched_absent
+2026-12-28T08:45:48Z,WebSearch,Harililakalpataru pdf Achintyanand Varni Raghuvirji Maharaj (Gujarati query),gu,web,no text of Harililakalpataru; Harililamrutam e-books on rekhtagujarati.org,no_result,searched_absent
+2026-12-28T08:45:48Z,WebSearch,Satsangibhushan Vasudevanand Varni pdf,gu/en,web,rekhtagujarati.org e-book Shri Satsangibhushan pratham ansh,found,search result; page then opened
+2026-12-28T08:45:48Z,WebSearch,Gopalanand Swami ni Vato pdf / online text,gu/en,web,anirdesh.com/gsv/,found,
+2026-12-28T08:45:48Z,WebSearch,site rekhtagujarati.org Swaminarayan works,gu,web,"Satsangijivan prak. 1-3 Gujarati transl. (1930, 656 pp. per snippet), Bhaktachintamani, Mashruwala 1923",found,search snippet only
+2026-12-28T08:45:48Z,curl,https://rekhtagujarati.org/ebooks/shri-satsangibhushan-pratham-ansh-ebooks,gu,Rekhta Gujarati,"page reachable: Shri Satsangibhushan: Pratham Ansh; author Vasudevanand Swami; contributor B.J. Institute of Learning & Research, Ahmedabad; page viewer",found,"page images in viewer, not downloaded"
+2026-12-28T08:45:48Z,curl,https://swaminarayanvadtalgadi.org/adharanand-swami,gu,Vadtal Gadi,HTTP 404,error,listed in search index but dead
+2026-12-28T08:45:48Z,curl,https://research.baps.org/aarsh-gandhinagar/ + /facility /history /visit,en,Gandhinagar,"read: library over 20,000 works; ""archive of original and rare manuscripts from various denominations""; no manuscript count, no online catalogue",read_full,catalogue: unindexed_series online
+2026-12-28T08:45:48Z,curl,https://www.swaminarayan.faith/learning-resources/scriptures,en,Bhuj,page is JavaScript-only shell; no list in HTML,read_part,
+2026-12-28T08:45:48Z,curl,https://www.swaminarayan.info/library/publications,en,Kalupur,modern periodical/publication lists 2019-2026; no manuscript catalogue,read_part,
+2026-12-28T08:45:48Z,curl,"https://www.swaminarayanmuseum.com/ prasadi, highlights, history, vision, download, progress, contactus",en,Ahmedabad,"read: claims a power of attorney by Swaminarayan on stamp paper endorsed by a British officer, plus a horoscope; no manuscript count or catalogue",read_full,
+2026-12-28T08:48:21Z,curl,https://anirdesh.com/ + /gsv/ + /gsv/?page=sampadkiya + /gsv/?page=29_letter + /asv/index.php + /pbp/ + /pbp/foreword.php,gu/en,anirdesh.com,full Unicode texts online: Gopalanand Swami Vato (SDM ed. 1998; first pr. 1904; preface gives textual history); Aksharanand Vato; Purushottam Bolya Prite (extracts from Haricharitramrut Sagar),read_part,sampadkiya and letter section 29 read; note letter attributed to Sahajanand denying power of mantra/jantra/medicine over life and death
+2026-12-28T08:48:21Z,curl,https://www.swaminarayanbhagwan.org/en/sad-granth,en,Kundaldham,22 book titles offered as PDF; Haricharitramrut Sagar not among them,read_full,
+2026-12-28T08:48:21Z,curl/WebFetch,"https://legacy.swaminarayanbhagwan.org/?p=25855 (Haricharitramrut Sagar vol. 11, purs 26-27) and ?p=25859 (vol. 12, purs 28-29)",en,Kundaldham,"host not reachable (proxy 502 / DNS). Search snippet only: ""unfinished parts were completed by Gyanjivandas Swami"", 1st ed. 5 Oct 2017, 708 pp., ISBN 978-93-83456-34-5",blocked,search summary only; not read
+2026-12-28T08:48:21Z,curl,https://swaminarayan.org/scriptures/shriharileelakalpataru.htm and vedaras.htm and vachanamrut/index.htm,en,swaminarayan.org (BAPS 1999),"read: authorship story for Harililakalpataru (Achintyanand for Raghuvirji), 12 cantos, 33,000 verses; Vedaras = letters to paramhansas, 5 chapters",read_full,
+2026-12-28T08:48:21Z,curl,https://swaminarayan.org/lordswaminarayan/holyrelics/theoneandonly.htm and /news/2000/03/patri/index.htm,en,BAPS Akshardham Gandhinagar,"read: letter of Nilkanth Varni to Ramanand Swami, 15 March 1800 (Falgun vad 5 VS 1856), original kept by BAPS under special preservation, photo replica displayed; provenance Maniben, descendant of Mayaram Bhatt; photo viewed (480x360)",found,manuscript image examined at low resolution
+2026-12-28T08:48:21Z,curl,"https://archive.org/details/ShreePatri (PDF, 28 pp. images)",gu/hi,archive.org / Rajkot Gurukul,printed booklet with redrawn facsimile of the letter on two pages; text read by eye; dated samvat 1856 falgun vadi 5,found,"facsimile, not a photograph; text agrees with legible lines of the BAPS photo"
+2026-12-28T08:48:21Z,pyephem,tithi check 15 March 1800,,local,"Saturday, vad 5 at sunrise: conversion consistent",found,no weekday given in letter as read
+2026-12-28T08:48:21Z,curl,https://beta.nationalarchives.gov.uk/catalogue/id/84938e13-... (IOR/H/639) and 00cb6b31-... (IOR/L/AG/9/8/3 f 177),en,TNA Discovery,unrelated records,no_result,false positives
+2026-12-28T08:48:21Z,WebSearch,Swaminarayan power of attorney stamp paper British officer original document; Desh Vibhag Lekh original,en,web,no independent description of the museum document,no_result,searched_absent
+2026-12-28T08:48:21Z,WebSearch,Desh Vibhag no Lekh original manuscript location signatures court,en,web,Wikipedia pages (1827 vs 1826 dates); no location of original,found,pointer only
+2026-12-28T08:48:21Z,curl,https://swaminarayanvadtalgadi.org/literature/scripture and /shikshapatri-lekhan,en,Vadtal Gadi,404 both,error,dead links
+2026-12-28T08:48:21Z,curl,https://cdn.sksst.org/.../scriptures.pdf,en,SKSS Temple London,read: notes that the last Vachanamrut bears a date after the death of Swaminarayan and explains it by calendar difference,read_full,
+2026-12-28T08:48:21Z,WebSearch,Harililakalpataru Achintyanand date manuscript,en,web,no composition date found,no_result,searched_absent
+2026-12-28T08:48:21Z,WebSearch,Haricharitramrut Sagar full text online,en,web,no full text; only publisher pages and extracts,no_result,searched_absent
+2026-12-28T08:48:21Z,WebSearch,Nilkanth Varni letter to Ramanand Swami text,en,web,BAPS pages only,found,
+2026-12-28T08:50:23Z,searcharchives.bl.uk (British Library Archives & MSS),Swamee Narain,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:23Z,searcharchives.bl.uk (British Library Archives & MSS),Swamee Naraen,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:24Z,searcharchives.bl.uk (British Library Archives & MSS),Swamee Narrayun,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:25Z,searcharchives.bl.uk (British Library Archives & MSS),Swami Narain,en,London (online),1 entry found,found,
+2026-12-28T08:50:26Z,searcharchives.bl.uk (British Library Archives & MSS),Narain Swamee,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:26Z,searcharchives.bl.uk (British Library Archives & MSS),Swaamee Narain,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:27Z,searcharchives.bl.uk (British Library Archives & MSS),Sahajanund,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:28Z,searcharchives.bl.uk (British Library Archives & MSS),Suhujanund,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:29Z,searcharchives.bl.uk (British Library Archives & MSS),Sehjanund,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:30Z,searcharchives.bl.uk (British Library Archives & MSS),Satsangi,en,London (online),1 entry found,found,
+2026-12-28T08:50:30Z,searcharchives.bl.uk (British Library Archives & MSS),Shiksapatri,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:31Z,searcharchives.bl.uk (British Library Archives & MSS),Siksapatri,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:32Z,searcharchives.bl.uk (British Library Archives & MSS),Gurrah Kattywar,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:33Z,searcharchives.bl.uk (British Library Archives & MSS),Gudhra Kattywar,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:34Z,searcharchives.bl.uk (British Library Archives & MSS),Dada Khachar,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:35Z,searcharchives.bl.uk (British Library Archives & MSS),Kattywar 1829,en,London (online),of 5,found,
+2026-12-28T08:50:36Z,searcharchives.bl.uk (British Library Archives & MSS),Kattywar 1830,en,London (online),of 5,found,
+2026-12-28T08:50:37Z,searcharchives.bl.uk (British Library Archives & MSS),Malcolm Kattywar 1830,en,London (online),1 entry found,found,
+2026-12-28T08:50:37Z,searcharchives.bl.uk (British Library Archives & MSS),religious sect Guzerat,en,London (online),1 entry found,found,
+2026-12-28T08:50:38Z,searcharchives.bl.uk (British Library Archives & MSS),Guzerat sect reformer,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:39Z,searcharchives.bl.uk (British Library Archives & MSS),Vaishnava Gujarati manuscript,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:41Z,searcharchives.bl.uk (British Library Archives & MSS),Gujarati manuscripts,en,London (online),of 548,found,
+2026-12-28T08:50:41Z,searcharchives.bl.uk (British Library Archives & MSS),Blane Kathiawar,en,London (online),of 9,found,
+2026-12-28T08:50:42Z,searcharchives.bl.uk (British Library Archives & MSS),Blane Kattywar,en,London (online),of 4,found,
+2026-12-28T08:50:43Z,searcharchives.bl.uk (British Library Archives & MSS),Williamson political agent Kathiawar,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:44Z,searcharchives.bl.uk (British Library Archives & MSS),Wuttal temple Kaira,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:45Z,searcharchives.bl.uk (British Library Archives & MSS),Wurtal,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:45Z,searcharchives.bl.uk (British Library Archives & MSS),Bhaktachintamani,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:46Z,searcharchives.bl.uk (British Library Archives & MSS),Vachanamrut,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:47Z,searcharchives.bl.uk (British Library Archives & MSS),Heber Baroda 1825,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:47Z,searcharchives.bl.uk (British Library Archives & MSS),Dhollera temple,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:48Z,searcharchives.bl.uk (British Library Archives & MSS),Ahmedabad temple grant 1820s,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:49Z,searcharchives.bl.uk (British Library Archives & MSS),Bhownuggur Gadhada,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:50:50Z,searcharchives.bl.uk (British Library Archives & MSS),Ironside Ahmedabad 1820,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:05Z,searcharchives.bl.uk,Kathiawar date 1799-1835,en,London (online),273 items returned,found,descriptions harvested for grep
+2026-12-28T08:51:06Z,searcharchives.bl.uk,Kattywar date 1799-1835,en,London (online),12 items returned,found,descriptions harvested for grep
+2026-12-28T08:51:08Z,searcharchives.bl.uk,Ahmedabad date 1799-1835,en,London (online),70 items returned,found,descriptions harvested for grep
+2026-12-28T08:51:09Z,searcharchives.bl.uk,Kaira date 1799-1835,en,London (online),42 items returned,found,descriptions harvested for grep
+2026-12-28T08:51:19Z,searcharchives.bl.uk,Baroda date 1799-1835,en,London (online),476 items returned,found,descriptions harvested for grep
+2026-12-28T08:51:21Z,searcharchives.bl.uk,Gujarat religious date 1799-1835,en,London (online),46 items returned,found,descriptions harvested for grep
+2026-12-28T08:51:39Z,searcharchives.bl.uk,Malcolm tour Gujarat 1830,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:40Z,searcharchives.bl.uk,Malcolm private journal Kathiawar,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:40Z,searcharchives.bl.uk,Malcolm Bhuj 1830 tour,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:41Z,searcharchives.bl.uk,Willoughby Collection Kathiawar 1830 Governor visit,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:42Z,searcharchives.bl.uk,Rajkot Rajkumar infanticide 1830 Malcolm,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:43Z,searcharchives.bl.uk,Endangered Archives Gujarat,en,London (online),of 10,found,
+2026-12-28T08:51:44Z,searcharchives.bl.uk,EAP Gujarati,en,London (online),of 388,found,
+2026-12-28T08:51:45Z,searcharchives.bl.uk,EAP Ahmedabad,en,London (online),of 4,found,
+2026-12-28T08:51:46Z,searcharchives.bl.uk,Shatananda,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:47Z,searcharchives.bl.uk,Satananda Muni,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:48Z,searcharchives.bl.uk,Nityananda Muni,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:48Z,searcharchives.bl.uk,Muktananda,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:49Z,searcharchives.bl.uk,Radhakrsnastaka,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:50Z,searcharchives.bl.uk,Narayanamuni,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:51:51Z,searcharchives.bl.uk,Brahmananda Gujarati,en,London (online),No results found,no_result,searched_absent
+2026-12-28T08:52:05Z,api.wellcomecollection.org,Swaminarayan,en,Wellcome,4 total (relevance-ranked),found,see works notes
+2026-12-28T08:52:05Z,api.wellcomecollection.org,Svaminarayana,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:05Z,api.wellcomecollection.org,Swami Narayan,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:06Z,api.wellcomecollection.org,Sahajananda Svami,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:06Z,api.wellcomecollection.org,Shikshapatri,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:06Z,api.wellcomecollection.org,Siksapatri,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:07Z,api.wellcomecollection.org,Satsangijivana,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:07Z,api.wellcomecollection.org,Vachanamrut,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:07Z,api.wellcomecollection.org,Nishkulanand,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:08Z,api.wellcomecollection.org,Satananda Muni,en,Wellcome,0 total (relevance-ranked),no_result,see works notes
+2026-12-28T08:52:51Z,loc.gov json search,"""Swaminarayan""",en,Library of Congress,22 results,found,
+2026-12-28T08:53:16Z,loc.gov json search,"""Svaminarayana""",en,Library of Congress,15 results,found,
+2026-12-28T08:54:01Z,loc.gov json search,"""Swami Narayan""",en,Library of Congress,200,error,
+2026-12-28T08:54:21Z,loc.gov json search,"""Sahajananda Svami""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:54:29Z,loc.gov json search,"""Shikshapatri""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:55:01Z,loc.gov json search,"""Siksapatri""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:55:06Z,loc.gov json search,"""Satsangijivana""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:55:39Z,loc.gov json search,"""Vachanamrut""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:55:58Z,loc.gov json search,"""Nishkulanand""",en,Library of Congress,0 results,no_result,
+2026-12-28T08:56:15Z,loc.gov json search,"""Satananda Muni""",en,Library of Congress,0 results,no_result,

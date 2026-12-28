@@ -101,3 +101,209 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T08:40:05Z,pubmed-titles,hallucinations of widowhood,en,,9 hits; titles viewed 5096884;4020000;26254619;11820054;35384752;22561476;4832181;17962915;8544508,found,
 2026-12-28T08:40:17Z,pubmed-abstract,"18577265,35027811,37195590,41180048,35354446,20136480,42610675,19514874,40637172,27266651,14616366,11376206,31336283,18280331",en,,14 records,found,
 2026-12-28T08:40:20Z,pubmed-abstract,"29512224,16272264,33914612,33584435,20069776,15485719,16633339,12773496,18841651,34925050",en,,10 records,found,
+2026-12-28T08:41:07Z,pubmed-titles,Kerr CW[au] AND dreams,en,,12 hits; titles viewed 31509062;40735782;32840117;42343105;24443170;24410369;31977259;23449603;40627515;31287370;25315257;34223465,found,
+2026-12-28T08:41:09Z,pubmed-titles,Osis K[au],en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:41:10Z,pubmed-titles,precognitive dream*[ti] OR precognition[ti] AND dream*,en,,7 hits; titles viewed 14827989;10079733;25062119;14361787;4891854;14353558;13405600,found,
+2026-12-28T08:41:12Z,pubmed-titles,sleep paralysis[ti] AND prevalence,en,,87 hits; titles viewed 39184697;28735779;39154571;32443518;38368058;35785587;42790251;42268274;32813623;8094172;32869388;37575779,found,
+2026-12-28T08:41:14Z,pubmed-titles,postponement of death OR postpone death[ti],en,,1324 hits; titles viewed 33812488;30082998;7383070;12612657;40991190;25134349;40795229;2374272;31073857;32173347;36705545;37450701,found,
+2026-12-28T08:41:17Z,pubmed-titles,death[ti] AND birthday*[ti],en,,24 hits; titles viewed 29600040;3655631;12444526;19148850;25528555;10531639;15613670;11603107;16779898;20706975;13350264;961460,found,
+2026-12-28T08:41:19Z,pubmed-titles,predict* own death OR impending death[ti] AND sense,en,,30 hits; titles viewed 42475469;33000054;23236090;34373266;12373680;24991842;35926901;39553824;30035942;38200910;42726159;36261169,found,
+2026-12-28T08:41:21Z,pubmed-titles,psychogenic death[ti] OR voodoo death[ti],en,,20 hits; titles viewed 19634503;13432091;4717217;12356591;12356599;5460605;805909;3041754;17455536;3685418;14132972;359298,found,
+2026-12-28T08:41:23Z,pubmed-titles,subjective nearness to death,en,,23 hits; titles viewed 35344459;30596339;30596458;28166425;38216833;37329232;29329047;32960745;35235488;30729800;28798635;34608493,found,
+2026-12-28T08:41:25Z,pubmed-titles,untreated tuberculosis[ti] AND duration,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:41:27Z,pubmed-titles,Farr[ti] AND law[ti] AND epidemic*,en,,6 hits; titles viewed 32941485;32355547;27747664;2308183;2270117;30839910,found,
+2026-12-28T08:41:29Z,pubmed-titles,cholera[ti] AND attack rate AND village India,en,,13 hits; titles viewed 36751742;26825056;42145382;23290091;24899903;38943722;15642977;33753593;22106747;21353273;26658586;19781971,found,
+2026-12-28T08:41:31Z,pubmed-titles,cholera[ti] AND 1817,en,,30 hits; titles viewed 27726771;31395455;22748592;28646965;39088420;41388019;29446800;38391226;30332159;24368696;29379258;9684447,found,
+2026-12-28T08:41:34Z,pubmed-titles,plague[ti] AND Gujarat OR plague[ti] AND Kutch,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:41:39Z,pubmed-abstract,"24410369,22860384,21375116,27660082,5096884,26254619,25062119,10079733,42790251,35785587,15613670,25528555,28798635,36751742,26825056,22106747,24899903,30839910",en,,18 records,found,
+2026-12-28T08:41:57Z,curl,https://europepmc.org/articles/PMC1577664?pdf=render,en,,HTTP 403; 5118 bytes,blocked,
+2026-12-28T08:41:57Z,curl,https://europepmc.org/articles/PMC2069749?pdf=render,en,,HTTP 403; 5121 bytes,blocked,
+2026-12-28T08:41:58Z,curl,https://europepmc.org/articles/PMC1295849?pdf=render,en,,HTTP 403; 5121 bytes,blocked,
+2026-12-28T08:41:58Z,curl,https://europepmc.org/articles/PMC1799198?pdf=render,en,,HTTP 403; 5119 bytes,blocked,
+2026-12-28T08:41:58Z,curl,https://www.bmj.com/content/bmj/2/4728/382.full.pdf,en,,HTTP 403; 5040 bytes,blocked,
+2026-12-28T08:42:15Z,openalex,Haridas yogi buried alive Lahore 1837 Ranjit Singh fakir,en,,1 hits; viewed W4282958749,found,
+2026-12-28T08:42:16Z,openalex,apparent death trance fakir burial braid human hibernation,en,,2 hits; viewed W2325494086;W601003846,found,
+2026-12-28T08:42:16Z,openalex,voluntary hypometabolism in an Indian yogi,en,,17 hits; viewed W1970668389;W7254396512;W2905366160,found,
+2026-12-28T08:42:16Z,openalex,nirodha samapatti cessation EEG,en,,66 hits; viewed W7251694020;W4366963864;W7250389141;W4387894962,found,
+2026-12-28T08:42:17Z,openalex,Some aspects of electroencephalographic studies in yogis,en,,218 hits; viewed W1978419395;W4242321713;W7125386296,found,
+2026-12-28T08:42:29Z,europepmc-fulltext,PMC1577664,en,,500,no_result,
+2026-12-28T08:42:37Z,curl,https://archive.org/download/crossref-pre-1909-scholarly-works/10.5840%252Fmonist18901110.zip/10.5840%252Fmonist190010432.pdf,en,,HTTP 200; 956085 bytes,found,
+2026-12-28T08:42:38Z,curl,https://research.vu.nl/ws/files/332919421/Cessations_of_consciousness_in_meditation_Advancing_a_scientific_understanding_of_nirodha_sam_patti.pdf,en,,HTTP 200; 320813 bytes,found,
+2026-12-28T08:42:41Z,curl,https://journals.lub.lu.se/sjrs/article/download/23881/21294,en,,HTTP 200; 384077 bytes,found,
+2026-12-28T08:43:58Z,europepmc-fulltext,PMC2069749,en,,500,no_result,
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/b21948252,en,,Braid 1850: full OCR text saved as scisrc/braid1850.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/courtcampofrunje00osboiala,en,,Osborne 1840: full OCR text saved as scisrc/osborne1840.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/mesmerisminindia00esda,en,,Esdaile 1847: full OCR text saved as scisrc/esdaile1847.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/b21932554,en,,Chevers 1870: full OCR text saved as scisrc/chevers1870.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/prematureburialh00tebb,en,,Tebb & Vollum 1896: full OCR text saved as scisrc/tebb1896.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/in.ernet.dli.2015.82694,en,,Trans Lit Soc Bombay III 1823: full OCR text saved as scisrc/tlsb3.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/s6id13658330,en,,Trans Lit Soc Bombay II 1820: full OCR text saved as scisrc/tlsb2.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/s8id11857600,en,,Trans Med Phys Soc Calcutta I 1825: full OCR text saved as scisrc/tmpsc1.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/s2465id1378973,en,,Trans Med Phys Soc Bombay I 1838: full OCR text saved as scisrc/tmpsb1.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/b28104730,en,,Tebb & Vollum 1905: full OCR text saved as scisrc/tebb1905.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/dli.csl.5418,en,,Honigberger 1852: full OCR text saved as scisrc/honig1852.txt,found,keyword-located passages read; not read continuously
+2026-12-28T08:44:47Z,archive.org-djvu,https://archive.org/details/physiologyofmani0000efad,en,,Adolph 1947: lending-only; no public text,login_required,
+2026-12-28T08:44:47Z,curl,https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt,en,,GHCN-Daily station list,found,
+2026-12-28T08:44:47Z,curl,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/IN*.dly (24 Gujarat stations),en,,"daily gauge rainfall, 22 usable stations",found,analysed with work/rain_prob.py
+2026-12-28T08:44:48Z,europepmc-fulltext,PMC1295849,en,,500,no_result,
+2026-12-28T08:44:49Z,curl,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1577664/,en,,HTTP 200; 87666 bytes,found,
+2026-12-28T08:44:49Z,curl,https://www.bmj.com/content/bmj/2/4728/382.full.pdf,en,,HTTP 403; 5039 bytes,blocked,
+2026-12-28T08:44:49Z,curl,https://journals.lww.com/ijmr/fulltext/2012/36001/studies_on_shri_ramanand_yogi_during_his_stay_in.18.aspx,en,,HTTP 403; 5312 bytes,blocked,
+2026-12-28T08:45:48Z,openalex,Little Rann of Kachchh salinity monsoon seasonal inundation,en,,20 hits; viewed W2907595041;W3037303291;W7149618649;W2884104798;W4328132514,found,
+2026-12-28T08:45:49Z,openalex,Gulf of Kachchh salinity seasonal creek hypersaline monsoon,en,,11 hits; viewed W7165377153;W4306672041;W7130567339;W3045984832;W4249750044,found,
+2026-12-28T08:45:49Z,openalex,submarine groundwater discharge Saurashtra Gujarat coast,en,,18 hits; viewed W3179525313;W3210062440;W4244527017;W4414707819;W7223898634,found,
+2026-12-28T08:45:50Z,openalex,freshwater lens coastal dunes Gujarat Kachchh groundwater salinity,en,,8 hits; viewed W3087885320;W4390691481;W4414707819;W4417538147,found,
+2026-12-28T08:46:02Z,openalex,Thermohaline structure of an inverse estuary Gulf of Kachchh,en,,9 hits; viewed W2039673256;W4309368952;W7219954473,found,
+2026-12-28T08:46:03Z,openalex,Gulf of Kachchh salinity,en,,829 hits; viewed W2155249097;W1985602971;W2039673256;W3169884699;W3126919952;W2967897192,found,
+2026-12-28T08:46:03Z,openalex,1819 Kutch earthquake Allah Bund deformation,en,,41 hits; viewed W2072864541;W3205896658;W2973396175;W77600084,found,
+2026-12-28T08:46:04Z,openalex,Rann of Kachchh salinity tidal creek,en,,28 hits; viewed W2564021021;W4405865142;W7171198131;W2087205193;W4328132514,found,
+2026-12-28T08:46:04Z,openalex,Bhal region Gujarat saline groundwater,en,,23 hits; viewed W2993833943;W2782999331;W4413077912;W2297176441,found,
+2026-12-28T08:46:05Z,openalex,drinking sea water survival castaways lifeboat mortality,en,,10 hits; viewed W198749820;W2203468954;W4386136847;W2598058483;W4293300127;W4386240194,found,
+2026-12-28T08:46:06Z,pubmed-titles,sea water AND drinking AND shipwreck,en,,2 hits; titles viewed 14038447;24543430,found,
+2026-12-28T08:46:08Z,openalex,taste acceptability total dissolved solids drinking water panel Bruvold,en,,14 hits; viewed W1997062130;W2336337426;W2593098223;W4404677868,found,
+2026-12-28T08:46:08Z,openalex,salinity taste threshold drinking water brackish coastal Bangladesh,en,,143 hits; viewed W2071235906;W2977710419;W2974529635;W3189337415,found,
+2026-12-28T08:46:09Z,openalex,water deprivation survival desert dehydration days temperature Adolph,en,,47 hits; viewed W3048823174;W4388277079;W4402324969;W2060040478;W4294746827,found,
+2026-12-28T08:46:26Z,curl,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/tmi.12455,en,,HTTP 403; 5142 bytes,blocked,
+2026-12-28T08:46:28Z,pubmed-titles,Ladell[au] AND 1943[dp],en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:46:29Z,pubmed-titles,sea-water[ti] AND drinking[ti],en,,24 hits; titles viewed 20324467;24214213;22840702;16015263;35276942;32878045;20277866;10460737;2881655;5572418;12325458;9286092,found,
+2026-12-28T08:46:31Z,pubmed-titles,saltwater ingestion AND hypernatremia AND survival at sea,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:46:32Z,pubmed-titles,voluntarily stopping[ti] AND eating AND drinking AND days,en,,5 hits; titles viewed 39636701;43103502;26371262;42150685;26959736,found,
+2026-12-28T08:46:34Z,pubmed-titles,dehydration[ti] AND death AND desert AND (migrants OR border),en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:46:35Z,pubmed-titles,terminal dehydration[ti] AND (days OR survival),en,,4 hits; titles viewed 30666341;30968188;30167717;12488416,found,
+2026-12-28T08:46:37Z,openalex+crossref,doi:10.1126/science.abh1924,en,,record,found,
+2026-12-28T08:46:38Z,openalex,fluid intake castaway life raft seawater drinking ration physiology,en,,2 hits; viewed W2563794446;W2480155099,found,
+2026-12-28T08:46:54Z,curl,https://scholarscompass.vcu.edu/cgi/viewcontent.cgi?article=1183&context=mcvq,en,,HTTP 403; 5220 bytes,blocked,
+2026-12-28T08:46:55Z,curl,https://core.ac.uk/download/75906319.pdf,en,,HTTP 403; 4997 bytes,blocked,
+2026-12-28T08:46:55Z,curl,https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101085500X310-leaf,en,,HTTP 200; 15837 bytes,found,
+2026-12-28T08:47:17Z,curl,https://biotech.law.lsu.edu/blaw/DOD/fm3-05-70.pdf,en,,HTTP 200; 5041 bytes,found,
+2026-12-28T08:47:20Z,curl,https://archive.org/download/FM21-76Survival1957/FM21-76Survival1957_djvu.txt,en,,HTTP 200; 573937 bytes,found,
+2026-12-28T08:47:21Z,pubmed-abstract,"26371262,39636701,12356599,17455536,20795170",en,,5 records,found,
+2026-12-28T08:47:22Z,pubmed-titles,Hollaender?,en,,182 hits; titles viewed 34260836;39601117;3299068;4886668;8807280;3297919;18456543;17137832;11611546;41329733;3284517;20447867,found,
+2026-12-28T08:47:25Z,pubmed-titles,suggestion[ti] AND seance*,en,,1 hits; titles viewed 14511544,found,
+2026-12-28T08:47:27Z,pubmed-titles,false memor*[ti] AND meta-analysis,en,,15 hits; titles viewed 34516208;26683385;37213356;30264239;37113566;39101456;41525398;31478305;38059962;31251965;24853535;39936167,found,
+2026-12-28T08:47:29Z,pubmed-titles,eyewitness[ti] AND confidence AND accuracy AND review,en,,11 hits; titles viewed 29716454;35073115;28395650;42331394;33228497;40813856;30238056;36854842;42251215;39004009;26158855,found,
+2026-12-28T08:47:31Z,pubmed-titles,flashbulb memor*[ti] AND ten-year,en,,1 hits; titles viewed 25751741,found,
+2026-12-28T08:47:33Z,pubmed-titles,serial reproduction[ti] OR transmission chain*[ti] AND (supernatural OR counterintuitive OR story),en,,5 hits; titles viewed 35167427;35576275;40491985;37883432;13703627,found,
+2026-12-28T08:47:35Z,pubmed-titles,time perception[ti] AND eyewitness,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:47:37Z,pubmed-titles,mistaken identi*[ti] AND familiar,en,,9 hits; titles viewed 25722076;41559224;42759403;29265857;24188335;42842603;24707912;15577281;3671764,found,
+2026-12-28T08:47:39Z,pubmed-titles,Capgras OR sensed presence[ti],en,,781 hits; titles viewed 34033319;31387959;9154594;9154595;2873322;7893241;6869616;41059767;34890309;7846223;36754040;20349570,found,
+2026-12-28T08:47:41Z,pubmed-titles,hallucinations[ti] AND general population[ti] AND prevalence,en,,19 hits; titles viewed 35048871;11166087;15935129;30832190;29433107;36333883;35853871;26079977;21863206;33833310;33545621;18426692,found,
+2026-12-28T08:47:43Z,pubmed-titles,census of hallucinations,en,,12 hits; titles viewed 17815252;17791542;36668625;26322209;33349094;40575524;15175968;31308906;9246246;22751821;16866764;2173344,found,
+2026-12-28T08:47:54Z,pubmed-abstract,"14511544,37113566,28395650,25751741,35576275,35853871,20349570,11166087,33651765",en,,9 records,found,
+2026-12-28T08:47:55Z,pubmed-titles,crowd*[ti] AND (religious OR miracle OR apparition) AND hallucination*,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:47:56Z,pubmed-titles,mass hallucination OR collective hallucination,en,,423 hits; titles viewed 28846268;40749188;39222077;42258964;40784195;43052163;15896935;40240624;41180048;26847479;43010254;41055593,found,
+2026-12-28T08:47:59Z,pubmed-titles,eyewitness memory AND time estimation duration overestimate,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:48:00Z,pubmed-titles,co-witness conformity,en,,15 hits; titles viewed 33566113;24897885;35764830;26230523;9374604;38298368;41092635;29534645;22715814;36248588;38780973;24108576,found,
+2026-12-28T08:48:02Z,pubmed-titles,Roediger social contagion memory,en,,6 hits; titles viewed 11495127;33125984;12507365;25035186;34037498;21144772,found,
+2026-12-28T08:48:04Z,openalex+crossref,doi:10.1002/acp.2350010103,en,,record,found,
+2026-12-28T08:48:15Z,pubmed-titles,Vibrio cholerae infectious dose[ti],en,,1 hits; titles viewed 34874769,found,
+2026-12-28T08:48:17Z,pubmed-titles,tuberculosis[ti] AND natural history[ti] AND untreated,en,,5 hits; titles viewed 36966795;21483732;29106638;32766718;948454,found,
+2026-12-28T08:48:22Z,pubmed,sense of impending doom,en,,,error,"{""error"":""API rate limit exceeded"",""api-key"":""160.79.106.152"",""count"":""4"",""limit"
+2026-12-28T08:48:23Z,pubmed-titles,premonition* AND death AND patients,en,,12 hits; titles viewed 41994874;22030934;36027970;19999916;40933173;3760442;25649740;14687404;21375116;25511155;20303001;3737872,found,
+2026-12-28T08:48:25Z,pubmed-titles,surprise question[ti] AND meta-analysis,en,,4 hits; titles viewed 38925876;35769037;28385893;28764757,found,
+2026-12-28T08:48:27Z,pubmed-titles,clinician prediction[ti] AND survival[ti] AND terminally ill,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:48:28Z,pubmed-titles,pyrexia[ti] AND terminal AND days,en,,1 hits; titles viewed 16154916,found,
+2026-12-28T08:48:31Z,pubmed-titles,terminal lucidity[ti],en,,12 hits; titles viewed 21764150;37970661;31498723;30513269;37734159;40969901;35102690;35102707;20010032;41138256;43135025;24547666,found,
+2026-12-28T08:48:35Z,pubmed,death[ti] AND Passover OR death takes a holiday[ti],en,,,error,"{""error"":""API rate limit exceeded"",""api-key"":""160.79.106.152"",""count"":""4"",""limit"
+2026-12-28T08:48:36Z,pubmed-titles,Shimizu death postponement holiday meta-analysis,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:48:37Z,pubmed-titles,give-up-itis[ti],en,,1 hits; titles viewed 30220334,found,
+2026-12-28T08:48:42Z,pubmed,self-rated health[ti] AND mortality[ti] AND meta-analysis,en,,,error,"{""error"":""API rate limit exceeded"",""api-key"":""160.79.106.152"",""count"":""4"",""limit"
+2026-12-28T08:48:43Z,pubmed-titles,expected death[ti] AND religious fasting[ti] OR sallekhana OR prayopavesa,en,,3 hits; titles viewed 10113393;28197009;19202863,found,
+2026-12-28T08:48:52Z,pubmed-abstract,"21483732,36966795,19999916,14687404,41994874,28385893,30220334,28197009",en,,8 records,found,
+2026-12-28T08:48:55Z,pubmed-titles,sense of impending doom[ti],en,,3 hits; titles viewed 20145401;40815248;25451384,found,
+2026-12-28T08:48:58Z,pubmed-titles,self-rated health[ti] AND mortality[ti] AND meta-analysis,en,,5 hits; titles viewed 19903981;38294094;28778331;35115055;16336622,found,
+2026-12-28T08:49:00Z,pubmed-titles,holiday[ti] AND postpone*[ti] AND death*[ti],en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:49:09Z,pubmed-titles,accidental hypothermia[ti] AND 13.7,en,,2 hits; titles viewed 41066376;10665559,found,
+2026-12-28T08:49:11Z,pubmed-titles,accidental hypothermia[ti] AND cardiac arrest[ti] AND longest,en,,2 hits; titles viewed 20096958;19232087,found,
+2026-12-28T08:49:13Z,pubmed-titles,rigor mortis[ti] AND time,en,,65 hits; titles viewed 39798394;32442227;28213867;11092345;7982634;39272287;20064978;41736588;36290286;1452105;4696521;41153880,found,
+2026-12-28T08:49:17Z,pubmed-titles,livor mortis[ti] OR hypostasis[ti] AND postmortem,en,,33 hits; titles viewed 35725707;40984954;37187083;1783332;15749353;26802976;33939113;22000062;21098169;42320238;26306591;37624531,found,
+2026-12-28T08:49:21Z,pubmed-titles,putrefaction[ti] AND India,en,,3 hits; titles viewed 29163445;39067361;32320638,found,
+2026-12-28T08:49:23Z,pubmed-titles,postmortem interval[ti] AND supravital,en,,3 hits; titles viewed 29205974;42121970;12840872,found,
+2026-12-28T08:49:25Z,pubmed-titles,found alive[ti] AND morgue OR mortuary[ti] AND alive,en,,3 hits; titles viewed 11103157;17451956;42003137,found,
+2026-12-28T08:49:28Z,pubmed-titles,erroneous death certif* AND alive,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:49:30Z,pubmed-titles,breathing check[ti] OR checking for breathing[ti] AND accuracy,en,,21 hits; titles viewed 16325988;28451755;41762266;41795272;22946356;19934124;1030825;40342519;11007218;10577401;14757920;30360499,found,
+2026-12-28T08:49:33Z,pubmed-titles,Ruppert M[au] AND checking for breathing,en,,1 hits; titles viewed 10577401,found,
+2026-12-28T08:49:35Z,pubmed-titles,bystanders[ti] AND breathing[ti] AND recogni*,en,,1 hits; titles viewed 30477787,found,
+2026-12-28T08:49:37Z,pubmed-titles,world record[ti] AND breath-hold,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:49:38Z,pubmed-titles,breath-hold*[ti] AND oxygen AND 24 min,en,,10 hits; titles viewed 30206692;39102462;22682754;18202166;41222681;3659605;3134330;30237299;3100467;8471957,found,
+2026-12-28T08:49:53Z,pubmed-abstract,"10665559,28213867,42003137,10577401,16325988,1433079,3207000",en,,7 records,found,
+2026-12-28T08:49:56Z,pubmed-titles,Henssge rigor,en,,9 hits; titles viewed 40806188;3061895;38547820;19465806;11100426;4060896;4090760;3767858;2818515,found,
+2026-12-28T08:49:58Z,pubmed-titles,postmortem lividity[ti],en,,8 hits; titles viewed 38819575;42501284;40861627;7750873;19962931;10077859;631728;8039776,found,
+2026-12-28T08:50:00Z,pubmed-titles,early postmortem changes AND rigor AND tropical,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:50:01Z,pubmed-titles,Naik SB[au] AND death pronouncement,en,,1 hits; titles viewed 42003137,found,
+2026-12-28T08:50:04Z,europepmc,"""Dead"" patients coming alive",en,,6784 hits; opened 42003137;42991685;42555243,found,
+2026-12-28T08:50:11Z,pubmed-abstract,"42501284,3061895,11100426",en,,3 records,found,
+2026-12-28T08:50:13Z,pubmed-titles,cadaver*[ti] AND rigor AND onset AND hours AND (India OR summer),en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:50:14Z,pubmed-titles,decomposition[ti] AND India AND hours AND autopsy AND season,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:50:15Z,pubmed-titles,time since death[ti] AND rigor AND India,en,,1 hits; titles viewed 37378257,found,
+2026-12-28T08:50:41Z,curl,https://archive.org/download/b21909957/b21909957_djvu.txt,en,,HTTP 200; 943292 bytes,found,
+2026-12-28T08:50:52Z,curl,https://archive.org/download/b21456203/b21456203_djvu.txt,en,,HTTP 200; 1030440 bytes,found,
+2026-12-28T08:50:56Z,curl,https://archive.org/download/b33280861/b33280861_djvu.txt,en,,HTTP 200; 461861 bytes,found,
+2026-12-28T08:51:45Z,curl,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5845278/fullTextXML,en,,HTTP 200; 9142 bytes,found,
+2026-12-28T08:51:59Z,curl,https://archive.org/download/b30796027/b30796027_djvu.txt,en,,HTTP 200; 415011 bytes,found,
+2026-12-28T08:52:03Z,curl,https://archive.org/download/b21944052/b21944052_djvu.txt,en,,HTTP 200; 611635 bytes,found,
+2026-12-28T08:52:07Z,curl,https://archive.org/download/b33490405_0001/b33490405_0001_djvu.txt,en,,HTTP 200; 674887 bytes,found,
+2026-12-28T08:52:27Z,pubmed-titles,Farr's law[ti],en,,7 hits; titles viewed 32941485;2308183;27747664;30839910;32355547;2270117;20474608,found,
+2026-12-28T08:52:29Z,pubmed-titles,plague[ti] AND Kathiawar,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:52:30Z,pubmed-titles,epidemic[ti] AND Gujarat[ti] AND history,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:52:31Z,pubmed-titles,secondary attack rate[ti] AND cholera,en,,1 hits; titles viewed 20294636,found,
+2026-12-28T08:52:33Z,openalex,palatability total dissolved solids drinking water taste panel,en,,1262 hits; viewed W2613841989;W3005514850;W2905990374;W3093129394,found,
+2026-12-28T08:52:34Z,openalex,acceptability of salty drinking water coastal Bangladesh taste threshold,en,,111 hits; viewed W2670750368;W7212382718;W7166838860;W2784827097;W2419807774,found,
+2026-12-28T08:52:35Z,pubmed-titles,salt taste[ti] AND dehydration,en,,1 hits; titles viewed 10331584,found,
+2026-12-28T08:52:37Z,pubmed-titles,thirst[ti] AND palatability,en,,6 hits; titles viewed 8203626;32350174;1741449;19604990;656950;1187836,found,
+2026-12-28T08:52:39Z,pubmed-titles,phyllanthus emblica AND sweet aftertaste water,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:52:40Z,pubmed-titles,sweet water taste[ti],en,,3 hits; titles viewed 16633339;28700634;14090150,found,
+2026-12-28T08:52:42Z,curl,https://iris.who.int/server/api/core/bitstreams/,en,,HTTP 401; 158 bytes,error,
+2026-12-28T08:52:43Z,openalex,Total dissolved solids in drinking-water WHO guidelines background document,en,,17670 hits; viewed W4384341180;W7163020864;W4388126511,found,
+2026-12-28T08:52:54Z,pubmed-abstract,"14090150,10331584,8203626",en,,3 records,found,
+2026-12-28T08:52:56Z,pubmed-titles,sweet taste[ti] AND dilute NaCl[ti],en,,1 hits; titles viewed 740780,found,
+2026-12-28T08:52:59Z,pubmed-titles,taste of dilute NaCl,en,,32 hits; titles viewed 11337007;740780;26373451;14984799;9539375;27121585;8155286;16893297;11287385;17489422;16277418;2993476,found,
+2026-12-28T08:53:01Z,pubmed-titles,sodium chloride[ti] AND taste threshold*[ti] AND dehydrat*,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:53:02Z,pubmed-titles,taste AND castaway*,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:53:03Z,pubmed-titles,seawater[ti] AND dehydrat*[ti] AND human,en,,2 hits; titles viewed 37224666;11568133,found,
+2026-12-28T08:53:05Z,pubmed-titles,ingestion of sea water[ti],en,,29 hits; titles viewed 36364871;22863826;3683688;7108442;19083059;2881655;32085495;25282459;30593309;18884816;11625463;18175939,found,
+2026-12-28T08:53:08Z,pubmed-titles,shipwreck*[ti] AND survival,en,,25 hits; titles viewed 4425392;29011989;33312885;5264453;5227046;29126241;884411;35537303;4913116;25840870;24544764;23788158,found,
+2026-12-28T08:53:10Z,pubmed-titles,fatal dehydration[ti],en,,1 hits; titles viewed 30332499,found,
+2026-12-28T08:53:12Z,curl,https://www.ncbi.nlm.nih.gov/books/NBK579460/,en,,HTTP 200; 21334 bytes,found,
+2026-12-28T08:53:12Z,curl,https://www.ncbi.nlm.nih.gov/books/NBK579469/,en,,HTTP 200; 21337 bytes,found,
+2026-12-28T08:53:33Z,curl,https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/dwq-guidelines-4/gdwq_4ed_with_third-addenda_acceptability-aspects.pdf,en,,HTTP 200; 126322 bytes,found,
+2026-12-28T08:53:34Z,curl,https://guidelines.nhmrc.gov.au/australian-drinking-water-guidelines/part-5/physical-chemical-characteristics/total-dissolved-solids,en,,HTTP 200; 764667 bytes,found,
+2026-12-28T08:53:34Z,pubmed-abstract,"740780,29011989,18884816,25282459,30332499",en,,5 records,found,
+2026-12-28T08:54:05Z,openalex,Whillans ingestion of sea water means of attenuating fresh water rations,en,,1 hits; viewed W2039694705,found,
+2026-12-28T08:54:06Z,openalex,drinking sea water survivors open boats mortality merchant navy McCance Ungley,en,,0 hits; viewed ,no_result,searched_absent
+2026-12-28T08:54:06Z,openalex,hazards to men in ships lost at sea 1940-44,en,,3349 hits; viewed W1594528243;W1997762522;W1601104375,found,
+2026-12-28T08:54:07Z,openalex,submarine groundwater discharge Saurashtra coast freshwater,en,,16 hits; viewed W3179525313;W4414707819;W3210062440;W4244527017;W4306672041,found,
+2026-12-28T08:54:07Z,openalex,Bhal region Gulf of Khambhat groundwater salinity shallow fresh water lens,en,,0 hits; viewed ,no_result,searched_absent
+2026-12-28T08:54:08Z,openalex,Little Rann of Kachchh salinity monsoon flood seasonal ppt,en,,2 hits; viewed W195222793;W78908883,found,
+2026-12-28T08:54:17Z,openalex+crossref,doi:10.1016/0031-9384(78)90138-5,en,,record,found,
+2026-12-28T08:54:21Z,curl,https://epubs.icar.org.in/index.php/IJF/article/download/16432/7946,en,,HTTP 200; 187664 bytes,found,
+2026-12-28T08:54:34Z,curl,https://eprints.cmfri.org.in/4293/1/32.pdf,en,,HTTP 000; 0 bytes,blocked,
+2026-12-28T08:54:34Z,openalex,Navlakhi Hansthal creek salinity Gulf of Kachchh seasonal,en,,2 hits; viewed W2888216117;W7154497023,found,
+2026-12-28T08:54:35Z,openalex,freshwater lens coastal dunes Saurashtra shallow wells beach miliolite aquifer,en,,1 hits; viewed W3087885320,found,
+2026-12-28T08:54:35Z,openalex,Allah Bund 1819 earthquake Sindri lake Kori creek change flooding,en,,1 hits; viewed W2036076494,found,
+2026-12-28T08:54:56Z,pubmed-titles,arsenic trioxide[ti] AND acute AND survived AND poisoning AND dose,en,,5 hits; titles viewed 15533028;10070961;7506906;21475252;9129041,found,
+2026-12-28T08:54:58Z,pubmed-titles,acute arsenic poisoning[ti] AND fatal*,en,,7 hits; titles viewed 37222905;31023496;30731029;12645960;15995066;908992;14850881,found,
+2026-12-28T08:55:01Z,pubmed-titles,aconite[ti] AND India,en,,11 hits; titles viewed 27751290;2435703;2768175;28456577;22736901;8307937;22556471;21170213;1880110;2387837;10778540,found,
+2026-12-28T08:55:03Z,pubmed-titles,Datura[ti] AND India AND poisoning,en,,7 hits; titles viewed 32020998;41180048;41180034;23593583;33304634;27427330;41220381,found,
+2026-12-28T08:55:06Z,pubmed-titles,opium[ti] AND overdose AND nineteenth,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:55:08Z,pubmed-titles,Osis K[au],en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:55:09Z,pubmed-titles,deathbed[ti] AND India,en,,1 hits; titles viewed 21375116,found,
+2026-12-28T08:55:11Z,pubmed-titles,precognitive dream*[ti],en,,5 hits; titles viewed 25062119;10079733;14353558;13405600;14361787,found,
+2026-12-28T08:55:14Z,pubmed-titles,premonition*[ti] AND dream*,en,,1 hits; titles viewed 7418384,found,
+2026-12-28T08:55:16Z,pubmed-titles,paranormal belief* AND dream*[ti] AND coincidence,en,,1 hits; titles viewed 10079733,found,
+2026-12-28T08:55:18Z,pubmed-titles,deceased[ti] AND dreams[ti] AND prevalence,en,,2 hits; titles viewed 41570642;23449603,found,
+2026-12-28T08:55:20Z,pubmed-titles,visual hallucination* AND bereave* AND India,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:55:31Z,pubmed-abstract,"15533028,41570642,33304634",en,,3 records,found,
+2026-12-28T08:55:32Z,openalex,frequency of precognitive dreams survey general population Schredl,en,,25 hits; viewed W2018984946;W1557987694;W7165062909;W2233891226,found,
+2026-12-28T08:55:33Z,openalex,Osis Haraldsson deathbed observations physicians nurses cross-cultural survey,en,,58 hits; viewed W163192796;W3037693117;W4416725606;W3128075396,found,
+2026-12-28T08:55:33Z,openalex,psychic experiences prevalence survey Haraldsson Houtkooper multinational human values contact with the dead telepathy,en,,12 hits; viewed W2766181819;W4407305080;W2979674996,found,
+2026-12-28T08:55:34Z,openalex,breath-hold world record oxygen pre-breathing 24 min static apnoea Guinness,en,,2 hits; viewed W4404622603;W7239813878,found,
+2026-12-28T08:55:36Z,pubmed-titles,apnea[ti] AND divers[ti] AND oxygen AND record,en,,5 hits; titles viewed 18309906;19574501;16525813;20623312;43241472,found,
+2026-12-28T08:55:38Z,pubmed-titles,breath-hold diving[ti] AND physiology AND review,en,,19 hits; titles viewed 29687909;34093221;34305657;41417060;11374109;27903671;14527641;42847824;18974367;42743578;2678665;40096873,found,
+2026-12-28T08:55:41Z,pubmed-titles,carbon dioxide[ti] AND confined space*[ti],en,,2 hits; titles viewed 39776002;38192371,found,
+2026-12-28T08:55:43Z,pubmed-titles,avalanche[ti] AND survival[ti] AND burial,en,,18 hits; titles viewed 33912070;31812665;34107337;27312137;36526516;39320893;21422139;22771873;24971508;12092969;35564653;17689170,found,
+2026-12-28T08:55:45Z,pubmed-titles,buried alive[ti],en,,31 hits; titles viewed 36485836;14988863;5078425;29836329;26796472;30213327;16258960;26263728;11003267;25471756;38585618;11999084,found,
+2026-12-28T08:55:48Z,pubmed-titles,suggestion[ti] AND water AND taste AND sweet,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:55:49Z,pubmed-titles,expectation[ti] AND taste[ti] AND sweet* AND perceived,en,,2 hits; titles viewed 30444000;21994389,found,
+2026-12-28T08:56:14Z,europepmc-fulltext,PMC8176094,en,,6660 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:56:22Z,europepmc-fulltext,PMC8299524,en,,7344 words saved,found,read level recorded in science_sources.csv

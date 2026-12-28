@@ -1,0 +1,13 @@
+utc_date,host,what_was_wanted,result,type
+2026-12-28,www.baps.org,BAPS research pages and publications,"HTTP 403, automated-client challenge page; not evaded",access refused
+2026-12-28,catalog.hathitrust.org,catalogue and full-text search,"HTTP 403, automated-client challenge page; not evaded",access refused
+2026-12-28,namami.gov.in,National Mission for Manuscripts catalogue,connection failed,unreachable
+2026-12-28,satsangijivan.org,Satsangijivan text,connection failed,unreachable
+2026-12-28,kaushalendraprasad.com,Ahmedabad Gadi material,connection failed,unreachable
+2026-12-28,sarangpurlibrary.org,Sarangpur library,connection failed,unreachable
+2026-12-28,shrijimaharaj.org,biographical text,connection failed,unreachable
+2026-12-28,legacy.swaminarayanbhagwan.org,older scripture site,connection failed,unreachable
+2026-12-28,bhujmandir.org,Bhuj temple library,HTTP 522,unreachable
+2026-12-28,discovery.nationalarchives.gov.uk,UK National Archives catalogue,HTTP 503,unreachable
+2026-12-28,gu.wikisource.org,Gujarati transcriptions,HTTP 429 rate limit,access limited
+2026-12-28,www.swaminarayan.faith,umbraco API,disallowed by robots.txt; ordinary pages used instead,not attempted by policy

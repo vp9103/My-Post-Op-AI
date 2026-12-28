@@ -158,3 +158,157 @@ utc,tool,query_or_url,language,location,result,status,note
 2026-12-28T08:40:20Z,archive.org download,https://archive.org/download/b29329772_0001/b29329772_0001_djvu.txt,en,archive.org,3154748 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/b29329772_0001.txt
 2026-12-28T08:40:24Z,archive.org download,https://archive.org/download/cu31924024153987/cu31924024153987_djvu.txt,en,archive.org,2370424 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/cu31924024153987.txt
 2026-12-28T08:40:27Z,archive.org download,https://archive.org/download/dli.bengal.10689.18959/10689.18959_djvu.txt,en,archive.org,1033515 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/dli.bengal.10689.18959.txt
+2026-12-28T08:40:49Z,archive.org full-text,"""Swaminarayana""",en,archive.org p1,440 hits,found,
+2026-12-28T08:40:50Z,archive.org full-text,"""Swaminarayana""",en,archive.org p2,440 hits,found,
+2026-12-28T08:41:04Z,archive.org full-text,"""Sahajananda"" Gujarat",en,archive.org p1,1370 hits,found,
+2026-12-28T08:41:14Z,archive.org full-text,"""Swami Narayan"" Ahmedabad",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:41:01Z"",""client_characterization"":{""",error,
+2026-12-28T08:41:14Z,archive.org full-text,"""Sehjanand""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:41:02Z"",""client_characterization"":{""",error,
+2026-12-28T08:41:14Z,archive.org full-text,"""Swami Narayan"" Kathiawar",en,archive.org p1,1066 hits,found,
+2026-12-28T08:41:14Z,archive.org full-text,"""Swaminarayana""",en,archive.org p3,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:41:02Z"",""client_characterization"":{""",error,
+2026-12-28T08:41:28Z,archive.org full-text,"""Swamy Narayan"" Gujarat",en,archive.org p1,39 hits,found,
+2026-12-28T08:41:29Z,archive.org full-text,"""Sahajananda"" Gujarat",en,archive.org p2,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:41:17Z"",""client_characterization"":{""",error,
+2026-12-28T08:41:39Z,archive.org full-text,"""Swami Narayan"" Kathiawar",en,archive.org p2,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:41:27Z"",""client_characterization"":{""",error,
+2026-12-28T08:43:19Z,archive.org full-text,"""new sect"" Kattywar Guzerat",en,archive.org p1,404 hits,found,
+2026-12-28T08:43:28Z,archive.org full-text,"""Hindoo reformer"" Kattywar",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:16Z"",""client_characterization"":{""",error,
+2026-12-28T08:43:28Z,archive.org full-text,"""Hindoo reformer"" Guzerat",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:16Z"",""client_characterization"":{""",error,
+2026-12-28T08:43:28Z,archive.org full-text,"""Hindu reformer"" Guzerat",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:16Z"",""client_characterization"":{""",error,
+2026-12-28T08:43:40Z,archive.org full-text,"""Narain Swamee"" Guzerat",en,archive.org p1,0 hits,no_result,
+2026-12-28T08:43:41Z,archive.org full-text,"""Nir Narain""",en,archive.org p1,12 hits,found,
+2026-12-28T08:43:43Z,archive.org full-text,"""new sect"" Kattywar Guzerat",en,archive.org p2,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:31Z"",""client_characterization"":{""",error,
+2026-12-28T08:43:53Z,archive.org full-text,"""Narrain Swamee"" Guzerat",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:41Z"",""client_characterization"":{""",error,
+2026-12-28T08:43:56Z,archive.org full-text,"""Narrayun Swamee""",en,archive.org p1,0 hits,no_result,
+2026-12-28T08:44:05Z,archive.org full-text,"""Narayen Swamee""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:53Z"",""client_characterization"":{""",error,
+2026-12-28T08:44:08Z,archive.org full-text,"""Swami Naran""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:43:56Z"",""client_characterization"":{""",error,
+2026-12-28T08:44:18Z,archive.org full-text,"""Swamee Naran""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:44:06Z"",""client_characterization"":{""",error,
+2026-12-28T08:44:18Z,archive.org full-text,"""Wurtal"" sect",en,archive.org p1,126 hits,found,
+2026-12-28T08:44:21Z,archive.org full-text,"""Swami Naren""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:44:09Z"",""client_characterization"":{""",error,
+2026-12-28T08:44:25Z,archive.org full-text,"""Wartal"" sect Guzerat",en,archive.org p1,99 hits,found,
+2026-12-28T08:44:31Z,archive.org full-text,"""Burtal"" Swamee",en,archive.org p1,11 hits,found,
+2026-12-28T08:44:32Z,archive.org full-text,"""Wurtal"" sect",en,archive.org p2,126 hits,found,
+2026-12-28T08:44:35Z,archive.org full-text,"""Shri Swaminarayan"" Gazetteer",en,archive.org p1,81 hits,found,
+2026-12-28T08:44:40Z,archive.org full-text,"""Swami Narayan"" mesmeric",en,archive.org p1,95 hits,found,
+2026-12-28T08:44:44Z,google books feed,"""Swami Narain"" sect Guzerat missionary",en,books.google.com start 1,"total 115, page 11",found,
+2026-12-28T08:44:44Z,google books feed,"""Swamee Narain"" sect missionary Surat",en,books.google.com start 1,"total 613, page 6",found,
+2026-12-28T08:44:44Z,google books feed,"""Swaamee Narain"" 1830",en,books.google.com start 1,"total 581, page 20",found,
+2026-12-28T08:44:44Z,google books feed,"""Hindoo reformer"" Guzerat Swamee",en,books.google.com start 1,"total 12, page 12",found,
+2026-12-28T08:44:44Z,google books feed,"""Swami Narayan"" sect missionary spectator",en,books.google.com start 1,"total 34, page 7",found,
+2026-12-28T08:44:44Z,google books feed,"""Swaamee Narain"" 1830",en,books.google.com start 21,"total 28, page 0",no_result,
+2026-12-28T08:44:44Z,archive.org full-text,"""Swaminarayan"" mesmerism",en,archive.org p1,207 hits,found,
+2026-12-28T08:44:45Z,google books feed,"""Swaminarayan"" ""Oriental Christian Spectator""",en,books.google.com start 1,"total 41, page 10",found,
+2026-12-28T08:44:45Z,google books feed,"""Swamee Narayun""",en,books.google.com start 1,"total 595, page 20",found,
+2026-12-28T08:44:45Z,google books feed,"""Swamee Narayan""",en,books.google.com start 1,"total 3, page 3",found,
+2026-12-28T08:44:45Z,google books feed,"""Swamee Narayun""",en,books.google.com start 21,"total 4, page 0",no_result,
+2026-12-28T08:44:45Z,google books feed,"""Narrain Swamee"" Guzerat sect",en,books.google.com start 1,"total 11, page 11",found,
+2026-12-28T08:44:45Z,google books feed,"""Swamee Narrain"" Kattywar",en,books.google.com start 1,"total 3, page 3",found,
+2026-12-28T08:44:45Z,google books feed,"""Swami Narrain""",en,books.google.com start 1,"total 7, page 7",found,
+2026-12-28T08:44:47Z,archive.org full-text,"""Swaminarayan"" mesmeric",en,archive.org p1,188 hits,found,
+2026-12-28T08:44:48Z,archive.org full-text,"""Swaminarayan"" trance Gujarat",en,archive.org p1,1099 hits,found,
+2026-12-28T08:44:55Z,archive.org full-text,"""Sahajanand"" mesmeric",en,archive.org p1,63 hits,found,
+2026-12-28T08:44:55Z,archive.org advancedsearch,title:(Sudder Foujdaree Adawlut Bombay),en,archive.org,5 hits,found,
+2026-12-28T08:45:00Z,archive.org full-text,"""Swaminarayan"" mesmerism",en,archive.org p2,207 hits,found,
+2026-12-28T08:45:03Z,archive.org full-text,"""Swaminarayan"" trance Gujarat",en,archive.org p2,1099 hits,found,
+2026-12-28T08:45:06Z,google books in-volume,"IsgoAAAAYAAJ : ""Swamee Narayan""",en,books.google.com,200,error,
+2026-12-28T08:45:06Z,google books page text,https://books.google.com/books?id=IsgoAAAAYAAJ&pg=PA1&output=text,en,books.google.com,HTTP 403 Sorry page,blocked,not retried
+2026-12-28T08:45:06Z,archive.org full-text,"""Swaminarayan"" mesmeric",en,archive.org p2,188 hits,found,
+2026-12-28T08:45:09Z,archive.org full-text,"""Sahajanand"" trance Gujarat",en,archive.org p1,485 hits,found,
+2026-12-28T08:45:18Z,archive.org full-text,"""Swaminarayan"" trance Gujarat",en,archive.org p3,1099 hits,found,
+2026-12-28T08:45:18Z,archive.org full-text,"""Swamee Narayan"" kinkob",en,archive.org p1,0 hits,no_result,
+2026-12-28T08:45:19Z,archive.org full-text,"""Swami Narayan"" samadhi Vaishnava",en,archive.org p1,489 hits,found,
+2026-12-28T08:45:25Z,archive.org full-text,"""Swaminarayan"" mesmerism",en,archive.org p3,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:45:13Z"",""client_characterization"":{""",error,
+2026-12-28T08:45:33Z,archive.org full-text,"""Swami Narayan"" samadhi Vaishnava",en,archive.org p2,489 hits,found,
+2026-12-28T08:45:33Z,archive.org full-text,"""Ramanand Swami"" Sahajanand",en,archive.org p1,126 hits,found,
+2026-12-28T08:45:35Z,archive.org full-text,"""Sahajanand"" trance Gujarat",en,archive.org p2,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:45:22Z"",""client_characterization"":{""",error,
+2026-12-28T08:45:37Z,archive.org full-text,"""Swaminarayan"" Malcolm Rajkot",en,archive.org p1,589 hits,found,
+2026-12-28T08:45:40Z,google books in-volume,"IsgoAAAAYAAJ : ""Swamee Narayan""",en,books.google.com,"HTTP 302, 0 snippets",no_result,
+2026-12-28T08:45:47Z,archive.org full-text,"""Swami Narayan"" Malcolm Rajkot",en,archive.org p1,551 hits,found,
+2026-12-28T08:45:48Z,archive.org full-text,"""Swaminarayan"" Malcolm Rajkot",en,archive.org p2,589 hits,found,
+2026-12-28T08:45:49Z,google books in-volume,"IsgoAAAAYAAJ : ""Swamee Narayan""",en,books.google.com,"HTTP 429, 0 snippets",no_result,
+2026-12-28T08:45:58Z,archive.org full-text,"""Swami Narayan"" Malcolm Rajkot",en,archive.org p2,551 hits,found,
+2026-12-28T08:45:58Z,archive.org full-text,"""Swaminarayan"" Malcolm Rajkot",en,archive.org p3,589 hits,found,
+2026-12-28T08:45:58Z,archive.org full-text,"""Swami Narayan"" samadhi Vaishnava",en,archive.org p3,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:45:46Z"",""client_characterization"":{""",error,
+2026-12-28T08:45:59Z,archive.org full-text,"""Ramanand Swami"" Sahajanand",en,archive.org p2,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:45:47Z"",""client_characterization"":{""",error,
+2026-12-28T08:46:09Z,archive.org full-text,"""Swami Narayan"" Elphinstone",en,archive.org p1,1044 hits,found,
+2026-12-28T08:46:09Z,archive.org full-text,"""Swami Narayan"" Malcolm Rajkot",en,archive.org p3,551 hits,found,
+2026-12-28T08:46:11Z,archive.org full-text,"""Swaminarayan"" Heber",en,archive.org p1,670 hits,found,
+2026-12-28T08:46:11Z,archive.org full-text,"""Swami Narayan"" Heber",en,archive.org p1,685 hits,found,
+2026-12-28T08:46:14Z,archive.org full-text,"kinkob makers brokers Swamee sect gold wire workers ""Foujdaree Adawlut""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:46:02Z"",""client_characterization"":{""",error,
+2026-12-28T08:46:15Z,archive.org advancedsearch,identifier:india.history.resource* AND title:(Cases Foujdaree Adawlut),en,archive.org,3 hits,found,
+2026-12-28T08:46:15Z,archive.org advancedsearch,title:(Foujdaree Adawlut) AND creator:Morris,en,archive.org,3 hits,found,
+2026-12-28T08:46:26Z,archive.org full-text,"""Swami Narayan"" Elphinstone",en,archive.org p2,1044 hits,found,
+2026-12-28T08:46:26Z,google books in-volume,"IsgoAAAAYAAJ ""Swamee Narayan""",en,books.google.com,HTTP 429 unusual traffic page,blocked,"stopped using volume pages; Atom feed only, sparingly"
+2026-12-28T08:46:27Z,archive.org full-text,"""Swami Narayan"" miracles",en,archive.org p1,1213 hits,found,
+2026-12-28T08:46:29Z,archive.org full-text,"""Swami Narayan"" Heber",en,archive.org p2,685 hits,found,
+2026-12-28T08:46:29Z,archive.org full-text,"""Swaminarayan"" Heber",en,archive.org p2,670 hits,found,
+2026-12-28T08:46:29Z,archive.org download,https://archive.org/download/casesdisposedby00adawgoog/casesdisposedby00adawgoog_djvu.txt,en,archive.org,170 bytes,error,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/casesdisposedby00adawgoog.txt
+2026-12-28T08:46:31Z,archive.org download,https://archive.org/download/india.history.resource.117018/117018_djvu.txt,en,archive.org,1823190 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.117018.txt
+2026-12-28T08:46:33Z,archive.org download,https://archive.org/download/india.history.resource.117041/117041_djvu.txt,en,archive.org,1914271 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.117041.txt
+2026-12-28T08:46:37Z,archive.org download,https://archive.org/download/india.history.resource.107732/107732_djvu.txt,en,archive.org,766241 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.107732.txt
+2026-12-28T08:46:38Z,google books feed,"""Swamee Narayan"" kinkob",en,books.google.com start 1,"total 1, page 1",found,
+2026-12-28T08:46:38Z,google books feed,"""followers of Swamee"" caste kinkob brokers",en,books.google.com start 1,"total 0, page 0",no_result,
+2026-12-28T08:46:38Z,google books feed,"""Swamee Narayan"" ""Jain"" Ahmedabad kinkob weavers combination caste Foujdaree",en,books.google.com start 1,"total 0, page 0",no_result,
+2026-12-28T08:46:41Z,archive.org full-text,"""Swami Narayan"" Elphinstone",en,archive.org p3,1044 hits,found,
+2026-12-28T08:46:43Z,archive.org full-text,"""Swami Narayan"" miracles",en,archive.org p2,1213 hits,found,
+2026-12-28T08:46:44Z,archive.org full-text,"""Swami Narayan"" Heber",en,archive.org p3,685 hits,found,
+2026-12-28T08:46:45Z,archive.org full-text,"""Swaminarayan"" Heber",en,archive.org p3,670 hits,found,
+2026-12-28T08:47:00Z,archive.org full-text,"""Swami Narayan"" miracles",en,archive.org p3,1213 hits,found,
+2026-12-28T08:47:00Z,archive.org full-text,"""Swaminarayan"" miracles",en,archive.org p1,1761 hits,found,
+2026-12-28T08:47:01Z,archive.org full-text,"""Swaminarayan"" Gaekwad 1830",en,archive.org p1,379 hits,found,
+2026-12-28T08:47:09Z,archive.org full-text,"""Oriental Christian Spectator""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:46:57Z"",""client_characterization"":{""",error,
+2026-12-28T08:47:14Z,archive.org full-text,"""Swaminarayan"" miracles",en,archive.org p2,1761 hits,found,
+2026-12-28T08:47:24Z,archive.org full-text,"""Swaminarayan"" ""Dada Khachar""",en,archive.org p1,114 hits,found,
+2026-12-28T08:47:24Z,archive.org full-text,"""Swaminarayan"" Peshwa",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:47:12Z"",""client_characterization"":{""",error,
+2026-12-28T08:47:26Z,archive.org full-text,"""Swaminarayan"" Gaekwad 1830",en,archive.org p2,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:47:14Z"",""client_characterization"":{""",error,
+2026-12-28T08:47:30Z,archive.org full-text,"""Swaminarayan"" miracles",en,archive.org p3,1761 hits,found,
+2026-12-28T08:47:35Z,archive.org full-text,"""Swaminarayan"" ""Dada Khachar""",en,archive.org p2,114 hits,found,
+2026-12-28T08:47:36Z,archive.org full-text,"""Swami Narayan"" ""Vachanamrit""",en,archive.org p1,16 hits,found,
+2026-12-28T08:47:39Z,archive.org full-text,"""Shikshapatri""",en,archive.org p1,421 hits,found,
+2026-12-28T08:47:50Z,archive.org full-text,"""Shiksha Patri"" Swami",en,archive.org p1,81 hits,found,
+2026-12-28T08:47:51Z,archive.org full-text,"""Shikshapatri""",en,archive.org p2,421 hits,found,
+2026-12-28T08:47:56Z,archive.org full-text,"""Siksha Patri""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:47:44Z"",""client_characterization"":{""",error,
+2026-12-28T08:48:00Z,archive.org full-text,"""Siksapatri""",en,archive.org p1,"{""version"":""1x7o"",""session_context"":{""session_key"":""guest"",""created"":""2026-12-28T08:47:48Z"",""client_characterization"":{""",error,
+2026-12-28T08:48:05Z,archive.org full-text,"""Shikshapatri""",en,archive.org p3,421 hits,found,
+2026-12-28T08:50:55Z,archive.org advancedsearch,"title:(""Oriental Christian Spectator"")",en,archive.org,5 hits,found,
+2026-12-28T08:50:55Z,archive.org advancedsearch,"title:(""Christian Spectator"") AND title:(Oriental OR Bombay)",en,archive.org,5 hits,found,
+2026-12-28T08:50:59Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.44339/2015.44339.Indian-Antiquary--Vol-1_djvu.txt,en,archive.org,170 bytes,error,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.44339.txt
+2026-12-28T08:51:06Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.533262/2015.533262.history-of_djvu.txt,en,archive.org,862352 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.533262.txt
+2026-12-28T08:51:09Z,archive.org download,https://archive.org/download/evangelischesmi05basegoog/evangelischesmi05basegoog_djvu.txt,en,archive.org,800619 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/evangelischesmi05basegoog.txt
+2026-12-28T08:51:13Z,archive.org download,https://archive.org/download/the-oriental-christian-spectator-volume-21/The Oriental Christian Spectator - Volume 21_djvu.txt,en,archive.org,1752004 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/the-oriental-christian-spectator-volume-21__The_Oriental_Christian_Spectator_Volume_21_djvu.txt
+2026-12-28T08:51:16Z,archive.org download,https://archive.org/download/the-oriental-christian-spectator-volume-21/The Oriental Christian Spectator - Volume 22_djvu.txt,en,archive.org,1643086 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/the-oriental-christian-spectator-volume-21__The_Oriental_Christian_Spectator_Volume_22_djvu.txt
+2026-12-28T08:51:23Z,archive.org download,https://archive.org/download/the-oriental-christian-spectator-volume-21/The Oriental Christian Spectator - Volume 23_djvu.txt,en,archive.org,1715350 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/the-oriental-christian-spectator-volume-21__The_Oriental_Christian_Spectator_Volume_23_djvu.txt
+2026-12-28T08:51:31Z,archive.org download,https://archive.org/download/the-oriental-christian-spectator-volume-21/The Oriental Christian Spectator - Volume 24_djvu.txt,en,archive.org,1726152 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/the-oriental-christian-spectator-volume-21__The_Oriental_Christian_Spectator_Volume_24_djvu.txt
+2026-12-28T08:51:42Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.44339/2015.44339.Indian-Antiquary--Vol-1_djvu.txt,en,archive.org,2075108 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.44339.txt
+2026-12-28T08:51:44Z,archive.org download,https://archive.org/download/casesdisposedby00adawgoog/casesdisposedby00adawgoog_djvu.txt,en,archive.org,1917026 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/casesdisposedby00adawgoog.txt
+2026-12-28T08:51:46Z,archive.org download,https://archive.org/download/india.history.resource.73926/73926_djvu.txt,en,archive.org,2181047 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.73926.txt
+2026-12-28T08:51:49Z,archive.org download,https://archive.org/download/india.history.resource.73098/73098_djvu.txt,en,archive.org,2235171 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.73098.txt
+2026-12-28T08:51:56Z,archive.org download,https://archive.org/download/india.history.resource.73096/73096_djvu.txt,en,archive.org,2100297 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.73096.txt
+2026-12-28T08:51:58Z,archive.org download,https://archive.org/download/india.history.resource.73097/73097_djvu.txt,en,archive.org,2408730 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.73097.txt
+2026-12-28T08:53:59Z,archive.org full-text,Dnyanodaya,en,archive.org p1,1581 hits,found,
+2026-12-28T08:53:59Z,archive.org advancedsearch,title:(Dnyanodaya),en,archive.org,0 hits,no_result,
+2026-12-28T08:54:00Z,archive.org advancedsearch,title:(Dnyanoday OR Dnanodaya OR ज्ञानोदय),en,archive.org,6 hits,found,
+2026-12-28T08:54:28Z,archive.org advancedsearch,"title:(""Ras Mala"" OR Rasmala)",en,archive.org,45 hits,found,
+2026-12-28T08:54:29Z,archive.org advancedsearch,"title:(""Gazetteer of the Bombay Presidency"")",en,archive.org,211 hits,found,
+2026-12-28T08:54:30Z,archive.org advancedsearch,"title:(""Bhut Nibandh"")",en,archive.org,0 hits,no_result,
+2026-12-28T08:54:31Z,archive.org advancedsearch,title:(Baroda records) AND mediatype:texts,en,archive.org,9 hits,found,
+2026-12-28T08:54:32Z,archive.org advancedsearch,title:(Gaikwads OR Gaekwads) AND title:(Baroda) AND mediatype:texts,en,archive.org,41 hits,found,
+2026-12-28T08:54:33Z,archive.org advancedsearch,"title:(""Brahmanism and Hinduism"")",en,archive.org,20 hits,found,
+2026-12-28T08:54:33Z,archive.org advancedsearch,creator:(Postans) AND mediatype:texts,en,archive.org,54 hits,found,
+2026-12-28T08:54:34Z,archive.org advancedsearch,"title:(""Light of Truth"" OR ""Satyarth Prakash"") AND language:eng",en,archive.org,66 hits,found,
+2026-12-28T08:54:45Z,archive.org advancedsearch,"title:(""Historical selections"") AND baroda",en,archive.org,0 hits,no_result,
+2026-12-28T08:54:46Z,archive.org advancedsearch,title:(Kathiawar OR Kattywar) AND title:(gazetteer) AND mediatype:texts,en,archive.org,4 hits,found,
+2026-12-28T08:54:55Z,archive.org download,https://archive.org/download/in.gov.ignca.17319/17319_djvu.txt,en,archive.org,952765 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.gov.ignca.17319.txt
+2026-12-28T08:54:59Z,archive.org download,https://archive.org/download/dli.ministry.08145/GR461_djvu.txt,en,archive.org,1207990 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/dli.ministry.08145.txt
+2026-12-28T08:55:31Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.537300/2015.537300.gazetteer-of_djvu.txt,en,archive.org,1466000 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.537300.txt
+2026-12-28T08:55:36Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.113147/2015.113147.Gazetteer-Of-The-Bombay-Presidency-Vol-ix-Part-I-Gujrat-Populations-Hindus_djvu.txt,en,archive.org,2568925 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.113147.txt
+2026-12-28T08:55:37Z,archive.org download,https://archive.org/download/india.history.resource.388/388_djvu.txt,en,archive.org,1991 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.388.txt
+2026-12-28T08:55:41Z,archive.org download,https://archive.org/download/india.history.resource.89766/89766_djvu.txt,en,archive.org,1105495 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.89766.txt
+2026-12-28T08:55:44Z,archive.org download,https://archive.org/download/cutchorrandomsk00postgoog/cutchorrandomsk00postgoog_djvu.txt,en,archive.org,396711 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/cutchorrandomsk00postgoog.txt
+2026-12-28T08:55:47Z,archive.org download,https://archive.org/download/india.history.resource.313/313_djvu.txt,en,archive.org,306109 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.313.txt
+2026-12-28T08:55:49Z,archive.org download,https://archive.org/download/india.history.resource.389/389_djvu.txt,en,archive.org,290987 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.389.txt
+2026-12-28T08:55:54Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.283206/2015.283206.The-Gaikwads_djvu.txt,en,archive.org,1131527 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.283206.txt
+2026-12-28T08:55:57Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.63307/2015.63307.The-Gaikwads-Of-Baroda-English-Documents-Volix_djvu.txt,en,archive.org,1067256 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.63307.txt
+2026-12-28T08:56:06Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.63301/2015.63301.The-Gaikwads-Of-Baroda-English-Documents-Vol-8_djvu.txt,en,archive.org,1742814 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.63301.txt
+2026-12-28T08:56:09Z,archive.org download,https://archive.org/download/selectionsfromhi00guptuoft/selectionsfromhi00guptuoft_djvu.txt,en,archive.org,236348 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/selectionsfromhi00guptuoft.txt
+2026-12-28T08:56:13Z,archive.org download,https://archive.org/download/letterswrittendu00willrich/letterswrittendu00willrich_djvu.txt,en,archive.org,336153 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/letterswrittendu00willrich.txt
+2026-12-28T08:56:20Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.281422/2015.281422.Gazetteer-Of_djvu.txt,en,archive.org,2341048 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.281422.txt
+2026-12-28T08:56:23Z,archive.org download,https://archive.org/download/in.ernet.dli.2015.56961/2015.56961.Ras-mala-Vol-2_djvu.txt,en,archive.org,1013734 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/in.ernet.dli.2015.56961.txt
+2026-12-28T08:56:26Z,archive.org download,https://archive.org/download/india.history.resource.383/383_djvu.txt,en,archive.org,342735 bytes,found,/tmp/claude-0/s/753093350823/scratchpad/raw/ext/india.history.resource.383.txt

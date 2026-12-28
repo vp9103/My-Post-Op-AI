@@ -9,10 +9,12 @@ DEV=re.compile(r"[\u0900-\u097f]"); GUJ=re.compile(r"[\u0a80-\u0aff]"); IAST=re.
 def isia(x): return bool(IAST.search(x)) and not DEV.search(x) and not GUJ.search(x) and not re.match(r"^(Commentaries|Compare|Sanskrit|Verse|Previous|Next)",x)
 def rd(f): return blocks(gzip.open(f).read().decode("utf8","replace"))
 n=[0,0,0]
-for f in sorted(glob.glob(raw+"/sjen_*.gz")):
-    m=re.search(r"canto-(\d)-chapter-(\d+)",f)
+for f in sorted(glob.glob(raw+"/sjen_*.gz")+glob.glob(raw+"/sjenB_*.gz")):
+    m=re.search(r"canto-(\d)-chapter-(\d+)",f) or re.search(r"(m)ahatmya-chapter-(\d+)",f)
     if not m: continue
-    b=rd(f); i=max([k for k,x in enumerate(b) if x=="English"] or [0]); t=[]
+    m=[None,m[1].upper(),m[2]]; b=rd(f)
+    if any(x.startswith("404 - File") for x in b[:4]): continue
+    i=max([k for k,x in enumerate(b[:25]) if x=="English" or re.match(r"(?i)chapter\s*-?\s*\d+$",x)] or [7]); t=[]
     for x in b[i+1:]:
         if re.match(r"^(- - -|Shree Swaminarayan Temple Bhuj)",x) or x in("Previous","Next"): break
         t.append(x)
