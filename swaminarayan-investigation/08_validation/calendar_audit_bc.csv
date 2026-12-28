@@ -1,0 +1,51 @@
+locator,event,samvat,month,paksha,tithi,weekday_in_text,reckoning,date_ce_gregorian,computed_weekday,weekday_match
+BC 10.12-13,Birth of Dharmadev,1796,Kartak,sud,11,Wednesday,C,1739-11-11,Wednesday,exact
+BC 10.12-13,Birth of Dharmadev,1796,Kartak,sud,11,Wednesday,K,1739-11-11,Wednesday,exact
+BC 10.12-13,Birth of Dharmadev,1796,Kartak,sud,11,Wednesday,A,1739-11-11,Wednesday,exact
+BC 11.8,Birth of Bhakti,1798,Kartak,sud,15,Wednesday,C,1741-11-22,Wednesday,exact
+BC 11.8,Birth of Bhakti,1798,Kartak,sud,15,Wednesday,K,1741-11-22,Wednesday,exact
+BC 11.8,Birth of Bhakti,1798,Kartak,sud,15,Wednesday,A,1741-11-22,Wednesday,exact
+BC 16.31-32,Birth of Ghanshyam (night birth),1837,Chaitra,sud,9,Monday,C,1780-04-13,Thursday,no
+BC 16.31-32,Birth of Ghanshyam (night birth),1837,Chaitra,sud,9,Monday,K,1781-04-03,Tuesday,+/-1 day
+BC 16.31-32,Birth of Ghanshyam (night birth),1837,Chaitra,sud,9,Monday,A,1781-04-03,Tuesday,+/-1 day
+BC 24.51,Death of mother,1848,Kartak,sud,10,Saturday,C,1791-11-05,Saturday,exact
+BC 24.51,Death of mother,1848,Kartak,sud,10,Saturday,K,1791-11-05,Saturday,exact
+BC 24.51,Death of mother,1848,Kartak,sud,10,Saturday,A,1791-11-05,Saturday,exact
+BC 35.43,Arrival at Loj,1856,Shravan,vad,6,,C,1799-08-21,Wednesday,
+BC 35.43,Arrival at Loj,1856,Shravan,vad,6,,K,1800-08-10,Sunday,
+BC 35.43,Arrival at Loj,1856,Shravan,vad,6,,A,1799-08-21,Wednesday,
+BC 36.9,Birth of Ramanand Swami,1795,Shravan,vad,8,,C,1738-08-07,Thursday,
+BC 36.9,Birth of Ramanand Swami,1795,Shravan,vad,8,,K,1739-08-26,Wednesday,
+BC 36.9,Birth of Ramanand Swami,1795,Shravan,vad,8,,A,1738-08-07,Thursday,
+BC 45.23,Initiation at Piplana,1857,Kartak,sud,11,,C,1800-10-28,Tuesday,
+BC 45.23,Initiation at Piplana,1857,Kartak,sud,11,,K,1800-10-28,Tuesday,
+BC 45.23,Initiation at Piplana,1857,Kartak,sud,11,,A,1800-10-28,Tuesday,
+BC 47.31,Death of Ramanand Swami,1858,Magshar,sud,13,,C,1801-12-17,Thursday,
+BC 47.31,Death of Ramanand Swami,1858,Magshar,sud,13,,K,1801-12-17,Thursday,
+BC 47.31,Death of Ramanand Swami,1858,Magshar,sud,13,,A,1801-12-17,Thursday,
+BC 161.21,Death of Swaminarayan (midday),1886,Jeth,sud,10,Tuesday,C,1829-06-12,Friday,no
+BC 161.21,Death of Swaminarayan (midday),1886,Jeth,sud,10,Tuesday,K,1830-06-01,Tuesday,exact
+BC 161.21,Death of Swaminarayan (midday),1886,Jeth,sud,10,Tuesday,A,1830-06-01,Tuesday,exact
+BC 161.22,Earlier grave illness,1861,Posh,sud,15,,C,1805-01-15,Tuesday,
+BC 161.22,Earlier grave illness,1861,Posh,sud,15,,K,1805-01-15,Tuesday,
+BC 161.22,Earlier grave illness,1861,Posh,sud,15,,A,1805-01-15,Tuesday,
+BC 161.24,Grave illness at Jaliya,1870,Aso,sud,15,,C,1813-10-09,Saturday,
+BC 161.24,Grave illness at Jaliya,1870,Aso,sud,15,,K,1814-10-28,Friday,
+BC 161.24,Grave illness at Jaliya,1870,Aso,sud,15,,A,1813-10-09,Saturday,
+BC 161.25,Grave illness at Gadhada,1877,Vaishakh,sud,12,,C,1820-04-25,Tuesday,
+BC 161.25,Grave illness at Gadhada,1877,Vaishakh,sud,12,,K,1821-05-13,Sunday,
+BC 161.25,Grave illness at Gadhada,1877,Vaishakh,sud,12,,A,1821-05-13,Sunday,
+BC 161.26,Grave illness at Ganesh Dholka,1878,Fagan,sud,8,,C,1822-02-28,Thursday,
+BC 161.26,Grave illness at Ganesh Dholka,1878,Fagan,sud,8,,K,1822-02-28,Thursday,
+BC 161.26,Grave illness at Ganesh Dholka,1878,Fagan,sud,8,,A,1822-02-28,Thursday,
+BC 161.27,Grave illness at Panchala,1879,Chaitra,sud,9,,C,1822-03-31,Sunday,
+BC 161.27,Grave illness at Panchala,1879,Chaitra (adhika),sud,9,,K,1823-03-21,Friday,
+BC 161.27,Grave illness at Panchala,1879,Chaitra,sud,9,,K,1823-04-19,Saturday,
+BC 161.27,Grave illness at Panchala,1879,Chaitra (adhika),sud,9,,A,1823-03-21,Friday,
+BC 161.27,Grave illness at Panchala,1879,Chaitra,sud,9,,A,1823-04-19,Saturday,
+BC 161.28,Onset of final illness,1886,Posh,sud,2,,C,1829-12-27,Sunday,
+BC 161.28,Onset of final illness,1886,Posh,sud,2,,K,1829-12-27,Sunday,
+BC 161.28,Onset of final illness,1886,Posh,sud,2,,A,1829-12-27,Sunday,
+BC 164.52,Completion of BC,1887,Aso,sud,13,Thursday,C,1830-09-30,Thursday,exact
+BC 164.52,Completion of BC,1887,Aso,sud,13,Thursday,K,1831-10-19,Wednesday,+/-1 day
+BC 164.52,Completion of BC,1887,Aso,sud,13,Thursday,A,1830-09-30,Thursday,exact

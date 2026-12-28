@@ -1,0 +1,25 @@
+utc,tool,query_or_url,language,location,result,status,note
+2026-12-28T08:40:24Z,local text,raw/trivedi.txt: Appendix A (diss. pp. 377-385) + grep manuscript|archive|colophon|samvat|vikram|dated over whole text,en,Trivedi 2024 dissertation,"archive descriptions, counts and dated MSS extracted with page nos.",read_part,App. A read in full; other pages read where grep hit
+2026-12-28T08:40:24Z,curl,https://www.vadtalmandir.org/index.php/book,en/gu,Vadtal Mandir site,HTTP 404 (redirect to /book),error,missing page; negative class: inaccessible
+2026-12-28T08:40:24Z,curl,https://www.vadtalmandir.org/asset/images/new_imgs_v2/Shree_Swaminarayan_Research_Centre.pdf,gu/en,Vadtal Mandir site,"9-page scanned PDF downloaded 1.77 MB, created 2024-06-24",found,
+2026-12-28T08:40:24Z,curl,https://www.swaminarayanmuseum.com/,en,Shree Swaminarayan Museum,HTTP 200; home page dated 2011; no manuscript catalogue on home page,read_full,
+2026-12-28T08:40:24Z,curl,https://www.swaminarayan.info/,en,Kalupur Mandir,HTTP 200,read_part,
+2026-12-28T08:40:24Z,curl,https://www.swaminarayan.faith/,en,Bhuj Mandir,HTTP 200,read_part,
+2026-12-28T08:40:24Z,curl,https://www.swaminarayanbhagwan.org/,en,Kundaldham,HTTP 200,read_part,
+2026-12-28T08:40:24Z,curl,https://research.baps.org/,en,BAPS Swaminarayan Research Institute,HTTP 200,read_part,
+2026-12-28T08:40:24Z,curl,https://www.namami.gov.in/,en,National Mission for Manuscripts,no response (HTTP 000),error,connection failed; retried separately below
+2026-12-28T08:40:24Z,curl,https://gyanbharatam.com/,en,Gyan Bharatam,"HTTP 200, redirects to gyanbharatam.gov.in",read_part,
+2026-12-28T08:40:24Z,curl,https://www.abhilekh-patal.in/,en,National Archives of India / Abhilekh Patal,HTTP 202 empty body (challenge),blocked,
+2026-12-28T08:40:24Z,curl,https://www.shikshapatri.org.uk/,en,Oxford Digital Shikshapatri (old site),no response,error,site withdrawn; Chag 2025? states archived copy at archive-it
+2026-12-28T08:40:24Z,curl,https://wayback.archive-it.org/org-467/20191016104916/http://www.shikshapatri.org.uk,en,Archive-It copy of Digital Shikshapatri,rate-limit page,blocked,retry later
+2026-12-28T08:40:24Z,WebSearch,Swaminarayan manuscripts archive catalogue hastaprat Vadtal Akshar Bhuvan Kundal digitized manuscripts number,en,web,"no catalogue located; hits: research.baps.org ?p=9687, journals.flvc.org purana-media 138896, Bodleian tour pages",found,snippets only except where opened
+2026-12-28T08:40:24Z,WebSearch,Bodleian Library Shikshapatri manuscript shelfmark MS. Sansk. Malcolm Indian Institute Swaminarayan,en,web,"found Bodleian pages, Chag article, SOAS record",found,
+2026-12-28T08:40:24Z,curl,https://journals.flvc.org/purana-media/article/download/138896/145253?inline=1,en,"Purana Media (journal), Avni Chag, Revering the Relic Manuscript in Contemporary Hinduism",full article text; gives both colophon dates of the Oxford MS,read_full,open access
+2026-12-28T08:40:24Z,curl,https://marco.ox.ac.uk/ark:29072/x0kh04dp75df,en,Oxford MARCO,Anubis bot challenge,blocked,
+2026-12-28T08:40:24Z,curl,https://archiveshub.jisc.ac.uk/search/archives/3d8c530d-ad15-32c2-b2fe-d27cc942fc93,en,Archives Hub,HTTP 403 challenge,blocked,
+2026-12-28T08:40:24Z,curl,https://treasures.bodleian.ox.ac.uk/treasures/shikshapatri/,en,Bodleian Treasures,page withdrawn 24 Oct 2024,no_result,
+2026-12-28T08:40:24Z,curl,https://www.bodleian.ox.ac.uk/node/4856226,en,Bodleian press page 24 March 2026,UK tour; says presented 26 Feb 1830,read_full,
+2026-12-28T08:40:24Z,curl,https://visit.bodleian.ox.ac.uk/node/625051,en,Bodleian visitor page,display information,read_full,
+2026-12-28T08:40:24Z,IIIF,https://iiif.bodleian.ox.ac.uk/iiif/manifest/1dfe50c9-dc45-4391-a011-b979dc251c6b.json,en,Digital Bodleian,shelf mark MS. Ind. Inst. Sansk. 72; 384 images; Keith 1903 no. 27,read_full,
+2026-12-28T08:40:24Z,IIIF image,"MS. Ind. Inst. Sansk. 72: images viewed: inside upper cover, fol. Ar, iv v, v r, v v, 5v, 7v, 57v (detail), 166r, 166v, 175v, 176r, 176v",sa/gu/braj,Digital Bodleian,"colophons read directly from images: samvat 1887 ashadh shukla 11 guruvasare durgapattane, scribe Nilakanthanandamuni; samvat 1880 na phagan vadi 6 shanivasare",read_part,"13 of 384 images looked at (2 further downloaded: 1v, 165v, 167r not all studied)"
+2026-12-28T08:40:24Z,computation,pyephem tithi check: VS 1887 Ashadh sud 11 Thursday; VS 1880 Phagan vad 6 Saturday; VS 1913 Chaitra sud 1 Thursday,-,local,"1830-07-01 Thu = sud 11 (1828,1829,1831 are Wed, Sun, Wed); 1824-03-20 Sat = vad 6; 1857-03-26 Thu = sud 1",found,agrees with published conversions

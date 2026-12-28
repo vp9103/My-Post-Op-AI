@@ -1,0 +1,103 @@
+utc,tool,query_or_url,language,location,result,status,note
+2026-12-28T08:32:55Z,pubmed,yogi heart control Wenger Bagchi,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:32:55Z,pubmed,samadhi heart Satyanarayanamurthi,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:32:55Z,pubmed,Anand Chhina yogis stop heart,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:32:55Z,pubmed,Kothari yogic claim burial electrocardiogram,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:08Z,europepmc,yogic feats exception or miracle,en,,5 hits; opened 38899137;39788618,found,
+2026-12-28T08:33:09Z,openalex,Studies of autonomic functions in practitioners of Yoga in India,en,,5740 hits; viewed W2059843172;W3086590530;W4295565792,found,
+2026-12-28T08:33:09Z,openalex,Experiments in India on voluntary control of the heart and pulse,en,,5997 hits; viewed W2027360799;W2130740654;W567968622,found,
+2026-12-28T08:33:10Z,openalex,yogi underground airtight box oxygen consumption Anand Chhina,en,,0 hits; viewed ,no_result,searched_absent
+2026-12-28T08:33:10Z,openalex,The yogic claim of voluntary control over the heart beat unusual demonstration,en,,42 hits; viewed W2156378679;W2027360799;W2130740654,found,
+2026-12-28T08:33:10Z,openalex,Heck contribution to the scientific study of samadhi yogi burial,en,,0 hits; viewed ,no_result,searched_absent
+2026-12-28T08:33:11Z,openalex+crossref,doi:10.1161/01.CIR.24.6.1319,en,,record,found,
+2026-12-28T08:33:20Z,openalex+crossref,doi:10.1002/bs.3830060407,en,,record,found,
+2026-12-28T08:33:20Z,openalex+crossref,doi:10.1161/01.cir.24.6.1319,en,,record,found,
+2026-12-28T08:33:21Z,pubmed,yoga AND (samadhi OR trance) AND (pit OR underground OR burial OR box),en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:21Z,pubmed,Kothari LK[Author] AND yogi*,en,,2 hits; opened abstracts 4791510;4719949,found,
+2026-12-28T08:33:22Z,pubmed,yogic burial,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:22Z,pubmed,heart AND voluntary AND yogi*[Title],en,,1 hits; opened abstracts 4719949,found,
+2026-12-28T08:33:53Z,europepmc-fulltext,PMC11185439,en,,793 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:33:53Z,pubmed,voluntary control heart arrest Valsalva asystole self-induced,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:54Z,pubmed,accuracy pulse check cardiac arrest palpation healthcare providers carotid,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:54Z,pubmed,Valsalva radial pulse disappears syncope mess trick,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:54Z,pubmed,laypersons checking breathing carotid pulse accuracy,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:33:54Z,pubmed,Tibles pulse palpation cardiopulmonary bypass,en,,8 hits; opened abstracts 42177606;39701176;33058995,found,
+2026-12-28T08:33:55Z,pubmed,Eberle checking the carotid pulse,en,,2 hits; opened abstracts 9025126;11098941,found,
+2026-12-28T08:33:56Z,pubmed,breathing check detection agonal shallow lay rescuers look listen feel accuracy,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:34:08Z,europepmc,"""pit burial"" AND (yogi OR yoga OR samadhi)",en,,0 hits; opened ,no_result,searched_absent
+2026-12-28T08:34:13Z,europepmc,"""Kothari"" AND ""underground pit"" AND yogi",en,,1 hits; opened 4791510,found,
+2026-12-28T08:34:14Z,openalex,voluntary asystole Valsalva yogi,en,,0 hits; viewed ,no_result,searched_absent
+2026-12-28T08:34:14Z,openalex,voluntarily stop the heart self-induced cardiac arrest breath holding,en,,479 hits; viewed W2774064163;W181535080;W1491763334;W1968733543;W2014860730,found,
+2026-12-28T08:34:14Z,openalex,fainting lark syncope Valsalva hyperventilation,en,,9 hits; viewed W2465174741;W1971688749;W2024916304;W2042150934,found,
+2026-12-28T08:34:15Z,pubmed,fainting lark,en,,4 hits; opened abstracts 12269556;14858861;13975507;27822381,found,
+2026-12-28T08:34:16Z,pubmed,McClure heart arrest voluntary 1959,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:34:16Z,pubmed,Valsalva AND (absent pulse OR pulseless) AND heart sounds,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:34:25Z,pubmed,"""cardiac arrest through volition""",en,,10 hits; opened abstracts 13662852;43155968,found,
+2026-12-28T08:34:26Z,openalex,Cardiac arrest through volition McClure,en,,9 hits; viewed W2027360799;W1978815393,found,
+2026-12-28T08:34:27Z,pubmed,Lazarus phenomenon autoresuscitation systematic review,en,,349 hits; opened abstracts 36949360;34115570;27885969;37131027;32087741,found,
+2026-12-28T08:34:27Z,pubmed,autoresuscitation withdrawal life-sustaining measures Dhanani 2021,en,,1 hits; opened abstracts 37131027,found,
+2026-12-28T08:34:28Z,pubmed,resumption of cardiac activity after withdrawal,en,,10 hits; opened abstracts 33503343;27608344,found,
+2026-12-28T08:34:31Z,pubmed,krait bite mimicking brain death,en,,,error,200
+2026-12-28T08:34:32Z,pubmed,mass psychogenic illness trance outbreak India school,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:34:32Z,pubmed,epidemic hysteria review outbreaks symptoms,en,,220 hits; opened abstracts 31300334;38674056;33479065;36977553;39663114,found,
+2026-12-28T08:34:33Z,pubmed,mass psychogenic illness attack rate,en,,5 hits; opened abstracts 16612198;23288084;38337583;9456062,found,
+2026-12-28T08:34:34Z,pubmed,possession trance prevalence community survey India,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:34:34Z,pubmed,psychogenic coma functional unresponsiveness duration,en,,38 hits; opened abstracts 30089618;38156271;25071434;32563037;30098791,found,
+2026-12-28T08:34:35Z,pubmed,resignation syndrome catatonia mass psychogenic,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:34:35Z,pubmed,psychogenic nonepileptic status duration unresponsive hours,en,,0 hits; opened abstracts ,no_result,searched_absent
+2026-12-28T08:35:38Z,pubmed-titles,Anand BK[au] AND 1961[dp],en,,7 hits; titles viewed 13861088;13692989;14006121;13911368;13883304;13683091;13861087,found,
+2026-12-28T08:35:40Z,pubmed-titles,Karambelkar[au] pit,en,,1 hits; titles viewed 5711607,found,
+2026-12-28T08:35:43Z,pubmed-titles,voluntary hypometabolism yogi,en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:35:44Z,pubmed-titles,Vakil RJ[au] AND yogi*,en,,1 hits; titles viewed 14795733,found,
+2026-12-28T08:35:46Z,pubmed-titles,yogi*[ti] AND (heart OR electroencephalogra* OR oxygen),en,,78 hits; titles viewed 37488329;35017606;17082994;35764793;30692788;41743294;36743761;23168716;27453559;28862183;39360069;30133076,found,
+2026-12-28T08:35:48Z,pubmed-titles,samadhi[ti],en,,10 hits; titles viewed 30788909;30732837;30482255;32264945;38605255;42551572;18982958;35049463;31651355;40534615,found,
+2026-12-28T08:35:51Z,pubmed-titles,Lempert T[au] AND syncope[ti],en,,5 hits; titles viewed 8780096;8053660;8774533;7916113;9380206,found,
+2026-12-28T08:35:53Z,pubmed-titles,pulse check[ti] AND (accuracy OR lay*),en,,12 hits; titles viewed 40342519;16325988;10978818;42375650;9025126;22854003;30782884;10966683;11098941;41274023;31003817;34920840,found,
+2026-12-28T08:35:56Z,pubmed-titles,checking breathing[ti] OR breathing check[ti],en,,163 hits; titles viewed 27020537;40342519;32487005;16828695;34299742;23440614;23101047;30735921;29348936;28513432;23728685;29845438,found,
+2026-12-28T08:35:58Z,pubmed-titles,mass psychogenic illness[ti],en,,60 hits; titles viewed 10631285;257248;38452339;12814329;37963302;24138153;37388487;29607716;40920186;20592616;11142471;35747341,found,
+2026-12-28T08:36:00Z,pubmed-titles,epidemic hysteria[ti],en,,33 hits; titles viewed 486964;27430404;4532462;14117283;20791160;9494785;497779;2916501;30766740;8249649;1752687;10645824,found,
+2026-12-28T08:36:03Z,pubmed-titles,mass hysteria[ti] AND India,en,,4 hits; titles viewed 32773876;29223831;28537125;12944693,found,
+2026-12-28T08:36:05Z,pubmed-titles,possession[ti] AND (Nepal OR India) AND (mass OR epidemic OR village),en,,9 hits; titles viewed 27485275;32866040;25234302;7258407;7994512;19541757;7655757;21965927;3467715,found,
+2026-12-28T08:36:07Z,pubmed-titles,functional coma[ti] OR psychogenic coma[ti] OR dissociative stupor[ti] OR psychogenic unresponsiveness[ti],en,,26 hits; titles viewed 27719852;22032670;4825142;31053419;36583281;15089013;18631831;35678868;22504782;24466703;39223028;9861437,found,
+2026-12-28T08:36:09Z,pubmed-titles,psychogenic status epilepticus[ti] OR nonepileptic status[ti],en,,8 hits; titles viewed 9270621;7782622;16769948;15256192;2067641;10690994;10883115;8614529,found,
+2026-12-28T08:36:11Z,pubmed-titles,autoresuscitation[ti],en,,66 hits; titles viewed 39835863;37131027;31881216;40923940;32102671;29286944;37985624;35306268;29752902;30392643;19213929;34864779,found,
+2026-12-28T08:36:14Z,pubmed-titles,Lazarus phenomenon[ti],en,,46 hits; titles viewed 24989208;27540490;25497856;37510819;18065707;31921960;32102671;35211346;3154376;37480591;20224948;8110211,found,
+2026-12-28T08:36:28Z,pubmed-abstract,"23168716,5711607,14795733,41743294,8053660,8774533,25234302,21965927,19541757,20592616,27719852,31053419,35678868,16769948,33503343,32102671,29286944,37131027,17082994,9494785,13692989",en,,21 records,found,
+2026-12-28T08:37:14Z,europepmc-fulltext,PMC12931654,en,,12311 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:37:47Z,europepmc-fulltext,PMC3012821,en,,2887 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:38:50Z,pubmed-titles,krait bite[ti] AND (brain death OR locked-in OR coma),en,,2 hits; titles viewed 21171856;16538912,found,
+2026-12-28T08:38:52Z,pubmed-titles,snake*[ti] AND brain death[ti],en,,6 hits; titles viewed 18577265;35027811;26019368;23380126;32712238;39699547,found,
+2026-12-28T08:38:55Z,pubmed-titles,mimic*[ti] AND brain death[ti] AND (toxin OR poison* OR overdose),en,,11 hits; titles viewed 30196372;32712238;22292975;33370749;33651765;43016365;18280331;41384200;28500638;29290899;11030173,found,
+2026-12-28T08:38:57Z,pubmed-titles,aconit*[ti] AND (bradycardia OR arrest OR mortality) AND poisoning[ti],en,,39 hits; titles viewed 19514874;30295860;34172375;28421842;34251482;7839574;19880659;31802365;25812545;29236129;39070832;27266651,found,
+2026-12-28T08:38:59Z,pubmed-titles,datura[ti] AND (group OR mass OR outbreak OR family) AND poisoning,en,,61 hits; titles viewed 41180048;1591736;35903511;30311569;42610675;35354446;37228329;40086888;33304634;20136480;41220381;30522351,found,
+2026-12-28T08:39:01Z,pubmed-titles,datura poisoning[ti],en,,33 hits; titles viewed 29005848;32020998;293568;14364575;36337813;41180048;20849340;20229618;42610675;35903511;35962661;33304634,found,
+2026-12-28T08:39:03Z,pubmed-titles,aconite poisoning[ti],en,,57 hits; titles viewed 19514874;23855240;39649506;37825687;2435703;2215343;33021540;38613376;40637172;17148799;35770651;34172375,found,
+2026-12-28T08:39:06Z,pubmed-titles,arsenic[ti] AND acute poisoning AND (mass OR outbreak OR survivors OR mortality),en,,78 hits; titles viewed 34610256;28857213;38198799;30731029;37222905;31113776;32521534;33264645;16394429;14971645;24178900;2005667,found,
+2026-12-28T08:39:08Z,pubmed-titles,arsenic[ti] AND curry,en,,6 hits; titles viewed 33264645;14616366;26227031;591905;30530151;11376206,found,
+2026-12-28T08:39:10Z,pubmed-titles,opium[ti] AND poisoning[ti],en,,117 hits; titles viewed 30967922;31336283;32139183;42966863;35827019;20807730;29416839;3666898;40213585;41675972;29003825;29919076,found,
+2026-12-28T08:39:13Z,pubmed-titles,rigor mortis[ti] AND (onset OR India OR tropical),en,,25 hits; titles viewed 21344250;19867124;10929241;11092345;41736588;36290286;20064978;36399051;39798394;10335879;9495500;13085336,found,
+2026-12-28T08:39:15Z,pubmed-titles,declared dead[ti] OR pronounced dead[ti] OR premature burial[ti],en,,46 hits; titles viewed 37195590;36019002;36099475;36026128;29822018;29840010;29821790;29814530;29817666;29810008;36026411;29817630,found,
+2026-12-28T08:39:16Z,europepmc-fulltext,PMC10202982,en,,6842 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:39:17Z,pubmed-titles,apparent death[ti],en,,70 hits; titles viewed 5437138;38120804;36663171;11057266;28953855;14391398;37038947;20770128;6656926;5475449;38597627;30495397,found,
+2026-12-28T08:39:19Z,pubmed-titles,buried alive[ti],en,,31 hits; titles viewed 36485836;14988863;5078425;29836329;26796472;30213327;16258960;26263728;11003267;25471756;38585618;11999084,found,
+2026-12-28T08:39:22Z,pubmed-titles,breath-hold*[ti] AND (elite OR world record OR static),en,,142 hits; titles viewed 40987525;22682754;38745836;38899970;29512224;31542805;11374109;34925050;29803378;34305657;39202660;16967769,found,
+2026-12-28T08:39:26Z,pubmed,static apnea[ti],en,,,error,"{""error"":""API rate limit exceeded"",""api-key"":""160.79.106.148"",""count"":""4"",""limit"
+2026-12-28T08:39:27Z,pubmed-titles,Parkes MJ[au] AND breath-hold*,en,,16 hits; titles viewed 16272264;22486121;33914612;33727599;25189121;31540744;35597956;34930022;37009641;12730051;37612328;27773445,found,
+2026-12-28T08:39:30Z,pubmed-titles,tukdam,en,,7 hits; titles viewed 40495042;40399720;40668496;33584435;40544381;38393648;40705208,found,
+2026-12-28T08:39:32Z,pubmed-titles,survival time[ti] AND (fluid OR water OR food) AND (starvation OR deprivation),en,,7 hits; titles viewed 20069776;13690204;2506578;1144641;5911015;5862906;5760361,found,
+2026-12-28T08:39:34Z,pubmed-titles,voluntarily stopping eating and drinking[ti],en,,31 hits; titles viewed 39636701;36323413;39378716;32575998;34665228;29870302;39526778;29114745;43103502;27763385;35775893;38012037,found,
+2026-12-28T08:39:40Z,pubmed-titles,Verdursten OR Nahrungskarenz,en,,23 hits; titles viewed 14992092;17366440;8779401;9830555;69745;4741213;9530455;7210811;32734334;5272961;5512439;7300234,found,
+2026-12-28T08:39:45Z,pubmed,seawater[ti] AND (drinking OR ingestion) AND (survival OR shipwreck OR castaway*),en,,,error,"{""error"":""API rate limit exceeded"",""api-key"":""160.79.106.148"",""count"":""4"",""limit"
+2026-12-28T08:39:46Z,pubmed-titles,sea water[ti] AND 1943[dp],en,,0 hits; titles viewed ,no_result,searched_absent
+2026-12-28T08:39:47Z,pubmed-titles,Hervey GR[au],en,,51 hits; titles viewed 15928394;6152833;5768271;4939808;4586331;6337008;1815081;13642304;6810362;6683741;23108150;61389,found,
+2026-12-28T08:39:49Z,pubmed-titles,hunger strike*[ti] AND (death OR fatal OR days),en,,26 hits; titles viewed 38455271;7580700;37031275;29858143;22987064;30284658;18841651;31311905;16987161;21265842;15485719;38333476,found,
+2026-12-28T08:39:51Z,europepmc-fulltext,PMC7045737,en,,5673 words saved,found,read level recorded in science_sources.csv
+2026-12-28T08:39:52Z,pubmed-titles,water taste[ti],en,,25 hits; titles viewed 38471095;36609168;39235142;28700634;16633339;20364123;32770131;15413513;19386695;16493898;32474265;38582104,found,
+2026-12-28T08:39:54Z,pubmed-titles,thirst[ti] AND (palatability OR pleasant* OR taste) AND human,en,,28 hits; titles viewed 30742785;32913320;29925072;38479999;31766680;25971601;12773496;33764650;28746560;38795086;37556617;18395613,found,
+2026-12-28T08:39:56Z,pubmed-titles,total dissolved solids[ti] AND taste,en,,1 hits; titles viewed 34582491,found,
+2026-12-28T08:39:58Z,pubmed-titles,Emblica AND water AND sweet*,en,,1 hits; titles viewed 23871062,found,
+2026-12-28T08:40:01Z,pubmed-titles,deathbed visions[ti],en,,11 hits; titles viewed 35484996;36880116;36691334;27660082;21375116;40988100;22530295;9229476;20801918;41027659;22860384,found,
+2026-12-28T08:40:03Z,pubmed-titles,end-of-life dreams[ti],en,,25 hits; titles viewed 37042410;35912689;31509062;36947427;40735782;36942582;40936254;35469441;31977259;32840117;41292346;41449738,found,
+2026-12-28T08:40:05Z,pubmed-titles,hallucinations of widowhood,en,,9 hits; titles viewed 5096884;4020000;26254619;11820054;35384752;22561476;4832181;17962915;8544508,found,
+2026-12-28T08:40:17Z,pubmed-abstract,"18577265,35027811,37195590,41180048,35354446,20136480,42610675,19514874,40637172,27266651,14616366,11376206,31336283,18280331",en,,14 records,found,
+2026-12-28T08:40:20Z,pubmed-abstract,"29512224,16272264,33914612,33584435,20069776,15485719,16633339,12773496,18841651,34925050",en,,10 records,found,
